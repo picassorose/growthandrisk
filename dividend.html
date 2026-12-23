@@ -12,7 +12,7 @@
 <body>
 <header class="site"><div class="wrap">
  <a class="brand" href="index.html"><span class="name">Growth &amp; Risk</span><span class="subt">쉬운 말로 읽는 기업 분석</span></a>
- <nav class="tabs" aria-label="메뉴"><a href="index.html">기업 분석</a><a href="dividend.html?v=f63cece9" aria-current="page">배당 포트폴리오</a></nav>
+ <nav class="tabs" aria-label="메뉴"><a href="index.html">기업 분석</a><a href="dividend.html?v=464b7e1f" aria-current="page">배당 포트폴리오</a></nav>
 </div></header>
 <style>
 .dv h1{margin:0 0 6px}
@@ -41,12 +41,13 @@
 .stat{background:var(--cell);border-radius:10px;padding:8px 12px}
 .stat b{display:block;font-size:20px;font-weight:800;font-family:Figtree,Pretendard,sans-serif}
 .stat small{color:var(--mut);font-size:13px}
-.wk{margin-top:10px;display:grid;grid-template-columns:3.4em repeat(5,minmax(0,1fr));gap:3px;font-size:12px}
+.wk{margin-top:12px;display:grid;grid-template-columns:4.2em repeat(5,minmax(0,1fr));gap:4px;font-size:12px}
 .wk .ml{font-weight:700;color:var(--mut);align-self:center}
-.wk .c{background:var(--cell);border-radius:6px;min-height:30px;padding:3px 5px;display:flex;flex-direction:column;justify-content:center;line-height:1.2}
-.wk .c.on{background:var(--grn);color:#fff;font-weight:700}
+.wk .c{border:1px dashed var(--line);border-radius:6px;min-height:36px;padding:3px 6px;display:flex;flex-direction:column;justify-content:center;line-height:1.2;color:var(--mut)}
+.wk .c.on{border:1px solid rgba(16,163,104,.55);color:var(--ink);font-weight:800;font-variant-numeric:tabular-nums}
 .wk .c.x{background:transparent}
-.wk .c small{font-weight:500;opacity:.85}
+.wk .c small{font-weight:500;font-size:10px;color:var(--mut)}
+.wk .c.x{border:0}
 .pick .tools{display:flex;gap:8px;align-items:center;margin-top:8px;font-size:13px;color:var(--mut)}
 .pick .tools button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;padding:2px 8px;cursor:pointer}
 .flt{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:18px 0 10px}
@@ -82,7 +83,7 @@
 .src table{border-collapse:collapse;width:100%;font-size:13px}
 .src td,.src th{border-bottom:1px solid var(--line);padding:4px 6px;text-align:left}
 @media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}.grid .gh{display:none}.grid .cell:empty{display:none}.tg .w{display:inline}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.wk{grid-template-columns:2.6em repeat(5,minmax(0,1fr));font-size:10px}.wk .c small{display:none}.flt input{width:100%;margin-left:0}}
+@media(max-width:600px){.wk{grid-template-columns:3.4em repeat(5,minmax(0,1fr));gap:3px;font-size:11px}.wk .c{min-height:32px;padding:2px 4px;text-align:center;align-items:center}.wk .c small{display:none}.flt input{width:100%;margin-left:0}}
 </style>
 <main class="wrap dv">
 <section>
@@ -207,13 +208,14 @@ function pick(){
  if(H&&H.snapshot)H.snapshot(()=>({sel:sel,q:Q,goal:GOAL}));
  document.getElementById('bar').innerHTML=xs.length?('<span>고른 종목 '+xs.length+'곳</span><span>들어간 돈 '+won(cost)+'</span><span>1년 배당 '+won(div)+'</span><span>배당률 '+(cost?(div/cost*100).toFixed(2)+'%':'-')+'</span><a href="#pick">달력 보기 ↑</a>'):'<span>종목을 누르면 위 달력에 쌓임</span>';
  // 달력: 달마다 한 줄, 그 달에 시작하는 주
- let h='';const rows={};const order=[];
+ let h='';const rows={};const order=[];const MX=Math.max(1,...per);
  WK.forEach((d,i)=>{const k=d.getFullYear()+'-'+(d.getMonth()+1);if(!rows[k]){rows[k]=[];order.push(k);}rows[k].push(i);});
- order.forEach(k=>{const [y,m]=k.split('-');h+='<div class="ml">'+(m==='1'||k===order[0]?String(y).slice(2)+'년 ':'')+m+'월</div>';
+ order.forEach(k=>{const [y,m]=k.split('-');h+='<div class="ml">'+String(y).slice(2)+"'"+m+'월</div>';
   for(let j=0;j<5;j++){const i=rows[k][j];
    if(i===undefined){h+='<div class="c x"></div>';continue;}
    const d=WK[i];const lab=(d.getMonth()+1)+'/'+d.getDate();
-   h+=per[i]>0?'<div class="c on" title="'+who[i].join(' / ')+'">'+won(per[i])+'<small>'+lab+' 주</small></div>':'<div class="c" title="'+lab+' 주">'+'<small>'+lab+'</small></div>';
+   const a=per[i]>0?(0.14+0.42*Math.sqrt(per[i]/MX)).toFixed(2):0;
+   h+=per[i]>0?'<div class="c on" style="background:rgba(16,163,104,'+a+')" title="'+lab+' 주 · '+who[i].join(' / ')+'">'+won(per[i])+'<small>'+lab+'</small></div>':'<div class="c" title="'+lab+' 주"><small>'+lab+'</small></div>';
   }
  });
  document.getElementById('wk').innerHTML=h;
