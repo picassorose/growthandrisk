@@ -7,13 +7,12 @@
 <meta name="description" content="1주씩 산다고 보고 배당주·배당 ETF를 골라 1년 동안 언제 얼마의 배당이 들어오는지 계산하는 페이지.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&amp;display=swap">
-<link rel="stylesheet" href="assets/site.css?v=19a1d890">
+<link rel="stylesheet" href="assets/site.css?v=0a15ea26">
 </head>
 <body>
 <header class="site"><div class="wrap">
  <a class="brand" href="index.html"><span class="name">Growth &amp; Risk</span><span class="subt">쉬운 말로 읽는 기업 분석</span></a>
- <p class="notice-short">투자 권유 아님. 기업 이해를 위한 정보. 점수는 개인 의견.</p>
- <nav class="tabs" aria-label="메뉴"><a href="index.html">기업 분석</a><a href="dividend.html?v=e394a61b" aria-current="page">배당 포트폴리오</a></nav>
+ <nav class="tabs" aria-label="메뉴"><a href="index.html">기업 분석</a><a href="dividend.html?v=1dcd8b71" aria-current="page">배당 포트폴리오</a></nav>
 </div></header>
 <style>
 .dv h1{margin:0 0 6px}
@@ -76,6 +75,8 @@
 .it .k{font-size:11px;font-weight:700;border-radius:4px;padding:0 4px;color:#fff;background:var(--c)}
 .cardl{font-size:12px;color:var(--mut)}
 .src{margin-top:26px;font-size:13px;color:var(--mut)}
+.dv h2.sub{font-size:16px;margin:16px 0 4px}
+.src details{margin-top:6px}
 .src table{border-collapse:collapse;width:100%;font-size:13px}
 .src td,.src th{border-bottom:1px solid var(--line);padding:4px 6px;text-align:left}
 @media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}.grid .gh{display:none}.grid .cell:empty{display:none}.tg .w{display:inline}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -84,7 +85,7 @@
 <main class="wrap dv">
 <section>
 <h1>매주 배당 포트폴리오</h1>
-<p class="lead">배당주·배당 ETF를 1주씩 산다고 보고 1년 동안 언제, 얼마의 배당이 들어오는지 계산함. 아래에서 지급 주를 누르면 종목이 펼쳐지고, 종목을 누르면 위에 쌓임. 기준은 배당 지급일(세전)이고 배당락일은 참고로 적음. 계산기일 뿐 종목 추천 아님.</p>
+<p class="lead">고른 종목에서 1년 동안 언제, 얼마의 배당이 들어오는지 계산함. 지급일·세전 기준. 계산기일 뿐 종목 추천 아님.</p>
 <div class="pick" id="pick">
  <div class="stats">
   <div class="stat"><small>들어간 돈 (1주씩)</small><b id="s-cost">0원</b></div>
@@ -97,9 +98,9 @@
   <label for="goal">목표 월 배당 <input id="goal" type="number" inputmode="numeric" min="0" step="10000" placeholder="예: 1000000"> 원</label>
   <div id="goalres"></div>
  </div>
- <h2 style="font-size:17px;margin:14px 0 2px">고른 종목 · 주 수</h2>
+ <h2 class="sub">고른 종목</h2>
  <div class="chips" id="chips"></div>
- <div class="tools"><button type="button" id="clear">모두 지우기</button><span>주 수는 −/+ 또는 숫자로 바꿈 · 고른 종목은 이 브라우저에만 저장됨 · 달러는 1달러 = 1,332.4원 (12월 21일 기준)으로 환산</span></div>
+ <div class="tools"><button type="button" id="clear">모두 지우기</button><span>이 브라우저에만 저장 · 1달러 = 1,332.4원 (12월 21일)</span></div>
 </div>
 <div class="bar" id="bar" aria-live="polite"></div>
 <div class="flt" role="group" aria-label="구분">
@@ -112,7 +113,7 @@
 </div>
 <div class="grid" id="grid"></div>
 <div class="src">
-<details><summary>기준·출처</summary><p>배당금·배당락일·지급일·주가: StockAnalysis 배당 기록 페이지(종목별 기준일은 아래 표). 다음 1년 지급일은 최근 1년 실제 지급을 1년 뒤로 옮긴 예상이고, 회사가 이미 발표한 지급만 '확정'. 미국 개별주는 최근 정기 배당금이 이어진다고 보고, ETF·국내 종목은 1년 전 같은 회차 금액을 씀. 특별(일회성) 배당은 뺌. 주말은 앞뒤 평일로 옮기고 공휴일은 반영 안 함. 국내 ETF 일부는 배당 기록 표를 찾지 못해 최근 1년 배당 ÷ 12로 잡고 지급일은 월초로 예상함(아래 표에 표시). 주가는 종목마다 아래 표의 기준일 종가임. 지금 가격과 다를 수 있음. 세금·환전 비용 미반영. 데이터 갱신 12월 23일.</p>
+<details><summary>계산 기준·출처</summary><p>배당금·배당락일·지급일·주가: StockAnalysis 배당 기록 페이지(종목별 기준일은 아래 표). 다음 1년 지급일은 최근 1년 실제 지급을 1년 뒤로 옮긴 예상이고, 회사가 이미 발표한 지급만 '확정'. 미국 개별주는 최근 정기 배당금이 이어진다고 보고, ETF·국내 종목은 1년 전 같은 회차 금액을 씀. 특별(일회성) 배당은 뺌. 주말은 앞뒤 평일로 옮기고 공휴일은 반영 안 함. 국내 ETF 일부는 배당 기록 표를 찾지 못해 최근 1년 배당 ÷ 12로 잡고 지급일은 월초로 예상함(아래 표에 표시). 주가는 종목마다 아래 표의 기준일 종가임. 지금 가격과 다를 수 있음. 세금·환전 비용 미반영. 데이터 갱신 12월 23일.</p>
 </details>
 <details><summary>종목별 출처·기준일 (191곳)</summary>
 <table><thead><tr><th>종목</th><th>주가 기준일</th><th>읽은 날</th><th>출처</th></tr></thead><tbody>
@@ -222,8 +223,8 @@ if(H&&H.ready)H.ready(start);else start(H&&H.data);
 })();
 </script>
 <footer class="site"><div class="wrap">
- <p class="notice"><strong>투자 권유 아님</strong> · 기업을 쉽게 이해하기 위한 정보 모음. 특정 주식의 매수·매도 권유 아님. 성적표 점수는 <a href="criteria.html">정해 둔 기준</a>에 따른 개인 의견이며, 숫자는 틀리거나 지난 것일 수 있음. 투자 전 회사 공시 원문 직접 확인 필요. 투자 결과의 책임은 투자자 본인에게 있음.</p>
- <p class="small">사이트 갱신 2026년 12월 23일</p>
+ <p class="notice"><strong>투자 권유 아님</strong> · 점수는 <a href="criteria.html">정해 둔 기준</a>에 따른 개인 의견이고, 숫자는 틀리거나 지난 것일 수 있음. 투자 판단과 책임은 본인에게 있음.</p>
+ <p class="small">갱신 2026년 12월 23일</p>
 </div></footer>
 </body>
 </html>

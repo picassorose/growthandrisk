@@ -202,3 +202,20 @@ a:focus-visible{outline:2px solid var(--acc)}
 .about h2{font-size:18px;margin:0 0 6px}
 .about ul{margin:0;padding-left:1.1em;color:var(--mut);line-height:1.7}
 .about p{margin:0;color:var(--mut);line-height:1.7}
+/* 정리 (2026-12-23): 출처 접기, 소개, 휴대폰 여백 */
+.sources{padding-block:8px}
+.sources summary{cursor:pointer;font-size:14px;color:var(--mut)}
+.sources details[open] summary{margin-bottom:6px}
+.sources ul{margin:6px 0 0;padding-left:1.1em;font-size:13px;color:var(--mut);line-height:1.7}
+.about{padding-block:24px 8px}
+.lead{color:var(--mut);margin:4px 0 14px}
+footer.site .notice{font-size:13px}
+@media(max-width:600px){
+ header.site .wrap{padding-block:18px 12px}
+ .brand .subt{font-size:13px}
+ section{padding-block:24px}
+ h2{font-size:19px}
+ .box h2{font-size:17px}
+ .tabs{gap:18px}
+ .tabs a{font-size:15px}
+}
