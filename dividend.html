@@ -59,6 +59,14 @@
 .grid .gl{font-weight:800;font-size:15px;padding:6px 2px;border-top:3px solid var(--ink)}
 .grid .gl small{display:block;font-weight:500;color:var(--mut);font-size:12px}
 .grid .cell{background:var(--cell);border-radius:10px;padding:6px;display:flex;flex-direction:column;gap:4px;min-height:44px}
+.tg{display:flex;align-items:center;gap:6px;width:100%;font:inherit;font-size:14px;font-weight:700;background:none;border:0;color:var(--ink);padding:6px 4px;cursor:pointer;text-align:left}
+.tg .w{display:none}
+.tg .n{color:var(--mut);font-weight:600}
+.tg .p{color:var(--grn);font-weight:700}
+.tg::after{content:'▾';margin-left:auto;color:var(--mut);transition:transform .15s}
+.tg[aria-expanded=true]::after{transform:rotate(180deg)}
+.cell .ls{display:none;flex-direction:column;gap:4px}
+.cell.open .ls{display:flex}
 .it{display:block;width:100%;text-align:left;font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 8px;cursor:pointer}
 .it[aria-pressed=true]{border-color:var(--grn);box-shadow:inset 0 0 0 2px var(--grn)}
 .it .r1{display:flex;gap:6px;align-items:baseline}
@@ -70,7 +78,7 @@
 .src{margin-top:26px;font-size:13px;color:var(--mut)}
 .src table{border-collapse:collapse;width:100%;font-size:13px}
 .src td,.src th{border-bottom:1px solid var(--line);padding:4px 6px;text-align:left}
-@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}.grid .gh{display:none}.grid .cell:empty{display:none}.grid .cell::before{content:attr(data-w);font-size:12px;font-weight:700;color:var(--mut)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}.grid .gh{display:none}.grid .cell:empty{display:none}.tg .w{display:inline}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.wk{grid-template-columns:2.6em repeat(5,minmax(0,1fr));font-size:10px}.wk .c small{display:none}.flt input{width:100%;margin-left:0}}
 </style>
 <main class="wrap dv">
@@ -124,7 +132,7 @@ let sel=[],Q={},GOAL='';
 function load(o){sel=(o.sel||[]).filter(t=>BY[t]);Q={};sel.forEach(t=>Q[t]=Math.max(1,Math.floor(+((o.q||{})[t])||1)));GOAL=o.goal||'';}
 try{const v=JSON.parse(localStorage.getItem(KEY)||'[]');load(Array.isArray(v)?{sel:v}:v);}catch(e){}
 const H=window.claude&&window.claude.hot;
-let flt='all',q='';
+let flt='all',q='';const OPEN={};
 const won=v=>Math.round(v).toLocaleString('ko-KR')+'원';
 const md=s=>{const [y,m,d]=s.split('-');return (+m)+'월 '+(+d)+'일';};
 const tag={'us-stock':['미국','var(--us)'],'us-etf':['미국 ETF','var(--us)'],'kr-stock':['국내','var(--kr)'],'kr-etf':['국내 ETF','var(--kr)']};
@@ -145,11 +153,12 @@ function grid(){
   for(let w=1;w<=4;w++){
    const xs=D.items.filter(x=>x.grp===g[0]&&x.week===w&&(flt==='all'||(x.mkt+'-'+x.kind)===flt)&&(!q||(x.name+' '+x.t).toLowerCase().includes(q)))
     .sort((a,b)=>(b.yield_pct||0)-(a.yield_pct||0));
-   h+='<div class="cell" data-w="'+g[1]+' · '+WEEKS[w-1]+'">'+xs.map(item).join('')+'</div>';
+   const key=g[0]+w, op=xs.length&&(OPEN[key]||flt!=='all'||!!q), np=xs.filter(x=>sel.includes(x.t)).length;
+   h+=xs.length?'<div class="cell'+(op?' open':'')+'"><button type="button" class="tg" data-k="'+key+'" aria-expanded="'+op+'"><span class="w">'+g[1]+' · '+WEEKS[w-1]+'</span><span class="n">'+xs.length+'곳</span>'+(np?'<span class="p">고름 '+np+'</span>':'')+'</button><div class="ls">'+xs.map(item).join('')+'</div></div>':'<div class="cell"></div>';
   }
  });
  const el=document.getElementById('grid');el.innerHTML=h;
- el.querySelectorAll('.cell').forEach(c=>{if(!c.querySelector('.it'))c.innerHTML='';});
+
 }
 function weeks(){
  const s=new Date(D.start+'T00:00:00');const out=[];
@@ -163,7 +172,7 @@ function pick(){
  try{localStorage.setItem(KEY,JSON.stringify({sel:sel,q:Q,goal:GOAL}));}catch(e){}
  const xs=sel.map(t=>BY[t]);
  const ae=document.activeElement, focusT=ae&&ae.dataset&&ae.classList.contains('qn')?ae.dataset.t:null;
- document.getElementById('chips').innerHTML=xs.length?xs.map(x=>'<div class="hold"><span class="hn">'+label(x)+'</span><span class="hv">'+won(x.price_krw*Q[x.t])+' · 1년 '+won(x.annual_krw*Q[x.t])+'</span><span class="qty"><button type="button" class="qb" data-t="'+x.t+'" data-d="-1" aria-label="'+label(x)+' 1주 빼기">−</button><input class="qn" data-t="'+x.t+'" type="number" inputmode="numeric" min="1" step="1" value="'+Q[x.t]+'" aria-label="'+label(x)+' 주 수"><button type="button" class="qb" data-t="'+x.t+'" data-d="1" aria-label="'+label(x)+' 1주 더하기">+</button>주</span><button type="button" class="rm" data-t="'+x.t+'" aria-label="'+label(x)+' 빼기">×</button></div>').join(''):'<div class="empty">아래 목록에서 종목을 누르면 여기에 쌓임 (처음엔 1주씩)</div>';
+ document.getElementById('chips').innerHTML=xs.length?xs.map(x=>'<div class="hold"><span class="hn">'+label(x)+'</span><span class="hv">'+won(x.price_krw*Q[x.t])+' · 1년 '+won(x.annual_krw*Q[x.t])+'</span><span class="qty"><button type="button" class="qb" data-t="'+x.t+'" data-d="-1" aria-label="'+label(x)+' 1주 빼기">−</button><input class="qn" data-t="'+x.t+'" type="number" inputmode="numeric" min="1" step="1" value="'+Q[x.t]+'" aria-label="'+label(x)+' 주 수"><button type="button" class="qb" data-t="'+x.t+'" data-d="1" aria-label="'+label(x)+' 1주 더하기">+</button>주</span><button type="button" class="rm" data-t="'+x.t+'" aria-label="'+label(x)+' 빼기">×</button></div>').join(''):'<div class="empty">아래에서 지급 주를 누르면 종목이 펼쳐짐 · 종목을 누르면 여기에 쌓임 (처음엔 1주씩)</div>';
  if(focusT){const el=document.querySelector('.qn[data-t="'+focusT+'"]');if(el){el.focus();const v=el.value;el.value='';el.value=v;}}
  const cost=xs.reduce((a,x)=>a+x.price_krw*Q[x.t],0), div=xs.reduce((a,x)=>a+x.annual_krw*Q[x.t],0);
  const per=new Array(WK.length).fill(0), who=WK.map(()=>[]);
@@ -197,9 +206,9 @@ function pick(){
   }
  });
  document.getElementById('wk').innerHTML=h;
- document.querySelectorAll('.it').forEach(b=>b.setAttribute('aria-pressed',sel.includes(b.dataset.t)));
+ grid();
 }
-document.getElementById('grid').addEventListener('click',e=>{if(e.target.closest('a'))return;const b=e.target.closest('.it');if(!b)return;const t=b.dataset.t;if(sel.includes(t)){sel=sel.filter(x=>x!==t);delete Q[t];}else{sel=sel.concat(t);Q[t]=1;}pick();});
+document.getElementById('grid').addEventListener('click',e=>{if(e.target.closest('a'))return;const tg=e.target.closest('.tg');if(tg){OPEN[tg.dataset.k]=!OPEN[tg.dataset.k];grid();return;}const b=e.target.closest('.it');if(!b)return;const t=b.dataset.t;if(sel.includes(t)){sel=sel.filter(x=>x!==t);delete Q[t];}else{sel=sel.concat(t);Q[t]=1;}pick();});
 const C=document.getElementById('chips');
 C.addEventListener('click',e=>{const r=e.target.closest('.rm');if(r){sel=sel.filter(x=>x!==r.dataset.t);delete Q[r.dataset.t];pick();return;}const b=e.target.closest('.qb');if(b){const t=b.dataset.t;Q[t]=Math.max(1,(Q[t]||1)+(+b.dataset.d));pick();}});
 C.addEventListener('change',e=>{const i=e.target.closest('.qn');if(!i)return;Q[i.dataset.t]=Math.max(1,Math.floor(+i.value)||1);pick();});
