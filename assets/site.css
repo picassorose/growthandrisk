@@ -185,3 +185,7 @@ a:focus-visible{outline:2px solid var(--acc)}
 .cal > :nth-child(7n+1){border-left:0}
 .day.today{border-color:var(--line)}
 .day.today .n{color:var(--acc);font-weight:700}
+/* 신규상장 표시 (2026-12-23) */
+.newtag{display:inline-block;margin-left:.4em;padding:0 .45em;border:1px solid var(--acc,currentColor);border-radius:999px;font-size:.72em;font-weight:600;line-height:1.6;white-space:nowrap;color:var(--acc,inherit);vertical-align:middle}
+.newtag-line{margin:.2em 0 .8em}
+.newtag-line .newtag{margin-left:0;font-size:.85em}
