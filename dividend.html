@@ -12,7 +12,7 @@
 <body>
 <header class="site"><div class="wrap">
  <a class="brand" href="index.html"><span class="name">Growth &amp; Risk</span><span class="subt">쉬운 말로 읽는 기업 분석</span></a>
- <nav class="tabs" aria-label="메뉴"><a href="index.html">기업 분석</a><a href="dividend.html?v=1dcd8b71" aria-current="page">배당 포트폴리오</a></nav>
+ <nav class="tabs" aria-label="메뉴"><a href="index.html">기업 분석</a><a href="dividend.html?v=f63cece9" aria-current="page">배당 포트폴리오</a></nav>
 </div></header>
 <style>
 .dv h1{margin:0 0 6px}
@@ -77,6 +77,8 @@
 .src{margin-top:26px;font-size:13px;color:var(--mut)}
 .dv h2.sub{font-size:16px;margin:16px 0 4px}
 .src details{margin-top:6px}
+.src ol.how{margin:8px 0 4px;padding-left:1.4em;line-height:1.6}
+.src ol.how li{margin:3px 0}
 .src table{border-collapse:collapse;width:100%;font-size:13px}
 .src td,.src th{border-bottom:1px solid var(--line);padding:4px 6px;text-align:left}
 @media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}.grid .gh{display:none}.grid .cell:empty{display:none}.tg .w{display:inline}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -113,7 +115,14 @@
 </div>
 <div class="grid" id="grid"></div>
 <div class="src">
-<details><summary>계산 기준·출처</summary><p>배당금·배당락일·지급일·주가: StockAnalysis 배당 기록 페이지(종목별 기준일은 아래 표). 다음 1년 지급일은 최근 1년 실제 지급을 1년 뒤로 옮긴 예상이고, 회사가 이미 발표한 지급만 '확정'. 미국 개별주는 최근 정기 배당금이 이어진다고 보고, ETF·국내 종목은 1년 전 같은 회차 금액을 씀. 특별(일회성) 배당은 뺌. 주말은 앞뒤 평일로 옮기고 공휴일은 반영 안 함. 국내 ETF 일부는 배당 기록 표를 찾지 못해 최근 1년 배당 ÷ 12로 잡고 지급일은 월초로 예상함(아래 표에 표시). 주가는 종목마다 아래 표의 기준일 종가임. 지금 가격과 다를 수 있음. 세금·환전 비용 미반영. 데이터 갱신 12월 23일.</p>
+<details><summary>계산 기준·출처</summary><ol class="how">
+<li><b>출처:</b> 배당금·배당락일·지급일·주가는 StockAnalysis 배당 기록 페이지에서 가져옴. 종목별 기준일은 아래 표에 있음.</li>
+<li><b>지급일:</b> 다음 1년 지급일은 최근 1년 실제 지급을 1년 뒤로 옮긴 예상임. 회사가 이미 발표한 지급만 '확정'이고, 주말은 가까운 평일로 옮기며 공휴일은 반영 안 함.</li>
+<li><b>배당금:</b> 미국 개별주는 최근 정기 배당금이 이어진다고 봄. ETF·국내 종목은 1년 전 같은 회차 금액을 쓰고, 특별(일회성) 배당은 뺌.</li>
+<li><b>국내 ETF 일부:</b> 배당 기록 표가 없어 최근 1년 배당 ÷ 12를 매달 받는다고 보고, 지급일은 월초로 예상함(아래 표에 표시).</li>
+<li><b>주가:</b> 종목마다 아래 표 기준일의 종가임. 지금 가격과 다를 수 있음.</li>
+<li><b>빠진 것:</b> 세금·환전 비용은 계산에 넣지 않음. 데이터 갱신 12월 23일.</li>
+</ol>
 </details>
 <details><summary>종목별 출처·기준일 (191곳)</summary>
 <table><thead><tr><th>종목</th><th>주가 기준일</th><th>읽은 날</th><th>출처</th></tr></thead><tbody>
