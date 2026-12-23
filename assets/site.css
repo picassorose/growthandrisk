@@ -194,3 +194,10 @@ a:focus-visible{outline:2px solid var(--acc)}
 .tabs a{text-decoration:none;font-size:16px;font-weight:500;color:var(--mut);padding:4px 0 2px;border-bottom:3px solid transparent}
 .tabs a[aria-current=page]{font-weight:800;color:var(--ink);border-bottom-color:var(--ink)}
 .tabs a:hover{color:var(--ink)}
+/* 채점 기준 링크·달력 바깥 날짜 (2026-12-23) */
+.crit{margin:.2em 0 1em;font-size:14px}
+.crit a{color:var(--mut)}
+.day.out .n{opacity:.35}
+.about{border-top:1px solid var(--line)}
+.about h2{font-size:18px;margin:0 0 6px}
+.about ul{margin:0;padding-left:1.1em;color:var(--mut);line-height:1.7}
