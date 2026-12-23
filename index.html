@@ -12,7 +12,7 @@
 <body>
 <header class="site"><div class="wrap">
  <a class="brand" href="index.html"><span class="name">Growth &amp; Risk</span><span class="subt">쉬운 말로 읽는 기업 분석</span></a>
- <nav class="tabs" aria-label="메뉴"><a href="index.html" aria-current="page">기업 분석</a><a href="macro.html?v=e9ebde00">매크로 분석</a><a href="dividend.html?v=9b749db1">배당 포트폴리오</a></nav>
+ <nav class="tabs" aria-label="메뉴"><a href="index.html" aria-current="page">기업 분석</a><a href="macro.html?v=01e5b59c">매크로 분석</a><a href="dividend.html?v=9b749db1">배당 포트폴리오</a></nav>
 </div></header>
 <main class="wrap">
 <section class="search" aria-label="기업 검색">
@@ -71,5 +71,24 @@
  <p class="notice"><strong>투자 권유 아님</strong> · 점수는 <a href="criteria.html">정해 둔 기준</a>에 따른 개인 의견이고, 숫자는 틀리거나 지난 것일 수 있음. 투자 판단과 책임은 본인에게 있음.</p>
  <p class="small">갱신 2026년 12월 23일</p>
 </div></footer>
+<script id="tabswipe">
+(function(){
+var tabs=[].slice.call(document.querySelectorAll('header .tabs a'));if(tabs.length<2)return;
+var cur=tabs.findIndex(function(a){return a.getAttribute('aria-current')==='page';});if(cur<0)return;
+var sx=0,sy=0,st=0,ok=false;
+function blocked(t){for(var e=t;e&&e!==document.body;e=e.parentElement){if(e.matches&&e.matches('input,textarea,select,button,svg,.plot,.sug,[data-noswipe]'))return true;
+ var cs=getComputedStyle(e);if((cs.overflowX==='auto'||cs.overflowX==='scroll')&&e.scrollWidth>e.clientWidth+2)return true;}return false;}
+document.addEventListener('touchstart',function(ev){if(ev.touches.length!==1){ok=false;return;}var t=ev.touches[0];sx=t.clientX;sy=t.clientY;st=Date.now();ok=!blocked(ev.target);},{passive:true});
+document.addEventListener('touchend',function(ev){if(!ok)return;ok=false;var t=ev.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;
+ if(Math.abs(dx)<70||Math.abs(dx)<Math.abs(dy)*2||Date.now()-st>700)return;
+ var to=cur+(dx<0?1:-1);if(to<0||to>=tabs.length)return;
+ try{sessionStorage.setItem('tabswipe',dx<0?'l':'r');}catch(e){}
+ var m=document.querySelector('main');if(m){m.style.transition='transform .16s ease-in,opacity .16s ease-in';m.style.transform='translateX('+(dx<0?-24:24)+'%)';m.style.opacity='0';}
+ setTimeout(function(){location.href=tabs[to].href;},150);},{passive:true});
+window.addEventListener('pageshow',function(){var m=document.querySelector('main');if(m){m.style.transition='';m.style.transform='';m.style.opacity='';}});
+try{var d=sessionStorage.getItem('tabswipe');if(d){sessionStorage.removeItem('tabswipe');var m=document.querySelector('main');if(m){m.style.transform='translateX('+(d==='l'?16:-16)+'%)';m.style.opacity='0';
+ requestAnimationFrame(function(){requestAnimationFrame(function(){m.style.transition='transform .2s ease-out,opacity .2s ease-out';m.style.transform='';m.style.opacity='';});});}}}catch(e){}
+})();
+</script>
 </body>
 </html>
