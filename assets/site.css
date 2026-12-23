@@ -201,3 +201,4 @@ a:focus-visible{outline:2px solid var(--acc)}
 .about{border-top:1px solid var(--line)}
 .about h2{font-size:18px;margin:0 0 6px}
 .about ul{margin:0;padding-left:1.1em;color:var(--mut);line-height:1.7}
+.about p{margin:0;color:var(--mut);line-height:1.7}
