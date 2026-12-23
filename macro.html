@@ -12,7 +12,7 @@
 <body>
 <header class="site"><div class="wrap">
  <a class="brand" href="index.html"><span class="name">Growth &amp; Risk</span><span class="subt">쉬운 말로 읽는 기업 분석</span></a>
- <nav class="tabs" aria-label="메뉴"><a href="index.html">기업 분석</a><a href="macro.html?v=d2f02426" aria-current="page">매크로 분석</a><a href="dividend.html?v=9b749db1">배당 포트폴리오</a></nav>
+ <nav class="tabs" aria-label="메뉴"><a href="index.html">기업 분석</a><a href="macro.html?v=f10f2778" aria-current="page">매크로 분석</a><a href="dividend.html?v=9b749db1">배당 포트폴리오</a></nav>
 </div></header>
 <style>
 .mc h1{font-size:24px;margin:0}
@@ -29,6 +29,7 @@
 .mc .ch h3{font-size:18px;margin:0;font-weight:800}
 .mc .ctry{display:flex;gap:4px}.mc .ctry button{padding:3px 10px;font-size:13px}
 .mc .now{margin:4px 0 6px;font-size:15px;display:flex;flex-wrap:wrap;gap:2px 16px}
+.mc .now[hidden]{display:none}
 .mc .now b{font-weight:800;font-variant-numeric:tabular-nums}
 .mc .now small{font-size:12px;color:var(--mut)}
 .mc .now i{display:inline-block;width:12px;height:4px;border-radius:2px;background:var(--c);margin-right:6px;vertical-align:3px}
@@ -112,7 +113,7 @@
 <p class='now us'><span><i style='--c:var(--ink)'></i>금리차 <b>−1.00%p</b> <small>26.12</small></span><span><i style='--c:var(--mut)'></i>환율 <b>1,325원</b> <small>12.11</small></span></p>
 <div class="plot"></div>
 <p class="ro" aria-live="polite"></p>
-<figcaption>출처 <a href='https://fred.stlouisfed.org/series/EXKOUS' rel='noopener'>연준 H.10</a> · 12.15 받음</figcaption>
+<figcaption>출처 <a href='https://fred.stlouisfed.org/series/EXKOUS' rel='noopener'>연준 H.10</a> · <a href='https://fred.stlouisfed.org/series/DFEDTARU' rel='noopener'>연준</a> · <a href='https://www.bok.or.kr/portal/singl/baseRate/list.do?menuNo=200643' rel='noopener'>한국은행 기준금리 추이 · 2026.11.26 결정문</a> · 12.23 받음</figcaption>
 </figure><figure class="ch" id="c-spr">
 <div class="hd"><h3>장단기 금리차 (미국 10년 − 2년)</h3></div>
 <p class='now us'><span> <b>+0.29%p</b> <small>26.11</small></span></p>
