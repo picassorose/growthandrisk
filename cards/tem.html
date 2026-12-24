@@ -8,6 +8,23 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css?v=56c5eea8">
+<style id="cardnotes-css">
+.doc .fnref{color:inherit;text-decoration:none;font-variant-numeric:tabular-nums}
+.doc .fnref:hover{color:var(--acc);text-decoration:underline}
+.notes li.hl{background:var(--cell);box-shadow:inset 3px 0 0 var(--acc);transition:background .3s}
+.fnbox{display:none}
+@media(min-width:1200px){
+ main.card.fnwide{max-width:1240px;display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:40px;align-items:stretch}
+ main.card.fnwide>*{grid-column:1}
+ main.card.fnwide>.fnbox{display:block;grid-column:2;grid-row:1/span 20}
+ .fnbox .fnin{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px;margin-top:24px;font-size:13px;line-height:1.55}
+ .fnbox h2{font-size:15px;margin:0 0 6px;padding:0;border:0;font-weight:800}
+ .fnbox p{font-size:12px;color:var(--mut);margin:0 0 6px}
+ .fnbox ol,.fnbox ul{margin:0;padding-left:18px}
+ .fnbox li{margin:0 0 8px;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}
+ .fnbox a{color:var(--acc)}
+}
+</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -19,12 +36,12 @@
 <article class="doc">
 <h1>템퍼스 AI 기업분석</h1>
 <p>업데이트: 2026-12-22</p>
-<p>암 환자의 유전자를 검사하고, 그 결과를 개인정보를 지운 데이터로 모아 제약사에 파는 회사임. 2025년 매출은 12.72억 달러(약 1.68조 원)로 83.4% 늘었지만, 영업이익률은 -19.9%로 아직 적자임[3].</p>
+<p>암 환자의 유전자를 검사하고, 그 결과를 개인정보를 지운 데이터로 모아 제약사에 파는 회사임. 2025년 매출은 12.72억 달러(약 1.68조 원)로 83.4% 늘었지만, 영업이익률은 -19.9%로 아직 적자임<a class="fnref" href="#fn-3">[3]</a>.</p>
 <ul>
 <li><strong>분류:</strong> 미국 · 나스닥 TEM</li>
 <li><strong>결산 기간:</strong> 1~12월 (2025 회계연도 = 2025년 1~12월)</li>
-<li><strong>금액:</strong> 달러 (원화) · 1달러 = 1,321.2원 (12월 10일 기준)[1]</li>
-<li><strong>숫자 기준:</strong> 회사 실적 발표문(8-K)·연간 보고서(10-K)[2][3][4] · 최근 2026년 3분기(7~9월), 다음 4분기·연간 발표는 2027년 2월 말 예상(날짜 미발표)</li>
+<li><strong>금액:</strong> 달러 (원화) · 1달러 = 1,321.2원 (12월 10일 기준)<a class="fnref" href="#fn-1">[1]</a></li>
+<li><strong>숫자 기준:</strong> 회사 실적 발표문(8-K)·연간 보고서(10-K)<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-4">[4]</a> · 최근 2026년 3분기(7~9월), 다음 4분기·연간 발표는 2027년 2월 말 예상(날짜 미발표)</li>
 <li><strong>읽는 법:</strong> [숫자] = 주석 번호</li>
 </ul>
 <h2>이번에 달라진 점</h2>
@@ -32,7 +49,7 @@
 <li>채점 기준 변경(2026-12-22): 63점 → 67점. 쏠림을 최대 고객 비중만으로 봄(최대 고객 미확인 → 6점)</li>
 </ul>
 <h2>1. 템퍼스 AI는,</h2>
-<p>미국 시카고 회사로 2024년 6월 나스닥에 상장했음. 암 유전자 검사로 쌓은 환자 데이터를 제약사의 신약 개발에 빌려주고, 의사용 AI 도구도 판매함[4]. 2025년 2월 유전성 질환 검사 회사 앰브리 제네틱스, 8월 병리 AI 회사 페이지, 2026년 12월 퍼스널리스를 사들였음[4][8].</p>
+<p>미국 시카고 회사로 2024년 6월 나스닥에 상장했음. 암 유전자 검사로 쌓은 환자 데이터를 제약사의 신약 개발에 빌려주고, 의사용 AI 도구도 판매함<a class="fnref" href="#fn-4">[4]</a>. 2025년 2월 유전성 질환 검사 회사 앰브리 제네틱스, 8월 병리 AI 회사 페이지, 2026년 12월 퍼스널리스를 사들였음<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-8">[8]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -43,32 +60,32 @@
 <tbody>
 <tr>
 <td>매출</td>
-<td>12.72억 달러 (약 1.68조 원)[3]</td>
+<td>12.72억 달러 (약 1.68조 원)<a class="fnref" href="#fn-3">[3]</a></td>
 </tr>
 <tr>
 <td>영업이익</td>
-<td>-2.53억 달러 (약 -3,341억 원)[3]</td>
+<td>-2.53억 달러 (약 -3,341억 원)<a class="fnref" href="#fn-3">[3]</a></td>
 </tr>
 <tr>
 <td>순이익</td>
-<td>-2.45억 달러 (약 -3,237억 원)[3]</td>
+<td>-2.45억 달러 (약 -3,237억 원)<a class="fnref" href="#fn-3">[3]</a></td>
 </tr>
 <tr>
 <td>영업현금흐름</td>
-<td>-2.18억 달러 (약 -2,881억 원)[3]</td>
+<td>-2.18억 달러 (약 -2,881억 원)<a class="fnref" href="#fn-3">[3]</a></td>
 </tr>
 <tr>
 <td>직원</td>
-<td>3,800명[7]</td>
+<td>3,800명<a class="fnref" href="#fn-7">[7]</a></td>
 </tr>
 <tr>
 <td>시가총액</td>
-<td>98.6억 달러 (약 13.03조 원), 2026-11-20 종가 기준[7]</td>
+<td>98.6억 달러 (약 13.03조 원), 2026-11-20 종가 기준<a class="fnref" href="#fn-7">[7]</a></td>
 </tr>
 </tbody>
 </table></div>
 <h2>2. 어떻게 돈을 벌까</h2>
-<p>매출의 75%가 검사(진단)에서 나옴. 나머지는 데이터 사용료와 AI 도구 판매임[3].</p>
+<p>매출의 75%가 검사(진단)에서 나옴. 나머지는 데이터 사용료와 AI 도구 판매임<a class="fnref" href="#fn-3">[3]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -113,19 +130,19 @@
 <tbody>
 <tr>
 <td>매출총이익률</td>
-<td>62.7% (2024년 55.0%)[3]</td>
+<td>62.7% (2024년 55.0%)<a class="fnref" href="#fn-3">[3]</a></td>
 </tr>
 <tr>
 <td>인수 효과 뺀 성장률</td>
-<td>2025년 4분기 +33.5% (전체 +83.0%)[3]</td>
+<td>2025년 4분기 +33.5% (전체 +83.0%)<a class="fnref" href="#fn-3">[3]</a></td>
 </tr>
 <tr>
 <td>2025년 암 검사 건수</td>
-<td>약 36.75만 건[4]</td>
+<td>약 36.75만 건<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>데이터 규모</td>
-<td>개인정보를 지운 환자 기록 860만 건 이상[4]</td>
+<td>개인정보를 지운 환자 기록 860만 건 이상<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -174,7 +191,7 @@
 </table></div>
 <figure class="chart"><svg viewBox="0 0 760 575" role="img" aria-label="매출은 4년 새 약 5배가 됐지만 5년 내내 영업적자임" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">매출은 4년 새 약 5배가 됐지만 5년 내내 영업적자임</text><text data-claude-text-id="sub" x="40" y="50" fill="var(--cds-text-secondary)">회계연도: 1~12월</text><text data-claude-text-id="p1" x="40" y="84" font-size="13" fill="var(--cds-text-primary)">매출 (억 달러)</text><line x1="80" x2="740" y1="200" y2="200" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="revenue"><g><rect x="114" y="179.7254263675607" width="64" height="20.274573632439317" fill="var(--cds-chart-muted)"><title>2021 매출 2.58 억 달러</title></rect><text x="146" y="173.7254263675607" text-anchor="middle" fill="var(--cds-text-primary)">2.58</text><text x="146" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="174.7859316396575" width="64" height="25.21406836034251" fill="var(--cds-chart-muted)"><title>2022 매출 3.21 억 달러</title></rect><text x="278" y="168.7859316396575" text-anchor="middle" fill="var(--cds-text-primary)">3.21</text><text x="278" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="158.18334787976002" width="64" height="41.81665212023997" fill="var(--cds-chart-muted)"><title>2023 매출 5.32 억 달러</title></rect><text x="410" y="152.18334787976002" text-anchor="middle" fill="var(--cds-text-primary)">5.32</text><text x="410" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="145.47842017943213" width="64" height="54.52157982056786" fill="var(--cds-chart-muted)"><title>2024 매출 6.93 억 달러</title></rect><text x="542" y="139.47842017943213" text-anchor="middle" fill="var(--cds-text-primary)">6.93</text><text x="542" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="100" width="64" height="100" fill="var(--cds-chart-categorical-1)"><title>2025 매출 12.72 억 달러</title></rect><text x="674" y="94" text-anchor="middle" fill="var(--cds-text-primary)">12.72</text><text x="674" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g><text data-claude-text-id="p2" x="40" y="262" font-size="13" fill="var(--cds-text-primary)">영업이익률 (%)</text><line x1="80" x2="740" y1="278" y2="278" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="op-margin"><g><rect x="114" y="278" width="64" height="92.79836831316311" fill="var(--cds-chart-muted)"><title>2021 영업이익률 -92.5%</title></rect><text x="146" y="384.7983683131631" text-anchor="middle" fill="var(--cds-text-primary)">-92.5%</text></g><g><rect x="246" y="278" width="64" height="84.21228062715154" fill="var(--cds-chart-muted)"><title>2022 영업이익률 -83.9%</title></rect><text x="278" y="376.21228062715153" text-anchor="middle" fill="var(--cds-text-primary)">-83.9%</text></g><g><rect x="378" y="278" width="64" height="35.68028430698152" fill="var(--cds-chart-muted)"><title>2023 영업이익률 -35.6%</title></rect><text x="410" y="327.68028430698155" text-anchor="middle" fill="var(--cds-text-primary)">-35.6%</text></g><g><rect x="510" y="278" width="64" height="99.99999999999999" fill="var(--cds-chart-muted)"><title>2024 영업이익률 -99.7%</title></rect><text x="542" y="392" text-anchor="middle" fill="var(--cds-text-primary)">-99.7%</text></g><g><rect x="642" y="278" width="64" height="19.949748059887412" fill="var(--cds-chart-categorical-1)"><title>2025 영업이익률 -19.9%</title></rect><text x="674" y="311.9497480598874" text-anchor="middle" fill="var(--cds-text-primary)">-19.9%</text></g></g><text data-claude-text-id="p3" x="40" y="410" font-size="13" fill="var(--cds-text-primary)">순이익 (억 달러)</text><line x1="80" x2="740" y1="426" y2="426" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="net-income"><g><rect x="114" y="426" width="64" height="42.1841572094473" fill="var(--cds-chart-muted)"><title>2021 순이익 -2.98 억 달러</title></rect><text x="146" y="482.1841572094473" text-anchor="middle" fill="var(--cds-text-primary)">-2.98</text><text x="146" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="426" width="64" height="47.311599438942494" fill="var(--cds-chart-muted)"><title>2022 순이익 -3.34 억 달러</title></rect><text x="278" y="487.3115994389425" text-anchor="middle" fill="var(--cds-text-primary)">-3.34</text><text x="278" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="426" width="64" height="36.026692736005444" fill="var(--cds-chart-muted)"><title>2023 순이익 -2.54 억 달러</title></rect><text x="410" y="476.02669273600543" text-anchor="middle" fill="var(--cds-text-primary)">-2.54</text><text x="410" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="426" width="64" height="100" fill="var(--cds-chart-muted)"><title>2024 순이익 -7.06 억 달러</title></rect><text x="542" y="540" text-anchor="middle" fill="var(--cds-text-primary)">-7.06</text><text x="542" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="426" width="64" height="34.71614173786146" fill="var(--cds-chart-categorical-1)"><title>2025 순이익 -2.45 억 달러</title></rect><text x="674" y="474.71614173786145" text-anchor="middle" fill="var(--cds-text-primary)">-2.45</text><text x="674" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g></svg><figcaption>회사 실적 발표문 · StockAnalysis · 2021~2025 회계연도 · 억 달러, % · 영업이익률 = 영업이익 ÷ 매출</figcaption></figure>
 
-<p>5년 동안 매출은 2.58억 달러에서 12.72억 달러로 약 5배가 됐음. 영업손실은 해마다 났고, 상장 해인 2024년에 가장 컸음[3][5].</p>
+<p>5년 동안 매출은 2.58억 달러에서 12.72억 달러로 약 5배가 됐음. 영업손실은 해마다 났고, 상장 해인 2024년에 가장 컸음<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-5">[5]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -216,9 +233,9 @@
 </tr>
 </tbody>
 </table></div>
-<p>출처: 4분기는 연간 발표문[3], 1·2분기는 StockAnalysis[6], 3분기는 발표문[2]. 순이익은 영업 밖 손익 때문에 영업손실과 차이가 큼.</p>
+<p>출처: 4분기는 연간 발표문<a class="fnref" href="#fn-3">[3]</a>, 1·2분기는 StockAnalysis<a class="fnref" href="#fn-6">[6]</a>, 3분기는 발표문<a class="fnref" href="#fn-2">[2]</a>. 순이익은 영업 밖 손익 때문에 영업손실과 차이가 큼.</p>
 <h2>4. 경쟁사 비교</h2>
-<p>같은 기간(2025년 10월~2026년 9월) 기준, 템퍼스 매출이 더 크고 증가율은 가던트헬스가 조금 높음. 템퍼스 증가율에는 인수 효과가 들어 있음[2][10].</p>
+<p>같은 기간(2025년 10월~2026년 9월) 기준, 템퍼스 매출이 더 크고 증가율은 가던트헬스가 조금 높음. 템퍼스 증가율에는 인수 효과가 들어 있음<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-10">[10]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -234,15 +251,15 @@
 <td>진단(암 유전자 검사)</td>
 <td>가던트헬스</td>
 <td>최근 4분기, 2025.10~2026.9</td>
-<td>12.79억 달러 (약 1.69조 원) · +41.7%[10]</td>
-<td>15.09억 달러 (약 1.99조 원) · +36.6% (회사 전체)[2][3][6]</td>
+<td>12.79억 달러 (약 1.69조 원) · +41.7%<a class="fnref" href="#fn-10">[10]</a></td>
+<td>15.09억 달러 (약 1.99조 원) · +36.6% (회사 전체)<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-6">[6]</a></td>
 </tr>
 <tr>
 <td>데이터·응용</td>
 <td>비교할 상장사 찾지 못함</td>
 <td>2026년 3분기</td>
 <td>—</td>
-<td>1.08억 달러 (약 1,428억 원) · +33%[2]</td>
+<td>1.08억 달러 (약 1,428억 원) · +33%<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -256,11 +273,11 @@
 <tbody>
 <tr>
 <td>매출총이익률 (2026년 3분기)</td>
-<td>가던트헬스 65.4%, 템퍼스 64.8%[10][2]</td>
+<td>가던트헬스 65.4%, 템퍼스 64.8%<a class="fnref" href="#fn-10">[10]</a><a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>영업손실 (2026년 3분기)</td>
-<td>가던트헬스 -1.34억 달러 (약 -1,767억 원), 템퍼스 -0.57억 달러 (약 -751억 원)[10][2]</td>
+<td>가던트헬스 -1.34억 달러 (약 -1,767억 원), 템퍼스 -0.57억 달러 (약 -751억 원)<a class="fnref" href="#fn-10">[10]</a><a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -278,32 +295,32 @@
 <tr>
 <td>강점</td>
 <td>빠른 매출 성장</td>
-<td>최근 4분기 +36.6%, 인수 효과 뺀 2025년 4분기 +33.5%[2][3]</td>
+<td>최근 4분기 +36.6%, 인수 효과 뺀 2025년 4분기 +33.5%<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a></td>
 </tr>
 <tr>
 <td>강점</td>
 <td>큰 환자 데이터</td>
-<td>환자 기록 860만 건 이상, 상위 20개 대형 제약사 중 19곳과 거래[4]</td>
+<td>환자 기록 860만 건 이상, 상위 20개 대형 제약사 중 19곳과 거래<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>강점</td>
 <td>넓은 의사 네트워크</td>
-<td>미국 종양 전문의 55% 이상이 이용[4]</td>
+<td>미국 종양 전문의 55% 이상이 이용<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>강점</td>
 <td>좋아지는 이익률</td>
-<td>매출총이익률 55.0% → 62.7%(2025), 2026년 9개월 조정 EBITDA 0.31억 달러 (약 407억 원) 흑자[3][2][11]</td>
+<td>매출총이익률 55.0% → 62.7%(2025), 2026년 9개월 조정 EBITDA 0.31억 달러 (약 407억 원) 흑자<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-11">[11]</a></td>
 </tr>
 <tr>
 <td>약점</td>
 <td>5년 연속 영업적자</td>
-<td>2021~2025년 모두 적자, 2025년 -2.53억 달러 (약 -3,341억 원)[3][5]</td>
+<td>2021~2025년 모두 적자, 2025년 -2.53억 달러 (약 -3,341억 원)<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-5">[5]</a></td>
 </tr>
 <tr>
 <td>약점</td>
 <td>늘어난 빚</td>
-<td>전환사채 11.75억 달러 (약 1.55조 원), 2026년 9월 말[2]</td>
+<td>전환사채 11.75억 달러 (약 1.55조 원), 2026년 9월 말<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -322,22 +339,22 @@
 <tr>
 <td>2027년 2월 말 예상</td>
 <td>2026년 4분기·연간 실적</td>
-<td>회사 전망 2026년 매출 16.00억~16.05억 달러 (약 2.11조~2.12조 원), 약 +25%[2]</td>
+<td>회사 전망 2026년 매출 16.00억~16.05억 달러 (약 2.11조~2.12조 원), 약 +25%<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>2027년 2월 말 예상</td>
 <td>연간 조정 EBITDA 흑자 달성</td>
-<td>회사 전망 약 0.65억 달러 (약 859억 원), 9개월 0.31억 달러[2]</td>
+<td>회사 전망 약 0.65억 달러 (약 859억 원), 9개월 0.31억 달러<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>2027년 상반기</td>
 <td>퍼스널리스 인수 뒤 첫 분기 숫자</td>
-<td>인수 가치 약 15억 달러 (약 1.98조 원)[8]</td>
+<td>인수 가치 약 15억 달러 (약 1.98조 원)<a class="fnref" href="#fn-8">[8]</a></td>
 </tr>
 <tr>
 <td>매 분기</td>
 <td>데이터·응용 사업 증가율</td>
-<td>2026년 3분기 +33%[2]</td>
+<td>2026년 3분기 +33%<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -354,27 +371,27 @@
 <tr>
 <td>2026-12-01</td>
 <td>퍼스널리스 인수 완료</td>
-<td>현금 약 6억 달러 (약 7,927억 원) + 주식 약 9억 달러 (약 1.19조 원)[8]</td>
+<td>현금 약 6억 달러 (약 7,927억 원) + 주식 약 9억 달러 (약 1.19조 원)<a class="fnref" href="#fn-8">[8]</a></td>
 </tr>
 <tr>
 <td>2026-11-02</td>
 <td>2026년 3분기 발표</td>
-<td>매출 4.12억 달러 (약 5,437억 원), +23%[2]</td>
+<td>매출 4.12억 달러 (약 5,437억 원), +23%<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>2026-07-20</td>
 <td>퍼스널리스 인수 발표</td>
-<td>1주당 16.25달러 (약 2.1만 원)[9]</td>
+<td>1주당 16.25달러 (약 2.1만 원)<a class="fnref" href="#fn-9">[9]</a></td>
 </tr>
 <tr>
 <td>2026-02-24</td>
 <td>2025년 연간 발표</td>
-<td>매출 12.72억 달러 (약 1.68조 원), +83.4%[3]</td>
+<td>매출 12.72억 달러 (약 1.68조 원), +83.4%<a class="fnref" href="#fn-3">[3]</a></td>
 </tr>
 <tr>
 <td>2025-08</td>
 <td>병리 AI 회사 페이지 인수 완료</td>
-<td>금액은 10-K 앞부분에 없음[4]</td>
+<td>금액은 10-K 앞부분에 없음<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -392,61 +409,76 @@
 <tr>
 <td>계속되는 영업손실</td>
 <td>큼</td>
-<td>2026년 9개월 영업손실 -2.17억 달러 (약 -2,873억 원), 1년 전 -1.91억 달러[2]</td>
+<td>2026년 9개월 영업손실 -2.17억 달러 (약 -2,873억 원), 1년 전 -1.91억 달러<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>늘어난 빚과 인수 자금</td>
 <td>큼</td>
-<td>전환사채 11.75억 + 전환 약속어음 1.76억 달러 vs 현금·단기 투자 6.37억 달러 (2026년 9월 말), 퍼스널리스 인수에 새 대출 추가[2][8]</td>
+<td>전환사채 11.75억 + 전환 약속어음 1.76억 달러 vs 현금·단기 투자 6.37억 달러 (2026년 9월 말), 퍼스널리스 인수에 새 대출 추가<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-8">[8]</a></td>
 </tr>
 <tr>
 <td>인수가 키운 성장률</td>
 <td>중간</td>
-<td>2025년 4분기 전체 +83.0% vs 인수 효과 뺀 +33.5%[3]</td>
+<td>2025년 4분기 전체 +83.0% vs 인수 효과 뺀 +33.5%<a class="fnref" href="#fn-3">[3]</a></td>
 </tr>
 <tr>
 <td>유전성 검사 둔화</td>
 <td>중간</td>
-<td>2026년 3분기 유전성 검사 매출 +3%[2]</td>
+<td>2026년 3분기 유전성 검사 매출 +3%<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>특수관계 회사 매출</td>
 <td>중간</td>
-<td>패토스 AI 매출 0.66억 달러 (약 868억 원), 2026년 9개월[2]</td>
+<td>패토스 AI 매출 0.66억 달러 (약 868억 원), 2026년 9개월<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 </tbody>
 </table></div>
-<h2>주석</h2>
+<section class="notes" id="notes"><h2>주석</h2>
 <ol>
-<li><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>). 전 기간 같은 환율, 다른 카드와 같은 기준.</li>
-<li><strong>2026년 3분기 실적 발표문(8-K 첨부):</strong> 2026-11-02. 분기 매출(진단·데이터 응용), 매출총이익, 영업손실, 순손실, 9개월 영업현금흐름·감가상각·설비투자, 9월 말 현금·투자·전환사채, 2026년 전망, 퍼스널리스 인수 진행, 패토스 AI 매출. <a href="https://www.sec.gov/Archives/edgar/data/0001717115/000119312526442619/tem-ex99_1.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>2025년 4분기·연간 실적 발표문:</strong> 2026-02-24. 연간 매출(진단·데이터 응용), 매출총이익, 영업손실, 순손실, 영업현금흐름, 설비투자, 감가상각·상각, 12월 말 현금·투자·차입금, 4분기 인수 효과 뺀 성장률. <a href="https://www.businesswire.com/news/home/20260224126737/en/Tempus-Reports-Fourth-Quarter-and-Full-Year-2025-Results" rel="noopener" target="_blank">원문</a></li>
-<li><strong>2025 회계연도 연간 보고서(10-K):</strong> 2026년 2월 제출. 앰브리(2025년 2월)·페이지(2025년 8월) 인수 시점, 2025년 암 검사 약 36.75만 건, 환자 기록 860만 건 이상, 종양 전문의 55% 이상, 대형 제약사 20곳 중 19곳. 앞부분만 읽음. <a href="https://www.sec.gov/Archives/edgar/data/1717115/000119312526066961/tem-20251231.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>StockAnalysis 연간 재무:</strong> 2026-10-18 확인. 2021~2023년 매출·영업이익·순이익. <a href="https://stockanalysis.com/stocks/tem/financials/" rel="noopener" target="_blank">원문</a></li>
-<li><strong>StockAnalysis 분기 재무:</strong> 2026-11-25 확인. 2024년 4분기~2026년 2분기 분기 매출·매출총이익·영업이익·순이익. <a href="https://stockanalysis.com/stocks/tem/financials/?p=quarterly" rel="noopener" target="_blank">원문</a></li>
-<li><strong>StockAnalysis 통계:</strong> 2026-11-22 갱신. 시가총액(2026-11-20 종가 54.04달러, 퍼스널리스 인수 전 주식 수), 직원 수. <a href="https://stockanalysis.com/stocks/tem/statistics/" rel="noopener" target="_blank">원문</a></li>
-<li><strong>퍼스널리스 인수 완료 보도자료:</strong> 2026-12-01. 기업가치 약 15억 달러(기존 보유 지분 제외), 현금 약 6억 + 주식 약 9억 달러, 아레스 캐피털과 새 대출 계약. <a href="https://www.tempus.com/news/pr/tempus-completes-acquisition-of-personalis/" rel="noopener" target="_blank">원문</a></li>
-<li><strong>퍼스널리스 인수 발표 보도자료:</strong> 2026-07-20. 1주당 16.25달러, 주식 지급(현금은 최대 50%). <a href="https://www.businesswire.com/news/home/20260720857328/en/" rel="noopener" target="_blank">원문</a></li>
-<li><strong>StockAnalysis 가던트헬스 분기 재무:</strong> 2026-11-25 확인. 2024년 4분기~2026년 3분기 매출·매출총이익률·영업이익. <a href="https://stockanalysis.com/stocks/gh/financials/?p=quarterly" rel="noopener" target="_blank">원문</a></li>
-<li><strong>용어:</strong> 매출총이익률 = (매출 − 매출원가) ÷ 매출. 영업이익률 = 영업이익 ÷ 매출. 조정 EBITDA = 회사가 주식 보상 등을 빼고 따로 계산한 이익이라 점수에는 쓰지 않았음. 전환사채 = 나중에 주식으로 바꿀 수 있는 회사채. 특수관계 회사 = 템퍼스와 지분·경영으로 얽힌 회사. 이 카드의 이익은 따로 조정하지 않은 회계 기준(GAAP) 숫자임.</li>
-<li><strong>순차입금 ÷ EBITDA (이 카드 계산):</strong> 2025년 EBITDA = 영업이익 -2.53억 + 감가상각·상각 1.02억 = -1.51억 달러(약 -1,989억 원)로 마이너스임[3]. 그래서 현금으로 버틸 수 있는 기간을 썼음. 2025년 말 현금 6.05억 + 단기 투자(상장 주식) 1.50억 = 7.55억 달러(약 9,975억 원) ÷ 연간 현금 소진(영업현금흐름 -2.18억 + 설비투자 -0.21억 = 2.39억 달러, 약 3,160억 원) = 약 3.2년[3]. 소진에 영업현금흐름이 들어가 있어 4점 빼기는 따로 하지 않았음. 참고로 2025년 말 차입금(전환사채 7.28억 + 장기 대출 2.03억 + 한도 대출 1.00억 + 전환 약속어음 2.09억 = 12.40억 달러)이 현금보다 많음[3]. 2026년 9월 말 현금·단기 투자는 6.37억 달러(장기 보유 주식 2.12억 달러 별도), 9개월 영업현금흐름은 -0.72억 달러로 소진이 줄었음[2].</li>
-<li><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통, 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금 ÷ EBITDA(최근 4분기 또는 최근 연도) 순현금(순차입금 0 이하) 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). EBITDA가 마이너스면 현금으로 버틸 수 있는 기간 5년 이상 16, 3~5년 12, 1~3년 8, 1년 미만 4. 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출 증가율(직전 4분기 대비) 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 총점 = 6칸 합(120점) × 100/120, 반올림. 근거를 못 찾은 입력은 그 구간의 가운데 점수(20점 축 12, 10점 칸 6)로 매기고 근거를 '추정'으로 표시. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
-<li><strong>이 카드의 축별 숫자(2025 회계연도):</strong> 성장성 20 = 매출 3.21억(2022)[5] → 12.72억 달러(2025)[3], 연평균 +58.3%, 앰브리·페이지 인수 효과 포함. 수익성 4 = -2.53억 ÷ 12.72억 = -19.9%, 적자[3]. 재무 안정성 12 = EBITDA 마이너스, 현금으로 버틸 기간 약 3.2년[12]. 경쟁력 16 = 점유율 못 찾음 → 가운데 6(추정) + 매출총이익률 7.98억 ÷ 12.72억 = 62.7% → 10[3]. 리스크 4 = 2021~2025년 영업적자 5번 → 2[5][3] + 쏠림 75.1%(진단 9.55억 ÷ 12.72억; 최대 고객 비중은 못 찾음) → 2[3]. 성장 속도 20 = 최근 4분기(2025.10~2026.9) 3.67억 + 3.48억 + 3.82억 + 4.12억 = 15.09억 달러(약 1.99조 원) vs 직전 4분기 2.01억 + 2.56억 + 3.15억 + 3.34억 = 11.05억 달러(약 1.46조 원), +36.6%[2][3][6]. 앰브리(2025년 2월)·페이지(2025년 8월) 인수 효과 포함. 합계 76점(120점 만점) × 100/120 = 63.3 → 63점. 2026-12-22 채점 기준 변경 반영(고마진 묶음): 쏠림은 최대 고객 비중만 봄: 최대 고객 비중 못 찾음 → 6점(리스크 4→8), 제품·사업 비중은 점수에서 뺌. 합계 80점(120점 만점) × 100/120 → 67점.</li>
+<li id="fn-1"><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>). 전 기간 같은 환율, 다른 카드와 같은 기준.</li>
+<li id="fn-2"><strong>2026년 3분기 실적 발표문(8-K 첨부):</strong> 2026-11-02. 분기 매출(진단·데이터 응용), 매출총이익, 영업손실, 순손실, 9개월 영업현금흐름·감가상각·설비투자, 9월 말 현금·투자·전환사채, 2026년 전망, 퍼스널리스 인수 진행, 패토스 AI 매출. <a href="https://www.sec.gov/Archives/edgar/data/0001717115/000119312526442619/tem-ex99_1.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-3"><strong>2025년 4분기·연간 실적 발표문:</strong> 2026-02-24. 연간 매출(진단·데이터 응용), 매출총이익, 영업손실, 순손실, 영업현금흐름, 설비투자, 감가상각·상각, 12월 말 현금·투자·차입금, 4분기 인수 효과 뺀 성장률. <a href="https://www.businesswire.com/news/home/20260224126737/en/Tempus-Reports-Fourth-Quarter-and-Full-Year-2025-Results" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-4"><strong>2025 회계연도 연간 보고서(10-K):</strong> 2026년 2월 제출. 앰브리(2025년 2월)·페이지(2025년 8월) 인수 시점, 2025년 암 검사 약 36.75만 건, 환자 기록 860만 건 이상, 종양 전문의 55% 이상, 대형 제약사 20곳 중 19곳. 앞부분만 읽음. <a href="https://www.sec.gov/Archives/edgar/data/1717115/000119312526066961/tem-20251231.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-5"><strong>StockAnalysis 연간 재무:</strong> 2026-10-18 확인. 2021~2023년 매출·영업이익·순이익. <a href="https://stockanalysis.com/stocks/tem/financials/" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-6"><strong>StockAnalysis 분기 재무:</strong> 2026-11-25 확인. 2024년 4분기~2026년 2분기 분기 매출·매출총이익·영업이익·순이익. <a href="https://stockanalysis.com/stocks/tem/financials/?p=quarterly" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-7"><strong>StockAnalysis 통계:</strong> 2026-11-22 갱신. 시가총액(2026-11-20 종가 54.04달러, 퍼스널리스 인수 전 주식 수), 직원 수. <a href="https://stockanalysis.com/stocks/tem/statistics/" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-8"><strong>퍼스널리스 인수 완료 보도자료:</strong> 2026-12-01. 기업가치 약 15억 달러(기존 보유 지분 제외), 현금 약 6억 + 주식 약 9억 달러, 아레스 캐피털과 새 대출 계약. <a href="https://www.tempus.com/news/pr/tempus-completes-acquisition-of-personalis/" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-9"><strong>퍼스널리스 인수 발표 보도자료:</strong> 2026-07-20. 1주당 16.25달러, 주식 지급(현금은 최대 50%). <a href="https://www.businesswire.com/news/home/20260720857328/en/" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-10"><strong>StockAnalysis 가던트헬스 분기 재무:</strong> 2026-11-25 확인. 2024년 4분기~2026년 3분기 매출·매출총이익률·영업이익. <a href="https://stockanalysis.com/stocks/gh/financials/?p=quarterly" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-11"><strong>용어:</strong> 매출총이익률 = (매출 − 매출원가) ÷ 매출. 영업이익률 = 영업이익 ÷ 매출. 조정 EBITDA = 회사가 주식 보상 등을 빼고 따로 계산한 이익이라 점수에는 쓰지 않았음. 전환사채 = 나중에 주식으로 바꿀 수 있는 회사채. 특수관계 회사 = 템퍼스와 지분·경영으로 얽힌 회사. 이 카드의 이익은 따로 조정하지 않은 회계 기준(GAAP) 숫자임.</li>
+<li id="fn-12"><strong>순차입금 ÷ EBITDA (이 카드 계산):</strong> 2025년 EBITDA = 영업이익 -2.53억 + 감가상각·상각 1.02억 = -1.51억 달러(약 -1,989억 원)로 마이너스임<a class="fnref" href="#fn-3">[3]</a>. 그래서 현금으로 버틸 수 있는 기간을 썼음. 2025년 말 현금 6.05억 + 단기 투자(상장 주식) 1.50억 = 7.55억 달러(약 9,975억 원) ÷ 연간 현금 소진(영업현금흐름 -2.18억 + 설비투자 -0.21억 = 2.39억 달러, 약 3,160억 원) = 약 3.2년<a class="fnref" href="#fn-3">[3]</a>. 소진에 영업현금흐름이 들어가 있어 4점 빼기는 따로 하지 않았음. 참고로 2025년 말 차입금(전환사채 7.28억 + 장기 대출 2.03억 + 한도 대출 1.00억 + 전환 약속어음 2.09억 = 12.40억 달러)이 현금보다 많음<a class="fnref" href="#fn-3">[3]</a>. 2026년 9월 말 현금·단기 투자는 6.37억 달러(장기 보유 주식 2.12억 달러 별도), 9개월 영업현금흐름은 -0.72억 달러로 소진이 줄었음<a class="fnref" href="#fn-2">[2]</a>.</li>
+<li id="fn-13"><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통, 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금 ÷ EBITDA(최근 4분기 또는 최근 연도) 순현금(순차입금 0 이하) 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). EBITDA가 마이너스면 현금으로 버틸 수 있는 기간 5년 이상 16, 3~5년 12, 1~3년 8, 1년 미만 4. 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출 증가율(직전 4분기 대비) 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 총점 = 6칸 합(120점) × 100/120, 반올림. 근거를 못 찾은 입력은 그 구간의 가운데 점수(20점 축 12, 10점 칸 6)로 매기고 근거를 '추정'으로 표시. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
+<li id="fn-14"><strong>이 카드의 축별 숫자(2025 회계연도):</strong> 성장성 20 = 매출 3.21억(2022)<a class="fnref" href="#fn-5">[5]</a> → 12.72억 달러(2025)<a class="fnref" href="#fn-3">[3]</a>, 연평균 +58.3%, 앰브리·페이지 인수 효과 포함. 수익성 4 = -2.53억 ÷ 12.72억 = -19.9%, 적자<a class="fnref" href="#fn-3">[3]</a>. 재무 안정성 12 = EBITDA 마이너스, 현금으로 버틸 기간 약 3.2년<a class="fnref" href="#fn-12">[12]</a>. 경쟁력 16 = 점유율 못 찾음 → 가운데 6(추정) + 매출총이익률 7.98억 ÷ 12.72억 = 62.7% → 10<a class="fnref" href="#fn-3">[3]</a>. 리스크 4 = 2021~2025년 영업적자 5번 → 2<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-3">[3]</a> + 쏠림 75.1%(진단 9.55억 ÷ 12.72억; 최대 고객 비중은 못 찾음) → 2<a class="fnref" href="#fn-3">[3]</a>. 성장 속도 20 = 최근 4분기(2025.10~2026.9) 3.67억 + 3.48억 + 3.82억 + 4.12억 = 15.09억 달러(약 1.99조 원) vs 직전 4분기 2.01억 + 2.56억 + 3.15억 + 3.34억 = 11.05억 달러(약 1.46조 원), +36.6%<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-6">[6]</a>. 앰브리(2025년 2월)·페이지(2025년 8월) 인수 효과 포함. 합계 76점(120점 만점) × 100/120 = 63.3 → 63점. 2026-12-22 채점 기준 변경 반영(고마진 묶음): 쏠림은 최대 고객 비중만 봄: 최대 고객 비중 못 찾음 → 6점(리스크 4→8), 제품·사업 비중은 점수에서 뺌. 합계 80점(120점 만점) × 100/120 → 67점.</li>
 </ol>
-<h2>찾지 못한 근거</h2>
+</section><h2>찾지 못한 근거</h2>
 <ul>
 <li><strong>점유율:</strong> 미국 암 유전자 검사 시장 점유율 숫자를 찾지 못했음. 경쟁력 점유율 칸은 가운데 6점(추정)임.</li>
 <li><strong>최대 고객 비중:</strong> 10-K 앞부분에 매출 10% 이상 고객 언급이 없었음. 사업 비중이 75.1%라 점수는 같음.</li>
-<li><strong>인수 효과를 뺀 자체 성장률:</strong> 2025년 4분기(+33.5%)만 공개됐음[3]. 성장성·성장 속도 모두 인수 효과가 들어 있음. 빼도 30%를 넘는지는 확인하지 못했음.</li>
+<li><strong>인수 효과를 뺀 자체 성장률:</strong> 2025년 4분기(+33.5%)만 공개됐음<a class="fnref" href="#fn-3">[3]</a>. 성장성·성장 속도 모두 인수 효과가 들어 있음. 빼도 30%를 넘는지는 확인하지 못했음.</li>
 <li><strong>데이터 사업 비교 회사:</strong> 같은 일을 하는 상장사를 찾지 못했음.</li>
 <li><strong>페이지 인수 금액, 퍼스널리스 인수용 새 대출 금액:</strong> 공개 자료에서 확인하지 못했음.</li>
 </ul>
 
 </article>
+<aside class="fnbox" aria-label="주석"><div class="fnin"></div></aside>
 </main>
 <footer class="site"><div class="wrap">
  <p class="notice"><strong>투자 권유 아님</strong> · 점수는 <a href="../criteria.html">정해 둔 기준</a>에 따른 개인 의견이고, 숫자는 틀리거나 지난 것일 수 있음. 투자 판단과 책임은 본인에게 있음.</p>
  <p class="small">갱신 2026년 12월 23일</p>
 </div></footer>
+<script id="cardnotes-js">
+(function(){
+var sec=document.getElementById('notes'),box=document.querySelector('.fnbox'),main=document.querySelector('main.card');if(!sec||!box||!main)return;
+var ph=document.createComment('notes'),inn=box.querySelector('.fnin'),mq=window.matchMedia('(min-width:1200px)');
+sec.parentNode.insertBefore(ph,sec);
+function place(){if(mq.matches){if(sec.parentNode!==inn){inn.appendChild(sec);main.classList.add('fnwide');}}else{if(sec.parentNode!==ph.parentNode){ph.parentNode.insertBefore(sec,ph.nextSibling);main.classList.remove('fnwide');}}}
+place();if(mq.addEventListener)mq.addEventListener('change',place);else mq.addListener(place);
+var t;document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.fnref');if(!a)return;var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;
+ ev.preventDefault();[].forEach.call(sec.querySelectorAll('li.hl'),function(x){x.classList.remove('hl');});li.classList.add('hl');
+ if(mq.matches){inn.scrollTo({top:li.offsetTop-inn.offsetTop-8,behavior:'smooth'});}else{li.scrollIntoView({behavior:'smooth',block:'center'});}
+ clearTimeout(t);t=setTimeout(function(){li.classList.remove('hl');},2400);});
+})();
+</script>
+<!--cardnotes-->
 </body>
 </html>

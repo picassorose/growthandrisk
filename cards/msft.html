@@ -8,6 +8,23 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css?v=56c5eea8">
+<style id="cardnotes-css">
+.doc .fnref{color:inherit;text-decoration:none;font-variant-numeric:tabular-nums}
+.doc .fnref:hover{color:var(--acc);text-decoration:underline}
+.notes li.hl{background:var(--cell);box-shadow:inset 3px 0 0 var(--acc);transition:background .3s}
+.fnbox{display:none}
+@media(min-width:1200px){
+ main.card.fnwide{max-width:1240px;display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:40px;align-items:stretch}
+ main.card.fnwide>*{grid-column:1}
+ main.card.fnwide>.fnbox{display:block;grid-column:2;grid-row:1/span 20}
+ .fnbox .fnin{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px;margin-top:24px;font-size:13px;line-height:1.55}
+ .fnbox h2{font-size:15px;margin:0 0 6px;padding:0;border:0;font-weight:800}
+ .fnbox p{font-size:12px;color:var(--mut);margin:0 0 6px}
+ .fnbox ol,.fnbox ul{margin:0;padding-left:18px}
+ .fnbox li{margin:0 0 8px;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}
+ .fnbox a{color:var(--acc)}
+}
+</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -19,12 +36,12 @@
 <article class="doc">
 <h1>마이크로소프트 기업분석</h1>
 <p>업데이트: 2026-12-13</p>
-<p>윈도·오피스와 클라우드(애저)를 파는 미국 소프트웨어 회사임. 2026 회계연도(2025년 7월~2026년 6월) 매출이 1년 새 17.8% 늘었고, 영업이익률은 46.8%임[2][3].</p>
+<p>윈도·오피스와 클라우드(애저)를 파는 미국 소프트웨어 회사임. 2026 회계연도(2025년 7월~2026년 6월) 매출이 1년 새 17.8% 늘었고, 영업이익률은 46.8%임<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a>.</p>
 <ul>
 <li><strong>분류:</strong> 미국 · 나스닥 MSFT</li>
 <li><strong>결산 기간:</strong> 7월~이듬해 6월 (2026 회계연도 = 2025년 7월~2026년 6월)</li>
-<li><strong>금액:</strong> 달러 (원화) · 1달러 = 1,321.2원 (12월 10일 기준)[1]</li>
-<li><strong>숫자 기준:</strong> SEC 연차보고서·분기보고서[2][3][4] · 최근 2026년 7~9월, 다음 2027년 1월 말</li>
+<li><strong>금액:</strong> 달러 (원화) · 1달러 = 1,321.2원 (12월 10일 기준)<a class="fnref" href="#fn-1">[1]</a></li>
+<li><strong>숫자 기준:</strong> SEC 연차보고서·분기보고서<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-4">[4]</a> · 최근 2026년 7~9월, 다음 2027년 1월 말</li>
 <li><strong>읽는 법:</strong> [숫자] = 주석 번호</li>
 </ul>
 <h2>이번에 달라진 점</h2>
@@ -32,43 +49,43 @@
 <li>채점 기준 변경(2026-12-22): 83점 → 87점. 쏠림을 최대 고객 비중만으로 봄(최대 고객 10.8% → 10점)</li>
 </ul>
 <h2>1. 마이크로소프트는,</h2>
-<p>회사용 소프트웨어(오피스·마이크로소프트 365[8]), 클라우드(애저[7]), 윈도·엑스박스 같은 소비자 상품을 판매함. 챗GPT를 만든 오픈AI의 지분 약 24%를 가진 최대 주주 중 하나임[4][14].</p>
+<p>회사용 소프트웨어(오피스·마이크로소프트 365<a class="fnref" href="#fn-8">[8]</a>), 클라우드(애저<a class="fnref" href="#fn-7">[7]</a>), 윈도·엑스박스 같은 소비자 상품을 판매함. 챗GPT를 만든 오픈AI의 지분 약 24%를 가진 최대 주주 중 하나임<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-14">[14]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>2026 회계연도 (2025년 7월~2026년 6월)</th><th>숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>매출</td><td>3,318.4억 달러 (약 438.43조 원)[2]</td></tr>
-<tr><td>영업이익[11]</td><td>1,552.4억 달러 (약 205.10조 원)[2]</td></tr>
-<tr><td>순이익</td><td>1,337.5억 달러 (약 176.71조 원)[2]</td></tr>
-<tr><td>애저 연매출</td><td>1,000억 달러 (132.12조 원) 첫 돌파[2]</td></tr>
-<tr><td>남은 계약 잔액[9]</td><td>6,780억 달러 (895.77조 원), 1년 새 +84% (2026년 6월 말)[6]</td></tr>
-<tr><td>직원</td><td>약 223,000명 (2026년 6월 말)[2]</td></tr>
+<tr><td>매출</td><td>3,318.4억 달러 (약 438.43조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>영업이익<a class="fnref" href="#fn-11">[11]</a></td><td>1,552.4억 달러 (약 205.10조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>순이익</td><td>1,337.5억 달러 (약 176.71조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>애저 연매출</td><td>1,000억 달러 (132.12조 원) 첫 돌파<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>남은 계약 잔액<a class="fnref" href="#fn-9">[9]</a></td><td>6,780억 달러 (895.77조 원), 1년 새 +84% (2026년 6월 말)<a class="fnref" href="#fn-6">[6]</a></td></tr>
+<tr><td>직원</td><td>약 223,000명 (2026년 6월 말)<a class="fnref" href="#fn-2">[2]</a></td></tr>
 </tbody>
 </table></div>
 <h2>2. 어떻게 돈을 벌까</h2>
-<p>2026 회계연도에는 업무용 소프트웨어와 클라우드가 매출을 거의 반씩 나눴음. 이익률은 업무용 소프트웨어가 가장 높음[2].</p>
+<p>2026 회계연도에는 업무용 소프트웨어와 클라우드가 매출을 거의 반씩 나눴음. 이익률은 업무용 소프트웨어가 가장 높음<a class="fnref" href="#fn-2">[2]</a>.</p>
 <div class="tbl"><table>
 <thead>
-<tr><th>사업 (2026 회계연도 구분)</th><th>무엇을 파나</th><th>2026 회계연도 매출</th><th>비중</th><th>영업이익률[11]</th></tr>
+<tr><th>사업 (2026 회계연도 구분)</th><th>무엇을 파나</th><th>2026 회계연도 매출</th><th>비중</th><th>영업이익률<a class="fnref" href="#fn-11">[11]</a></th></tr>
 </thead>
 <tbody>
-<tr><td>생산성·업무</td><td>마이크로소프트 365[8]·코파일럿, 링크드인, 다이내믹스(기업 관리 소프트웨어)</td><td>1,400.0억 달러 (184.96조 원)</td><td>42.2%</td><td>59.9%</td></tr>
-<tr><td>클라우드</td><td>애저[7], 서버 소프트웨어, 기업 기술지원</td><td>1,377.9억 달러 (182.05조 원)</td><td>41.5%</td><td>41.3%</td></tr>
+<tr><td>생산성·업무</td><td>마이크로소프트 365<a class="fnref" href="#fn-8">[8]</a>·코파일럿, 링크드인, 다이내믹스(기업 관리 소프트웨어)</td><td>1,400.0억 달러 (184.96조 원)</td><td>42.2%</td><td>59.9%</td></tr>
+<tr><td>클라우드</td><td>애저<a class="fnref" href="#fn-7">[7]</a>, 서버 소프트웨어, 기업 기술지원</td><td>1,377.9억 달러 (182.05조 원)</td><td>41.5%</td><td>41.3%</td></tr>
 <tr><td>개인 컴퓨팅</td><td>윈도, 서피스 PC, 엑스박스 게임, 빙 검색 광고</td><td>540.5억 달러 (71.41조 원)</td><td>16.3%</td><td>26.6%</td></tr>
 <tr><td>회사 전체</td><td></td><td>3,318.4억 달러 (438.43조 원)</td><td>100%</td><td>46.8%</td></tr>
 </tbody>
 </table></div>
-<p>2026년 7~9월부터 사업 구분이 둘로 바뀌었음[15]. 새 구분으로는 한쪽 쏠림이 83%임[5].</p>
+<p>2026년 7~9월부터 사업 구분이 둘로 바뀌었음<a class="fnref" href="#fn-15">[15]</a>. 새 구분으로는 한쪽 쏠림이 83%임<a class="fnref" href="#fn-5">[5]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>항목</th><th>숫자 (2026년 7~9월)</th></tr>
 </thead>
 <tbody>
-<tr><td>에이전트·인프라 (업무용 소프트웨어 + 클라우드)</td><td>768억 달러 (101.47조 원), 1년 새 +25%, 영업이익률 53%[5]</td></tr>
-<tr><td>기기·소비자 (윈도·엑스박스·검색 등)</td><td>154.8억 달러 (20.45조 원), 1년 새 -3%, 영업이익률 35%[5]</td></tr>
-<tr><td>그중 애저</td><td>331.7억 달러 (43.82조 원), 1년 새 +48%[5]</td></tr>
-<tr><td>오픈AI에서 받은 매출[14]</td><td>100억 달러 (13.21조 원), 회사 전체 매출의 10.8%[4]</td></tr>
+<tr><td>에이전트·인프라 (업무용 소프트웨어 + 클라우드)</td><td>768억 달러 (101.47조 원), 1년 새 +25%, 영업이익률 53%<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>기기·소비자 (윈도·엑스박스·검색 등)</td><td>154.8억 달러 (20.45조 원), 1년 새 -3%, 영업이익률 35%<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>그중 애저</td><td>331.7억 달러 (43.82조 원), 1년 새 +48%<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>오픈AI에서 받은 매출<a class="fnref" href="#fn-14">[14]</a></td><td>100억 달러 (13.21조 원), 회사 전체 매출의 10.8%<a class="fnref" href="#fn-4">[4]</a></td></tr>
 </tbody>
 </table></div>
 <h2>3. 성적표 : 87점</h2><p class="crit"><a href="../criteria.html">채점 기준 보기 →</a><a class="cmpl" href="../compare.html?a=msft">다른 회사와 비교 →</a></p>
@@ -86,9 +103,9 @@
 <tr><td>성장 속도</td><td>16</td><td>공시</td></tr>
 </tbody>
 </table></div>
-<p>새 사업 구분(2026년 7~9월부터)으로 보면 최대 사업 비중 83.2%, 쏠림 2점, 총점 80점 · 점수 미반영 (2027 회계연도 미마감)[22]</p>
+<p>새 사업 구분(2026년 7~9월부터)으로 보면 최대 사업 비중 83.2%, 쏠림 2점, 총점 80점 · 점수 미반영 (2027 회계연도 미마감)<a class="fnref" href="#fn-22">[22]</a></p>
 <figure class="chart"><svg viewBox="0 0 760 575" role="img" aria-label="매출은 4년 새 1.7배, 영업이익률은 42%대에서 46.8%로 올랐음" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">매출은 4년 새 1.7배, 영업이익률은 42%대에서 46.8%로 올랐음</text><text data-claude-text-id="sub" x="40" y="50" fill="var(--cds-text-secondary)">회계연도: 7월~이듬해 6월 (FY2026 = 2025년 7월~2026년 6월)</text><text data-claude-text-id="p1" x="40" y="84" font-size="13" fill="var(--cds-text-primary)">매출 (억 달러)</text><line x1="80" x2="740" y1="220" y2="220" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="revenue"><g><rect x="114" y="153.08128339345285" width="64" height="66.91871660654716" fill="var(--cds-chart-muted)"><title>FY2022 매출 1982.7억 달러</title></rect><text x="146" y="147.08128339345285" text-anchor="middle" fill="var(--cds-text-primary)">1,982.7</text><text x="146" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">FY2022</text></g><g><rect x="246" y="148.4759175383243" width="64" height="71.5240824616757" fill="var(--cds-chart-muted)"><title>FY2023 매출 2119.2억 달러</title></rect><text x="278" y="142.4759175383243" text-anchor="middle" fill="var(--cds-text-primary)">2,119.2</text><text x="278" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">FY2023</text></g><g><rect x="378" y="137.26812098638194" width="64" height="82.73187901361806" fill="var(--cds-chart-muted)"><title>FY2024 매출 2451.2억 달러</title></rect><text x="410" y="131.26812098638194" text-anchor="middle" fill="var(--cds-text-primary)">2,451.2</text><text x="410" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">FY2024</text></g><g><rect x="510" y="124.9144675580628" width="64" height="95.0855324419372" fill="var(--cds-chart-muted)"><title>FY2025 매출 2817.2억 달러</title></rect><text x="542" y="118.9144675580628" text-anchor="middle" fill="var(--cds-text-primary)">2,817.2</text><text x="542" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">FY2025</text></g><g><rect x="642" y="108" width="64" height="112" fill="var(--cds-chart-categorical-1)"><title>FY2026 매출 3318.4억 달러</title></rect><text x="674" y="102" text-anchor="middle" fill="var(--cds-text-primary)">3,318.4</text><text x="674" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">FY2026</text></g></g><text data-claude-text-id="p2" x="40" y="252" font-size="13" fill="var(--cds-text-primary)">영업이익률 (%)</text><line x1="80" x2="740" y1="362" y2="362" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="op-margin"><g><rect x="114" y="294.71155495032025" width="64" height="67.28844504967974" fill="var(--cds-chart-muted)"><title>FY2022 영업이익률 42.1%</title></rect><text x="146" y="288.71155495032025" text-anchor="middle" fill="var(--cds-text-primary)">42.1%</text></g><g><rect x="246" y="295.1633909822334" width="64" height="66.83660901776656" fill="var(--cds-chart-muted)"><title>FY2023 영업이익률 41.8%</title></rect><text x="278" y="289.1633909822334" text-anchor="middle" fill="var(--cds-text-primary)">41.8%</text></g><g><rect x="378" y="290.56912068276205" width="64" height="71.43087931723794" fill="var(--cds-chart-muted)"><title>FY2024 영업이익률 44.6%</title></rect><text x="410" y="284.56912068276205" text-anchor="middle" fill="var(--cds-text-primary)">44.6%</text></g><g><rect x="510" y="289.0048700146242" width="64" height="72.99512998537577" fill="var(--cds-chart-muted)"><title>FY2025 영업이익률 45.6%</title></rect><text x="542" y="283.0048700146242" text-anchor="middle" fill="var(--cds-text-primary)">45.6%</text></g><g><rect x="642" y="287.15069054571643" width="64" height="74.84930945428356" fill="var(--cds-chart-categorical-1)"><title>FY2026 영업이익률 46.8%</title></rect><text x="674" y="281.15069054571643" text-anchor="middle" fill="var(--cds-text-primary)">46.8%</text></g></g><text data-claude-text-id="p3" x="40" y="394" font-size="13" fill="var(--cds-text-primary)">순이익 (억 달러)</text><line x1="80" x2="740" y1="540" y2="540" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="net-income"><g><rect x="114" y="481.8096" width="64" height="58.190400000000004" fill="var(--cds-chart-muted)"><title>FY2022 순이익 727.4억 달러</title></rect><text x="146" y="475.8096" text-anchor="middle" fill="var(--cds-text-primary)">727.4</text><text x="146" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">FY2022</text></g><g><rect x="246" y="482.1112" width="64" height="57.8888" fill="var(--cds-chart-muted)"><title>FY2023 순이익 723.6억 달러</title></rect><text x="278" y="476.1112" text-anchor="middle" fill="var(--cds-text-primary)">723.6</text><text x="278" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">FY2023</text></g><g><rect x="378" y="469.4912" width="64" height="70.50880000000001" fill="var(--cds-chart-muted)"><title>FY2024 순이익 881.4억 달러</title></rect><text x="410" y="463.4912" text-anchor="middle" fill="var(--cds-text-primary)">881.4</text><text x="410" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">FY2024</text></g><g><rect x="510" y="458.5344" width="64" height="81.46560000000001" fill="var(--cds-chart-muted)"><title>FY2025 순이익 1018.3억 달러</title></rect><text x="542" y="452.5344" text-anchor="middle" fill="var(--cds-text-primary)">1,018.3</text><text x="542" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">FY2025</text></g><g><rect x="642" y="433.0008" width="64" height="106.9992" fill="var(--cds-chart-categorical-1)"><title>FY2026 순이익 1337.5억 달러</title></rect><text x="674" y="427.0008" text-anchor="middle" fill="var(--cds-text-primary)">1,337.5</text><text x="674" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">FY2026</text></g></g></svg><figcaption>SEC 연차보고서 · 2022~2026 회계연도(7월~이듬해 6월) · 억 달러, % · 영업이익률 = 영업이익 ÷ 매출</figcaption></figure>
-<p>최근 4분기[3][5] · 2026년 10~12월 미발표</p>
+<p>최근 4분기<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-5">[5]</a> · 2026년 10~12월 미발표</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>분기</th><th>매출</th><th>매출총이익률</th><th>영업이익률</th><th>순이익</th></tr>
@@ -107,9 +124,9 @@
 <tr><th>사업</th><th>비교 회사</th><th>결산 기간</th><th>비교 회사 숫자</th><th>마이크로소프트 같은 기간</th></tr>
 </thead>
 <tbody>
-<tr><td>클라우드</td><td>AWS (아마존)[17]</td><td>2026년 7~9월 (아마존 3분기)</td><td>매출 460억 달러 (60.78조 원), +39%, 영업이익률 약 38.7%</td><td>애저 331.7억 달러 (43.82조 원), +48%. 에이전트·인프라 영업이익률 53%[5]</td></tr>
-<tr><td>업무용 소프트웨어</td><td>세일즈포스[18]</td><td>2026년 8~10월 (세일즈포스 2027 회계연도 3분기)</td><td>매출 116.3억 달러 (15.37조 원), +13%, 매출총이익률 77.8%, 영업이익률 22.8%</td><td>마이크로소프트 365 기업용 클라우드 +17%, 금액 미공개[5]</td></tr>
-<tr><td>소비자·기기</td><td>애플[19]</td><td>2026년 7~9월 (애플 2026 회계연도 4분기)</td><td>매출 1,145억 달러 (151.28조 원), +12%, 매출총이익률 47.9%</td><td>기기·소비자 154.8억 달러 (20.45조 원), -3%, 영업이익률 35%[5]</td></tr>
+<tr><td>클라우드</td><td>AWS (아마존)<a class="fnref" href="#fn-17">[17]</a></td><td>2026년 7~9월 (아마존 3분기)</td><td>매출 460억 달러 (60.78조 원), +39%, 영업이익률 약 38.7%</td><td>애저 331.7억 달러 (43.82조 원), +48%. 에이전트·인프라 영업이익률 53%<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>업무용 소프트웨어</td><td>세일즈포스<a class="fnref" href="#fn-18">[18]</a></td><td>2026년 8~10월 (세일즈포스 2027 회계연도 3분기)</td><td>매출 116.3억 달러 (15.37조 원), +13%, 매출총이익률 77.8%, 영업이익률 22.8%</td><td>마이크로소프트 365 기업용 클라우드 +17%, 금액 미공개<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>소비자·기기</td><td>애플<a class="fnref" href="#fn-19">[19]</a></td><td>2026년 7~9월 (애플 2026 회계연도 4분기)</td><td>매출 1,145억 달러 (151.28조 원), +12%, 매출총이익률 47.9%</td><td>기기·소비자 154.8억 달러 (20.45조 원), -3%, 영업이익률 35%<a class="fnref" href="#fn-5">[5]</a></td></tr>
 </tbody>
 </table></div>
 <div class="tbl"><table>
@@ -117,9 +134,9 @@
 <tr><th>참고</th><th>내용</th></tr>
 </thead>
 <tbody>
-<tr><td>세계 클라우드 인프라 점유율 (2026년 7~9월)</td><td>아마존 26%, 마이크로소프트 19%, 구글 16%[16]</td></tr>
-<tr><td>1년 전 점유율 (2025년 7~9월)</td><td>아마존 29%, 마이크로소프트 20%, 구글 13%[16]</td></tr>
-<tr><td>애플 매출총이익률</td><td>관세 환급에 따른 약 1%p 상승 포함[19]</td></tr>
+<tr><td>세계 클라우드 인프라 점유율 (2026년 7~9월)</td><td>아마존 26%, 마이크로소프트 19%, 구글 16%<a class="fnref" href="#fn-16">[16]</a></td></tr>
+<tr><td>1년 전 점유율 (2025년 7~9월)</td><td>아마존 29%, 마이크로소프트 20%, 구글 13%<a class="fnref" href="#fn-16">[16]</a></td></tr>
+<tr><td>애플 매출총이익률</td><td>관세 환급에 따른 약 1%p 상승 포함<a class="fnref" href="#fn-19">[19]</a></td></tr>
 </tbody>
 </table></div>
 <h2>5. 핵심 경쟁력</h2>
@@ -129,12 +146,12 @@
 <tr><th>구분</th><th>내용</th><th>숫자 근거</th></tr>
 </thead>
 <tbody>
-<tr><td>강점</td><td>이익률</td><td>2026 회계연도 영업이익률 46.8%, 매출총이익률[10] 67.9%[2][3]</td></tr>
-<tr><td>강점</td><td>클라우드 성장</td><td>애저 2026년 7~9월 331.7억 달러 (43.82조 원), 1년 새 +48%[5]</td></tr>
-<tr><td>강점</td><td>쌓아 둔 계약</td><td>남은 계약 잔액[9] 6,770억 달러 (894.45조 원), 1년 새 +73% (2026년 9월 말)[5]</td></tr>
-<tr><td>강점</td><td>현금 버는 힘</td><td>2026 회계연도 영업현금흐름[13] 1,829.4억 달러 (241.69조 원)[3]</td></tr>
-<tr><td>약점</td><td>설비투자 급증</td><td>2026 회계연도 설비투자 1,159.5억 달러 (153.19조 원), 1년 전 645.5억 달러 (85.28조 원). 잉여현금흐름 669.9억 달러 (88.50조 원), 1년 전 716.1억 달러 (94.61조 원)[3]</td></tr>
-<tr><td>약점</td><td>소비자 사업</td><td>2026년 7~9월 기기·소비자 -3%, 그중 윈도 PC 제조사용·서피스 -22%, 엑스박스 콘텐츠 -2%[5]</td></tr>
+<tr><td>강점</td><td>이익률</td><td>2026 회계연도 영업이익률 46.8%, 매출총이익률<a class="fnref" href="#fn-10">[10]</a> 67.9%<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>강점</td><td>클라우드 성장</td><td>애저 2026년 7~9월 331.7억 달러 (43.82조 원), 1년 새 +48%<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>강점</td><td>쌓아 둔 계약</td><td>남은 계약 잔액<a class="fnref" href="#fn-9">[9]</a> 6,770억 달러 (894.45조 원), 1년 새 +73% (2026년 9월 말)<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>강점</td><td>현금 버는 힘</td><td>2026 회계연도 영업현금흐름<a class="fnref" href="#fn-13">[13]</a> 1,829.4억 달러 (241.69조 원)<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>약점</td><td>설비투자 급증</td><td>2026 회계연도 설비투자 1,159.5억 달러 (153.19조 원), 1년 전 645.5억 달러 (85.28조 원). 잉여현금흐름 669.9억 달러 (88.50조 원), 1년 전 716.1억 달러 (94.61조 원)<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>약점</td><td>소비자 사업</td><td>2026년 7~9월 기기·소비자 -3%, 그중 윈도 PC 제조사용·서피스 -22%, 엑스박스 콘텐츠 -2%<a class="fnref" href="#fn-5">[5]</a></td></tr>
 </tbody>
 </table></div>
 <h2>6. Check point &amp; Risk</h2>
@@ -145,10 +162,10 @@
 <tr><th>언제</th><th>무엇</th><th>지금 숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>2027년 1월 말 (지난해 1월 28일)</td><td>2026년 10~12월 실적</td><td>회사 전망 매출 960~971억 달러 (126.84~128.29조 원), 애저 +49~50% (환율 영향 제외)[5]</td></tr>
-<tr><td>매 분기</td><td>설비투자[13]</td><td>7~9월 452억 달러 (59.72조 원, 리스 포함), 10~12월 500억 달러 (66.06조 원) 넘게 전망[5]</td></tr>
-<tr><td>매 분기</td><td>오픈AI 매출 비중[14]</td><td>7~9월 100억 달러 (13.21조 원), 전체의 10.8%[4]</td></tr>
-<tr><td>매 분기</td><td>코파일럿[8] 수익</td><td>매출 미공개. 하루 사용량 1년 새 5배 넘게[5]</td></tr>
+<tr><td>2027년 1월 말 (지난해 1월 28일)</td><td>2026년 10~12월 실적</td><td>회사 전망 매출 960~971억 달러 (126.84~128.29조 원), 애저 +49~50% (환율 영향 제외)<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>매 분기</td><td>설비투자<a class="fnref" href="#fn-13">[13]</a></td><td>7~9월 452억 달러 (59.72조 원, 리스 포함), 10~12월 500억 달러 (66.06조 원) 넘게 전망<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>매 분기</td><td>오픈AI 매출 비중<a class="fnref" href="#fn-14">[14]</a></td><td>7~9월 100억 달러 (13.21조 원), 전체의 10.8%<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>매 분기</td><td>코파일럿<a class="fnref" href="#fn-8">[8]</a> 수익</td><td>매출 미공개. 하루 사용량 1년 새 5배 넘게<a class="fnref" href="#fn-5">[5]</a></td></tr>
 </tbody>
 </table></div>
 <p>최근 있었던 일</p>
@@ -157,12 +174,12 @@
 <tr><th>날짜</th><th>일</th><th>숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>2026-12-10</td><td>주가[20]</td><td>하루 -3.24%</td></tr>
-<tr><td>2026-12-09</td><td>주가[20]</td><td>약 -4%, 6월 이후 하루 최대 하락. 기사는 EU의 애저 '게이트키퍼' 지정과 코파일럿 수익화 우려 보고서를 이유로 듦</td></tr>
-<tr><td>2026-12-08</td><td>주가[20]</td><td>종가 476.88달러 (약 63.0만 원), +4.0%. 1년 범위 349.20~559.15달러 (약 46.1만~73.9만 원)</td></tr>
-<tr><td>2026-10-28</td><td>2027 회계연도 1분기 실적[5]</td><td>새 사업 구분[15] 첫 적용, 애저 매출 금액 첫 공개. 영업이익 459.2억 달러 (60.66조 원), +21%</td></tr>
-<tr><td>2026-07-29</td><td>2026 회계연도 실적[6]</td><td>매출 +18%. 앤트로픽 투자 평가이익 32억 달러 (4.23조 원) 반영</td></tr>
-<tr><td>2025-10-28</td><td>오픈AI와 새 계약[14]</td><td>당시 지분 약 27%, 오픈AI가 애저를 2,500억 달러 (330.30조 원) 더 쓰기로 약정</td></tr>
+<tr><td>2026-12-10</td><td>주가<a class="fnref" href="#fn-20">[20]</a></td><td>하루 -3.24%</td></tr>
+<tr><td>2026-12-09</td><td>주가<a class="fnref" href="#fn-20">[20]</a></td><td>약 -4%, 6월 이후 하루 최대 하락. 기사는 EU의 애저 '게이트키퍼' 지정과 코파일럿 수익화 우려 보고서를 이유로 듦</td></tr>
+<tr><td>2026-12-08</td><td>주가<a class="fnref" href="#fn-20">[20]</a></td><td>종가 476.88달러 (약 63.0만 원), +4.0%. 1년 범위 349.20~559.15달러 (약 46.1만~73.9만 원)</td></tr>
+<tr><td>2026-10-28</td><td>2027 회계연도 1분기 실적<a class="fnref" href="#fn-5">[5]</a></td><td>새 사업 구분<a class="fnref" href="#fn-15">[15]</a> 첫 적용, 애저 매출 금액 첫 공개. 영업이익 459.2억 달러 (60.66조 원), +21%</td></tr>
+<tr><td>2026-07-29</td><td>2026 회계연도 실적<a class="fnref" href="#fn-6">[6]</a></td><td>매출 +18%. 앤트로픽 투자 평가이익 32억 달러 (4.23조 원) 반영</td></tr>
+<tr><td>2025-10-28</td><td>오픈AI와 새 계약<a class="fnref" href="#fn-14">[14]</a></td><td>당시 지분 약 27%, 오픈AI가 애저를 2,500억 달러 (330.30조 원) 더 쓰기로 약정</td></tr>
 </tbody>
 </table></div>
 <h3>6-2. Risk</h3>
@@ -172,59 +189,74 @@
 <tr><th>리스크</th><th>영향</th><th>숫자 근거</th></tr>
 </thead>
 <tbody>
-<tr><td>설비투자 부담</td><td>큼</td><td>2026 회계연도 설비투자 1년 새 +80%[3]. 7~9월 잉여현금흐름 186.3억 달러 (24.61조 원), 1년 새 -27%[5]</td></tr>
-<tr><td>오픈AI 의존</td><td>큼</td><td>매출의 10.8%, 받을 돈 72억 달러 (9.51조 원), 지분 약 24% (2026년 9월 말)[4]</td></tr>
-<tr><td>클라우드 경쟁</td><td>중간</td><td>점유율 20% → 19%, 구글 13% → 16% (1년 새)[16]</td></tr>
-<tr><td>규제</td><td>중간</td><td>EU 디지털시장법 애저 '게이트키퍼' 지정 보도 (2026년 12월)[20]</td></tr>
-<tr><td>소비자 사업 감소</td><td>중간</td><td>개인 컴퓨팅 2026 회계연도 매출 -1%, 7~9월 기기·소비자 -3%[2][5]</td></tr>
-<tr><td>주가 변동</td><td>중간</td><td>1년 범위 고점이 저점의 약 1.6배[20]</td></tr>
+<tr><td>설비투자 부담</td><td>큼</td><td>2026 회계연도 설비투자 1년 새 +80%<a class="fnref" href="#fn-3">[3]</a>. 7~9월 잉여현금흐름 186.3억 달러 (24.61조 원), 1년 새 -27%<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>오픈AI 의존</td><td>큼</td><td>매출의 10.8%, 받을 돈 72억 달러 (9.51조 원), 지분 약 24% (2026년 9월 말)<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>클라우드 경쟁</td><td>중간</td><td>점유율 20% → 19%, 구글 13% → 16% (1년 새)<a class="fnref" href="#fn-16">[16]</a></td></tr>
+<tr><td>규제</td><td>중간</td><td>EU 디지털시장법 애저 '게이트키퍼' 지정 보도 (2026년 12월)<a class="fnref" href="#fn-20">[20]</a></td></tr>
+<tr><td>소비자 사업 감소</td><td>중간</td><td>개인 컴퓨팅 2026 회계연도 매출 -1%, 7~9월 기기·소비자 -3%<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>주가 변동</td><td>중간</td><td>1년 범위 고점이 저점의 약 1.6배<a class="fnref" href="#fn-20">[20]</a></td></tr>
 </tbody>
 </table></div>
-<h2>주석</h2>
+<section class="notes" id="notes"><h2>주석</h2>
 <ol>
-<li><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>). 전 기간 같은 환율, 다른 카드와 같은 기준.</li>
-<li><strong>출처, 2026 회계연도 연차보고서:</strong> 10-K 2026년 7월 29일 SEC 제출. 사업별 매출·영업이익, 직원 수, 애저 연매출 1,000억 달러 돌파. <a href="https://www.microsoft.com/investor/reports/ar26/" rel="noopener" target="_blank">연차보고서</a></li>
-<li><strong>출처, 연도별·분기별 숫자:</strong> SEC 재무 데이터(XBRL). 매출·매출총이익·영업이익·순이익·영업현금흐름·설비투자·부채·자본, 2022~2026 회계연도(10-K)와 분기(10-Q). 2026년 4~6월은 연간에서 1~3분기를 뺀 작성자 계산. <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json" rel="noopener" target="_blank">매출</a>, <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/OperatingIncomeLoss.json" rel="noopener" target="_blank">영업이익</a></li>
-<li><strong>출처, 2027 회계연도 1분기 보고서(10-Q):</strong> 2026년 10월 28일 SEC 제출. 오픈AI 지분 약 24%(전환 기준), 오픈AI와의 계약에서 나온 매출 100억 달러, 오픈AI에서 받을 돈 72억 달러, 투자 약정 130억 달러 중 120억 달러 납입, 2026년 9월 말 부채 3,088.9억 달러(약 408.10조 원)·자본 4,705.1억 달러(약 621.64조 원), 현금·단기투자 645.1억 달러(약 85.23조 원). <a href="https://www.sec.gov/Archives/edgar/data/0000789019/000119312526436133/msft-20260930.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 2027 회계연도 1분기(2026년 7~9월) 실적 기사:</strong> 레드먼드매그 2026년 10월 30일(<a href="https://redmondmag.com/articles/2026/10/30/microsoft-revenue-jumps-as-azure-and-ai-demand--fuel-growth.aspx" rel="noopener" target="_blank">기사</a>): 사업별 매출, 남은 계약 잔액, 코파일럿 사용량. 잭스(<a href="https://www.zacks.com/stock/news/3018768/microsoft-q1-earnings-beat-estimates-as-cloud-accelerates" rel="noopener" target="_blank">기사</a>): 매출총이익 626억 달러(약 82.71조 원)·매출총이익률 68%, 사업별 영업이익, 다음 분기 전망. 인사이드(<a href="https://www.inside.com.tw/article/42759-microsoft-fy2027-q1-earnings-azure-48-percent-capex-free-cash-flow" rel="noopener" target="_blank">기사</a>): 애저 331.7억 달러, 리스 포함 설비투자, 잉여현금흐름.</li>
-<li><strong>출처, 2026 회계연도 4분기 실적 발표:</strong> 마이크로소프트 보도자료, 2026년 7월 29일. 남은 계약 잔액 6,780억 달러, 앤트로픽 투자 평가이익 32억 달러. <a href="https://news.microsoft.com/source/2026/07/29/microsoft-cloud-and-ai-strength-fuels-fourth-quarter-results-4" rel="noopener" target="_blank">원문</a></li>
-<li><strong>애저(Azure):</strong> 회사가 서버·저장공간·AI 연산을 인터넷으로 빌려 쓰는 마이크로소프트의 클라우드 서비스임.</li>
-<li><strong>마이크로소프트 365·코파일럿:</strong> 365는 워드·엑셀·팀즈 같은 업무 프로그램을 월 구독으로 파는 상품임. 코파일럿은 그 안에 들어간 AI 비서임.</li>
-<li><strong>남은 계약 잔액(RPO):</strong> 고객과 이미 계약했지만 아직 매출로 잡지 않은 금액임. 앞으로 들어올 매출의 바구니임.</li>
-<li><strong>매출총이익률:</strong> 매출에서 제품·서비스 원가를 빼고 남은 돈의 비율임.</li>
-<li><strong>영업이익·영업이익률:</strong> 매출총이익에서 연구개발비·판매관리비 같은 영업비용을 뺀 돈이 영업이익, 이를 매출로 나눈 값이 영업이익률임.</li>
-<li><strong>부채비율</strong><strong>·순차입금:</strong> 부채비율 = 부채총계 ÷ 자본총계. 2026년 6월 말 부채 3,159.9억 달러(약 417.48조 원), 자본 4,423.9억 달러(약 584.48조 원)로 71.4%[3], 2026년 9월 말은 65.7%[4]. 순차입금 = 차입금(리스부채 제외) − 현금·단기투자. 2026년 6월 말 차입금 402.9억 달러(약 53.24조 원), 현금·단기투자 768.4억 달러(약 101.52조 원)로 빚보다 현금이 365.5억 달러(약 48.29조 원) 많음[3]. 2026년 9월 말도 차입금 354.8억 달러(약 46.88조 원)가 현금·단기투자 645.1억 달러보다 적음[3][4].</li>
-<li><strong>영업현금흐름·잉여현금흐름·설비투자:</strong> 영업현금흐름은 영업으로 실제 들어온 현금, 설비투자는 데이터센터·장비에 쓴 돈, 잉여현금흐름은 그 차이임. 2026 회계연도 잉여현금흐름은 영업현금흐름 1,829.4억 달러 − 설비투자 1,159.5억 달러로 작성자 계산[3]. 7~9월 452억 달러는 리스 포함 금액이라 현금 기준 393.7억 달러(약 52.01조 원)와 다름[4][5].</li>
-<li><strong>오픈AI 관계:</strong> 2025년 10월 28일 새 계약. 마이크로소프트 지분 약 27%(당시 약 1,350억 달러 가치), 오픈AI의 애저 2,500억 달러 추가 구매 약정, 모델 사용권 2032년까지. 이후 지분은 약 24%로 낮아짐[4]. <a href="https://blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership/" rel="noopener" target="_blank">마이크로소프트 블로그</a></li>
-<li><strong>새 사업 구분(2027 회계연도부터):</strong> '에이전트·인프라'는 업무용 앱·AI 에이전트·애저를 묶은 것, '기기·소비자'는 윈도·엑스박스·검색 같은 개인용 상품임. 지난 숫자도 새 구분으로 다시 나눔[4].</li>
-<li><strong>출처, 클라우드 점유율:</strong> 시너지리서치그룹 집계를 인용한 CRN 아시아, 2026년 11월 4일. 2026년 7~9월 세계 클라우드 인프라 시장. <a href="https://www.crnasia.com/news-network/2026/cloud-market-share-q3-google-cloud-gains-as-aws-loses-ground-anthropic-and-spacex-crack-into-top-10" rel="noopener" target="_blank">기사</a>, 시장 규모 약 1,677억 달러: 테크인사이츠 2026년 10월 30일 <a href="https://techinsights.com/blog/global-cloud-market-q3-2026-growth" rel="noopener" target="_blank">자료</a></li>
-<li><strong>AWS:</strong> 아마존의 클라우드 사업임. 2026년 7~9월 매출 460억 달러, 영업이익 178억 달러(약 23.52조 원), 영업이익률은 작성자 계산. 출처: 컨스텔레이션리서치, 2026년 10월 29일. <a href="https://www.constellationr.com/insights/news/aws-q3-revenue-growth-surges-39-capex-stings-amazons-cash-flow" rel="noopener" target="_blank">기사</a></li>
-<li><strong>세일즈포스:</strong> 기업 고객관리(CRM) 소프트웨어 회사임. 2026년 10월 31일 마감 분기 매출 116.3억 달러, 매출총이익 90.5억 달러(약 11.96조 원), 영업이익 26.6억 달러(약 3.51조 원). 출처: 세일즈포스 실적 발표문(SEC 8-K 첨부), 2026년 12월 2일. <a href="https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000258/crm-q3fy27xexhibit991.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>애플:</strong> 아이폰·맥과 앱스토어 같은 서비스를 파는 회사임. 2026년 9월 26일 마감 분기. 출처: 애플 보도자료, 2026년 11월 2일. <a href="https://www.apple.com/uk/newsroom/2026/11/apple-reports-fourth-quarter-results/" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 주가:</strong> 12월 8일 종가·1년 범위·시가총액 3.54조 달러(약 4,677조 원)는 헤이고트레이드(<a href="https://www.heygotrade.com/en/news/microsoft-msft-stock-news-december-9-2026/" rel="noopener" target="_blank">기사</a>). 12월 9일 하락과 이유는 크립토브리핑(<a href="https://cryptobriefing.com/microsoft-shares-fall-worst-drop-since-june/" rel="noopener" target="_blank">기사</a>). 12월 10일 하락률은 트레이딩키(<a href="https://www.tradingkey.com/news/market-movers/262344486-market-movers-msft-20261210" rel="noopener" target="_blank">기사</a>).</li>
-<li><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통, 최근 마감 회계연도 기준, 2026년 12월 13일 개정. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금(리스부채 제외 차입금 − 현금·단기투자) ÷ EBITDA(영업이익 + 감가상각비), 순현금 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, EBITDA가 마이너스면 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출 증가율(직전 4분기 대비) 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 근거를 못 찾은 입력은 그 칸의 가운데 점수(20점 칸 12, 10점 칸 6), 근거는 '추정'. 총점 = 6칸 합(120점) × 100/120, 반올림. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
-<li><strong>이 카드의 축별 숫자(2026 회계연도):</strong> 성장성 12점: 매출 2,119.2억 달러(약 279.98조 원, 2023 회계연도) → 3,318.4억 달러(약 438.43조 원), 연평균 +16.1%[3]. 수익성 20점: 영업이익 1,552.4억 달러 ÷ 매출 = 46.8%[2]. 재무 안정성 20점: 2026년 6월 말 차입금 402.9억 달러가 현금·단기투자 768.4억 달러보다 적은 순현금이라 최고 구간, 영업현금흐름 +1,829.4억 달러로 감점 없음[3][12]. 경쟁력 16점: 세계 클라우드 인프라 점유율 19% 6점[16] + 매출총이익률 67.9% 10점(매출총이익 2,254.7억 달러(약 297.88조 원) ÷ 매출)[3]. 리스크 16점: 영업적자 0번 10점(영업이익 2022~2026 회계연도 833.8억, 885.2억, 1,094.3억, 1,285.3억, 1,552.4억 달러[3]) + 쏠림 정도 6점: 최대 사업 생산성·업무 42.2%[2] 적용(최대 고객 오픈AI는 2026년 7~9월 10.8%[4]). 성장 속도 16점: 최근 4분기(2025년 10월~2026년 9월) 매출 3,464.5억 달러(약 457.72조 원), 1년 전 4분기 2,938.1억 달러(약 388.18조 원) 대비 +17.9%[3]. 근거를 못 찾아 가운데 점수를 준 칸은 없음. 새 사업 구분으로 보면 에이전트·인프라 768억 달러 ÷ 매출 922.8억 달러 = 83.2%(2026년 7~9월)[5]라 쏠림 2점, 총점 96/120 = 80점. 2027 회계연도가 마감되면 새 구분을 적용. 2026-12-22 채점 기준 변경 반영(고마진 묶음): 쏠림은 최대 고객 비중만 봄: 최대 고객 오픈AI 10.8% → 10점(리스크 16→20), 제품·사업 비중은 점수에서 뺌. 합계 104점(120점 만점) × 100/120 → 87점.</li>
+<li id="fn-1"><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>). 전 기간 같은 환율, 다른 카드와 같은 기준.</li>
+<li id="fn-2"><strong>출처, 2026 회계연도 연차보고서:</strong> 10-K 2026년 7월 29일 SEC 제출. 사업별 매출·영업이익, 직원 수, 애저 연매출 1,000억 달러 돌파. <a href="https://www.microsoft.com/investor/reports/ar26/" rel="noopener" target="_blank">연차보고서</a></li>
+<li id="fn-3"><strong>출처, 연도별·분기별 숫자:</strong> SEC 재무 데이터(XBRL). 매출·매출총이익·영업이익·순이익·영업현금흐름·설비투자·부채·자본, 2022~2026 회계연도(10-K)와 분기(10-Q). 2026년 4~6월은 연간에서 1~3분기를 뺀 작성자 계산. <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json" rel="noopener" target="_blank">매출</a>, <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/OperatingIncomeLoss.json" rel="noopener" target="_blank">영업이익</a></li>
+<li id="fn-4"><strong>출처, 2027 회계연도 1분기 보고서(10-Q):</strong> 2026년 10월 28일 SEC 제출. 오픈AI 지분 약 24%(전환 기준), 오픈AI와의 계약에서 나온 매출 100억 달러, 오픈AI에서 받을 돈 72억 달러, 투자 약정 130억 달러 중 120억 달러 납입, 2026년 9월 말 부채 3,088.9억 달러(약 408.10조 원)·자본 4,705.1억 달러(약 621.64조 원), 현금·단기투자 645.1억 달러(약 85.23조 원). <a href="https://www.sec.gov/Archives/edgar/data/0000789019/000119312526436133/msft-20260930.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-5"><strong>출처, 2027 회계연도 1분기(2026년 7~9월) 실적 기사:</strong> 레드먼드매그 2026년 10월 30일(<a href="https://redmondmag.com/articles/2026/10/30/microsoft-revenue-jumps-as-azure-and-ai-demand--fuel-growth.aspx" rel="noopener" target="_blank">기사</a>): 사업별 매출, 남은 계약 잔액, 코파일럿 사용량. 잭스(<a href="https://www.zacks.com/stock/news/3018768/microsoft-q1-earnings-beat-estimates-as-cloud-accelerates" rel="noopener" target="_blank">기사</a>): 매출총이익 626억 달러(약 82.71조 원)·매출총이익률 68%, 사업별 영업이익, 다음 분기 전망. 인사이드(<a href="https://www.inside.com.tw/article/42759-microsoft-fy2027-q1-earnings-azure-48-percent-capex-free-cash-flow" rel="noopener" target="_blank">기사</a>): 애저 331.7억 달러, 리스 포함 설비투자, 잉여현금흐름.</li>
+<li id="fn-6"><strong>출처, 2026 회계연도 4분기 실적 발표:</strong> 마이크로소프트 보도자료, 2026년 7월 29일. 남은 계약 잔액 6,780억 달러, 앤트로픽 투자 평가이익 32억 달러. <a href="https://news.microsoft.com/source/2026/07/29/microsoft-cloud-and-ai-strength-fuels-fourth-quarter-results-4" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-7"><strong>애저(Azure):</strong> 회사가 서버·저장공간·AI 연산을 인터넷으로 빌려 쓰는 마이크로소프트의 클라우드 서비스임.</li>
+<li id="fn-8"><strong>마이크로소프트 365·코파일럿:</strong> 365는 워드·엑셀·팀즈 같은 업무 프로그램을 월 구독으로 파는 상품임. 코파일럿은 그 안에 들어간 AI 비서임.</li>
+<li id="fn-9"><strong>남은 계약 잔액(RPO):</strong> 고객과 이미 계약했지만 아직 매출로 잡지 않은 금액임. 앞으로 들어올 매출의 바구니임.</li>
+<li id="fn-10"><strong>매출총이익률:</strong> 매출에서 제품·서비스 원가를 빼고 남은 돈의 비율임.</li>
+<li id="fn-11"><strong>영업이익·영업이익률:</strong> 매출총이익에서 연구개발비·판매관리비 같은 영업비용을 뺀 돈이 영업이익, 이를 매출로 나눈 값이 영업이익률임.</li>
+<li id="fn-12"><strong>부채비율</strong><strong>·순차입금:</strong> 부채비율 = 부채총계 ÷ 자본총계. 2026년 6월 말 부채 3,159.9억 달러(약 417.48조 원), 자본 4,423.9억 달러(약 584.48조 원)로 71.4%<a class="fnref" href="#fn-3">[3]</a>, 2026년 9월 말은 65.7%<a class="fnref" href="#fn-4">[4]</a>. 순차입금 = 차입금(리스부채 제외) − 현금·단기투자. 2026년 6월 말 차입금 402.9억 달러(약 53.24조 원), 현금·단기투자 768.4억 달러(약 101.52조 원)로 빚보다 현금이 365.5억 달러(약 48.29조 원) 많음<a class="fnref" href="#fn-3">[3]</a>. 2026년 9월 말도 차입금 354.8억 달러(약 46.88조 원)가 현금·단기투자 645.1억 달러보다 적음<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-4">[4]</a>.</li>
+<li id="fn-13"><strong>영업현금흐름·잉여현금흐름·설비투자:</strong> 영업현금흐름은 영업으로 실제 들어온 현금, 설비투자는 데이터센터·장비에 쓴 돈, 잉여현금흐름은 그 차이임. 2026 회계연도 잉여현금흐름은 영업현금흐름 1,829.4억 달러 − 설비투자 1,159.5억 달러로 작성자 계산<a class="fnref" href="#fn-3">[3]</a>. 7~9월 452억 달러는 리스 포함 금액이라 현금 기준 393.7억 달러(약 52.01조 원)와 다름<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-5">[5]</a>.</li>
+<li id="fn-14"><strong>오픈AI 관계:</strong> 2025년 10월 28일 새 계약. 마이크로소프트 지분 약 27%(당시 약 1,350억 달러 가치), 오픈AI의 애저 2,500억 달러 추가 구매 약정, 모델 사용권 2032년까지. 이후 지분은 약 24%로 낮아짐<a class="fnref" href="#fn-4">[4]</a>. <a href="https://blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership/" rel="noopener" target="_blank">마이크로소프트 블로그</a></li>
+<li id="fn-15"><strong>새 사업 구분(2027 회계연도부터):</strong> '에이전트·인프라'는 업무용 앱·AI 에이전트·애저를 묶은 것, '기기·소비자'는 윈도·엑스박스·검색 같은 개인용 상품임. 지난 숫자도 새 구분으로 다시 나눔<a class="fnref" href="#fn-4">[4]</a>.</li>
+<li id="fn-16"><strong>출처, 클라우드 점유율:</strong> 시너지리서치그룹 집계를 인용한 CRN 아시아, 2026년 11월 4일. 2026년 7~9월 세계 클라우드 인프라 시장. <a href="https://www.crnasia.com/news-network/2026/cloud-market-share-q3-google-cloud-gains-as-aws-loses-ground-anthropic-and-spacex-crack-into-top-10" rel="noopener" target="_blank">기사</a>, 시장 규모 약 1,677억 달러: 테크인사이츠 2026년 10월 30일 <a href="https://techinsights.com/blog/global-cloud-market-q3-2026-growth" rel="noopener" target="_blank">자료</a></li>
+<li id="fn-17"><strong>AWS:</strong> 아마존의 클라우드 사업임. 2026년 7~9월 매출 460억 달러, 영업이익 178억 달러(약 23.52조 원), 영업이익률은 작성자 계산. 출처: 컨스텔레이션리서치, 2026년 10월 29일. <a href="https://www.constellationr.com/insights/news/aws-q3-revenue-growth-surges-39-capex-stings-amazons-cash-flow" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-18"><strong>세일즈포스:</strong> 기업 고객관리(CRM) 소프트웨어 회사임. 2026년 10월 31일 마감 분기 매출 116.3억 달러, 매출총이익 90.5억 달러(약 11.96조 원), 영업이익 26.6억 달러(약 3.51조 원). 출처: 세일즈포스 실적 발표문(SEC 8-K 첨부), 2026년 12월 2일. <a href="https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000258/crm-q3fy27xexhibit991.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-19"><strong>애플:</strong> 아이폰·맥과 앱스토어 같은 서비스를 파는 회사임. 2026년 9월 26일 마감 분기. 출처: 애플 보도자료, 2026년 11월 2일. <a href="https://www.apple.com/uk/newsroom/2026/11/apple-reports-fourth-quarter-results/" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-20"><strong>출처, 주가:</strong> 12월 8일 종가·1년 범위·시가총액 3.54조 달러(약 4,677조 원)는 헤이고트레이드(<a href="https://www.heygotrade.com/en/news/microsoft-msft-stock-news-december-9-2026/" rel="noopener" target="_blank">기사</a>). 12월 9일 하락과 이유는 크립토브리핑(<a href="https://cryptobriefing.com/microsoft-shares-fall-worst-drop-since-june/" rel="noopener" target="_blank">기사</a>). 12월 10일 하락률은 트레이딩키(<a href="https://www.tradingkey.com/news/market-movers/262344486-market-movers-msft-20261210" rel="noopener" target="_blank">기사</a>).</li>
+<li id="fn-21"><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통, 최근 마감 회계연도 기준, 2026년 12월 13일 개정. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금(리스부채 제외 차입금 − 현금·단기투자) ÷ EBITDA(영업이익 + 감가상각비), 순현금 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, EBITDA가 마이너스면 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출 증가율(직전 4분기 대비) 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 근거를 못 찾은 입력은 그 칸의 가운데 점수(20점 칸 12, 10점 칸 6), 근거는 '추정'. 총점 = 6칸 합(120점) × 100/120, 반올림. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
+<li id="fn-22"><strong>이 카드의 축별 숫자(2026 회계연도):</strong> 성장성 12점: 매출 2,119.2억 달러(약 279.98조 원, 2023 회계연도) → 3,318.4억 달러(약 438.43조 원), 연평균 +16.1%<a class="fnref" href="#fn-3">[3]</a>. 수익성 20점: 영업이익 1,552.4억 달러 ÷ 매출 = 46.8%<a class="fnref" href="#fn-2">[2]</a>. 재무 안정성 20점: 2026년 6월 말 차입금 402.9억 달러가 현금·단기투자 768.4억 달러보다 적은 순현금이라 최고 구간, 영업현금흐름 +1,829.4억 달러로 감점 없음<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-12">[12]</a>. 경쟁력 16점: 세계 클라우드 인프라 점유율 19% 6점<a class="fnref" href="#fn-16">[16]</a> + 매출총이익률 67.9% 10점(매출총이익 2,254.7억 달러(약 297.88조 원) ÷ 매출)<a class="fnref" href="#fn-3">[3]</a>. 리스크 16점: 영업적자 0번 10점(영업이익 2022~2026 회계연도 833.8억, 885.2억, 1,094.3억, 1,285.3억, 1,552.4억 달러<a class="fnref" href="#fn-3">[3]</a>) + 쏠림 정도 6점: 최대 사업 생산성·업무 42.2%<a class="fnref" href="#fn-2">[2]</a> 적용(최대 고객 오픈AI는 2026년 7~9월 10.8%<a class="fnref" href="#fn-4">[4]</a>). 성장 속도 16점: 최근 4분기(2025년 10월~2026년 9월) 매출 3,464.5억 달러(약 457.72조 원), 1년 전 4분기 2,938.1억 달러(약 388.18조 원) 대비 +17.9%<a class="fnref" href="#fn-3">[3]</a>. 근거를 못 찾아 가운데 점수를 준 칸은 없음. 새 사업 구분으로 보면 에이전트·인프라 768억 달러 ÷ 매출 922.8억 달러 = 83.2%(2026년 7~9월)<a class="fnref" href="#fn-5">[5]</a>라 쏠림 2점, 총점 96/120 = 80점. 2027 회계연도가 마감되면 새 구분을 적용. 2026-12-22 채점 기준 변경 반영(고마진 묶음): 쏠림은 최대 고객 비중만 봄: 최대 고객 오픈AI 10.8% → 10점(리스크 16→20), 제품·사업 비중은 점수에서 뺌. 합계 104점(120점 만점) × 100/120 → 87점.</li>
 </ol>
-<h2>찾지 못한 근거</h2>
+</section><h2>찾지 못한 근거</h2>
 <ul>
-<li><strong>경쟁력 점수의 점유율:</strong> 시너지리서치 집계 기사[16], 회사 공시 없음. 2026 회계연도 최대 사업인 생산성·업무(42.2%)의 시장 점유율 자료는 못 찾아, 비중이 거의 같은 클라우드(41.5%) 점유율로 대신함</li>
-<li><strong>2026 회계연도 최대 고객 비중:</strong> 연간 오픈AI 매출은 확인 못 함. 2026년 7~9월 10.8%[4]로 사업 비중 42.2%보다 낮아 점수 영향 없음</li>
-<li><strong>2026년 7~9월 사업별 숫자:</strong> 사업별 매출·영업이익·매출총이익·애저 금액·리스 포함 설비투자는 기사 숫자[5], 10-Q 원문 표 미확인</li>
+<li><strong>경쟁력 점수의 점유율:</strong> 시너지리서치 집계 기사<a class="fnref" href="#fn-16">[16]</a>, 회사 공시 없음. 2026 회계연도 최대 사업인 생산성·업무(42.2%)의 시장 점유율 자료는 못 찾아, 비중이 거의 같은 클라우드(41.5%) 점유율로 대신함</li>
+<li><strong>2026 회계연도 최대 고객 비중:</strong> 연간 오픈AI 매출은 확인 못 함. 2026년 7~9월 10.8%<a class="fnref" href="#fn-4">[4]</a>로 사업 비중 42.2%보다 낮아 점수 영향 없음</li>
+<li><strong>2026년 7~9월 사업별 숫자:</strong> 사업별 매출·영업이익·매출총이익·애저 금액·리스 포함 설비투자는 기사 숫자<a class="fnref" href="#fn-5">[5]</a>, 10-Q 원문 표 미확인</li>
 <li><strong>사업별 매출총이익률:</strong> 회사가 사업별로는 영업이익만 공개해 영업이익률로 표시</li>
-<li><strong>애저 연매출 정확한 금액:</strong> 회사는 '1,000억 달러 돌파'만 공개[2]</li>
-<li><strong>세일즈포스 비교 기간:</strong> 결산이 1월이라 8~10월 분기로 비교, 1개월 어긋남[18]</li>
-<li><strong>애플 매출총이익:</strong> 보도자료에 비율만 있어 금액 미확인[19]</li>
+<li><strong>애저 연매출 정확한 금액:</strong> 회사는 '1,000억 달러 돌파'만 공개<a class="fnref" href="#fn-2">[2]</a></li>
+<li><strong>세일즈포스 비교 기간:</strong> 결산이 1월이라 8~10월 분기로 비교, 1개월 어긋남<a class="fnref" href="#fn-18">[18]</a></li>
+<li><strong>애플 매출총이익:</strong> 보도자료에 비율만 있어 금액 미확인<a class="fnref" href="#fn-19">[19]</a></li>
 <li><strong>코파일럿 매출:</strong> 회사 미공개</li>
-<li><strong>12월 9~11일 종가:</strong> 정확한 종가 못 찾음, 12월 8일 종가와 이후 하락률[20]</li>
-<li><strong>EU 게이트키퍼 지정:</strong> 기사 내용[20], EU 원문 미확인</li>
+<li><strong>12월 9~11일 종가:</strong> 정확한 종가 못 찾음, 12월 8일 종가와 이후 하락률<a class="fnref" href="#fn-20">[20]</a></li>
+<li><strong>EU 게이트키퍼 지정:</strong> 기사 내용<a class="fnref" href="#fn-20">[20]</a>, EU 원문 미확인</li>
 <li><strong>2027 회계연도 실적:</strong> 2027년 7월 말 발표 예정</li>
 </ul>
 
 </article>
+<aside class="fnbox" aria-label="주석"><div class="fnin"></div></aside>
 </main>
 <footer class="site"><div class="wrap">
  <p class="notice"><strong>투자 권유 아님</strong> · 점수는 <a href="../criteria.html">정해 둔 기준</a>에 따른 개인 의견이고, 숫자는 틀리거나 지난 것일 수 있음. 투자 판단과 책임은 본인에게 있음.</p>
  <p class="small">갱신 2026년 12월 23일</p>
 </div></footer>
+<script id="cardnotes-js">
+(function(){
+var sec=document.getElementById('notes'),box=document.querySelector('.fnbox'),main=document.querySelector('main.card');if(!sec||!box||!main)return;
+var ph=document.createComment('notes'),inn=box.querySelector('.fnin'),mq=window.matchMedia('(min-width:1200px)');
+sec.parentNode.insertBefore(ph,sec);
+function place(){if(mq.matches){if(sec.parentNode!==inn){inn.appendChild(sec);main.classList.add('fnwide');}}else{if(sec.parentNode!==ph.parentNode){ph.parentNode.insertBefore(sec,ph.nextSibling);main.classList.remove('fnwide');}}}
+place();if(mq.addEventListener)mq.addEventListener('change',place);else mq.addListener(place);
+var t;document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.fnref');if(!a)return;var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;
+ ev.preventDefault();[].forEach.call(sec.querySelectorAll('li.hl'),function(x){x.classList.remove('hl');});li.classList.add('hl');
+ if(mq.matches){inn.scrollTo({top:li.offsetTop-inn.offsetTop-8,behavior:'smooth'});}else{li.scrollIntoView({behavior:'smooth',block:'center'});}
+ clearTimeout(t);t=setTimeout(function(){li.classList.remove('hl');},2400);});
+})();
+</script>
+<!--cardnotes-->
 </body>
 </html>

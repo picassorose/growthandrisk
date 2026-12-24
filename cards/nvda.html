@@ -8,6 +8,23 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css?v=56c5eea8">
+<style id="cardnotes-css">
+.doc .fnref{color:inherit;text-decoration:none;font-variant-numeric:tabular-nums}
+.doc .fnref:hover{color:var(--acc);text-decoration:underline}
+.notes li.hl{background:var(--cell);box-shadow:inset 3px 0 0 var(--acc);transition:background .3s}
+.fnbox{display:none}
+@media(min-width:1200px){
+ main.card.fnwide{max-width:1240px;display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:40px;align-items:stretch}
+ main.card.fnwide>*{grid-column:1}
+ main.card.fnwide>.fnbox{display:block;grid-column:2;grid-row:1/span 20}
+ .fnbox .fnin{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px;margin-top:24px;font-size:13px;line-height:1.55}
+ .fnbox h2{font-size:15px;margin:0 0 6px;padding:0;border:0;font-weight:800}
+ .fnbox p{font-size:12px;color:var(--mut);margin:0 0 6px}
+ .fnbox ol,.fnbox ul{margin:0;padding-left:18px}
+ .fnbox li{margin:0 0 8px;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}
+ .fnbox a{color:var(--acc)}
+}
+</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -19,12 +36,12 @@
 <article class="doc">
 <h1>엔비디아 기업분석</h1>
 <p>업데이트: 2026-12-13</p>
-<p>AI 데이터센터용 칩과 장비를 설계해 파는 미국 반도체 회사임. 2026 회계연도 매출이 1년 새 65% 늘었고, 영업이익률은 60.4%임[2].</p>
+<p>AI 데이터센터용 칩과 장비를 설계해 파는 미국 반도체 회사임. 2026 회계연도 매출이 1년 새 65% 늘었고, 영업이익률은 60.4%임<a class="fnref" href="#fn-2">[2]</a>.</p>
 <ul>
 <li><strong>분류:</strong> 미국 · 나스닥 NVDA</li>
-<li><strong>결산 기간:</strong> 2월~이듬해 1월(52·53주). 2026 회계연도 = 2025년 1월 27일~2026년 1월 25일[2]</li>
-<li><strong>금액:</strong> 달러 (원화) · 1달러 = 1,321.2원 (12월 10일 기준)[1]</li>
-<li><strong>숫자 기준:</strong> SEC 공시와 회사 실적 발표[2][3][4][5][6] · 최근 2026년 8~10월(2027 회계연도 3분기), 다음 2027년 2월 말 예상</li>
+<li><strong>결산 기간:</strong> 2월~이듬해 1월(52·53주). 2026 회계연도 = 2025년 1월 27일~2026년 1월 25일<a class="fnref" href="#fn-2">[2]</a></li>
+<li><strong>금액:</strong> 달러 (원화) · 1달러 = 1,321.2원 (12월 10일 기준)<a class="fnref" href="#fn-1">[1]</a></li>
+<li><strong>숫자 기준:</strong> SEC 공시와 회사 실적 발표<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-6">[6]</a> · 최근 2026년 8~10월(2027 회계연도 3분기), 다음 2027년 2월 말 예상</li>
 <li><strong>읽는 법:</strong> [숫자] = 주석 번호</li>
 </ul>
 <h2>이번에 달라진 점</h2>
@@ -32,43 +49,43 @@
 <li>채점 기준 변경(2026-12-22): 93점 → 98점. 쏠림을 최대 고객 비중만으로 봄(최대 고객 22% → 8점)</li>
 </ul>
 <h2>1. 엔비디아는,</h2>
-<p>AI를 학습시키고 돌리는 데이터센터용 GPU[7]와, 그 칩을 묶은 랙 시스템, 서버끼리 잇는 네트워크 장비를 설계해 판매함. 칩 생산은 대만 TSMC와 삼성전자 같은 위탁생산 회사에 맡김[5].</p>
+<p>AI를 학습시키고 돌리는 데이터센터용 GPU<a class="fnref" href="#fn-7">[7]</a>와, 그 칩을 묶은 랙 시스템, 서버끼리 잇는 네트워크 장비를 설계해 판매함. 칩 생산은 대만 TSMC와 삼성전자 같은 위탁생산 회사에 맡김<a class="fnref" href="#fn-5">[5]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>2026 회계연도</th><th>숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>매출</td><td>2,159.4억 달러 (약 285.3조 원), 1년 새 +65%[2]</td></tr>
-<tr><td>영업이익[10]</td><td>1,303.9억 달러 (약 172.3조 원)[2]</td></tr>
-<tr><td>순이익</td><td>1,200.7억 달러 (약 158.6조 원)[2]</td></tr>
-<tr><td>최근 분기 매출</td><td>2027 회계연도 3분기(2026년 8~10월) 1,158.4억 달러 (약 153.1조 원), 1년 새 +103%[3]</td></tr>
-<tr><td>직원</td><td>약 42,000명 (2026 회계연도 말)[5]</td></tr>
-<tr><td>시가총액</td><td>약 3.19조 달러 (약 4,215조 원, 2026년 12월 9일 종가 기준)[18]</td></tr>
+<tr><td>매출</td><td>2,159.4억 달러 (약 285.3조 원), 1년 새 +65%<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>영업이익<a class="fnref" href="#fn-10">[10]</a></td><td>1,303.9억 달러 (약 172.3조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>순이익</td><td>1,200.7억 달러 (약 158.6조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>최근 분기 매출</td><td>2027 회계연도 3분기(2026년 8~10월) 1,158.4억 달러 (약 153.1조 원), 1년 새 +103%<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>직원</td><td>약 42,000명 (2026 회계연도 말)<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>시가총액</td><td>약 3.19조 달러 (약 4,215조 원, 2026년 12월 9일 종가 기준)<a class="fnref" href="#fn-18">[18]</a></td></tr>
 </tbody>
 </table></div>
 <h2>2. 어떻게 돈을 벌까</h2>
-<p>매출의 9할 이상이 데이터센터임. 2027 회계연도부터는 사업 구분을 데이터센터와 엣지 컴퓨팅[8] 둘로 바꿨음[4].</p>
+<p>매출의 9할 이상이 데이터센터임. 2027 회계연도부터는 사업 구분을 데이터센터와 엣지 컴퓨팅<a class="fnref" href="#fn-8">[8]</a> 둘로 바꿨음<a class="fnref" href="#fn-4">[4]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>사업</th><th>무엇을 파나</th><th>2026년 8~10월 매출</th><th>비중</th><th>1년 증가율</th></tr>
 </thead>
 <tbody>
-<tr><td>데이터센터</td><td>AI용 GPU[7]·CPU, 랙 시스템, 네트워크 장비</td><td>1,076억 달러 (142.2조 원)</td><td>92.9%</td><td>+110%</td></tr>
-<tr><td>엣지 컴퓨팅[8]</td><td>PC·게임용 그래픽카드, 워크스테이션, 자동차·로봇용 칩</td><td>82억 달러 (10.8조 원)</td><td>7.1%</td><td>+42%</td></tr>
+<tr><td>데이터센터</td><td>AI용 GPU<a class="fnref" href="#fn-7">[7]</a>·CPU, 랙 시스템, 네트워크 장비</td><td>1,076억 달러 (142.2조 원)</td><td>92.9%</td><td>+110%</td></tr>
+<tr><td>엣지 컴퓨팅<a class="fnref" href="#fn-8">[8]</a></td><td>PC·게임용 그래픽카드, 워크스테이션, 자동차·로봇용 칩</td><td>82억 달러 (10.8조 원)</td><td>7.1%</td><td>+42%</td></tr>
 <tr><td>회사 전체</td><td></td><td>1,158.4억 달러 (153.1조 원)</td><td>100%</td><td>+103%</td></tr>
 </tbody>
 </table></div>
-<p>출처 [3]. 사업별 금액은 회사가 억 달러 단위로만 밝혔음.</p>
+<p>출처 <a class="fnref" href="#fn-3">[3]</a>. 사업별 금액은 회사가 억 달러 단위로만 밝혔음.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>항목</th><th>숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>2026 회계연도 사업별 (예전 구분)</td><td>데이터센터 1,937억 달러 (255.9조 원, 89.7%), 게임 160억 달러 (21.1조 원), 전문가용 그래픽 32억 달러 (4.2조 원), 자동차 23억 달러 (3.0조 원)[2]</td></tr>
-<tr><td>데이터센터 안 계산용 칩과 네트워크</td><td>2026년 2~4월 데이터센터 752억 달러 (99.4조 원) 중 계산용 칩 604억 달러 (79.8조 원), 네트워크 장비 148억 달러 (19.6조 원)[4]</td></tr>
-<tr><td>매출총이익률[9]</td><td>2026 회계연도 71.1%[2], 2026년 8~10월 74.8%[3]</td></tr>
-<tr><td>큰 고객</td><td>2026 회계연도 직접 고객 한 곳이 매출의 22%, 다른 한 곳이 14%. 이름은 공개하지 않음[5]</td></tr>
-<tr><td>주주환원</td><td>2026 회계연도 411억 달러 (54.3조 원): 자사주 매입 400.9억 달러, 배당 9.7억 달러[2]</td></tr>
+<tr><td>2026 회계연도 사업별 (예전 구분)</td><td>데이터센터 1,937억 달러 (255.9조 원, 89.7%), 게임 160억 달러 (21.1조 원), 전문가용 그래픽 32억 달러 (4.2조 원), 자동차 23억 달러 (3.0조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>데이터센터 안 계산용 칩과 네트워크</td><td>2026년 2~4월 데이터센터 752억 달러 (99.4조 원) 중 계산용 칩 604억 달러 (79.8조 원), 네트워크 장비 148억 달러 (19.6조 원)<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>매출총이익률<a class="fnref" href="#fn-9">[9]</a></td><td>2026 회계연도 71.1%<a class="fnref" href="#fn-2">[2]</a>, 2026년 8~10월 74.8%<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>큰 고객</td><td>2026 회계연도 직접 고객 한 곳이 매출의 22%, 다른 한 곳이 14%. 이름은 공개하지 않음<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>주주환원</td><td>2026 회계연도 411억 달러 (54.3조 원): 자사주 매입 400.9억 달러, 배당 9.7억 달러<a class="fnref" href="#fn-2">[2]</a></td></tr>
 </tbody>
 </table></div>
 <h2>3. 성적표 : 98점</h2><p class="crit"><a href="../criteria.html">채점 기준 보기 →</a><a class="cmpl" href="../compare.html?a=nvda">다른 회사와 비교 →</a></p>
@@ -86,9 +103,9 @@
 <tr><td>성장 속도</td><td>20</td><td>공시</td></tr>
 </tbody>
 </table></div>
-<figure class="chart"><svg viewBox="0 0 760 575" role="img" aria-label="매출은 4년 새 8배로 늘었고, 영업이익률은 3년째 50%를 넘음" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">매출은 4년 새 8배로 늘었고, 영업이익률은 3년째 50%를 넘음</text><text data-claude-text-id="sub" x="40" y="50" fill="var(--cds-text-secondary)">회계연도: 2월~이듬해 1월</text><text data-claude-text-id="p1" x="40" y="84" font-size="13" fill="var(--cds-text-primary)">매출 (억 달러)</text><line x1="80" x2="740" y1="220" y2="220" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="revenue"><g><rect x="114" y="206.04058572367995" width="64" height="13.959414276320052" fill="var(--cds-chart-muted)"><title>2022 회계연도 매출 269.1억 달러</title></rect><text x="146" y="200.04058572367995" text-anchor="middle" fill="var(--cds-text-primary)">269.1</text><text x="146" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="246" y="206.00946567996368" width="64" height="13.990534320036305" fill="var(--cds-chart-muted)"><title>2023 회계연도 매출 269.7억 달러</title></rect><text x="278" y="200.00946567996368" text-anchor="middle" fill="var(--cds-text-primary)">269.7</text><text x="278" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="378" y="188.40174494530837" width="64" height="31.598255054691624" fill="var(--cds-chart-muted)"><title>2024 회계연도 매출 609.2억 달러</title></rect><text x="410" y="182.40174494530837" text-anchor="middle" fill="var(--cds-text-primary)">609.2</text><text x="410" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="510" y="152.31546091933797" width="64" height="67.68453908066203" fill="var(--cds-chart-muted)"><title>2025 회계연도 매출 1305.0억 달러</title></rect><text x="542" y="146.31546091933797" text-anchor="middle" fill="var(--cds-text-primary)">1305.0</text><text x="542" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g><g><rect x="642" y="108" width="64" height="112" fill="var(--cds-chart-categorical-1)"><title>2026 회계연도 매출 2159.4억 달러</title></rect><text x="674" y="102" text-anchor="middle" fill="var(--cds-text-primary)">2159.4</text><text x="674" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2026</text></g></g><text data-claude-text-id="p2" x="40" y="262" font-size="13" fill="var(--cds-text-primary)">영업이익률 (%)</text><line x1="80" x2="740" y1="362" y2="362" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="op-margin"><g><rect x="114" y="302.30764657798915" width="64" height="59.69235342201085" fill="var(--cds-chart-muted)"><title>2022 회계연도 영업이익률 37.3%</title></rect><text x="146" y="296.30764657798915" text-anchor="middle" fill="var(--cds-text-primary)">37.3%</text></g><g><rect x="246" y="336.94476162230296" width="64" height="25.05523837769704" fill="var(--cds-chart-muted)"><title>2023 회계연도 영업이익률 15.7%</title></rect><text x="278" y="330.94476162230296" text-anchor="middle" fill="var(--cds-text-primary)">15.7%</text></g><g><rect x="378" y="275.405337973146" width="64" height="86.59466202685401" fill="var(--cds-chart-muted)"><title>2024 회계연도 영업이익률 54.1%</title></rect><text x="410" y="269.405337973146" text-anchor="middle" fill="var(--cds-text-primary)">54.1%</text></g><g><rect x="510" y="262.13195705648405" width="64" height="99.86804294351595" fill="var(--cds-chart-muted)"><title>2025 회계연도 영업이익률 62.4%</title></rect><text x="542" y="256.13195705648405" text-anchor="middle" fill="var(--cds-text-primary)">62.4%</text></g><g><rect x="642" y="265.38930618973967" width="64" height="96.61069381026033" fill="var(--cds-chart-categorical-1)"><title>2026 회계연도 영업이익률 60.4%</title></rect><text x="674" y="259.38930618973967" text-anchor="middle" fill="var(--cds-text-primary)">60.4%</text></g></g><text data-claude-text-id="p3" x="40" y="394" font-size="13" fill="var(--cds-text-primary)">순이익 (억 달러)</text><line x1="80" x2="740" y1="540" y2="540" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="net-income"><g><rect x="114" y="530.9032123730917" width="64" height="9.09678762690831" fill="var(--cds-chart-muted)"><title>2022 회계연도 순이익 97.5억 달러</title></rect><text x="146" y="524.9032123730917" text-anchor="middle" fill="var(--cds-text-primary)">97.5</text><text x="146" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="246" y="535.9254749431567" width="64" height="4.074525056843262" fill="var(--cds-chart-muted)"><title>2023 회계연도 순이익 43.7억 달러</title></rect><text x="278" y="529.9254749431567" text-anchor="middle" fill="var(--cds-text-primary)">43.7</text><text x="278" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="378" y="512.2394996127163" width="64" height="27.76050038728377" fill="var(--cds-chart-muted)"><title>2024 회계연도 순이익 297.6억 달러</title></rect><text x="410" y="506.23949961271626" text-anchor="middle" fill="var(--cds-text-primary)">297.6</text><text x="410" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="510" y="472.0166240515712" width="64" height="67.98337594842879" fill="var(--cds-chart-muted)"><title>2025 회계연도 순이익 728.8억 달러</title></rect><text x="542" y="466.0166240515712" text-anchor="middle" fill="var(--cds-text-primary)">728.8</text><text x="542" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g><g><rect x="642" y="428" width="64" height="112" fill="var(--cds-chart-categorical-1)"><title>2026 회계연도 순이익 1200.7억 달러</title></rect><text x="674" y="422" text-anchor="middle" fill="var(--cds-text-primary)">1200.7</text><text x="674" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2026</text></g></g></svg><figcaption>SEC 공시[6] · 실적 발표[2] · 2022~2026 회계연도(2월~이듬해 1월) · 억 달러, % · 영업이익률 = 영업이익 ÷ 매출</figcaption></figure>
-<p>2023 회계연도엔 매출이 269.7억 달러로 제자리였고, 영업이익률이 15.7%로 내려갔음[6].</p>
-<p>2027 회계연도 분기별[3][4] · 4분기(2026년 11월~2027년 1월, 14주) 회사 전망 매출 1,300억 달러 (171.8조 원) ±3%</p>
+<figure class="chart"><svg viewBox="0 0 760 575" role="img" aria-label="매출은 4년 새 8배로 늘었고, 영업이익률은 3년째 50%를 넘음" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">매출은 4년 새 8배로 늘었고, 영업이익률은 3년째 50%를 넘음</text><text data-claude-text-id="sub" x="40" y="50" fill="var(--cds-text-secondary)">회계연도: 2월~이듬해 1월</text><text data-claude-text-id="p1" x="40" y="84" font-size="13" fill="var(--cds-text-primary)">매출 (억 달러)</text><line x1="80" x2="740" y1="220" y2="220" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="revenue"><g><rect x="114" y="206.04058572367995" width="64" height="13.959414276320052" fill="var(--cds-chart-muted)"><title>2022 회계연도 매출 269.1억 달러</title></rect><text x="146" y="200.04058572367995" text-anchor="middle" fill="var(--cds-text-primary)">269.1</text><text x="146" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="246" y="206.00946567996368" width="64" height="13.990534320036305" fill="var(--cds-chart-muted)"><title>2023 회계연도 매출 269.7억 달러</title></rect><text x="278" y="200.00946567996368" text-anchor="middle" fill="var(--cds-text-primary)">269.7</text><text x="278" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="378" y="188.40174494530837" width="64" height="31.598255054691624" fill="var(--cds-chart-muted)"><title>2024 회계연도 매출 609.2억 달러</title></rect><text x="410" y="182.40174494530837" text-anchor="middle" fill="var(--cds-text-primary)">609.2</text><text x="410" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="510" y="152.31546091933797" width="64" height="67.68453908066203" fill="var(--cds-chart-muted)"><title>2025 회계연도 매출 1305.0억 달러</title></rect><text x="542" y="146.31546091933797" text-anchor="middle" fill="var(--cds-text-primary)">1305.0</text><text x="542" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g><g><rect x="642" y="108" width="64" height="112" fill="var(--cds-chart-categorical-1)"><title>2026 회계연도 매출 2159.4억 달러</title></rect><text x="674" y="102" text-anchor="middle" fill="var(--cds-text-primary)">2159.4</text><text x="674" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2026</text></g></g><text data-claude-text-id="p2" x="40" y="262" font-size="13" fill="var(--cds-text-primary)">영업이익률 (%)</text><line x1="80" x2="740" y1="362" y2="362" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="op-margin"><g><rect x="114" y="302.30764657798915" width="64" height="59.69235342201085" fill="var(--cds-chart-muted)"><title>2022 회계연도 영업이익률 37.3%</title></rect><text x="146" y="296.30764657798915" text-anchor="middle" fill="var(--cds-text-primary)">37.3%</text></g><g><rect x="246" y="336.94476162230296" width="64" height="25.05523837769704" fill="var(--cds-chart-muted)"><title>2023 회계연도 영업이익률 15.7%</title></rect><text x="278" y="330.94476162230296" text-anchor="middle" fill="var(--cds-text-primary)">15.7%</text></g><g><rect x="378" y="275.405337973146" width="64" height="86.59466202685401" fill="var(--cds-chart-muted)"><title>2024 회계연도 영업이익률 54.1%</title></rect><text x="410" y="269.405337973146" text-anchor="middle" fill="var(--cds-text-primary)">54.1%</text></g><g><rect x="510" y="262.13195705648405" width="64" height="99.86804294351595" fill="var(--cds-chart-muted)"><title>2025 회계연도 영업이익률 62.4%</title></rect><text x="542" y="256.13195705648405" text-anchor="middle" fill="var(--cds-text-primary)">62.4%</text></g><g><rect x="642" y="265.38930618973967" width="64" height="96.61069381026033" fill="var(--cds-chart-categorical-1)"><title>2026 회계연도 영업이익률 60.4%</title></rect><text x="674" y="259.38930618973967" text-anchor="middle" fill="var(--cds-text-primary)">60.4%</text></g></g><text data-claude-text-id="p3" x="40" y="394" font-size="13" fill="var(--cds-text-primary)">순이익 (억 달러)</text><line x1="80" x2="740" y1="540" y2="540" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="net-income"><g><rect x="114" y="530.9032123730917" width="64" height="9.09678762690831" fill="var(--cds-chart-muted)"><title>2022 회계연도 순이익 97.5억 달러</title></rect><text x="146" y="524.9032123730917" text-anchor="middle" fill="var(--cds-text-primary)">97.5</text><text x="146" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="246" y="535.9254749431567" width="64" height="4.074525056843262" fill="var(--cds-chart-muted)"><title>2023 회계연도 순이익 43.7억 달러</title></rect><text x="278" y="529.9254749431567" text-anchor="middle" fill="var(--cds-text-primary)">43.7</text><text x="278" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="378" y="512.2394996127163" width="64" height="27.76050038728377" fill="var(--cds-chart-muted)"><title>2024 회계연도 순이익 297.6억 달러</title></rect><text x="410" y="506.23949961271626" text-anchor="middle" fill="var(--cds-text-primary)">297.6</text><text x="410" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="510" y="472.0166240515712" width="64" height="67.98337594842879" fill="var(--cds-chart-muted)"><title>2025 회계연도 순이익 728.8억 달러</title></rect><text x="542" y="466.0166240515712" text-anchor="middle" fill="var(--cds-text-primary)">728.8</text><text x="542" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g><g><rect x="642" y="428" width="64" height="112" fill="var(--cds-chart-categorical-1)"><title>2026 회계연도 순이익 1200.7억 달러</title></rect><text x="674" y="422" text-anchor="middle" fill="var(--cds-text-primary)">1200.7</text><text x="674" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2026</text></g></g></svg><figcaption>SEC 공시<a class="fnref" href="#fn-6">[6]</a> · 실적 발표<a class="fnref" href="#fn-2">[2]</a> · 2022~2026 회계연도(2월~이듬해 1월) · 억 달러, % · 영업이익률 = 영업이익 ÷ 매출</figcaption></figure>
+<p>2023 회계연도엔 매출이 269.7억 달러로 제자리였고, 영업이익률이 15.7%로 내려갔음<a class="fnref" href="#fn-6">[6]</a>.</p>
+<p>2027 회계연도 분기별<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-4">[4]</a> · 4분기(2026년 11월~2027년 1월, 14주) 회사 전망 매출 1,300억 달러 (171.8조 원) ±3%</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>분기</th><th>매출</th><th>매출총이익률</th><th>영업이익률</th><th>순이익</th></tr>
@@ -99,16 +116,16 @@
 <tr><td>1분기 (2~4월)</td><td>816.2억 달러 (107.8조 원)</td><td>74.9%</td><td>65.6%</td><td>583.2억 달러 (77.1조 원)</td></tr>
 </tbody>
 </table></div>
-<p>1분기 순이익이 영업이익(535.4억 달러)보다 큰 건 보유 주식 평가이익 159.4억 달러 (21.1조 원) 때문임[4].</p>
+<p>1분기 순이익이 영업이익(535.4억 달러)보다 큰 건 보유 주식 평가이익 159.4억 달러 (21.1조 원) 때문임<a class="fnref" href="#fn-4">[4]</a>.</p>
 <h2>4. 경쟁사 비교</h2>
-<p>같은 시기에 가장 가까운 분기로 비교했음. 엔비디아 데이터센터 매출이 AMD 데이터센터 부문의 약 12.6배임[3][13].</p>
+<p>같은 시기에 가장 가까운 분기로 비교했음. 엔비디아 데이터센터 매출이 AMD 데이터센터 부문의 약 12.6배임<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-13">[13]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>사업</th><th>비교 회사</th><th>결산 기간</th><th>비교 회사 매출 · 1년 증가율</th><th>엔비디아 같은 시기 매출 · 1년 증가율</th></tr>
 </thead>
 <tbody>
-<tr><td>데이터센터</td><td>AMD 데이터센터 부문[13]</td><td>AMD 2026년 7~9월 · 엔비디아 2026년 8~10월</td><td>85.5억 달러(11.3조 원) · +97%</td><td>1,076억 달러(142.2조 원) · +110%[3]</td></tr>
-<tr><td>엣지 컴퓨팅[8]</td><td>AMD 클라이언트·게이밍 부문[13]</td><td>AMD 2026년 7~9월 · 엔비디아 2026년 8~10월</td><td>37.2억 달러(4.9조 원) · −8%</td><td>82억 달러(10.8조 원) · +42%[3]</td></tr>
+<tr><td>데이터센터</td><td>AMD 데이터센터 부문<a class="fnref" href="#fn-13">[13]</a></td><td>AMD 2026년 7~9월 · 엔비디아 2026년 8~10월</td><td>85.5억 달러(11.3조 원) · +97%</td><td>1,076억 달러(142.2조 원) · +110%<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>엣지 컴퓨팅<a class="fnref" href="#fn-8">[8]</a></td><td>AMD 클라이언트·게이밍 부문<a class="fnref" href="#fn-13">[13]</a></td><td>AMD 2026년 7~9월 · 엔비디아 2026년 8~10월</td><td>37.2억 달러(4.9조 원) · −8%</td><td>82억 달러(10.8조 원) · +42%<a class="fnref" href="#fn-3">[3]</a></td></tr>
 </tbody>
 </table></div>
 <p>참고</p>
@@ -117,11 +134,11 @@
 <tr><th>항목</th><th>엔비디아</th><th>비교</th><th>기준</th></tr>
 </thead>
 <tbody>
-<tr><td>매출총이익률[9]</td><td>74.8%[3]</td><td>AMD 54%[13]</td><td>엔비디아 2026년 8~10월 · AMD 2026년 7~9월</td></tr>
-<tr><td>영업이익률[10]</td><td>회사 전체 66.9%[3] (부문별 미공개)</td><td>AMD 데이터센터 33.7%, 클라이언트·게이밍 15.4%[13]</td><td>같은 시기</td></tr>
-<tr><td>AI 칩 매출</td><td>데이터센터 1,076억 달러(142.2조 원)[3]</td><td>브로드컴 AI 반도체 223억 달러(29.5조 원) · +245%[14]</td><td>브로드컴 2026년 8~10월</td></tr>
-<tr><td>세계 AI 가속기 점유율</td><td>81~90%[15]</td><td>조사 기관 이름 없는 기사</td><td>2026-05-22 기사</td></tr>
-<tr><td>중국 AI 칩 점유율</td><td>34%</td><td>화웨이 28%[19]</td><td>2026년 상반기, IDC</td></tr>
+<tr><td>매출총이익률<a class="fnref" href="#fn-9">[9]</a></td><td>74.8%<a class="fnref" href="#fn-3">[3]</a></td><td>AMD 54%<a class="fnref" href="#fn-13">[13]</a></td><td>엔비디아 2026년 8~10월 · AMD 2026년 7~9월</td></tr>
+<tr><td>영업이익률<a class="fnref" href="#fn-10">[10]</a></td><td>회사 전체 66.9%<a class="fnref" href="#fn-3">[3]</a> (부문별 미공개)</td><td>AMD 데이터센터 33.7%, 클라이언트·게이밍 15.4%<a class="fnref" href="#fn-13">[13]</a></td><td>같은 시기</td></tr>
+<tr><td>AI 칩 매출</td><td>데이터센터 1,076억 달러(142.2조 원)<a class="fnref" href="#fn-3">[3]</a></td><td>브로드컴 AI 반도체 223억 달러(29.5조 원) · +245%<a class="fnref" href="#fn-14">[14]</a></td><td>브로드컴 2026년 8~10월</td></tr>
+<tr><td>세계 AI 가속기 점유율</td><td>81~90%<a class="fnref" href="#fn-15">[15]</a></td><td>조사 기관 이름 없는 기사</td><td>2026-05-22 기사</td></tr>
+<tr><td>중국 AI 칩 점유율</td><td>34%</td><td>화웨이 28%<a class="fnref" href="#fn-19">[19]</a></td><td>2026년 상반기, IDC</td></tr>
 </tbody>
 </table></div>
 <h2>5. 핵심 경쟁력</h2>
@@ -130,12 +147,12 @@
 <tr><th>구분</th><th>내용</th><th>숫자 근거</th></tr>
 </thead>
 <tbody>
-<tr><td>강점</td><td>AI 가속기 시장 대부분을 차지</td><td>세계 점유율 81~90% (2026-05-22 기사)[15]</td></tr>
-<tr><td>강점</td><td>비싸게 팔아도 팔리는 칩</td><td>매출총이익률 74.8% (2026년 8~10월)[3]</td></tr>
-<tr><td>강점</td><td>번 돈이 현금으로 남음</td><td>잉여현금흐름 1,136.7억 달러(150.2조 원) (2026년 2~10월)[3][12]</td></tr>
-<tr><td>강점</td><td>칩뿐 아니라 칩끼리 잇는 네트워크 장비도 판매</td><td>네트워킹 매출 148억 달러(19.6조 원) (2026년 2~4월)[4]</td></tr>
-<tr><td>약점</td><td>큰 고객 몇 곳에 매출이 몰림</td><td>고객 2곳이 2026 회계연도 매출의 22%, 14%[5] · 2026년 8~10월 매출의 36%[17]</td></tr>
-<tr><td>약점</td><td>공장이 없어 위탁생산에 기댐</td><td>TSMC·삼성전자에 생산을 맡김 (2026 회계연도 연간 보고서)[5]</td></tr>
+<tr><td>강점</td><td>AI 가속기 시장 대부분을 차지</td><td>세계 점유율 81~90% (2026-05-22 기사)<a class="fnref" href="#fn-15">[15]</a></td></tr>
+<tr><td>강점</td><td>비싸게 팔아도 팔리는 칩</td><td>매출총이익률 74.8% (2026년 8~10월)<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>강점</td><td>번 돈이 현금으로 남음</td><td>잉여현금흐름 1,136.7억 달러(150.2조 원) (2026년 2~10월)<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-12">[12]</a></td></tr>
+<tr><td>강점</td><td>칩뿐 아니라 칩끼리 잇는 네트워크 장비도 판매</td><td>네트워킹 매출 148억 달러(19.6조 원) (2026년 2~4월)<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>약점</td><td>큰 고객 몇 곳에 매출이 몰림</td><td>고객 2곳이 2026 회계연도 매출의 22%, 14%<a class="fnref" href="#fn-5">[5]</a> · 2026년 8~10월 매출의 36%<a class="fnref" href="#fn-17">[17]</a></td></tr>
+<tr><td>약점</td><td>공장이 없어 위탁생산에 기댐</td><td>TSMC·삼성전자에 생산을 맡김 (2026 회계연도 연간 보고서)<a class="fnref" href="#fn-5">[5]</a></td></tr>
 </tbody>
 </table></div>
 <h2>6. Check point &amp; Risk</h2>
@@ -146,11 +163,11 @@
 <tr><th>시기</th><th>내용</th></tr>
 </thead>
 <tbody>
-<tr><td>2027년 2월 말 예상</td><td>2027 회계연도 4분기 실적. 회사 전망은 매출 1,300억 달러(171.8조 원) ±3%, 매출총이익률 71~72%. 14주짜리 분기이고 중국 데이터센터 연산 칩 매출은 빼고 잡은 전망임[3]</td></tr>
-<tr><td>미정</td><td>이사회 독립위원회의 CEO 관련 조사 결과[16]</td></tr>
-<tr><td>미정</td><td>회사가 밝힌 내부통제 중대한 약점 4건을 고치는지[17]</td></tr>
-<tr><td>미정</td><td>블랙웰 칩의 중국 판매를 18개월 막는 AI OVERWATCH 법안 진행[18]</td></tr>
-<tr><td>미정</td><td>허깅페이스 관련 거래 마무리[3]</td></tr>
+<tr><td>2027년 2월 말 예상</td><td>2027 회계연도 4분기 실적. 회사 전망은 매출 1,300억 달러(171.8조 원) ±3%, 매출총이익률 71~72%. 14주짜리 분기이고 중국 데이터센터 연산 칩 매출은 빼고 잡은 전망임<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>미정</td><td>이사회 독립위원회의 CEO 관련 조사 결과<a class="fnref" href="#fn-16">[16]</a></td></tr>
+<tr><td>미정</td><td>회사가 밝힌 내부통제 중대한 약점 4건을 고치는지<a class="fnref" href="#fn-17">[17]</a></td></tr>
+<tr><td>미정</td><td>블랙웰 칩의 중국 판매를 18개월 막는 AI OVERWATCH 법안 진행<a class="fnref" href="#fn-18">[18]</a></td></tr>
+<tr><td>미정</td><td>허깅페이스 관련 거래 마무리<a class="fnref" href="#fn-3">[3]</a></td></tr>
 </tbody>
 </table></div>
 <p>최근 있었던 일</p>
@@ -159,13 +176,13 @@
 <tr><th>날짜</th><th>내용</th></tr>
 </thead>
 <tbody>
-<tr><td>2026-12-10</td><td>주가 −3.79%. 블랙웰 중국 판매 금지 법안 소식과 데이터센터 업체 Nscale의 시설 공사 중단 보도가 겹침[18]</td></tr>
-<tr><td>2026-12-09</td><td>분기 보고서 제출. 재무제표 수정은 없었지만 내부통제 중대한 약점 4건, 공급 약정 3,900억 달러(515.3조 원), 보증 1,180억 달러(155.9조 원), 대만 출하 관련 수출 벌금 가능성을 밝힘[17]. 종가 132.82달러(약 17.5만 원)[18]</td></tr>
-<tr><td>2026-12-04</td><td>분기 보고서 제출 기한 연장 신청. 2006년 9월 이후 처음이고 이사회 조사 때문임. 주가 −7.8%, 138.81달러(약 18.3만 원)[17][18]</td></tr>
-<tr><td>2026-11-23</td><td>젠슨 황 CEO 복귀. 독립이사 위원회가 그를 겨냥한 외국 정보기관 활동 보도 등을 조사하고, 국가안보·수출 위원회를 새로 만듦[16]</td></tr>
-<tr><td>2026-11-17</td><td>2027 회계연도 3분기 실적. 매출 1,158.4억 달러(153.1조 원), 데이터센터 +110%[3]</td></tr>
-<tr><td>2026-11-12</td><td>젠슨 황 CEO 사임 발표(사유 미공개), 콜레트 크레스가 임시 CEO[16]</td></tr>
-<tr><td>2026년 9월</td><td>자사주 매입 한도 1,500억 달러(198.2조 원) 추가. 10월 말 남은 한도 2,273억 달러(300.3조 원)[3]</td></tr>
+<tr><td>2026-12-10</td><td>주가 −3.79%. 블랙웰 중국 판매 금지 법안 소식과 데이터센터 업체 Nscale의 시설 공사 중단 보도가 겹침<a class="fnref" href="#fn-18">[18]</a></td></tr>
+<tr><td>2026-12-09</td><td>분기 보고서 제출. 재무제표 수정은 없었지만 내부통제 중대한 약점 4건, 공급 약정 3,900억 달러(515.3조 원), 보증 1,180억 달러(155.9조 원), 대만 출하 관련 수출 벌금 가능성을 밝힘<a class="fnref" href="#fn-17">[17]</a>. 종가 132.82달러(약 17.5만 원)<a class="fnref" href="#fn-18">[18]</a></td></tr>
+<tr><td>2026-12-04</td><td>분기 보고서 제출 기한 연장 신청. 2006년 9월 이후 처음이고 이사회 조사 때문임. 주가 −7.8%, 138.81달러(약 18.3만 원)<a class="fnref" href="#fn-17">[17]</a><a class="fnref" href="#fn-18">[18]</a></td></tr>
+<tr><td>2026-11-23</td><td>젠슨 황 CEO 복귀. 독립이사 위원회가 그를 겨냥한 외국 정보기관 활동 보도 등을 조사하고, 국가안보·수출 위원회를 새로 만듦<a class="fnref" href="#fn-16">[16]</a></td></tr>
+<tr><td>2026-11-17</td><td>2027 회계연도 3분기 실적. 매출 1,158.4억 달러(153.1조 원), 데이터센터 +110%<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>2026-11-12</td><td>젠슨 황 CEO 사임 발표(사유 미공개), 콜레트 크레스가 임시 CEO<a class="fnref" href="#fn-16">[16]</a></td></tr>
+<tr><td>2026년 9월</td><td>자사주 매입 한도 1,500억 달러(198.2조 원) 추가. 10월 말 남은 한도 2,273억 달러(300.3조 원)<a class="fnref" href="#fn-3">[3]</a></td></tr>
 </tbody>
 </table></div>
 <h3>6-2. Risk</h3>
@@ -175,40 +192,40 @@
 <tr><th>리스크</th><th>내용</th><th>영향</th></tr>
 </thead>
 <tbody>
-<tr><td>경영진 조사·내부통제</td><td>CEO 관련 이사회 조사 진행 중, 내부통제 중대한 약점 4건, 집단소송·주주대표소송 제기[16][17][18]</td><td>큼</td></tr>
-<tr><td>수출 규제·중국</td><td>4분기 전망에서 중국 데이터센터 연산 칩 매출을 뺌, 판매 금지 법안 발의, 대만 출하 관련 벌금 가능성[3][17][18]</td><td>큼</td></tr>
-<tr><td>고객 쏠림</td><td>고객 2곳이 2026년 8~10월 매출의 36%, 받을 돈 810억 달러(107.0조 원)의 35%[17]</td><td>큼</td></tr>
-<tr><td>공급 약정·보증</td><td>약정 3,900억 달러(515.3조 원), 보증 1,180억 달러(155.9조 원). AI 투자가 줄면 부담이 됨[17]</td><td>큼</td></tr>
-<tr><td>AI 투자 둔화·경쟁 칩</td><td>2026 회계연도 매출의 89.7%가 데이터센터[2]. AMD·브로드컴 AI 매출이 빠르게 늘고, 중국에서는 화웨이가 28%[13][14][19]</td><td>중간</td></tr>
-<tr><td>이익률 하락</td><td>4분기 전망 매출총이익률 71~72%로 3분기 74.8%보다 낮음[3]</td><td>중간</td></tr>
-<tr><td>주가 변동</td><td>12월 9일 종가가 52주 최고가 243.37달러(약 32.2만 원)보다 약 45% 낮음[18]</td><td>중간</td></tr>
+<tr><td>경영진 조사·내부통제</td><td>CEO 관련 이사회 조사 진행 중, 내부통제 중대한 약점 4건, 집단소송·주주대표소송 제기<a class="fnref" href="#fn-16">[16]</a><a class="fnref" href="#fn-17">[17]</a><a class="fnref" href="#fn-18">[18]</a></td><td>큼</td></tr>
+<tr><td>수출 규제·중국</td><td>4분기 전망에서 중국 데이터센터 연산 칩 매출을 뺌, 판매 금지 법안 발의, 대만 출하 관련 벌금 가능성<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-17">[17]</a><a class="fnref" href="#fn-18">[18]</a></td><td>큼</td></tr>
+<tr><td>고객 쏠림</td><td>고객 2곳이 2026년 8~10월 매출의 36%, 받을 돈 810억 달러(107.0조 원)의 35%<a class="fnref" href="#fn-17">[17]</a></td><td>큼</td></tr>
+<tr><td>공급 약정·보증</td><td>약정 3,900억 달러(515.3조 원), 보증 1,180억 달러(155.9조 원). AI 투자가 줄면 부담이 됨<a class="fnref" href="#fn-17">[17]</a></td><td>큼</td></tr>
+<tr><td>AI 투자 둔화·경쟁 칩</td><td>2026 회계연도 매출의 89.7%가 데이터센터<a class="fnref" href="#fn-2">[2]</a>. AMD·브로드컴 AI 매출이 빠르게 늘고, 중국에서는 화웨이가 28%<a class="fnref" href="#fn-13">[13]</a><a class="fnref" href="#fn-14">[14]</a><a class="fnref" href="#fn-19">[19]</a></td><td>중간</td></tr>
+<tr><td>이익률 하락</td><td>4분기 전망 매출총이익률 71~72%로 3분기 74.8%보다 낮음<a class="fnref" href="#fn-3">[3]</a></td><td>중간</td></tr>
+<tr><td>주가 변동</td><td>12월 9일 종가가 52주 최고가 243.37달러(약 32.2만 원)보다 약 45% 낮음<a class="fnref" href="#fn-18">[18]</a></td><td>중간</td></tr>
 </tbody>
 </table></div>
-<h2>주석</h2>
+<section class="notes" id="notes"><h2>주석</h2>
 <ol>
-<li><strong>환율:</strong> 1달러 = 1,321.2원, 2026년 12월 10일 기준. 모든 연도에 같은 환율을 썼음. <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">출처</a></li>
-<li><strong>2026 회계연도 4분기 실적 발표(2026-02-25):</strong> 연간·4분기 매출과 이익, 현금흐름, 부채·자본, 플랫폼별 매출, 주주환원. <a href="https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026" rel="noopener" target="_blank">출처</a></li>
-<li><strong>2027 회계연도 3분기 실적 발표(2026-11-17):</strong> 2026년 8~10월과 2~10월 누계 실적, 부문 매출, 4분기 전망, 자사주 한도, 10월 말 부채·자본. <a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx" rel="noopener" target="_blank">출처</a></li>
-<li><strong>2027 회계연도 1분기 실적 발표(2026-05-20):</strong> 2026년 2~4월 실적, 새 부문 구분, 지분 투자 이익 159.4억 달러. <a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-First-Quarter-Fiscal-2027" rel="noopener" target="_blank">출처</a></li>
-<li><strong>2026 회계연도 연간 보고서(2026-01-25 마감):</strong> 직원 수, 고객 비중, 해외 매출, H20 비용 45억 달러(5.9조 원), 위탁생산 회사. <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm" rel="noopener" target="_blank">출처</a></li>
-<li><strong>SEC 재무 데이터:</strong> 2022~2026 회계연도 매출·영업이익·순이익. <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json" rel="noopener" target="_blank">출처</a></li>
-<li><strong>GPU:</strong> 원래 게임 화면을 그리던 칩임. 계산을 한꺼번에 많이 해서 지금은 AI 학습과 실행에 주로 씀.</li>
-<li><strong>엣지 컴퓨팅:</strong> 엔비디아가 2027 회계연도부터 쓰는 부문 이름임. 데이터센터 밖 PC·게임·자동차·로봇 등에 들어가는 칩임.</li>
-<li><strong>매출총이익률:</strong> (매출 − 매출원가) ÷ 매출. 2026 회계연도 1,534.6억 달러(202.8조 원) ÷ 2,159.4억 달러 = 71.1%[2].</li>
-<li><strong>영업이익·영업이익률:</strong> 본업으로 번 이익과 그 비율. 2026년 8~10월 775.2억 ÷ 1,158.4억 달러 = 66.9%[3].</li>
-<li><strong>부채비율:</strong> 부채 ÷ 자본. 2026 회계연도 말 495.1억 달러(65.4조 원) ÷ 1,572.9억 달러(207.8조 원) = 31.5%[2]. 2026년 10월 말은 1,055.2억 ÷ 2,666.7억 달러 = 39.6%[3]. 순차입금 = 차입금(리스부채 제외) − 현금·단기금융상품. 2026년 10월 말 장기차입금 323.7억 달러(42.8조 원), 단기차입금 0에서 현금 290.9억과 시장성 채권 244.2억, 합계 535.1억 달러(70.7조 원)를 빼면 −211.4억 달러(−27.9조 원)임. 빚보다 현금이 많은 순현금 상태임. 보유 주식 442.2억 달러는 빼고 계산했음[3].</li>
-<li><strong>영업현금흐름·잉여현금흐름:</strong> 잉여현금흐름 = 영업현금흐름 − 설비투자. 2026 회계연도 영업현금흐름 1,027.2억 달러(135.7조 원), 설비투자 60.4억, 잉여 965.8억 달러(127.6조 원)[2].</li>
-<li><strong>AMD 2026년 3분기(9월 26일 마감) 실적 발표(2026-11-03):</strong> 데이터센터 매출 85.5억 달러, 영업이익 28.8억(33.7%). 클라이언트·게이밍 37.2억, 영업이익 5.7억(15.4%). 전체 매출총이익률 54%. <a href="https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm" rel="noopener" target="_blank">출처</a></li>
-<li><strong>브로드컴 2026 회계연도 4분기(11월 1일 마감) 실적 발표:</strong> AI 반도체 매출 223억 달러, 1년 새 +245%. <a href="https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm" rel="noopener" target="_blank">출처</a></li>
-<li><strong>AI 가속기 점유율 81~90%:</strong> 2026-05-22 기사. 조사 기관 이름이 없어 경쟁력 칸 근거를 '기사'로 뒀음. <a href="https://www.kucoin.com/news/flash/nvidia-maintains-81-90-ai-chip-market-share-amid-rising-competition" rel="noopener" target="_blank">출처</a></li>
-<li><strong>CEO 교체·복귀 공시(2026-11-12, 2026-11-23).</strong> <a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm" rel="noopener" target="_blank">출처1</a> · <a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm" rel="noopener" target="_blank">출처2</a></li>
-<li><strong>분기 보고서 지연·내부통제(2026-12-04, 2026-12-09 기사):</strong> 제출 지연 이유, 중대한 약점 4건, 약정·보증, 매출채권 810억 달러와 고객 쏠림, 수출 벌금 가능성. <a href="https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses" rel="noopener" target="_blank">출처1</a> · <a href="https://pro.thestreet.com/stock-market-today/nvidias-10-q-beats-the-deadline-with-no-restatement-but-note-the-footnotes" rel="noopener" target="_blank">출처2</a></li>
-<li><strong>주가·시가총액:</strong> 12월 9일 종가 132.82달러, 52주 범위 124.50~243.37달러, 시총 3.19조 달러(4,214.6조 원), 소송 소식(2026-12-10 기사). 12월 4일 −7.8%(Bloomberg Law). 12월 10일 −3.79%와 법안·Nscale 소식(tradingkey). <a href="https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-10-2026/" rel="noopener" target="_blank">출처1</a> · <a href="https://news.bloomberglaw.com/esg/nvidia-slides-after-openai-fears-slow-10-q-add-to-anxiety-1" rel="noopener" target="_blank">출처2</a> · <a href="https://www.tradingkey.com/news/market-movers/262344225-market-movers-nvda-20261210" rel="noopener" target="_blank">출처3</a></li>
-<li><strong>중국 AI 칩 점유율:</strong> IDC, 2026년 상반기 엔비디아 34%, 화웨이 28% (2026-10-14 기사). <a href="https://technode.com/2026-10-14/nvidias-china-ai-chip-share-falls-to-34-as-huawei-reaches-28/" rel="noopener" target="_blank">출처</a></li>
-<li><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통, 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20 / 20~30% 16 / 10~20% 12 / 0~10% 8 / 감소 4. 수익성: 영업이익률 같은 구간, 적자 4. 재무 안정성: 순차입금 ÷ EBITDA(최근 4분기 또는 최근 연도), 순현금 20 / 1배 미만 16 / 1~2배 12 / 2~3배 8 / 3배 이상 4, EBITDA가 마이너스면 4, 영업현금흐름이 마이너스면 −4(최소 4). 순차입금 = 차입금(리스부채 제외) − 현금·단기금융상품. 경쟁력: 점유율 40% 이상 10 / 25~40% 8 / 15~25% 6 / 5~15% 4 / 5% 미만 2 + 매출총이익률 50% 이상 10 / 40~50% 8 / 30~40% 6 / 15~30% 4 / 15% 미만 2. 리스크: 최근 5년 영업적자 연수 0/1/2/3/4년 이상 → 10/8/6/4/2 + 쏠림(최대 고객 비중과 최대 제품·부문 비중 중 높은 쪽) 20% 미만 10 / 20~35% 8 / 35~50% 6 / 50~70% 4 / 70% 이상 2. 성장 속도: 최근 4분기 매출의 1년 전 같은 기간 대비 증가율 30% 이상 20 / 15~30% 16 / 5~15% 12 / 0~5% 8 / 감소 4. 총점 = 6칸 합(120점) × 100/120, 반올림. 근거 칸은 그 칸 숫자 중 가장 약한 출처(공시 &gt; 기사 &gt; 추정). 근거를 못 찾은 입력은 그 구간의 가운데 점수(20점 칸 12, 10점 하위 항목 6)를 주고 근거를 '추정'으로 둠. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
-<li><strong>이 카드의 축별 숫자:</strong> 성장성: 매출 2023 회계연도 269.7억 → 2026 회계연도 2,159.4억 달러, 연평균 +100.0% → 20. 수익성: 1,303.9억 ÷ 2,159.4억 = 60.4% → 20. 재무 안정성: 2026년 10월 말 순차입금 −211.4억 달러로 순현금[11], 영업현금흐름 플러스 → 20. 경쟁력: 점유율 81~90%(기사) 10 + 매출총이익률 71.1% 10 = 20. 리스크: 2022~2026 회계연도 영업적자 0년 10 + 쏠림 데이터센터 89.7%(최대 고객 22%보다 높음) 2 = 12. 성장 속도: 최근 4분기(2025년 11월~2026년 10월) 매출 3,618.1억 달러 ÷ 직전 4분기 1,871.4억 = +93.3% → 20. 근거를 못 찾은 입력 없음. 합 112/120 → 93점. 2026-12-22 채점 기준 변경 반영(고마진 묶음): 쏠림은 최대 고객 비중만 봄: 최대 고객 22% → 8점(리스크 12→18), 제품·사업 비중은 점수에서 뺌. 합계 118점(120점 만점) × 100/120 → 98점.</li>
+<li id="fn-1"><strong>환율:</strong> 1달러 = 1,321.2원, 2026년 12월 10일 기준. 모든 연도에 같은 환율을 썼음. <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">출처</a></li>
+<li id="fn-2"><strong>2026 회계연도 4분기 실적 발표(2026-02-25):</strong> 연간·4분기 매출과 이익, 현금흐름, 부채·자본, 플랫폼별 매출, 주주환원. <a href="https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026" rel="noopener" target="_blank">출처</a></li>
+<li id="fn-3"><strong>2027 회계연도 3분기 실적 발표(2026-11-17):</strong> 2026년 8~10월과 2~10월 누계 실적, 부문 매출, 4분기 전망, 자사주 한도, 10월 말 부채·자본. <a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx" rel="noopener" target="_blank">출처</a></li>
+<li id="fn-4"><strong>2027 회계연도 1분기 실적 발표(2026-05-20):</strong> 2026년 2~4월 실적, 새 부문 구분, 지분 투자 이익 159.4억 달러. <a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-First-Quarter-Fiscal-2027" rel="noopener" target="_blank">출처</a></li>
+<li id="fn-5"><strong>2026 회계연도 연간 보고서(2026-01-25 마감):</strong> 직원 수, 고객 비중, 해외 매출, H20 비용 45억 달러(5.9조 원), 위탁생산 회사. <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm" rel="noopener" target="_blank">출처</a></li>
+<li id="fn-6"><strong>SEC 재무 데이터:</strong> 2022~2026 회계연도 매출·영업이익·순이익. <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json" rel="noopener" target="_blank">출처</a></li>
+<li id="fn-7"><strong>GPU:</strong> 원래 게임 화면을 그리던 칩임. 계산을 한꺼번에 많이 해서 지금은 AI 학습과 실행에 주로 씀.</li>
+<li id="fn-8"><strong>엣지 컴퓨팅:</strong> 엔비디아가 2027 회계연도부터 쓰는 부문 이름임. 데이터센터 밖 PC·게임·자동차·로봇 등에 들어가는 칩임.</li>
+<li id="fn-9"><strong>매출총이익률:</strong> (매출 − 매출원가) ÷ 매출. 2026 회계연도 1,534.6억 달러(202.8조 원) ÷ 2,159.4억 달러 = 71.1%<a class="fnref" href="#fn-2">[2]</a>.</li>
+<li id="fn-10"><strong>영업이익·영업이익률:</strong> 본업으로 번 이익과 그 비율. 2026년 8~10월 775.2억 ÷ 1,158.4억 달러 = 66.9%<a class="fnref" href="#fn-3">[3]</a>.</li>
+<li id="fn-11"><strong>부채비율:</strong> 부채 ÷ 자본. 2026 회계연도 말 495.1억 달러(65.4조 원) ÷ 1,572.9억 달러(207.8조 원) = 31.5%<a class="fnref" href="#fn-2">[2]</a>. 2026년 10월 말은 1,055.2억 ÷ 2,666.7억 달러 = 39.6%<a class="fnref" href="#fn-3">[3]</a>. 순차입금 = 차입금(리스부채 제외) − 현금·단기금융상품. 2026년 10월 말 장기차입금 323.7억 달러(42.8조 원), 단기차입금 0에서 현금 290.9억과 시장성 채권 244.2억, 합계 535.1억 달러(70.7조 원)를 빼면 −211.4억 달러(−27.9조 원)임. 빚보다 현금이 많은 순현금 상태임. 보유 주식 442.2억 달러는 빼고 계산했음<a class="fnref" href="#fn-3">[3]</a>.</li>
+<li id="fn-12"><strong>영업현금흐름·잉여현금흐름:</strong> 잉여현금흐름 = 영업현금흐름 − 설비투자. 2026 회계연도 영업현금흐름 1,027.2억 달러(135.7조 원), 설비투자 60.4억, 잉여 965.8억 달러(127.6조 원)<a class="fnref" href="#fn-2">[2]</a>.</li>
+<li id="fn-13"><strong>AMD 2026년 3분기(9월 26일 마감) 실적 발표(2026-11-03):</strong> 데이터센터 매출 85.5억 달러, 영업이익 28.8억(33.7%). 클라이언트·게이밍 37.2억, 영업이익 5.7억(15.4%). 전체 매출총이익률 54%. <a href="https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm" rel="noopener" target="_blank">출처</a></li>
+<li id="fn-14"><strong>브로드컴 2026 회계연도 4분기(11월 1일 마감) 실적 발표:</strong> AI 반도체 매출 223억 달러, 1년 새 +245%. <a href="https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm" rel="noopener" target="_blank">출처</a></li>
+<li id="fn-15"><strong>AI 가속기 점유율 81~90%:</strong> 2026-05-22 기사. 조사 기관 이름이 없어 경쟁력 칸 근거를 '기사'로 뒀음. <a href="https://www.kucoin.com/news/flash/nvidia-maintains-81-90-ai-chip-market-share-amid-rising-competition" rel="noopener" target="_blank">출처</a></li>
+<li id="fn-16"><strong>CEO 교체·복귀 공시(2026-11-12, 2026-11-23).</strong> <a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm" rel="noopener" target="_blank">출처1</a> · <a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm" rel="noopener" target="_blank">출처2</a></li>
+<li id="fn-17"><strong>분기 보고서 지연·내부통제(2026-12-04, 2026-12-09 기사):</strong> 제출 지연 이유, 중대한 약점 4건, 약정·보증, 매출채권 810억 달러와 고객 쏠림, 수출 벌금 가능성. <a href="https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses" rel="noopener" target="_blank">출처1</a> · <a href="https://pro.thestreet.com/stock-market-today/nvidias-10-q-beats-the-deadline-with-no-restatement-but-note-the-footnotes" rel="noopener" target="_blank">출처2</a></li>
+<li id="fn-18"><strong>주가·시가총액:</strong> 12월 9일 종가 132.82달러, 52주 범위 124.50~243.37달러, 시총 3.19조 달러(4,214.6조 원), 소송 소식(2026-12-10 기사). 12월 4일 −7.8%(Bloomberg Law). 12월 10일 −3.79%와 법안·Nscale 소식(tradingkey). <a href="https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-10-2026/" rel="noopener" target="_blank">출처1</a> · <a href="https://news.bloomberglaw.com/esg/nvidia-slides-after-openai-fears-slow-10-q-add-to-anxiety-1" rel="noopener" target="_blank">출처2</a> · <a href="https://www.tradingkey.com/news/market-movers/262344225-market-movers-nvda-20261210" rel="noopener" target="_blank">출처3</a></li>
+<li id="fn-19"><strong>중국 AI 칩 점유율:</strong> IDC, 2026년 상반기 엔비디아 34%, 화웨이 28% (2026-10-14 기사). <a href="https://technode.com/2026-10-14/nvidias-china-ai-chip-share-falls-to-34-as-huawei-reaches-28/" rel="noopener" target="_blank">출처</a></li>
+<li id="fn-20"><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통, 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20 / 20~30% 16 / 10~20% 12 / 0~10% 8 / 감소 4. 수익성: 영업이익률 같은 구간, 적자 4. 재무 안정성: 순차입금 ÷ EBITDA(최근 4분기 또는 최근 연도), 순현금 20 / 1배 미만 16 / 1~2배 12 / 2~3배 8 / 3배 이상 4, EBITDA가 마이너스면 4, 영업현금흐름이 마이너스면 −4(최소 4). 순차입금 = 차입금(리스부채 제외) − 현금·단기금융상품. 경쟁력: 점유율 40% 이상 10 / 25~40% 8 / 15~25% 6 / 5~15% 4 / 5% 미만 2 + 매출총이익률 50% 이상 10 / 40~50% 8 / 30~40% 6 / 15~30% 4 / 15% 미만 2. 리스크: 최근 5년 영업적자 연수 0/1/2/3/4년 이상 → 10/8/6/4/2 + 쏠림(최대 고객 비중과 최대 제품·부문 비중 중 높은 쪽) 20% 미만 10 / 20~35% 8 / 35~50% 6 / 50~70% 4 / 70% 이상 2. 성장 속도: 최근 4분기 매출의 1년 전 같은 기간 대비 증가율 30% 이상 20 / 15~30% 16 / 5~15% 12 / 0~5% 8 / 감소 4. 총점 = 6칸 합(120점) × 100/120, 반올림. 근거 칸은 그 칸 숫자 중 가장 약한 출처(공시 &gt; 기사 &gt; 추정). 근거를 못 찾은 입력은 그 구간의 가운데 점수(20점 칸 12, 10점 하위 항목 6)를 주고 근거를 '추정'으로 둠. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
+<li id="fn-21"><strong>이 카드의 축별 숫자:</strong> 성장성: 매출 2023 회계연도 269.7억 → 2026 회계연도 2,159.4억 달러, 연평균 +100.0% → 20. 수익성: 1,303.9억 ÷ 2,159.4억 = 60.4% → 20. 재무 안정성: 2026년 10월 말 순차입금 −211.4억 달러로 순현금<a class="fnref" href="#fn-11">[11]</a>, 영업현금흐름 플러스 → 20. 경쟁력: 점유율 81~90%(기사) 10 + 매출총이익률 71.1% 10 = 20. 리스크: 2022~2026 회계연도 영업적자 0년 10 + 쏠림 데이터센터 89.7%(최대 고객 22%보다 높음) 2 = 12. 성장 속도: 최근 4분기(2025년 11월~2026년 10월) 매출 3,618.1억 달러 ÷ 직전 4분기 1,871.4억 = +93.3% → 20. 근거를 못 찾은 입력 없음. 합 112/120 → 93점. 2026-12-22 채점 기준 변경 반영(고마진 묶음): 쏠림은 최대 고객 비중만 봄: 최대 고객 22% → 8점(리스크 12→18), 제품·사업 비중은 점수에서 뺌. 합계 118점(120점 만점) × 100/120 → 98점.</li>
 </ol>
-<h2>찾지 못한 근거</h2>
+</section><h2>찾지 못한 근거</h2>
 <ul>
 <li>조사 기관 이름이 붙은 세계 AI 가속기 점유율 (경쟁력 근거가 '기사'인 이유)</li>
 <li>큰 고객들의 이름 (공시는 '고객 A·B'로만 표기)</li>
@@ -221,10 +238,25 @@
 </ul>
 
 </article>
+<aside class="fnbox" aria-label="주석"><div class="fnin"></div></aside>
 </main>
 <footer class="site"><div class="wrap">
  <p class="notice"><strong>투자 권유 아님</strong> · 점수는 <a href="../criteria.html">정해 둔 기준</a>에 따른 개인 의견이고, 숫자는 틀리거나 지난 것일 수 있음. 투자 판단과 책임은 본인에게 있음.</p>
  <p class="small">갱신 2026년 12월 23일</p>
 </div></footer>
+<script id="cardnotes-js">
+(function(){
+var sec=document.getElementById('notes'),box=document.querySelector('.fnbox'),main=document.querySelector('main.card');if(!sec||!box||!main)return;
+var ph=document.createComment('notes'),inn=box.querySelector('.fnin'),mq=window.matchMedia('(min-width:1200px)');
+sec.parentNode.insertBefore(ph,sec);
+function place(){if(mq.matches){if(sec.parentNode!==inn){inn.appendChild(sec);main.classList.add('fnwide');}}else{if(sec.parentNode!==ph.parentNode){ph.parentNode.insertBefore(sec,ph.nextSibling);main.classList.remove('fnwide');}}}
+place();if(mq.addEventListener)mq.addEventListener('change',place);else mq.addListener(place);
+var t;document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.fnref');if(!a)return;var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;
+ ev.preventDefault();[].forEach.call(sec.querySelectorAll('li.hl'),function(x){x.classList.remove('hl');});li.classList.add('hl');
+ if(mq.matches){inn.scrollTo({top:li.offsetTop-inn.offsetTop-8,behavior:'smooth'});}else{li.scrollIntoView({behavior:'smooth',block:'center'});}
+ clearTimeout(t);t=setTimeout(function(){li.classList.remove('hl');},2400);});
+})();
+</script>
+<!--cardnotes-->
 </body>
 </html>

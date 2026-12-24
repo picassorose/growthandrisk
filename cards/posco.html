@@ -8,6 +8,23 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css?v=56c5eea8">
+<style id="cardnotes-css">
+.doc .fnref{color:inherit;text-decoration:none;font-variant-numeric:tabular-nums}
+.doc .fnref:hover{color:var(--acc);text-decoration:underline}
+.notes li.hl{background:var(--cell);box-shadow:inset 3px 0 0 var(--acc);transition:background .3s}
+.fnbox{display:none}
+@media(min-width:1200px){
+ main.card.fnwide{max-width:1240px;display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:40px;align-items:stretch}
+ main.card.fnwide>*{grid-column:1}
+ main.card.fnwide>.fnbox{display:block;grid-column:2;grid-row:1/span 20}
+ .fnbox .fnin{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px;margin-top:24px;font-size:13px;line-height:1.55}
+ .fnbox h2{font-size:15px;margin:0 0 6px;padding:0;border:0;font-weight:800}
+ .fnbox p{font-size:12px;color:var(--mut);margin:0 0 6px}
+ .fnbox ol,.fnbox ul{margin:0;padding-left:18px}
+ .fnbox li{margin:0 0 8px;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}
+ .fnbox a{color:var(--acc)}
+}
+</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -19,16 +36,16 @@
 <article class="doc">
 <h1>포스코홀딩스 기업분석</h1>
 <p>업데이트: 2026-12-23</p>
-<p>철강을 중심으로 무역·에너지(포스코인터내셔널), 건설, 이차전지 소재·리튬 회사를 거느린 지주회사임. 2025년 연결 매출은 69.09조 원으로 4.9% 줄었고 영업이익률은 2.6%였음[1][2].</p>
+<p>철강을 중심으로 무역·에너지(포스코인터내셔널), 건설, 이차전지 소재·리튬 회사를 거느린 지주회사임. 2025년 연결 매출은 69.09조 원으로 4.9% 줄었고 영업이익률은 2.6%였음<a class="fnref" href="#fn-1">[1]</a><a class="fnref" href="#fn-2">[2]</a>.</p>
 <ul>
 <li><strong>분류:</strong> 국내 · 코스피 005490</li>
 <li><strong>결산 기간:</strong> 1~12월</li>
 <li><strong>금액:</strong> 원</li>
-<li><strong>숫자 기준:</strong> 회사 실적 발표[1][4], 증권사 리포트[7], StockAnalysis[8][9][10], 기사[2][5] · 최근 2026년 3분기(11월 2일 발표), 다음 2026년 4분기·연간 실적(2027년 1월 말 예상, 작년은 1월 29일)</li>
+<li><strong>숫자 기준:</strong> 회사 실적 발표<a class="fnref" href="#fn-1">[1]</a><a class="fnref" href="#fn-4">[4]</a>, 증권사 리포트<a class="fnref" href="#fn-7">[7]</a>, StockAnalysis<a class="fnref" href="#fn-8">[8]</a><a class="fnref" href="#fn-9">[9]</a><a class="fnref" href="#fn-10">[10]</a>, 기사<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-5">[5]</a> · 최근 2026년 3분기(11월 2일 발표), 다음 2026년 4분기·연간 실적(2027년 1월 말 예상, 작년은 1월 29일)</li>
 <li><strong>읽는 법:</strong> [숫자] = 주석 번호</li>
 </ul>
 <h2>1. 포스코홀딩스는,</h2>
-<p>철강회사 포스코를 100% 가진 지주회사임. 포스코인터내셔널(무역·LNG·식량), 포스코이앤씨(건설), 포스코퓨처엠(양극재·음극재), 아르헨티나 리튬 법인 등이 연결 실적에 함께 들어감[2][17]. 2025년 조강 생산량은 세계 8위였음[11][12].</p>
+<p>철강회사 포스코를 100% 가진 지주회사임. 포스코인터내셔널(무역·LNG·식량), 포스코이앤씨(건설), 포스코퓨처엠(양극재·음극재), 아르헨티나 리튬 법인 등이 연결 실적에 함께 들어감<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-17">[17]</a>. 2025년 조강 생산량은 세계 8위였음<a class="fnref" href="#fn-11">[11]</a><a class="fnref" href="#fn-12">[12]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -39,23 +56,23 @@
 <tbody>
 <tr>
 <td>매출</td>
-<td>69.09조 원 (-4.9%)[1][2]</td>
+<td>69.09조 원 (-4.9%)<a class="fnref" href="#fn-1">[1]</a><a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>영업이익</td>
-<td>1.83조 원 (영업이익률 2.6%, -15.7%)[1][3]</td>
+<td>1.83조 원 (영업이익률 2.6%, -15.7%)<a class="fnref" href="#fn-1">[1]</a><a class="fnref" href="#fn-3">[3]</a></td>
 </tr>
 <tr>
 <td>당기순이익</td>
-<td>5,040억 원 (-47.4%)[1][3] (지배주주 몫 6,577억 원[8])</td>
+<td>5,040억 원 (-47.4%)<a class="fnref" href="#fn-1">[1]</a><a class="fnref" href="#fn-3">[3]</a> (지배주주 몫 6,577억 원<a class="fnref" href="#fn-8">[8]</a>)</td>
 </tr>
 <tr>
 <td>조강 생산량</td>
-<td>3,736만 톤, 세계 8위[11][12]</td>
+<td>3,736만 톤, 세계 8위<a class="fnref" href="#fn-11">[11]</a><a class="fnref" href="#fn-12">[12]</a></td>
 </tr>
 <tr>
 <td>시가총액</td>
-<td>23.93조 원 (2026년 9월 29일)[10]</td>
+<td>23.93조 원 (2026년 9월 29일)<a class="fnref" href="#fn-10">[10]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -75,35 +92,35 @@
 <tr>
 <td>철강 (포스코 별도)</td>
 <td>열연·냉연·자동차 강판·후판 등</td>
-<td>35.01조 원[1]</td>
+<td>35.01조 원<a class="fnref" href="#fn-1">[1]</a></td>
 <td>36.0%</td>
 <td>-6.8%</td>
 </tr>
 <tr>
 <td>철강 (해외)</td>
 <td>인도네시아·중국·인도 등 해외 제철·가공</td>
-<td>19.66조 원[2]</td>
+<td>19.66조 원<a class="fnref" href="#fn-2">[2]</a></td>
 <td>20.2%</td>
 <td>-5.1%</td>
 </tr>
 <tr>
 <td>인프라 (포스코인터내셔널)</td>
 <td>철강·소재 무역, LNG·가스전, 식량(팜)</td>
-<td>32.37조 원[2]</td>
+<td>32.37조 원<a class="fnref" href="#fn-2">[2]</a></td>
 <td>33.3%</td>
 <td>+0.1%</td>
 </tr>
 <tr>
 <td>건설 (포스코이앤씨)</td>
 <td>아파트·플랜트 건설</td>
-<td>6.90조 원[2]</td>
+<td>6.90조 원<a class="fnref" href="#fn-2">[2]</a></td>
 <td>7.1%</td>
 <td>-27.1%</td>
 </tr>
 <tr>
 <td>이차전지 소재</td>
 <td>양극재·음극재, 리튬</td>
-<td>3.34조 원[2]</td>
+<td>3.34조 원<a class="fnref" href="#fn-2">[2]</a></td>
 <td>3.4%</td>
 <td>-12.8%</td>
 </tr>
@@ -117,7 +134,7 @@
 <tr>
 <td>회사 전체 (연결)</td>
 <td></td>
-<td>69.09조 원[1][2]</td>
+<td>69.09조 원<a class="fnref" href="#fn-1">[1]</a><a class="fnref" href="#fn-2">[2]</a></td>
 <td>100%</td>
 <td>-4.9%</td>
 </tr>
@@ -134,23 +151,23 @@
 <tbody>
 <tr>
 <td>철강 (포스코 별도)</td>
-<td>1.78조 원 (+20.8%)[1]</td>
+<td>1.78조 원 (+20.8%)<a class="fnref" href="#fn-1">[1]</a></td>
 </tr>
 <tr>
 <td>철강 (해외)</td>
-<td>910억 원[2]</td>
+<td>910억 원<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>포스코인터내셔널</td>
-<td>1.17조 원 (+4.3%)[2]</td>
+<td>1.17조 원 (+4.3%)<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>포스코이앤씨</td>
-<td>-4,520억 원 (적자 전환)[2]</td>
+<td>-4,520억 원 (적자 전환)<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>이차전지 소재</td>
-<td>-4,410억 원 (2024년 -2,770억 원)[2]</td>
+<td>-4,410억 원 (2024년 -2,770억 원)<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -200,7 +217,7 @@
 </table></div>
 <figure class="chart"><svg viewBox="0 0 760 575" role="img" aria-label="영업이익률이 2021년 12.1%에서 2025년 2.7%로 4년 연속 내려왔음" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">영업이익률이 2021년 12.1%에서 2025년 2.7%로 4년 연속 내려왔음</text><text data-claude-text-id="sub" x="40" y="50" fill="var(--cds-text-secondary)">회계연도: 1~12월 · 연결</text><text data-claude-text-id="p1" x="40" y="84" font-size="13" fill="var(--cds-text-primary)">매출 (조 원)</text><line x1="80" x2="740" y1="200" y2="200" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="revenue"><g><rect x="114" y="109.93510324483776" width="64" height="90.06489675516224" fill="var(--cds-chart-muted)"><title>2021 매출 76.33 조 원</title></rect><text x="146" y="103.93510324483776" text-anchor="middle" fill="var(--cds-text-primary)">76.33</text><text x="146" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="100" width="64" height="100" fill="var(--cds-chart-muted)"><title>2022 매출 84.75 조 원</title></rect><text x="278" y="94" text-anchor="middle" fill="var(--cds-text-primary)">84.75</text><text x="278" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="108.99115044247789" width="64" height="91.00884955752211" fill="var(--cds-chart-muted)"><title>2023 매출 77.13 조 원</title></rect><text x="410" y="102.99115044247789" text-anchor="middle" fill="var(--cds-text-primary)">77.13</text><text x="410" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="114.23008849557523" width="64" height="85.76991150442477" fill="var(--cds-chart-muted)"><title>2024 매출 72.69 조 원</title></rect><text x="542" y="108.23008849557523" text-anchor="middle" fill="var(--cds-text-primary)">72.69</text><text x="542" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="118.47787610619469" width="64" height="81.52212389380531" fill="var(--cds-chart-categorical-1)"><title>2025 매출 69.09 조 원</title></rect><text x="674" y="112.47787610619469" text-anchor="middle" fill="var(--cds-text-primary)">69.09</text><text x="674" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g><text data-claude-text-id="p2" x="40" y="262" font-size="13" fill="var(--cds-text-primary)">영업이익률 (%)</text><line x1="80" x2="740" y1="378" y2="378" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="op-margin"><g><rect x="114" y="278" width="64" height="100" fill="var(--cds-chart-muted)"><title>2021 영업이익률 12.1%</title></rect><text x="146" y="272" text-anchor="middle" fill="var(--cds-text-primary)">12.1%</text></g><g><rect x="246" y="330.8792454550875" width="64" height="47.12075454491246" fill="var(--cds-chart-muted)"><title>2022 영업이익률 5.7%</title></rect><text x="278" y="324.8792454550875" text-anchor="middle" fill="var(--cds-text-primary)">5.7%</text></g><g><rect x="378" y="343.2544436031339" width="64" height="34.74555639686609" fill="var(--cds-chart-muted)"><title>2023 영업이익률 4.2%</title></rect><text x="410" y="337.2544436031339" text-anchor="middle" fill="var(--cds-text-primary)">4.2%</text></g><g><rect x="510" y="353.3230516370912" width="64" height="24.676948362908757" fill="var(--cds-chart-muted)"><title>2024 영업이익률 3.0%</title></rect><text x="542" y="347.3230516370912" text-anchor="middle" fill="var(--cds-text-primary)">3.0%</text></g><g><rect x="642" y="356.0021105791194" width="64" height="21.997889420880576" fill="var(--cds-chart-categorical-1)"><title>2025 영업이익률 2.7%</title></rect><text x="674" y="350.0021105791194" text-anchor="middle" fill="var(--cds-text-primary)">2.7%</text></g></g><text data-claude-text-id="p3" x="40" y="410" font-size="13" fill="var(--cds-text-primary)">순이익 (조 원)</text><line x1="80" x2="740" y1="526" y2="526" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="net-income"><g><rect x="114" y="426" width="64" height="100" fill="var(--cds-chart-muted)"><title>2021 순이익 6.61 조 원</title></rect><text x="146" y="420" text-anchor="middle" fill="var(--cds-text-primary)">6.61</text><text x="146" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="478.45802450461355" width="64" height="47.541975495386474" fill="var(--cds-chart-muted)"><title>2022 순이익 3.14 조 원</title></rect><text x="278" y="472.45802450461355" text-anchor="middle" fill="var(--cds-text-primary)">3.14</text><text x="278" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="500.31553471486916" width="64" height="25.684465285130845" fill="var(--cds-chart-muted)"><title>2023 순이익 1.70 조 원</title></rect><text x="410" y="494.31553471486916" text-anchor="middle" fill="var(--cds-text-primary)">1.70</text><text x="410" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="509.4366964150658" width="64" height="16.5633035849342" fill="var(--cds-chart-muted)"><title>2024 순이익 1.09 조 원</title></rect><text x="542" y="503.4366964150658" text-anchor="middle" fill="var(--cds-text-primary)">1.09</text><text x="542" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="516.0468915443957" width="64" height="9.953108455604298" fill="var(--cds-chart-categorical-1)"><title>2025 순이익 0.66 조 원</title></rect><text x="674" y="510.04689154439575" text-anchor="middle" fill="var(--cds-text-primary)">0.66</text><text x="674" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g></svg><figcaption>StockAnalysis(S&P Global) · 2021~2025 회계연도 · 조 원, % · 영업이익률 = 영업이익 ÷ 매출 · 순이익 = 지배주주</figcaption></figure>
 
-<p>5년 동안 영업적자는 없었지만 매출은 2022년 84.75조 원을 정점으로 3년 연속 줄었고, 영업이익률은 12.1%에서 2.7%로 내려왔음[8]. 2026년에는 분기마다 영업이익이 늘었음[5][4].</p>
+<p>5년 동안 영업적자는 없었지만 매출은 2022년 84.75조 원을 정점으로 3년 연속 줄었고, 영업이익률은 12.1%에서 2.7%로 내려왔음<a class="fnref" href="#fn-8">[8]</a>. 2026년에는 분기마다 영업이익이 늘었음<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-4">[4]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -242,7 +259,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>출처: StockAnalysis 분기 표[9] (순이익은 지배주주 몫으로 보임). 회사 발표 영업이익은 1분기 7,070억, 2분기 8,190억, 3분기 9,450억 원(+48%)이고, 3분기 당기순이익은 3,800억 원임[4][5].</p>
+<p>출처: StockAnalysis 분기 표<a class="fnref" href="#fn-9">[9]</a> (순이익은 지배주주 몫으로 보임). 회사 발표 영업이익은 1분기 7,070억, 2분기 8,190억, 3분기 9,450억 원(+48%)이고, 3분기 당기순이익은 3,800억 원임<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-5">[5]</a>.</p>
 <h2>4. 경쟁사 비교</h2>
 <p>같은 2025 회계연도 기준으로 철강은 현대제철, 무역은 LX인터내셔널, 이차전지 소재는 에코프로비엠과 비교했음. 세 사업 모두 매출이 줄거나 제자리였음.</p>
 <div class="tbl"><table>
@@ -260,22 +277,22 @@
 <td>철강</td>
 <td>현대제철 (연결)</td>
 <td>2025년 1~12월</td>
-<td>22.73조 원 · -2.1%[13]</td>
-<td>포스코 별도 35.01조 원 · -6.8%[1] (해외 포함 54.67조 원)</td>
+<td>22.73조 원 · -2.1%<a class="fnref" href="#fn-13">[13]</a></td>
+<td>포스코 별도 35.01조 원 · -6.8%<a class="fnref" href="#fn-1">[1]</a> (해외 포함 54.67조 원)</td>
 </tr>
 <tr>
 <td>무역·에너지</td>
 <td>LX인터내셔널</td>
 <td>2025년 1~12월</td>
-<td>16.71조 원 · +0.4%[14]</td>
-<td>포스코인터내셔널 32.37조 원 · +0.1%[2]</td>
+<td>16.71조 원 · +0.4%<a class="fnref" href="#fn-14">[14]</a></td>
+<td>포스코인터내셔널 32.37조 원 · +0.1%<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>이차전지 소재</td>
 <td>에코프로비엠</td>
 <td>2025년 1~12월</td>
-<td>2.53조 원 · -8.5%[15]</td>
-<td>이차전지 소재 부문 3.34조 원 · -12.8%[2]</td>
+<td>2.53조 원 · -8.5%<a class="fnref" href="#fn-15">[15]</a></td>
+<td>이차전지 소재 부문 3.34조 원 · -12.8%<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -289,11 +306,11 @@
 <tbody>
 <tr>
 <td>조강 생산량</td>
-<td>포스코홀딩스 3,736만 톤(세계 8위), 현대제철 1,795만 톤(20위), 2025년[12]</td>
+<td>포스코홀딩스 3,736만 톤(세계 8위), 현대제철 1,795만 톤(20위), 2025년<a class="fnref" href="#fn-12">[12]</a></td>
 </tr>
 <tr>
 <td>세계 비중</td>
-<td>세계 조강 생산 18억 4,890만 톤의 2.0%[11]</td>
+<td>세계 조강 생산 18억 4,890만 톤의 2.0%<a class="fnref" href="#fn-11">[11]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -311,32 +328,32 @@
 <tr>
 <td>강점</td>
 <td>세계적 규모의 철강사</td>
-<td>2025년 조강 3,736만 톤, 세계 8위[11][12]</td>
+<td>2025년 조강 3,736만 톤, 세계 8위<a class="fnref" href="#fn-11">[11]</a><a class="fnref" href="#fn-12">[12]</a></td>
 </tr>
 <tr>
 <td>강점</td>
 <td>무역·에너지가 이익을 받쳐줌</td>
-<td>포스코인터내셔널 2025년 영업이익 1.17조 원, 연결 영업이익 1.83조 원의 64%[2][1]</td>
+<td>포스코인터내셔널 2025년 영업이익 1.17조 원, 연결 영업이익 1.83조 원의 64%<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-1">[1]</a></td>
 </tr>
 <tr>
 <td>강점</td>
 <td>5년 연속 영업흑자</td>
-<td>2021~2025년 영업적자 0번[8]</td>
+<td>2021~2025년 영업적자 0번<a class="fnref" href="#fn-8">[8]</a></td>
 </tr>
 <tr>
 <td>강점</td>
 <td>2026년 분기 이익 회복</td>
-<td>영업이익 7,070억 → 8,190억 → 9,450억 원[5][4]</td>
+<td>영업이익 7,070억 → 8,190억 → 9,450억 원<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>약점</td>
 <td>이익률이 낮음</td>
-<td>2025년 매출총이익률 7.4%, 영업이익률 2.6%[8][1]</td>
+<td>2025년 매출총이익률 7.4%, 영업이익률 2.6%<a class="fnref" href="#fn-8">[8]</a><a class="fnref" href="#fn-1">[1]</a></td>
 </tr>
 <tr>
 <td>약점</td>
 <td>건설·이차전지 적자</td>
-<td>2025년 포스코이앤씨 -4,520억, 이차전지 소재 -4,410억 원[2]</td>
+<td>2025년 포스코이앤씨 -4,520억, 이차전지 소재 -4,410억 원<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -355,22 +372,22 @@
 <tr>
 <td>2027년 1월 말 (예상)</td>
 <td>2026년 연간 실적</td>
-<td>1~3분기 매출 56.28조 원[9], 영업이익 2.47조 원[5][4]</td>
+<td>1~3분기 매출 56.28조 원<a class="fnref" href="#fn-9">[9]</a>, 영업이익 2.47조 원<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>2026년 4분기~2027년 1분기</td>
 <td>광양 2고로 개보수 영향</td>
-<td>4분기 생산 92만 톤, 판매 57만 톤 감소 예상[5]</td>
+<td>4분기 생산 92만 톤, 판매 57만 톤 감소 예상<a class="fnref" href="#fn-5">[5]</a></td>
 </tr>
 <tr>
 <td>2027년 6월 (목표)</td>
 <td>아르헨티나 리튬 2공장 가동률 올리기</td>
-<td>리튬 생산 목표 2026년 1.4~1.5만 톤 → 2027년 2.1~2.2만 톤[5]</td>
+<td>리튬 생산 목표 2026년 1.4~1.5만 톤 → 2027년 2.1~2.2만 톤<a class="fnref" href="#fn-5">[5]</a></td>
 </tr>
 <tr>
 <td>2027년 하반기</td>
 <td>리튬 사업 이익 기여 시작</td>
-<td>2026년 3분기 이차전지 소재 영업손실 170억 원[5]</td>
+<td>2026년 3분기 이차전지 소재 영업손실 170억 원<a class="fnref" href="#fn-5">[5]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -387,22 +404,22 @@
 <tr>
 <td>2026-11-02</td>
 <td>3분기 실적 발표</td>
-<td>매출 19.14조 원, 영업이익 9,450억 원 (+48%)[4]</td>
+<td>매출 19.14조 원, 영업이익 9,450억 원 (+48%)<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>2026-11-02</td>
 <td>계열사 지분 매각 자금 사용 계획</td>
-<td>포스코인터내셔널·포스코DX 지분 매각 약 2.5조 원 중 호주 리튬 광산 지분에 약 1.1조 원[5]</td>
+<td>포스코인터내셔널·포스코DX 지분 매각 약 2.5조 원 중 호주 리튬 광산 지분에 약 1.1조 원<a class="fnref" href="#fn-5">[5]</a></td>
 </tr>
 <tr>
 <td>2026-11-02</td>
 <td>미국 셰일가스 자산(Chord 보유) 지분 100% 인수 계약 (3분기 실적 발표 때 소개)</td>
-<td>LNG 환산 연 약 100만 톤[4]</td>
+<td>LNG 환산 연 약 100만 톤<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>2026-01-29</td>
 <td>2025년 실적 발표</td>
-<td>영업이익 1.83조 원 (-15.7%), 저수익 사업 정리로 2028년까지 현금 2.8조 원 목표[1][3]</td>
+<td>영업이익 1.83조 원 (-15.7%), 저수익 사업 정리로 2028년까지 현금 2.8조 원 목표<a class="fnref" href="#fn-1">[1]</a><a class="fnref" href="#fn-3">[3]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -420,53 +437,53 @@
 <tr>
 <td>철강 업황과 중국산 공급</td>
 <td>큼</td>
-<td>탄소강 판매가격 2024년 톤당 98.5만 → 2025년 92.6만 원[6]</td>
+<td>탄소강 판매가격 2024년 톤당 98.5만 → 2025년 92.6만 원<a class="fnref" href="#fn-6">[6]</a></td>
 </tr>
 <tr>
 <td>리튬 가격</td>
 <td>큼</td>
-<td>2026년 3분기 리튬 가격 하락으로 재고평가손실 290억 원[5]</td>
+<td>2026년 3분기 리튬 가격 하락으로 재고평가손실 290억 원<a class="fnref" href="#fn-5">[5]</a></td>
 </tr>
 <tr>
 <td>건설 손실</td>
 <td>중간</td>
-<td>포스코이앤씨 2025년 영업손실 4,520억 원, 매출 -27.1%[2]</td>
+<td>포스코이앤씨 2025년 영업손실 4,520억 원, 매출 -27.1%<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>투자 부담</td>
 <td>중간</td>
-<td>2025년 설비투자 5.67조 원 &gt; 영업현금흐름 4.57조 원[7]</td>
+<td>2025년 설비투자 5.67조 원 &gt; 영업현금흐름 4.57조 원<a class="fnref" href="#fn-7">[7]</a></td>
 </tr>
 <tr>
 <td>철강 쏠림</td>
 <td>중간</td>
-<td>철강 두 부문이 부문 매출 합계의 56.2%[1][2]</td>
+<td>철강 두 부문이 부문 매출 합계의 56.2%<a class="fnref" href="#fn-1">[1]</a><a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 </tbody>
 </table></div>
-<h2>주석</h2>
+<section class="notes" id="notes"><h2>주석</h2>
 <ol>
-<li><strong>포스코 뉴스룸 「포스코홀딩스 2025년 실적 발표」:</strong> 2026-01-29. 연결 매출 69조 950억, 영업이익 1조 8,270억, 순이익 5,040억 원, 포스코 별도 매출·영업이익, 구조개편 현금 목표. <a href="https://newsroom.posco.com/kr/포스코홀딩스-2025년-실적-발표철강·에너지-사업-견/" rel="noopener" target="_blank">원문</a></li>
-<li><strong>비즈워치:</strong> 2026-01-29. 2025년 부문별(포스코·해외철강·포스코인터내셔널·포스코이앤씨·이차전지) 매출·영업이익과 증감률, 연결 매출 -4.9%. <a href="https://news.bizwatch.co.kr/article/industry/2026/01/29/0043" rel="noopener" target="_blank">원문</a></li>
-<li><strong>더팩트:</strong> 2026-01-29. 2025년 매출 -5%, 영업이익 -15.7%, 순이익 -47.4%, 2028년까지 2.8조 원 현금 확보 계획. <a href="https://news.tf.co.kr/read/economy/2287470.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>포스코 뉴스룸 「포스코홀딩스 3분기 실적 발표」:</strong> 2026-11-02. 3분기 매출 19조 1,410억, 영업이익 9,450억(약 +48%), 순이익 3,800억 원, 아르헨티나 2공장, 미국 셰일가스 자산 인수. <a href="https://newsroom.posco.com/kr/포스코홀딩스-3분기-실적-발표3개-분기-연속-실적-개/" rel="noopener" target="_blank">원문</a></li>
-<li><strong>지디넷코리아:</strong> 2026-11-02. 1·2분기 영업이익, 3분기 철강·이차전지 손익, 리튬 생산 목표, 광양 2고로 개보수 영향, 지분 매각 자금 계획. <a href="https://zdnet.co.kr/view?no=20261102170554" rel="noopener" target="_blank">원문</a></li>
-<li><strong>SMM(상하이유색금속망):</strong> 2026-04-27. 포스코 탄소강 판매가격 2024년 98.5만 → 2025년 92.6만 원/톤. <a href="https://news.metal.com/ko/newscontent/103877019-smm-글로벌-철강사-특집-posco-사업-실적-보고서" rel="noopener" target="_blank">원문</a></li>
-<li><strong>메리츠증권 리포트:</strong> 2026-05-04. 2025년 매출총이익 5.17조, EBITDA 5.99조(유형 상각 3.69조 + 무형 상각 0.47조), 차입금 항목, 현금, 영업현금흐름 4.57조, 설비투자 5.67조 원. <a href="https://home.imeritz.com/include/resource/research/WorkFlow/20260503115721898K_02.pdf" rel="noopener" target="_blank">원문</a></li>
-<li><strong>StockAnalysis 연간 손익계산서(S&amp;P Global 자료):</strong> 2026-11-13 갱신본. 2021~2025년 매출, 매출총이익, 영업이익, 지배주주 순이익. 이 사이트의 2025년 영업이익은 1.84조 원으로 회사 발표(1.83조 원)와 조금 다름. <a href="https://stockanalysis.com/quote/krx/005490/financials/" rel="noopener" target="_blank">원문</a></li>
-<li><strong>StockAnalysis 분기 손익계산서:</strong> 2026-11-13 갱신본. 2024년 4분기~2026년 3분기 매출·이익. <a href="https://stockanalysis.com/quote/krx/005490/financials/?p=quarterly" rel="noopener" target="_blank">원문</a></li>
-<li><strong>StockAnalysis 재무상태표·통계:</strong> 2025년 말 차입금·현금·단기투자·리스부채, 시가총액(2026-09-29 주가 30만 6,500원 기준). <a href="https://stockanalysis.com/quote/krx/005490/financials/balance-sheet/" rel="noopener" target="_blank">재무상태표</a> · <a href="https://stockanalysis.com/quote/krx/005490/statistics/" rel="noopener" target="_blank">통계</a></li>
-<li><strong>세계철강협회 「World Steel in Figures 2026」:</strong> 2026년 6월. 2025년 세계 조강 생산 18억 4,890만 톤, 포스코홀딩스 3,736만 톤(8위). <a href="https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2026/" rel="noopener" target="_blank">원문</a></li>
-<li><strong>헤럴드경제:</strong> 2026-06-23. 포스코 2025년 조강 3,736만 톤 세계 8위, 현대제철 1,795만 톤 20위. <a href="https://biz.heraldcorp.com/article/10784903" rel="noopener" target="_blank">원문</a></li>
-<li><strong>CEO스코어데일리:</strong> 2026-01-30. 현대제철 2025년 연결 매출 22조 7,332억 원(-2.1%), 영업이익 2,192억 원(+37.4%). <a href="https://ceoscoredaily.com/page/view/2026013015110074424" rel="noopener" target="_blank">원문</a></li>
-<li><strong>StockAnalysis LX인터내셔널 손익계산서:</strong> 2026-08-14 갱신본. 2025년 매출 16조 7,063억 원(+0.41%). <a href="https://stockanalysis.com/quote/krx/001120/financials/income-statement/" rel="noopener" target="_blank">원문</a></li>
-<li><strong>StockAnalysis 에코프로비엠 손익계산서:</strong> 2026-08-14 갱신본. 2025년 매출 2조 5,316억 원(-8.50%). <a href="https://stockanalysis.com/quote/kosdaq/247540/financials/" rel="noopener" target="_blank">원문</a></li>
-<li><strong>용어:</strong> 매출총이익률 = (매출 - 매출원가) ÷ 매출. 영업이익률 = 영업이익 ÷ 매출. 조강 = 쇳물을 굳혀 만든 첫 단계 철강. EBITDA = 영업이익 + 감가상각비(현금이 나가지 않는 비용을 더한 벌이). 순차입금 ÷ EBITDA = 빚을 벌이로 몇 년 만에 갚을 수 있나. 이 카드: 차입금(단기 7.43조 + 유동성 장기 4.64조 + 사채 9.82조 + 장기 6.56조, 리스부채 1.34조 제외) 28.45조[7][10] - 현금 7.05조 - 단기투자 8.65조[10] = 12.75조 원 ÷ EBITDA 5.99조 원[7] = 2.1배. 금융 자회사가 없어 뺀 차입금은 없음. 고로 개보수 = 용광로 내부를 새로 고치는 공사, 그동안 생산이 줄어듦.</li>
-<li><strong>연결과 업종 묶음:</strong> 연결 = 포스코홀딩스와 자회사를 한 회사처럼 합친 숫자. 점수는 지주회사 연결 숫자로 매겼음. 부문 매출은 내부거래를 빼기 전 숫자라 합계(97.29조 원)가 연결 매출보다 큼. 업종 묶음은 B(제조·장비·에너지): 매출과 이익의 중심이 철강 제조이고, 무역·LNG·리튬도 자원·소재 쪽이기 때문임.</li>
-<li><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통(2026년 12월 22일 개정), 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률을 업종 묶음별 구간으로 봄. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가)과 금융 30/20/10/0% 이상, B 제조·장비·에너지 20/15/10/5% 이상, C 유통·건설·헬스케어 서비스 8/5/3/1% 이상이면 각각 20/16/12/8, 그 아래나 적자는 4. 재무 안정성: 순차입금 ÷ EBITDA(최근 4분기 또는 최근 연도) 순현금 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). EBITDA가 마이너스면 현금으로 버틸 수 있는 기간 5년 이상 16, 3~5년 12, 1~3년 8, 1년 미만 4. 금융 자회사 차입금은 뺌. 은행·보험·리츠 같은 금융사는 장기 신용등급 AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4. 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 A·금융 50/40/30/15% 이상, B 40/30/20/10% 이상, C 25/20/15/10% 이상이면 각각 10/8/6/4, 그 아래 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 최대 고객 비중 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2(공시에 10% 넘는 고객이 없으면 20% 미만으로 봄). 제품·사업 쏠림은 6-2에 글로만 둠. 성장 속도: 최근 4분기 매출 증가율(직전 4분기 대비) 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 총점 = 6칸 합(120점) × 100/120, 반올림. 근거를 못 찾은 입력은 가운데 점수(20점 축 12, 10점 칸 6)로 매기고 근거를 '추정'으로 표시. 6-2의 글로 된 리스크는 점수 미반영.</li>
-<li><strong>이 카드의 축별 숫자(2025 회계연도, 연결, 묶음 B):</strong> 성장성 4 = 매출 84.75조(2022년)[8] → 69.09조 원(2025년)[1], 연평균 -6.6%. 수익성 4 = 영업이익 1.83조 ÷ 매출 69.09조 원 = 2.6%, B 묶음 5% 미만[1]. 재무 안정성 8 = 12.75조 ÷ 5.99조 원 = 2.1배, 영업현금흐름 +4.57조 원이라 감점 없음[7][10][16]. 경쟁력 4 = 세계 조강 생산 비중 3,736만 ÷ 18억 4,890만 톤 = 2.0% → 2[11] + 매출총이익률 5.15조 ÷ 69.09조 원 = 7.4%, B 묶음 10% 미만 → 2[8]. 리스크 16 = 2021~2025년 영업적자 0번 10[8] + 최대 고객 비중 못 찾음 6 (추정). 성장 속도 8 = 2025년 4분기~2026년 3분기 매출 73.12조 원 vs 직전 4분기 70.06조 원 = +4.4%[9]. 합계 44 ÷ 120 × 100 = 37점.</li>
+<li id="fn-1"><strong>포스코 뉴스룸 「포스코홀딩스 2025년 실적 발표」:</strong> 2026-01-29. 연결 매출 69조 950억, 영업이익 1조 8,270억, 순이익 5,040억 원, 포스코 별도 매출·영업이익, 구조개편 현금 목표. <a href="https://newsroom.posco.com/kr/포스코홀딩스-2025년-실적-발표철강·에너지-사업-견/" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-2"><strong>비즈워치:</strong> 2026-01-29. 2025년 부문별(포스코·해외철강·포스코인터내셔널·포스코이앤씨·이차전지) 매출·영업이익과 증감률, 연결 매출 -4.9%. <a href="https://news.bizwatch.co.kr/article/industry/2026/01/29/0043" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-3"><strong>더팩트:</strong> 2026-01-29. 2025년 매출 -5%, 영업이익 -15.7%, 순이익 -47.4%, 2028년까지 2.8조 원 현금 확보 계획. <a href="https://news.tf.co.kr/read/economy/2287470.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-4"><strong>포스코 뉴스룸 「포스코홀딩스 3분기 실적 발표」:</strong> 2026-11-02. 3분기 매출 19조 1,410억, 영업이익 9,450억(약 +48%), 순이익 3,800억 원, 아르헨티나 2공장, 미국 셰일가스 자산 인수. <a href="https://newsroom.posco.com/kr/포스코홀딩스-3분기-실적-발표3개-분기-연속-실적-개/" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-5"><strong>지디넷코리아:</strong> 2026-11-02. 1·2분기 영업이익, 3분기 철강·이차전지 손익, 리튬 생산 목표, 광양 2고로 개보수 영향, 지분 매각 자금 계획. <a href="https://zdnet.co.kr/view?no=20261102170554" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-6"><strong>SMM(상하이유색금속망):</strong> 2026-04-27. 포스코 탄소강 판매가격 2024년 98.5만 → 2025년 92.6만 원/톤. <a href="https://news.metal.com/ko/newscontent/103877019-smm-글로벌-철강사-특집-posco-사업-실적-보고서" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-7"><strong>메리츠증권 리포트:</strong> 2026-05-04. 2025년 매출총이익 5.17조, EBITDA 5.99조(유형 상각 3.69조 + 무형 상각 0.47조), 차입금 항목, 현금, 영업현금흐름 4.57조, 설비투자 5.67조 원. <a href="https://home.imeritz.com/include/resource/research/WorkFlow/20260503115721898K_02.pdf" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-8"><strong>StockAnalysis 연간 손익계산서(S&amp;P Global 자료):</strong> 2026-11-13 갱신본. 2021~2025년 매출, 매출총이익, 영업이익, 지배주주 순이익. 이 사이트의 2025년 영업이익은 1.84조 원으로 회사 발표(1.83조 원)와 조금 다름. <a href="https://stockanalysis.com/quote/krx/005490/financials/" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-9"><strong>StockAnalysis 분기 손익계산서:</strong> 2026-11-13 갱신본. 2024년 4분기~2026년 3분기 매출·이익. <a href="https://stockanalysis.com/quote/krx/005490/financials/?p=quarterly" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-10"><strong>StockAnalysis 재무상태표·통계:</strong> 2025년 말 차입금·현금·단기투자·리스부채, 시가총액(2026-09-29 주가 30만 6,500원 기준). <a href="https://stockanalysis.com/quote/krx/005490/financials/balance-sheet/" rel="noopener" target="_blank">재무상태표</a> · <a href="https://stockanalysis.com/quote/krx/005490/statistics/" rel="noopener" target="_blank">통계</a></li>
+<li id="fn-11"><strong>세계철강협회 「World Steel in Figures 2026」:</strong> 2026년 6월. 2025년 세계 조강 생산 18억 4,890만 톤, 포스코홀딩스 3,736만 톤(8위). <a href="https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2026/" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-12"><strong>헤럴드경제:</strong> 2026-06-23. 포스코 2025년 조강 3,736만 톤 세계 8위, 현대제철 1,795만 톤 20위. <a href="https://biz.heraldcorp.com/article/10784903" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-13"><strong>CEO스코어데일리:</strong> 2026-01-30. 현대제철 2025년 연결 매출 22조 7,332억 원(-2.1%), 영업이익 2,192억 원(+37.4%). <a href="https://ceoscoredaily.com/page/view/2026013015110074424" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-14"><strong>StockAnalysis LX인터내셔널 손익계산서:</strong> 2026-08-14 갱신본. 2025년 매출 16조 7,063억 원(+0.41%). <a href="https://stockanalysis.com/quote/krx/001120/financials/income-statement/" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-15"><strong>StockAnalysis 에코프로비엠 손익계산서:</strong> 2026-08-14 갱신본. 2025년 매출 2조 5,316억 원(-8.50%). <a href="https://stockanalysis.com/quote/kosdaq/247540/financials/" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-16"><strong>용어:</strong> 매출총이익률 = (매출 - 매출원가) ÷ 매출. 영업이익률 = 영업이익 ÷ 매출. 조강 = 쇳물을 굳혀 만든 첫 단계 철강. EBITDA = 영업이익 + 감가상각비(현금이 나가지 않는 비용을 더한 벌이). 순차입금 ÷ EBITDA = 빚을 벌이로 몇 년 만에 갚을 수 있나. 이 카드: 차입금(단기 7.43조 + 유동성 장기 4.64조 + 사채 9.82조 + 장기 6.56조, 리스부채 1.34조 제외) 28.45조<a class="fnref" href="#fn-7">[7]</a><a class="fnref" href="#fn-10">[10]</a> - 현금 7.05조 - 단기투자 8.65조<a class="fnref" href="#fn-10">[10]</a> = 12.75조 원 ÷ EBITDA 5.99조 원<a class="fnref" href="#fn-7">[7]</a> = 2.1배. 금융 자회사가 없어 뺀 차입금은 없음. 고로 개보수 = 용광로 내부를 새로 고치는 공사, 그동안 생산이 줄어듦.</li>
+<li id="fn-17"><strong>연결과 업종 묶음:</strong> 연결 = 포스코홀딩스와 자회사를 한 회사처럼 합친 숫자. 점수는 지주회사 연결 숫자로 매겼음. 부문 매출은 내부거래를 빼기 전 숫자라 합계(97.29조 원)가 연결 매출보다 큼. 업종 묶음은 B(제조·장비·에너지): 매출과 이익의 중심이 철강 제조이고, 무역·LNG·리튬도 자원·소재 쪽이기 때문임.</li>
+<li id="fn-18"><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통(2026년 12월 22일 개정), 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률을 업종 묶음별 구간으로 봄. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가)과 금융 30/20/10/0% 이상, B 제조·장비·에너지 20/15/10/5% 이상, C 유통·건설·헬스케어 서비스 8/5/3/1% 이상이면 각각 20/16/12/8, 그 아래나 적자는 4. 재무 안정성: 순차입금 ÷ EBITDA(최근 4분기 또는 최근 연도) 순현금 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). EBITDA가 마이너스면 현금으로 버틸 수 있는 기간 5년 이상 16, 3~5년 12, 1~3년 8, 1년 미만 4. 금융 자회사 차입금은 뺌. 은행·보험·리츠 같은 금융사는 장기 신용등급 AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4. 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 A·금융 50/40/30/15% 이상, B 40/30/20/10% 이상, C 25/20/15/10% 이상이면 각각 10/8/6/4, 그 아래 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 최대 고객 비중 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2(공시에 10% 넘는 고객이 없으면 20% 미만으로 봄). 제품·사업 쏠림은 6-2에 글로만 둠. 성장 속도: 최근 4분기 매출 증가율(직전 4분기 대비) 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 총점 = 6칸 합(120점) × 100/120, 반올림. 근거를 못 찾은 입력은 가운데 점수(20점 축 12, 10점 칸 6)로 매기고 근거를 '추정'으로 표시. 6-2의 글로 된 리스크는 점수 미반영.</li>
+<li id="fn-19"><strong>이 카드의 축별 숫자(2025 회계연도, 연결, 묶음 B):</strong> 성장성 4 = 매출 84.75조(2022년)<a class="fnref" href="#fn-8">[8]</a> → 69.09조 원(2025년)<a class="fnref" href="#fn-1">[1]</a>, 연평균 -6.6%. 수익성 4 = 영업이익 1.83조 ÷ 매출 69.09조 원 = 2.6%, B 묶음 5% 미만<a class="fnref" href="#fn-1">[1]</a>. 재무 안정성 8 = 12.75조 ÷ 5.99조 원 = 2.1배, 영업현금흐름 +4.57조 원이라 감점 없음<a class="fnref" href="#fn-7">[7]</a><a class="fnref" href="#fn-10">[10]</a><a class="fnref" href="#fn-16">[16]</a>. 경쟁력 4 = 세계 조강 생산 비중 3,736만 ÷ 18억 4,890만 톤 = 2.0% → 2<a class="fnref" href="#fn-11">[11]</a> + 매출총이익률 5.15조 ÷ 69.09조 원 = 7.4%, B 묶음 10% 미만 → 2<a class="fnref" href="#fn-8">[8]</a>. 리스크 16 = 2021~2025년 영업적자 0번 10<a class="fnref" href="#fn-8">[8]</a> + 최대 고객 비중 못 찾음 6 (추정). 성장 속도 8 = 2025년 4분기~2026년 3분기 매출 73.12조 원 vs 직전 4분기 70.06조 원 = +4.4%<a class="fnref" href="#fn-9">[9]</a>. 합계 44 ÷ 120 × 100 = 37점.</li>
 </ol>
-<h2>찾지 못한 근거</h2>
+</section><h2>찾지 못한 근거</h2>
 <ul>
 <li><strong>최대 고객 비중:</strong> 전자공시(DART)와 미국 연차보고서(20-F)를 열 수 없어 10% 넘는 고객이 있는지 확인하지 못했음. 가운데 점수 6점을 줬음. 공시에 10% 넘는 고객이 없다고 확인되면 리스크가 20점, 총점이 40점이 됨.</li>
 <li><strong>국내 철강 점유율:</strong> 회사 단독 국내 점유율 자료를 못 찾아 세계 조강 생산 비중(2.0%)으로 매겼음.</li>
@@ -475,10 +492,25 @@
 </ul>
 
 </article>
+<aside class="fnbox" aria-label="주석"><div class="fnin"></div></aside>
 </main>
 <footer class="site"><div class="wrap">
  <p class="notice"><strong>투자 권유 아님</strong> · 점수는 <a href="../criteria.html">정해 둔 기준</a>에 따른 개인 의견이고, 숫자는 틀리거나 지난 것일 수 있음. 투자 판단과 책임은 본인에게 있음.</p>
  <p class="small">갱신 2026년 12월 23일</p>
 </div></footer>
+<script id="cardnotes-js">
+(function(){
+var sec=document.getElementById('notes'),box=document.querySelector('.fnbox'),main=document.querySelector('main.card');if(!sec||!box||!main)return;
+var ph=document.createComment('notes'),inn=box.querySelector('.fnin'),mq=window.matchMedia('(min-width:1200px)');
+sec.parentNode.insertBefore(ph,sec);
+function place(){if(mq.matches){if(sec.parentNode!==inn){inn.appendChild(sec);main.classList.add('fnwide');}}else{if(sec.parentNode!==ph.parentNode){ph.parentNode.insertBefore(sec,ph.nextSibling);main.classList.remove('fnwide');}}}
+place();if(mq.addEventListener)mq.addEventListener('change',place);else mq.addListener(place);
+var t;document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.fnref');if(!a)return;var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;
+ ev.preventDefault();[].forEach.call(sec.querySelectorAll('li.hl'),function(x){x.classList.remove('hl');});li.classList.add('hl');
+ if(mq.matches){inn.scrollTo({top:li.offsetTop-inn.offsetTop-8,behavior:'smooth'});}else{li.scrollIntoView({behavior:'smooth',block:'center'});}
+ clearTimeout(t);t=setTimeout(function(){li.classList.remove('hl');},2400);});
+})();
+</script>
+<!--cardnotes-->
 </body>
 </html>

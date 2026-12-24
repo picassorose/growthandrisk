@@ -8,6 +8,23 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css?v=56c5eea8">
+<style id="cardnotes-css">
+.doc .fnref{color:inherit;text-decoration:none;font-variant-numeric:tabular-nums}
+.doc .fnref:hover{color:var(--acc);text-decoration:underline}
+.notes li.hl{background:var(--cell);box-shadow:inset 3px 0 0 var(--acc);transition:background .3s}
+.fnbox{display:none}
+@media(min-width:1200px){
+ main.card.fnwide{max-width:1240px;display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:40px;align-items:stretch}
+ main.card.fnwide>*{grid-column:1}
+ main.card.fnwide>.fnbox{display:block;grid-column:2;grid-row:1/span 20}
+ .fnbox .fnin{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px;margin-top:24px;font-size:13px;line-height:1.55}
+ .fnbox h2{font-size:15px;margin:0 0 6px;padding:0;border:0;font-weight:800}
+ .fnbox p{font-size:12px;color:var(--mut);margin:0 0 6px}
+ .fnbox ol,.fnbox ul{margin:0;padding-left:18px}
+ .fnbox li{margin:0 0 8px;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}
+ .fnbox a{color:var(--acc)}
+}
+</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -19,12 +36,12 @@
 <article class="doc">
 <h1>마벨 테크놀로지 기업분석</h1>
 <p>업데이트: 2026-12-18</p>
-<p>데이터센터용 반도체(빅테크와 함께 설계하는 맞춤형 칩, 광통신 칩, 네트워크 칩)를 파는 회사임. 2026 회계연도 매출은 81.9억 달러(약 10.83조 원)로 42.1% 늘었고, 영업이익률은 16.1%로 흑자로 돌아섰음[4].</p>
+<p>데이터센터용 반도체(빅테크와 함께 설계하는 맞춤형 칩, 광통신 칩, 네트워크 칩)를 파는 회사임. 2026 회계연도 매출은 81.9억 달러(약 10.83조 원)로 42.1% 늘었고, 영업이익률은 16.1%로 흑자로 돌아섰음<a class="fnref" href="#fn-4">[4]</a>.</p>
 <ul>
 <li><strong>분류:</strong> 미국 · 나스닥 MRVL</li>
-<li><strong>결산 기간:</strong> 2월~다음 해 1월 (2026 회계연도 = 2025년 2월~2026년 1월)[11]</li>
-<li><strong>금액:</strong> 달러 (원화) · 1달러 = 1,321.2원 (12월 10일 기준)[1]</li>
-<li><strong>숫자 기준:</strong> 회사 실적 발표문·연간 보고서(10-K)[2][3][4][5] · 최근 2027 회계연도 3분기(2026년 8~10월), 다음 4분기 발표는 2027년 3월 초 예상(날짜 미발표)</li>
+<li><strong>결산 기간:</strong> 2월~다음 해 1월 (2026 회계연도 = 2025년 2월~2026년 1월)<a class="fnref" href="#fn-11">[11]</a></li>
+<li><strong>금액:</strong> 달러 (원화) · 1달러 = 1,321.2원 (12월 10일 기준)<a class="fnref" href="#fn-1">[1]</a></li>
+<li><strong>숫자 기준:</strong> 회사 실적 발표문·연간 보고서(10-K)<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-5">[5]</a> · 최근 2027 회계연도 3분기(2026년 8~10월), 다음 4분기 발표는 2027년 3월 초 예상(날짜 미발표)</li>
 <li><strong>읽는 법:</strong> [숫자] = 주석 번호</li>
 </ul>
 <h2>이번에 달라진 점</h2>
@@ -32,7 +49,7 @@
 <li>채점 기준 변경(2026-12-22): 67점 → 73점. 쏠림을 최대 고객 비중만으로 봄(최대 고객 14% → 10점)</li>
 </ul>
 <h2>1. 마벨 테크놀로지는,</h2>
-<p>데이터센터 안에서 데이터를 옮기고 처리하는 칩을 만듦. 빅테크가 직접 쓰는 AI 칩을 함께 설계해 주고, 서버끼리 빛으로 데이터를 주고받게 하는 광통신 칩도 판매함[5][12]. 2025년 8월 차량용 이더넷 사업을 인피니언에 25억 달러(약 3.30조 원)에 팔았음[5].</p>
+<p>데이터센터 안에서 데이터를 옮기고 처리하는 칩을 만듦. 빅테크가 직접 쓰는 AI 칩을 함께 설계해 주고, 서버끼리 빛으로 데이터를 주고받게 하는 광통신 칩도 판매함<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-12">[12]</a>. 2025년 8월 차량용 이더넷 사업을 인피니언에 25억 달러(약 3.30조 원)에 팔았음<a class="fnref" href="#fn-5">[5]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -43,28 +60,28 @@
 <tbody>
 <tr>
 <td>매출</td>
-<td>81.95억 달러 (약 10.83조 원)[4]</td>
+<td>81.95억 달러 (약 10.83조 원)<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>영업이익</td>
-<td>13.23억 달러 (약 1.75조 원)[4]</td>
+<td>13.23억 달러 (약 1.75조 원)<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>순이익</td>
-<td>26.70억 달러 (약 3.53조 원), 사업 매각 이익 18.30억 달러 (약 2.42조 원) 포함[4]</td>
+<td>26.70억 달러 (약 3.53조 원), 사업 매각 이익 18.30억 달러 (약 2.42조 원) 포함<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>영업현금흐름</td>
-<td>17.51억 달러 (약 2.31조 원)[4]</td>
+<td>17.51억 달러 (약 2.31조 원)<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>직원</td>
-<td>7,480명 (2026년 1월 말)[5]</td>
+<td>7,480명 (2026년 1월 말)<a class="fnref" href="#fn-5">[5]</a></td>
 </tr>
 </tbody>
 </table></div>
 <h2>2. 어떻게 돈을 벌까</h2>
-<p>매출의 74%가 데이터센터에서 나옴. 최근 분기에는 84%까지 올라갔음[5][2].</p>
+<p>매출의 74%가 데이터센터에서 나옴. 최근 분기에는 84%까지 올라갔음<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-2">[2]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -109,15 +126,15 @@
 <tbody>
 <tr>
 <td>매출총이익률</td>
-<td>51.0% (2025 회계연도 41.3%)[4]</td>
+<td>51.0% (2025 회계연도 41.3%)<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>최대 직접 고객 / 최대 유통사 비중</td>
-<td>14% / 37% (2026 회계연도, 이름 비공개)[5]</td>
+<td>14% / 37% (2026 회계연도, 이름 비공개)<a class="fnref" href="#fn-5">[5]</a></td>
 </tr>
 <tr>
 <td>2027 회계연도 3분기 데이터센터</td>
-<td>26.50억 달러 (약 3.50조 원), +75%, 매출의 84%[2]</td>
+<td>26.50억 달러 (약 3.50조 원), +75%, 매출의 84%<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -166,7 +183,7 @@
 </table></div>
 <figure class="chart"><svg viewBox="0 0 760 575" role="img" aria-label="3년 영업적자 뒤 2026년 영업이익률 16.1%로 돌아섰음" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">3년 영업적자 뒤 2026년 영업이익률 16.1%로 돌아섰음</text><text data-claude-text-id="sub" x="40" y="50" fill="var(--cds-text-secondary)">회계연도: 2월~다음 해 1월</text><text data-claude-text-id="p1" x="40" y="84" font-size="13" fill="var(--cds-text-primary)">매출 (억 달러)</text><line x1="80" x2="740" y1="200" y2="200" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="revenue"><g><rect x="114" y="145.55216595485052" width="64" height="54.44783404514948" fill="var(--cds-chart-muted)"><title>2022 매출 44.6 억 달러</title></rect><text x="146" y="139.55216595485052" text-anchor="middle" fill="var(--cds-text-primary)">44.6</text><text x="146" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="246" y="127.76082977425258" width="64" height="72.23917022574742" fill="var(--cds-chart-muted)"><title>2023 매출 59.2 억 달러</title></rect><text x="278" y="121.76082977425258" text-anchor="middle" fill="var(--cds-text-primary)">59.2</text><text x="278" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="378" y="132.7882855399634" width="64" height="67.2117144600366" fill="var(--cds-chart-muted)"><title>2024 매출 55.1 억 달러</title></rect><text x="410" y="126.7882855399634" text-anchor="middle" fill="var(--cds-text-primary)">55.1</text><text x="410" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="510" y="129.62782184258694" width="64" height="70.37217815741306" fill="var(--cds-chart-muted)"><title>2025 매출 57.7 억 달러</title></rect><text x="542" y="123.62782184258694" text-anchor="middle" fill="var(--cds-text-primary)">57.7</text><text x="542" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g><g><rect x="642" y="100" width="64" height="100" fill="var(--cds-chart-categorical-1)"><title>2026 매출 82.0 억 달러</title></rect><text x="674" y="94" text-anchor="middle" fill="var(--cds-text-primary)">82.0</text><text x="674" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2026</text></g></g><text data-claude-text-id="p2" x="40" y="262" font-size="13" fill="var(--cds-text-primary)">영업이익률 (%)</text><line x1="80" x2="740" y1="334.39069836744494" y2="334.39069836744494" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="op-margin"><g><rect x="114" y="334.39069836744494" width="64" height="27.24245642063874" fill="var(--cds-chart-muted)"><title>2022 영업이익률 -7.8%</title></rect><text x="146" y="375.6331547880837" text-anchor="middle" fill="var(--cds-text-primary)">-7.8%</text></g><g><rect x="246" y="320.34795894398474" width="64" height="14.042739423460233" fill="var(--cds-chart-muted)"><title>2023 영업이익률 4.0%</title></rect><text x="278" y="314.34795894398474" text-anchor="middle" fill="var(--cds-text-primary)">4.0%</text></g><g><rect x="378" y="334.39069836744494" width="64" height="36.020604007425746" fill="var(--cds-chart-muted)"><title>2024 영업이익률 -10.3%</title></rect><text x="410" y="384.4113023748707" text-anchor="middle" fill="var(--cds-text-primary)">-10.3%</text></g><g><rect x="510" y="334.39069836744494" width="64" height="43.609301632555045" fill="var(--cds-chart-muted)"><title>2025 영업이익률 -12.5%</title></rect><text x="542" y="392" text-anchor="middle" fill="var(--cds-text-primary)">-12.5%</text></g><g><rect x="642" y="278" width="64" height="56.390698367444955" fill="var(--cds-chart-categorical-1)"><title>2026 영업이익률 16.1%</title></rect><text x="674" y="272" text-anchor="middle" fill="var(--cds-text-primary)">16.1%</text></g></g><text data-claude-text-id="p3" x="40" y="410" font-size="13" fill="var(--cds-text-primary)">순이익 (억 달러)</text><line x1="80" x2="740" y1="500.10491257285594" y2="500.10491257285594" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="net-income"><g><rect x="114" y="500.10491257285594" width="64" height="11.684707188454064" fill="var(--cds-chart-muted)"><title>2022 순이익 -4.2 억 달러</title></rect><text x="146" y="525.78961976131" text-anchor="middle" fill="var(--cds-text-primary)">-4.2</text><text x="146" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="246" y="500.10491257285594" width="64" height="4.5517624202053835" fill="var(--cds-chart-muted)"><title>2023 순이익 -1.6 억 달러</title></rect><text x="278" y="518.6566749930613" text-anchor="middle" fill="var(--cds-text-primary)">-1.6</text><text x="278" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="378" y="500.10491257285594" width="64" height="25.895087427144045" fill="var(--cds-chart-muted)"><title>2024 순이익 -9.3 억 달러</title></rect><text x="410" y="540" text-anchor="middle" fill="var(--cds-text-primary)">-9.3</text><text x="410" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="510" y="500.10491257285594" width="64" height="24.562864279766856" fill="var(--cds-chart-muted)"><title>2025 순이익 -8.8 억 달러</title></rect><text x="542" y="538.6677768526228" text-anchor="middle" fill="var(--cds-text-primary)">-8.8</text><text x="542" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g><g><rect x="642" y="426" width="64" height="74.10491257285594" fill="var(--cds-chart-categorical-1)"><title>2026 순이익 26.7 억 달러</title></rect><text x="674" y="420" text-anchor="middle" fill="var(--cds-text-primary)">26.7</text><text x="674" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2026</text></g></g></svg><figcaption>회사 실적 발표문(8-K) · 2022~2026 회계연도 · 억 달러, % · 영업이익률 = 영업이익 ÷ 매출 · 2026 순이익에 사업 매각 이익 18.3억 포함</figcaption></figure>
 
-<p>5년 중 3년(2022, 2024, 2025 회계연도)은 영업적자였음. 2026 회계연도에 흑자로 돌아섰고, 매출은 4년 새 1.8배가 됐음[4][6][7].</p>
+<p>5년 중 3년(2022, 2024, 2025 회계연도)은 영업적자였음. 2026 회계연도에 흑자로 돌아섰고, 매출은 4년 새 1.8배가 됐음<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-6">[6]</a><a class="fnref" href="#fn-7">[7]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -208,9 +225,9 @@
 </tr>
 </tbody>
 </table></div>
-<p>출처: 1분기는 상반기 누계에서 2분기를 빼서 계산[3], 나머지는 각 분기 발표문[4][3][2].</p>
+<p>출처: 1분기는 상반기 누계에서 2분기를 빼서 계산<a class="fnref" href="#fn-3">[3]</a>, 나머지는 각 분기 발표문<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-2">[2]</a>.</p>
 <h2>4. 경쟁사 비교</h2>
-<p>같은 기간(2026년 8~10월) 기준, 브로드컴 반도체 매출은 마벨 데이터센터 매출의 10배이고 증가율도 더 높음[8][2].</p>
+<p>같은 기간(2026년 8~10월) 기준, 브로드컴 반도체 매출은 마벨 데이터센터 매출의 10배이고 증가율도 더 높음<a class="fnref" href="#fn-8">[8]</a><a class="fnref" href="#fn-2">[2]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -226,8 +243,8 @@
 <td>데이터센터 (맞춤형 AI 칩·네트워크)</td>
 <td>브로드컴 (반도체 부문)</td>
 <td>2026 회계연도 4분기, 2026.8~10</td>
-<td>265.34억 달러 (약 35.06조 원) · +140%[8]</td>
-<td>데이터센터 26.50억 달러 (약 3.50조 원) · +75% (2026.8~10)[2]</td>
+<td>265.34억 달러 (약 35.06조 원) · +140%<a class="fnref" href="#fn-8">[8]</a></td>
+<td>데이터센터 26.50억 달러 (약 3.50조 원) · +75% (2026.8~10)<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -241,11 +258,11 @@
 <tbody>
 <tr>
 <td>맞춤형 AI 칩 설계 점유율</td>
-<td>마벨 약 8%, 브로드컴 약 60% (카운터포인트, 2027년 전망)[9]</td>
+<td>마벨 약 8%, 브로드컴 약 60% (카운터포인트, 2027년 전망)<a class="fnref" href="#fn-9">[9]</a></td>
 </tr>
 <tr>
 <td>브로드컴 AI 반도체 매출</td>
-<td>223억 달러 (약 29.46조 원), +245% (2026.8~10)[8]</td>
+<td>223억 달러 (약 29.46조 원), +245% (2026.8~10)<a class="fnref" href="#fn-8">[8]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -263,32 +280,32 @@
 <tr>
 <td>강점</td>
 <td>빨라지는 데이터센터 성장</td>
-<td>2분기 +46% → 3분기 +75%[3][2]</td>
+<td>2분기 +46% → 3분기 +75%<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>강점</td>
 <td>올라간 매출총이익률</td>
-<td>41.3% → 51.0% (2025 → 2026 회계연도), 4분기 회사 전망 55.3~56.3%[4][2]</td>
+<td>41.3% → 51.0% (2025 → 2026 회계연도), 4분기 회사 전망 55.3~56.3%<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>강점</td>
 <td>미국 빅테크 4곳과 맞춤형 칩 협력</td>
-<td>4곳 모두에 보조 칩 설계 확보 (기사)[10]</td>
+<td>4곳 모두에 보조 칩 설계 확보 (기사)<a class="fnref" href="#fn-10">[10]</a></td>
 </tr>
 <tr>
 <td>강점</td>
 <td>현금 창출</td>
-<td>2027 회계연도 9개월 영업현금흐름 20.20억 달러 (약 2.67조 원)[2]</td>
+<td>2027 회계연도 9개월 영업현금흐름 20.20억 달러 (약 2.67조 원)<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>약점</td>
 <td>맞춤형 칩 점유율 격차</td>
-<td>마벨 약 8% vs 브로드컴 약 60% (2027년 전망)[9]</td>
+<td>마벨 약 8% vs 브로드컴 약 60% (2027년 전망)<a class="fnref" href="#fn-9">[9]</a></td>
 </tr>
 <tr>
 <td>약점</td>
 <td>인수 무형자산 상각 부담</td>
-<td>2026 회계연도 9.42억 달러 (약 1.24조 원), 매출의 11.5%[4]</td>
+<td>2026 회계연도 9.42억 달러 (약 1.24조 원), 매출의 11.5%<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -307,22 +324,22 @@
 <tr>
 <td>2027년 3월 초 예상</td>
 <td>2027 회계연도 4분기 실적</td>
-<td>회사 전망 매출 39억 달러 ±5% (약 5.15조 원)[2]</td>
+<td>회사 전망 매출 39억 달러 ±5% (약 5.15조 원)<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>2027년 3월 초 예상</td>
 <td>데이터센터 매출이 1년 전의 2배를 넘나</td>
-<td>회사 전망: 4분기 2배 이상[2]</td>
+<td>회사 전망: 4분기 2배 이상<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>2027년 말 목표</td>
 <td>루멘텀 인수 마무리</td>
-<td>전부 주식으로 사는 계약, 2026년 11월 1일 서명[2]</td>
+<td>전부 주식으로 사는 계약, 2026년 11월 1일 서명<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>2028 회계연도 (2027.2~2028.1)</td>
 <td>회사 매출 목표</td>
-<td>220억 달러 이상 (약 29.07조 원), 10월 목표 200억 달러에서 상향 (기사)[10]</td>
+<td>220억 달러 이상 (약 29.07조 원), 10월 목표 200억 달러에서 상향 (기사)<a class="fnref" href="#fn-10">[10]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -339,27 +356,27 @@
 <tr>
 <td>2026-12-01</td>
 <td>2027 회계연도 3분기 발표</td>
-<td>매출 31.55억 달러 (약 4.17조 원), +52%[2]</td>
+<td>매출 31.55억 달러 (약 4.17조 원), +52%<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>2026-11-01</td>
 <td>루멘텀(레이저·광 부품 회사) 인수 계약</td>
-<td>전부 주식 교환, 기업가치 약 1,150억 달러 (약 151.94조 원, 기사)[2][10]</td>
+<td>전부 주식 교환, 기업가치 약 1,150억 달러 (약 151.94조 원, 기사)<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-10">[10]</a></td>
 </tr>
 <tr>
 <td>2026-10-06</td>
 <td>투자자의 날</td>
-<td>2028 회계연도 매출 목표 200억 달러 (약 26.42조 원) 제시 (기사)[10]</td>
+<td>2028 회계연도 매출 목표 200억 달러 (약 26.42조 원) 제시 (기사)<a class="fnref" href="#fn-10">[10]</a></td>
 </tr>
 <tr>
 <td>2026-08-27</td>
 <td>2027 회계연도 2분기 발표</td>
-<td>매출 27.39억 달러 (약 3.62조 원), 데이터센터 비중 79%[3]</td>
+<td>매출 27.39억 달러 (약 3.62조 원), 데이터센터 비중 79%<a class="fnref" href="#fn-3">[3]</a></td>
 </tr>
 <tr>
 <td>2025-08-14</td>
 <td>차량용 이더넷 사업 매각 완료</td>
-<td>인피니언, 현금 25억 달러 (약 3.30조 원)[5]</td>
+<td>인피니언, 현금 25억 달러 (약 3.30조 원)<a class="fnref" href="#fn-5">[5]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -377,61 +394,76 @@
 <tr>
 <td>데이터센터 쏠림</td>
 <td>큼</td>
-<td>3분기 매출의 84%, 빅테크 투자 속도에 따라 흔들릴 수 있음[2]</td>
+<td>3분기 매출의 84%, 빅테크 투자 속도에 따라 흔들릴 수 있음<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>대형 주식 인수</td>
 <td>큼</td>
-<td>루멘텀 인수, 기사 기준 기업가치 약 1,150억 달러 (약 151.94조 원), 2027년 말 마무리 목표[2][10]</td>
+<td>루멘텀 인수, 기사 기준 기업가치 약 1,150억 달러 (약 151.94조 원), 2027년 말 마무리 목표<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-10">[10]</a></td>
 </tr>
 <tr>
 <td>맞춤형 칩 점유율 하락 전망</td>
 <td>중간</td>
-<td>설계 점유율 약 8%로 내려갈 전망 (2027년)[9]</td>
+<td>설계 점유율 약 8%로 내려갈 전망 (2027년)<a class="fnref" href="#fn-9">[9]</a></td>
 </tr>
 <tr>
 <td>통신·기타 매출 감소</td>
 <td>중간</td>
-<td>3분기 5.05억 달러 (약 6,669억 원), -9%[2]</td>
+<td>3분기 5.05억 달러 (약 6,669억 원), -9%<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>늘어난 장기 차입금</td>
 <td>중간</td>
-<td>49.65억 달러 (약 6.56조 원), 2026년 10월 말 (1월 말 44.71억 달러, 약 5.91조 원)[2][4]</td>
+<td>49.65억 달러 (약 6.56조 원), 2026년 10월 말 (1월 말 44.71억 달러, 약 5.91조 원)<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 </tbody>
 </table></div>
-<h2>주석</h2>
+<section class="notes" id="notes"><h2>주석</h2>
 <ol>
-<li><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>). 전 기간 같은 환율, 다른 카드와 같은 기준.</li>
-<li><strong>2027 회계연도 3분기 실적 발표문:</strong> 2026-12-01. 3분기·9개월 매출과 이익, 사업별 매출, 10월 말 현금·차입금, 영업현금흐름, 4분기 전망, 루멘텀 인수 계약. <a href="https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction" rel="noopener" target="_blank">원문</a></li>
-<li><strong>2027 회계연도 2분기 실적 발표문(8-K 첨부):</strong> 2026-08-27. 2분기·상반기 매출, 매출총이익, 영업이익, 순이익, 사업별 매출. <a href="https://www.sec.gov/Archives/edgar/data/0001835632/000183563226000022/q227_8kx812026ex-991.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>2026 회계연도 4분기·연간 실적 발표문(8-K 첨부):</strong> 2026-03-05. 2025·2026 회계연도 매출, 매출총이익, 영업이익, 순이익, 4분기 숫자, 1월 말 현금·차입금, 영업현금흐름, 감가상각비, 인수 무형자산 상각, 사업 매각 이익. <a href="https://www.sec.gov/Archives/edgar/data/1835632/000183563226000006/q426_8kx1312026ex-991.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>2026 회계연도 연간 보고서(10-K):</strong> 2026-03-11. 사업별 연간 매출, 고객·유통사 비중, 직원 수, 인피니언 매각 조건. <a href="https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000011/mrvl-20260131.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>2024 회계연도 실적 발표문(8-K 첨부):</strong> 2024-03-07. 2023·2024 회계연도 매출, 영업이익, 순이익. <a href="https://www.sec.gov/Archives/edgar/data/1835632/000183563224000004/q424_8kx232024ex-991.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>2022 회계연도 실적 발표문(8-K 첨부):</strong> 2022-03-03. 2022 회계연도 매출, 영업손실, 순손실. <a href="https://www.sec.gov/Archives/edgar/data/1835632/000183563222000006/q422_8kx1292022ex-991.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>브로드컴 2026 회계연도 4분기 실적 발표문(8-K 첨부):</strong> 2026-12-09. 반도체 부문 매출(1년 전 110.72억 달러), AI 반도체 매출. <a href="https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>카운터포인트 리서치 AI 서버용 맞춤형 칩 보고:</strong> 2026-01-26. 설계 협력사 점유율 2027년 전망(브로드컴 약 60%, 마벨 약 8%). 현재 점유율은 공개되지 않음. <a href="https://counterpointresearch.com/en/insights/AI-Server-Compute-ASIC-Shipments-to-Triple-by-2027" rel="noopener" target="_blank">원문</a></li>
-<li><strong>퓨처럼 그룹 3분기 분석 기사:</strong> 2026-12-02. 2028 회계연도 매출 목표, 빅테크 4곳 협력, 루멘텀 인수 기업가치. <a href="https://futurumgroup.com/insights/marvell-q3-fy-2027-optical-demand-lifts-fy28-outlook-past-22b/" rel="noopener" target="_blank">원문</a></li>
-<li><strong>용어:</strong> 회계연도는 끝나는 해 이름을 땀(2026 회계연도 = 2025년 2월~2026년 1월). 매출총이익률 = (매출 − 매출원가) ÷ 매출. 영업이익률 = 영업이익 ÷ 매출. 모든 이익은 회사가 따로 조정하지 않은 회계 기준(GAAP) 숫자임.</li>
-<li><strong>용어:</strong> 맞춤형 칩(ASIC) = 특정 고객 한 곳을 위해 설계하는 칩. 광통신 칩 = 전기 신호를 빛 신호로 바꿔 서버 사이에 빠르게 보내는 칩. 통신·기타 = 2026 회계연도 4분기부터 기업 네트워크, 통신사, 가전, 차량·산업용을 묶은 항목. 유통사 = 칩을 사서 다른 회사에 되파는 중간 판매처.</li>
-<li><strong>순차입금 ÷ EBITDA (이 카드 계산):</strong> 리스 부채를 뺀 차입금 = 단기 4.998억 + 장기 39.708억 = 44.71억 달러(약 5.91조 원). 순차입금 = 44.71억 − 현금 26.388억 = 18.32억 달러(약 2.42조 원), 2026년 1월 말, 단기 투자는 따로 없음[4]. EBITDA(영업이익 + 감가상각비 + 무형자산 상각) = 13.229억 + 3.486억 + 9.42억 = 26.14억 달러(약 3.45조 원, 2026 회계연도)[4]. 18.32억 ÷ 26.14억 = 0.70배라 16점임. 2026년 10월 말 순차입금은 49.65억 − 39.22억 = 10.43억 달러(약 1.38조 원)[2].</li>
-<li><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통, 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금 ÷ EBITDA(최근 4분기 또는 최근 연도) 순현금(순차입금 0 이하) 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). EBITDA가 마이너스면 현금으로 버틸 수 있는 기간 5년 이상 16, 3~5년 12, 1~3년 8, 1년 미만 4. 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출 증가율(직전 4분기 대비) 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 총점 = 6칸 합(120점) × 100/120, 반올림. 근거를 못 찾은 입력은 그 구간의 가운데 점수(20점 축 12, 10점 칸 6)로 매기고 근거를 '추정'으로 표시. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
-<li><strong>이 카드의 축별 숫자(2026 회계연도):</strong> 성장성 12 = 매출 59.20억(2023)[6] → 81.95억 달러(2026)[4], 연평균 +11.4%. 수익성 12 = 13.23억 ÷ 81.95억 = 16.1%[4]. 재무 안정성 16 = 순차입금 ÷ EBITDA 0.70배, 영업현금흐름 +17.51억 달러[4][13]. 경쟁력 14 = 맞춤형 AI 칩 설계 점유율 약 8% → 4[9] + 매출총이익률 41.81억 ÷ 81.95억 = 51.0% → 10[4]. 리스크 6 = 2022~2026 회계연도 중 영업적자 3번(2022 −3.48억, 2024 −5.68억, 2025 −7.20억 달러) → 4[7][6][4] + 쏠림 74.4%(데이터센터 61.00억 ÷ 81.95억; 최대 유통사 37%, 최대 직접 고객 14%보다 높음) → 2[5]. 성장 속도 20 = 최근 4분기(2025.11~2026.10) 22.19억 + 83.12억 = 105.31억 달러(약 13.91조 원) vs 직전 4분기 18.17억 + 59.76억 = 77.93억 달러(약 10.30조 원), +35.1%[2][4]. 합계 80점(120점 만점) × 100/120 = 66.7 → 67점. 2026-12-22 채점 기준 변경 반영(고마진 묶음): 쏠림은 최대 고객 비중만 봄: 최대 직접 고객 14%(유통사 37%는 제외) → 10점(리스크 6→14), 제품·사업 비중은 점수에서 뺌. 합계 88점(120점 만점) × 100/120 → 73점.</li>
+<li id="fn-1"><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>). 전 기간 같은 환율, 다른 카드와 같은 기준.</li>
+<li id="fn-2"><strong>2027 회계연도 3분기 실적 발표문:</strong> 2026-12-01. 3분기·9개월 매출과 이익, 사업별 매출, 10월 말 현금·차입금, 영업현금흐름, 4분기 전망, 루멘텀 인수 계약. <a href="https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-3"><strong>2027 회계연도 2분기 실적 발표문(8-K 첨부):</strong> 2026-08-27. 2분기·상반기 매출, 매출총이익, 영업이익, 순이익, 사업별 매출. <a href="https://www.sec.gov/Archives/edgar/data/0001835632/000183563226000022/q227_8kx812026ex-991.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-4"><strong>2026 회계연도 4분기·연간 실적 발표문(8-K 첨부):</strong> 2026-03-05. 2025·2026 회계연도 매출, 매출총이익, 영업이익, 순이익, 4분기 숫자, 1월 말 현금·차입금, 영업현금흐름, 감가상각비, 인수 무형자산 상각, 사업 매각 이익. <a href="https://www.sec.gov/Archives/edgar/data/1835632/000183563226000006/q426_8kx1312026ex-991.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-5"><strong>2026 회계연도 연간 보고서(10-K):</strong> 2026-03-11. 사업별 연간 매출, 고객·유통사 비중, 직원 수, 인피니언 매각 조건. <a href="https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000011/mrvl-20260131.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-6"><strong>2024 회계연도 실적 발표문(8-K 첨부):</strong> 2024-03-07. 2023·2024 회계연도 매출, 영업이익, 순이익. <a href="https://www.sec.gov/Archives/edgar/data/1835632/000183563224000004/q424_8kx232024ex-991.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-7"><strong>2022 회계연도 실적 발표문(8-K 첨부):</strong> 2022-03-03. 2022 회계연도 매출, 영업손실, 순손실. <a href="https://www.sec.gov/Archives/edgar/data/1835632/000183563222000006/q422_8kx1292022ex-991.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-8"><strong>브로드컴 2026 회계연도 4분기 실적 발표문(8-K 첨부):</strong> 2026-12-09. 반도체 부문 매출(1년 전 110.72억 달러), AI 반도체 매출. <a href="https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-9"><strong>카운터포인트 리서치 AI 서버용 맞춤형 칩 보고:</strong> 2026-01-26. 설계 협력사 점유율 2027년 전망(브로드컴 약 60%, 마벨 약 8%). 현재 점유율은 공개되지 않음. <a href="https://counterpointresearch.com/en/insights/AI-Server-Compute-ASIC-Shipments-to-Triple-by-2027" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-10"><strong>퓨처럼 그룹 3분기 분석 기사:</strong> 2026-12-02. 2028 회계연도 매출 목표, 빅테크 4곳 협력, 루멘텀 인수 기업가치. <a href="https://futurumgroup.com/insights/marvell-q3-fy-2027-optical-demand-lifts-fy28-outlook-past-22b/" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-11"><strong>용어:</strong> 회계연도는 끝나는 해 이름을 땀(2026 회계연도 = 2025년 2월~2026년 1월). 매출총이익률 = (매출 − 매출원가) ÷ 매출. 영업이익률 = 영업이익 ÷ 매출. 모든 이익은 회사가 따로 조정하지 않은 회계 기준(GAAP) 숫자임.</li>
+<li id="fn-12"><strong>용어:</strong> 맞춤형 칩(ASIC) = 특정 고객 한 곳을 위해 설계하는 칩. 광통신 칩 = 전기 신호를 빛 신호로 바꿔 서버 사이에 빠르게 보내는 칩. 통신·기타 = 2026 회계연도 4분기부터 기업 네트워크, 통신사, 가전, 차량·산업용을 묶은 항목. 유통사 = 칩을 사서 다른 회사에 되파는 중간 판매처.</li>
+<li id="fn-13"><strong>순차입금 ÷ EBITDA (이 카드 계산):</strong> 리스 부채를 뺀 차입금 = 단기 4.998억 + 장기 39.708억 = 44.71억 달러(약 5.91조 원). 순차입금 = 44.71억 − 현금 26.388억 = 18.32억 달러(약 2.42조 원), 2026년 1월 말, 단기 투자는 따로 없음<a class="fnref" href="#fn-4">[4]</a>. EBITDA(영업이익 + 감가상각비 + 무형자산 상각) = 13.229억 + 3.486억 + 9.42억 = 26.14억 달러(약 3.45조 원, 2026 회계연도)<a class="fnref" href="#fn-4">[4]</a>. 18.32억 ÷ 26.14억 = 0.70배라 16점임. 2026년 10월 말 순차입금은 49.65억 − 39.22억 = 10.43억 달러(약 1.38조 원)<a class="fnref" href="#fn-2">[2]</a>.</li>
+<li id="fn-14"><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통, 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금 ÷ EBITDA(최근 4분기 또는 최근 연도) 순현금(순차입금 0 이하) 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). EBITDA가 마이너스면 현금으로 버틸 수 있는 기간 5년 이상 16, 3~5년 12, 1~3년 8, 1년 미만 4. 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출 증가율(직전 4분기 대비) 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 총점 = 6칸 합(120점) × 100/120, 반올림. 근거를 못 찾은 입력은 그 구간의 가운데 점수(20점 축 12, 10점 칸 6)로 매기고 근거를 '추정'으로 표시. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
+<li id="fn-15"><strong>이 카드의 축별 숫자(2026 회계연도):</strong> 성장성 12 = 매출 59.20억(2023)<a class="fnref" href="#fn-6">[6]</a> → 81.95억 달러(2026)<a class="fnref" href="#fn-4">[4]</a>, 연평균 +11.4%. 수익성 12 = 13.23억 ÷ 81.95억 = 16.1%<a class="fnref" href="#fn-4">[4]</a>. 재무 안정성 16 = 순차입금 ÷ EBITDA 0.70배, 영업현금흐름 +17.51억 달러<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-13">[13]</a>. 경쟁력 14 = 맞춤형 AI 칩 설계 점유율 약 8% → 4<a class="fnref" href="#fn-9">[9]</a> + 매출총이익률 41.81억 ÷ 81.95억 = 51.0% → 10<a class="fnref" href="#fn-4">[4]</a>. 리스크 6 = 2022~2026 회계연도 중 영업적자 3번(2022 −3.48억, 2024 −5.68억, 2025 −7.20억 달러) → 4<a class="fnref" href="#fn-7">[7]</a><a class="fnref" href="#fn-6">[6]</a><a class="fnref" href="#fn-4">[4]</a> + 쏠림 74.4%(데이터센터 61.00억 ÷ 81.95억; 최대 유통사 37%, 최대 직접 고객 14%보다 높음) → 2<a class="fnref" href="#fn-5">[5]</a>. 성장 속도 20 = 최근 4분기(2025.11~2026.10) 22.19억 + 83.12억 = 105.31억 달러(약 13.91조 원) vs 직전 4분기 18.17억 + 59.76억 = 77.93억 달러(약 10.30조 원), +35.1%<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-4">[4]</a>. 합계 80점(120점 만점) × 100/120 = 66.7 → 67점. 2026-12-22 채점 기준 변경 반영(고마진 묶음): 쏠림은 최대 고객 비중만 봄: 최대 직접 고객 14%(유통사 37%는 제외) → 10점(리스크 6→14), 제품·사업 비중은 점수에서 뺌. 합계 88점(120점 만점) × 100/120 → 73점.</li>
 </ol>
-<h2>찾지 못한 근거</h2>
+</section><h2>찾지 못한 근거</h2>
 <ul>
-<li><strong>현재 맞춤형 칩 점유율:</strong> 2025·2026년 실제 점유율은 못 찾아 카운터포인트의 2027년 전망(약 8%)을 썼음[9]. 5~15% 구간이면 점수는 같음.</li>
-<li><strong>루멘텀 인수 금액:</strong> 회사 발표문에서 금액을 확인하지 못했고, 기업가치 약 1,150억 달러는 기사 숫자임[10]. 점수 영향은 없음.</li>
+<li><strong>현재 맞춤형 칩 점유율:</strong> 2025·2026년 실제 점유율은 못 찾아 카운터포인트의 2027년 전망(약 8%)을 썼음<a class="fnref" href="#fn-9">[9]</a>. 5~15% 구간이면 점수는 같음.</li>
+<li><strong>루멘텀 인수 금액:</strong> 회사 발표문에서 금액을 확인하지 못했고, 기업가치 약 1,150억 달러는 기사 숫자임<a class="fnref" href="#fn-10">[10]</a>. 점수 영향은 없음.</li>
 <li><strong>통신·기타 비교 회사:</strong> 같은 기간 비교할 만한 회사를 정하지 못해 데이터센터만 비교했음.</li>
-<li><strong>최대 고객·유통사 이름:</strong> 연간 보고서에 이름이 없음[5]. 사업 비중(74.4%)이 더 높아 점수는 같음.</li>
+<li><strong>최대 고객·유통사 이름:</strong> 연간 보고서에 이름이 없음<a class="fnref" href="#fn-5">[5]</a>. 사업 비중(74.4%)이 더 높아 점수는 같음.</li>
 </ul>
 
 </article>
+<aside class="fnbox" aria-label="주석"><div class="fnin"></div></aside>
 </main>
 <footer class="site"><div class="wrap">
  <p class="notice"><strong>투자 권유 아님</strong> · 점수는 <a href="../criteria.html">정해 둔 기준</a>에 따른 개인 의견이고, 숫자는 틀리거나 지난 것일 수 있음. 투자 판단과 책임은 본인에게 있음.</p>
  <p class="small">갱신 2026년 12월 23일</p>
 </div></footer>
+<script id="cardnotes-js">
+(function(){
+var sec=document.getElementById('notes'),box=document.querySelector('.fnbox'),main=document.querySelector('main.card');if(!sec||!box||!main)return;
+var ph=document.createComment('notes'),inn=box.querySelector('.fnin'),mq=window.matchMedia('(min-width:1200px)');
+sec.parentNode.insertBefore(ph,sec);
+function place(){if(mq.matches){if(sec.parentNode!==inn){inn.appendChild(sec);main.classList.add('fnwide');}}else{if(sec.parentNode!==ph.parentNode){ph.parentNode.insertBefore(sec,ph.nextSibling);main.classList.remove('fnwide');}}}
+place();if(mq.addEventListener)mq.addEventListener('change',place);else mq.addListener(place);
+var t;document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.fnref');if(!a)return;var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;
+ ev.preventDefault();[].forEach.call(sec.querySelectorAll('li.hl'),function(x){x.classList.remove('hl');});li.classList.add('hl');
+ if(mq.matches){inn.scrollTo({top:li.offsetTop-inn.offsetTop-8,behavior:'smooth'});}else{li.scrollIntoView({behavior:'smooth',block:'center'});}
+ clearTimeout(t);t=setTimeout(function(){li.classList.remove('hl');},2400);});
+})();
+</script>
+<!--cardnotes-->
 </body>
 </html>

@@ -8,6 +8,23 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css?v=56c5eea8">
+<style id="cardnotes-css">
+.doc .fnref{color:inherit;text-decoration:none;font-variant-numeric:tabular-nums}
+.doc .fnref:hover{color:var(--acc);text-decoration:underline}
+.notes li.hl{background:var(--cell);box-shadow:inset 3px 0 0 var(--acc);transition:background .3s}
+.fnbox{display:none}
+@media(min-width:1200px){
+ main.card.fnwide{max-width:1240px;display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:40px;align-items:stretch}
+ main.card.fnwide>*{grid-column:1}
+ main.card.fnwide>.fnbox{display:block;grid-column:2;grid-row:1/span 20}
+ .fnbox .fnin{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px;margin-top:24px;font-size:13px;line-height:1.55}
+ .fnbox h2{font-size:15px;margin:0 0 6px;padding:0;border:0;font-weight:800}
+ .fnbox p{font-size:12px;color:var(--mut);margin:0 0 6px}
+ .fnbox ol,.fnbox ul{margin:0;padding-left:18px}
+ .fnbox li{margin:0 0 8px;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}
+ .fnbox a{color:var(--acc)}
+}
+</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -19,12 +36,12 @@
 <article class="doc">
 <h1>TSMC 기업분석</h1>
 <p>업데이트: 2026-12-13</p>
-<p>다른 회사가 설계한 반도체를 대신 만들어 주는 세계 1위 위탁생산(파운드리[7]) 회사임. 2025년 매출이 1년 새 31.6% 늘었고 영업이익률은 50.8%임[2]. 2026년 7~9월 세계 파운드리 시장 점유율은 74%임[13].</p>
+<p>다른 회사가 설계한 반도체를 대신 만들어 주는 세계 1위 위탁생산(파운드리<a class="fnref" href="#fn-7">[7]</a>) 회사임. 2025년 매출이 1년 새 31.6% 늘었고 영업이익률은 50.8%임<a class="fnref" href="#fn-2">[2]</a>. 2026년 7~9월 세계 파운드리 시장 점유율은 74%임<a class="fnref" href="#fn-13">[13]</a>.</p>
 <ul>
-<li><strong>분류:</strong> 미국 · 뉴욕증권거래소 TSM (대만 본사, 대만증권거래소 2330 원주의 주식예탁증서[8])</li>
+<li><strong>분류:</strong> 미국 · 뉴욕증권거래소 TSM (대만 본사, 대만증권거래소 2330 원주의 주식예탁증서<a class="fnref" href="#fn-8">[8]</a>)</li>
 <li><strong>결산 기간:</strong> 1월~12월. 최근 마감 = 2025년, 2026년은 7~9월(3분기)까지 발표</li>
-<li><strong>금액:</strong> 대만달러 (원화) · 1대만달러 = 40.03원 · 1달러 = 1,321.2원 (12월 9~10일 기준)[1]</li>
-<li><strong>숫자 기준:</strong> TSMC 분기 경영보고서[2][3][4][5][6] · 최근 2026년 7~9월, 다음 2027년 1월 중순 예상</li>
+<li><strong>금액:</strong> 대만달러 (원화) · 1대만달러 = 40.03원 · 1달러 = 1,321.2원 (12월 9~10일 기준)<a class="fnref" href="#fn-1">[1]</a></li>
+<li><strong>숫자 기준:</strong> TSMC 분기 경영보고서<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-6">[6]</a> · 최근 2026년 7~9월, 다음 2027년 1월 중순 예상</li>
 <li><strong>읽는 법:</strong> [숫자] = 주석 번호</li>
 </ul>
 <h2>이번에 달라진 점</h2>
@@ -32,33 +49,33 @@
 <li>채점 기준 변경(2026-12-22): 88점 → 93점. 쏠림을 최대 고객 비중만으로 봄(최대 고객 19% → 10점)</li>
 </ul>
 <h2>1. TSMC는,</h2>
-<p>엔비디아·애플·AMD·브로드컴 같은 회사가 설계한 칩을 대만 공장에서 만들어 줌. 자기 이름으로 칩을 팔지 않아 고객과 경쟁하지 않음. 가장 앞선 공정(2·3나노[20])을 대량으로 돌릴 수 있는 사실상 유일한 회사임.</p>
+<p>엔비디아·애플·AMD·브로드컴 같은 회사가 설계한 칩을 대만 공장에서 만들어 줌. 자기 이름으로 칩을 팔지 않아 고객과 경쟁하지 않음. 가장 앞선 공정(2·3나노<a class="fnref" href="#fn-20">[20]</a>)을 대량으로 돌릴 수 있는 사실상 유일한 회사임.</p>
 <div class="tbl"><table>
 <thead><tr><th>2025년</th><th>숫자</th></tr></thead>
 <tbody>
-<tr><td>매출</td><td>3조 8,090억 대만달러 (152.48조 원), 1년 새 +31.6%[2]</td></tr>
-<tr><td>영업이익[10]</td><td>1조 9,361억 대만달러 (77.50조 원)[2]</td></tr>
-<tr><td>순이익</td><td>1조 7,179억 대만달러 (68.77조 원)[2]</td></tr>
-<tr><td>2026년 7~9월 매출</td><td>1조 4,942억 대만달러 (59.81조 원), 1년 새 +50.9%[3]</td></tr>
-<tr><td>매출 중 북미 고객</td><td>79% (2026년 7~9월)[3]</td></tr>
-<tr><td>시가총액</td><td>약 1.68조 달러 (약 2,222조 원, 2026년 12월 10일 종가로 작성자 계산)[19]</td></tr>
+<tr><td>매출</td><td>3조 8,090억 대만달러 (152.48조 원), 1년 새 +31.6%<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>영업이익<a class="fnref" href="#fn-10">[10]</a></td><td>1조 9,361억 대만달러 (77.50조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>순이익</td><td>1조 7,179억 대만달러 (68.77조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>2026년 7~9월 매출</td><td>1조 4,942억 대만달러 (59.81조 원), 1년 새 +50.9%<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>매출 중 북미 고객</td><td>79% (2026년 7~9월)<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>시가총액</td><td>약 1.68조 달러 (약 2,222조 원, 2026년 12월 10일 종가로 작성자 계산)<a class="fnref" href="#fn-19">[19]</a></td></tr>
 </tbody>
 </table></div>
 <h2>2. 어떻게 돈을 벌까</h2>
-<p>고객이 설계한 칩을 웨이퍼(칩을 새기는 원판)에 만들어 팔고, 칩 여러 개를 하나로 묶는 패키징(CoWoS[22])도 해줌. 매출의 절반 이상이 AI·데이터센터용 칩(HPC[21])이고, 그 비중이 빠르게 커지고 있음.</p>
+<p>고객이 설계한 칩을 웨이퍼(칩을 새기는 원판)에 만들어 팔고, 칩 여러 개를 하나로 묶는 패키징(CoWoS<a class="fnref" href="#fn-22">[22]</a>)도 해줌. 매출의 절반 이상이 AI·데이터센터용 칩(HPC<a class="fnref" href="#fn-21">[21]</a>)이고, 그 비중이 빠르게 커지고 있음.</p>
 <div class="tbl"><table>
-<thead><tr><th>용도</th><th>무엇을 만드나</th><th>2025년 비중[2]</th><th>2026년 7~9월 비중[3]</th></tr></thead>
+<thead><tr><th>용도</th><th>무엇을 만드나</th><th>2025년 비중<a class="fnref" href="#fn-2">[2]</a></th><th>2026년 7~9월 비중<a class="fnref" href="#fn-3">[3]</a></th></tr></thead>
 <tbody>
-<tr><td>HPC[21]</td><td>AI 가속기(GPU·맞춤 AI 칩), 서버 CPU, 네트워크 칩</td><td>58%</td><td>68%</td></tr>
+<tr><td>HPC<a class="fnref" href="#fn-21">[21]</a></td><td>AI 가속기(GPU·맞춤 AI 칩), 서버 CPU, 네트워크 칩</td><td>58%</td><td>68%</td></tr>
 <tr><td>스마트폰</td><td>스마트폰 두뇌(AP)·통신 칩</td><td>29%</td><td>21%</td></tr>
 <tr><td>사물인터넷</td><td>웨어러블·가전용 칩</td><td>5%</td><td>4%</td></tr>
 <tr><td>자동차</td><td>차량용 칩</td><td>5%</td><td>4%</td></tr>
 <tr><td>기타</td><td>디지털 가전 등</td><td>3%</td><td>3%</td></tr>
 </tbody>
 </table></div>
-<p>더 작은 공정일수록 비싸고 만들 수 있는 회사가 적음. 7나노 이하 앞선 공정이 웨이퍼 매출의 79%임[3].</p>
+<p>더 작은 공정일수록 비싸고 만들 수 있는 회사가 적음. 7나노 이하 앞선 공정이 웨이퍼 매출의 79%임<a class="fnref" href="#fn-3">[3]</a>.</p>
 <div class="tbl"><table>
-<thead><tr><th>공정[20]</th><th>2025년 7~9월</th><th>2026년 7~9월</th></tr></thead>
+<thead><tr><th>공정<a class="fnref" href="#fn-20">[20]</a></th><th>2025년 7~9월</th><th>2026년 7~9월</th></tr></thead>
 <tbody>
 <tr><td>2나노</td><td>0%</td><td>8%</td></tr>
 <tr><td>3나노</td><td>23%</td><td>33%</td></tr>
@@ -67,7 +84,7 @@
 <tr><td>16나노 이상</td><td>26%</td><td>21%</td></tr>
 </tbody>
 </table></div>
-<p>출처: 2026년 3분기 경영보고서, 웨이퍼 매출 기준[3]</p>
+<p>출처: 2026년 3분기 경영보고서, 웨이퍼 매출 기준<a class="fnref" href="#fn-3">[3]</a></p>
 <h2>3. 성적표 : 93점</h2><p class="crit"><a href="../criteria.html">채점 기준 보기 →</a><a class="cmpl" href="../compare.html?a=tsm">다른 회사와 비교 →</a></p>
 <figure class="chart"><svg viewBox="0 0 760 500" role="img" aria-label="TSMC 능력치" font-size="13"><text data-claude-text-id="title" x="40" y="30" font-size="16" fill="var(--cds-text-primary)">TSMC 능력치</text><text x="40" y="54" font-size="15" fill="var(--cds-text-primary)">총점 93 / 100 (112 / 120)</text><text data-claude-text-id="note" x="40" y="76" fill="var(--cds-text-secondary)">개인의견 · 축마다 20점 · 2025년 기준, 성장 속도는 2025년 10월~2026년 9월</text><g data-claude-anchor="grid"><polygon points="380,257 404.24871130596426,271 404.24871130596426,299 380,313 355.75128869403574,299 355.75128869403574,271" fill="none" stroke="var(--cds-chart-grid)"></polygon><polygon points="380,229 428.4974226119286,257 428.4974226119286,313 380,341 331.5025773880714,313 331.5025773880714,257" fill="none" stroke="var(--cds-chart-grid)"></polygon><polygon points="380,201 452.74613391789285,243 452.74613391789285,327 380,369 307.25386608210715,327 307.25386608210715,243" fill="none" stroke="var(--cds-chart-grid)"></polygon><polygon points="380,173 476.99484522385717,229 476.99484522385717,341 380,397 283.00515477614283,341 283.0051547761429,229" fill="none" stroke="var(--cds-chart-grid)"></polygon><polygon points="380,145 501.24355652982143,215 501.24355652982143,355 380,425 258.75644347017857,355 258.7564434701786,215" fill="none" stroke="var(--cds-chart-grid)"></polygon><line x1="380" y1="285" x2="380" y2="145" stroke="var(--cds-chart-grid)"></line><line x1="380" y1="285" x2="501.24355652982143" y2="215" stroke="var(--cds-chart-grid)"></line><line x1="380" y1="285" x2="501.24355652982143" y2="355" stroke="var(--cds-chart-grid)"></line><line x1="380" y1="285" x2="380" y2="425" stroke="var(--cds-chart-grid)"></line><line x1="380" y1="285" x2="258.75644347017857" y2="355" stroke="var(--cds-chart-grid)"></line><line x1="380" y1="285" x2="258.7564434701786" y2="215" stroke="var(--cds-chart-grid)"></line></g><g data-claude-anchor="scores"><polygon points="380,201 501.24355652982143,215 501.24355652982143,355 380,425 258.75644347017857,355 258.7564434701786,215" fill="var(--cds-chart-categorical-1)" fill-opacity="0.25" stroke="var(--cds-chart-categorical-1)" stroke-width="2"></polygon><circle cx="380" cy="201" r="4" fill="var(--cds-chart-categorical-1)"><title>성장성: 12/20 · 2022→2025년 매출 연평균 증가율 18.9%</title></circle><circle cx="501.24355652982143" cy="215" r="4" fill="var(--cds-chart-categorical-1)"><title>수익성: 20/20 · 2025년 영업이익 1조 9,361억 대만달러, 영업이익률 50.8%</title></circle><circle cx="501.24355652982143" cy="355" r="4" fill="var(--cds-chart-categorical-1)"><title>재무 안정성: 20/20 · 2025년 말 현금·유가증권 3조 686억 − 차입금 1조 330억 대만달러 = 순현금 2조 356억 대만달러, 영업현금흐름 +2조 2,750억 대만달러</title></circle><circle cx="380" cy="425" r="4" fill="var(--cds-chart-categorical-1)"><title>경쟁력: 20/20 · 파운드리 점유율 74% 10점 + 매출총이익률 59.9% 10점</title></circle><circle cx="258.75644347017857" cy="355" r="4" fill="var(--cds-chart-categorical-1)"><title>리스크: 20/20 · 2021~2025년 영업적자 0번 10점 + HPC 매출 비중 58% 4점 · 2026-12-22 기준 변경</title></circle><circle cx="258.7564434701786" cy="215" r="4" fill="var(--cds-chart-categorical-1)"><title>성장 속도: 20/20 · 2025년 10월~2026년 9월 매출 4조 9,448억 대만달러, 직전 4분기 3조 6,314억 대만달러 대비 +36.2%</title></circle></g><g data-claude-anchor="axis-labels"><g><text x="380" y="117" text-anchor="middle" fill="var(--cds-text-primary)" font-size="14">성장성</text><text x="380" y="134" text-anchor="middle" fill="var(--cds-text-secondary)">12/20 · 3년 매출 연평균 +18.9%</text></g><g><text x="525.4922678357857" y="201.00000000000003" text-anchor="start" fill="var(--cds-text-primary)" font-size="14">수익성</text><text x="525.4922678357857" y="218.00000000000003" text-anchor="start" fill="var(--cds-text-secondary)">20/20 · 영업이익률 50.8%</text></g><g><text x="525.4922678357857" y="369" text-anchor="start" fill="var(--cds-text-primary)" font-size="14">재무 안정성</text><text x="525.4922678357857" y="386" text-anchor="start" fill="var(--cds-text-secondary)">20/20 · 순현금 2조 356억 대만달러</text></g><g><text x="380" y="453" text-anchor="middle" fill="var(--cds-text-primary)" font-size="14">경쟁력</text><text x="380" y="470" text-anchor="middle" fill="var(--cds-text-secondary)">20/20 · 점유율 74% · 총이익률 59.9%</text></g><g><text x="234.5077321642143" y="369" text-anchor="end" fill="var(--cds-text-primary)" font-size="14">리스크</text><text x="234.5077321642143" y="386" text-anchor="end" fill="var(--cds-text-secondary)">20/20 · 적자 0년 · 최대 고객 19%</text></g><g><text x="234.5077321642143" y="200.99999999999997" text-anchor="end" fill="var(--cds-text-primary)" font-size="14">성장 속도</text><text x="234.5077321642143" y="217.99999999999997" text-anchor="end" fill="var(--cds-text-secondary)">20/20 · 최근 4분기 +36.2%</text></g></g></svg><figcaption>개인의견 · 2025년(1~12월) 기준, 성장 속도는 2025년 10월~2026년 9월 · 기준표 주석 23, 24</figcaption></figure>
 <div class="tbl"><table>
@@ -81,9 +98,9 @@
 <tr><td>성장 속도</td><td>20</td><td>공시</td></tr>
 </tbody>
 </table></div>
-<figure class="chart"><svg viewBox="0 0 760 575" role="img" aria-label="매출은 3년 새 1.7배, 영업이익률은 2025년 50.8%로 5년 중 가장 높음" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">매출은 3년 새 1.7배, 영업이익률은 2025년 50.8%로 5년 중 가장 높음</text><text data-claude-text-id="sub" x="40" y="50" fill="var(--cds-text-secondary)">회계연도: 1월~12월 · 1조 대만달러 = 40.03조 원</text><text data-claude-text-id="p1" x="40" y="84" font-size="13" fill="var(--cds-text-primary)">매출 (조 대만달러)</text><line x1="80" x2="740" y1="220" y2="220" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="revenue"><g><rect x="114" y="173.32404667830562" width="64" height="46.67595332169439" fill="var(--cds-chart-muted)"><title>2021년 매출 1.59조 대만달러</title></rect><text x="146" y="167.32404667830562" text-anchor="middle" fill="var(--cds-text-primary)">1.59</text><text x="146" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="153.43335477349996" width="64" height="66.56664522650004" fill="var(--cds-chart-muted)"><title>2022년 매출 2.26조 대만달러</title></rect><text x="278" y="147.43335477349996" text-anchor="middle" fill="var(--cds-text-primary)">2.26</text><text x="278" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="156.43693834420657" width="64" height="63.563061655793426" fill="var(--cds-chart-muted)"><title>2023년 매출 2.16조 대만달러</title></rect><text x="410" y="150.43693834420657" text-anchor="middle" fill="var(--cds-text-primary)">2.16</text><text x="410" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="134.89670127722138" width="64" height="85.10329872277863" fill="var(--cds-chart-muted)"><title>2024년 매출 2.89조 대만달러</title></rect><text x="542" y="128.89670127722138" text-anchor="middle" fill="var(--cds-text-primary)">2.89</text><text x="542" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="108" width="64" height="112" fill="var(--cds-chart-categorical-1)"><title>2025년 매출 3.81조 대만달러</title></rect><text x="674" y="102" text-anchor="middle" fill="var(--cds-text-primary)">3.81</text><text x="674" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g><text data-claude-text-id="p2" x="40" y="252" font-size="13" fill="var(--cds-text-primary)">영업이익률 (%)</text><line x1="80" x2="740" y1="362" y2="362" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="op-margin"><g><rect x="114" y="284.203197641456" width="64" height="77.79680235854404" fill="var(--cds-chart-muted)"><title>2021년 영업이익률 40.9%</title></rect><text x="146" y="278.203197641456" text-anchor="middle" fill="var(--cds-text-primary)">40.9%</text></g><g><rect x="246" y="267.89507440732547" width="64" height="94.10492559267455" fill="var(--cds-chart-muted)"><title>2022년 영업이익률 49.5%</title></rect><text x="278" y="261.89507440732547" text-anchor="middle" fill="var(--cds-text-primary)">49.5%</text></g><g><rect x="378" y="281.01001045454126" width="64" height="80.98998954545876" fill="var(--cds-chart-muted)"><title>2023년 영업이익률 42.6%</title></rect><text x="410" y="275.01001045454126" text-anchor="middle" fill="var(--cds-text-primary)">42.6%</text></g><g><rect x="510" y="275.21264826504415" width="64" height="86.78735173495583" fill="var(--cds-chart-muted)"><title>2024년 영업이익률 45.7%</title></rect><text x="542" y="269.21264826504415" text-anchor="middle" fill="var(--cds-text-primary)">45.7%</text></g><g><rect x="642" y="265.4254997965372" width="64" height="96.57450020346279" fill="var(--cds-chart-categorical-1)"><title>2025년 영업이익률 50.8%</title></rect><text x="674" y="259.4254997965372" text-anchor="middle" fill="var(--cds-text-primary)">50.8%</text></g></g><text data-claude-text-id="p3" x="40" y="394" font-size="13" fill="var(--cds-text-primary)">순이익 (조 대만달러)</text><line x1="80" x2="740" y1="540" y2="540" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="net-income"><g><rect x="114" y="501.8021049200177" width="64" height="38.1978950799823" fill="var(--cds-chart-muted)"><title>2021년 순이익 0.60조 대만달러</title></rect><text x="146" y="495.8021049200177" text-anchor="middle" fill="var(--cds-text-primary)">0.60</text><text x="146" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="474.909132186183" width="64" height="65.09086781381703" fill="var(--cds-chart-muted)"><title>2022년 순이익 1.02조 대만달러</title></rect><text x="278" y="468.909132186183" text-anchor="middle" fill="var(--cds-text-primary)">1.02</text><text x="278" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="486.3088225021538" width="64" height="53.69117749784618" fill="var(--cds-chart-muted)"><title>2023년 순이익 0.84조 대만달러</title></rect><text x="410" y="480.3088225021538" text-anchor="middle" fill="var(--cds-text-primary)">0.84</text><text x="410" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="464.87269192260226" width="64" height="75.12730807739773" fill="var(--cds-chart-muted)"><title>2024년 순이익 1.17조 대만달러</title></rect><text x="542" y="458.87269192260226" text-anchor="middle" fill="var(--cds-text-primary)">1.17</text><text x="542" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="430" width="64" height="110.00000000000001" fill="var(--cds-chart-categorical-1)"><title>2025년 순이익 1.72조 대만달러</title></rect><text x="674" y="424" text-anchor="middle" fill="var(--cds-text-primary)">1.72</text><text x="674" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g></svg><figcaption>TSMC 경영보고서[2][5][6] · 2021~2025년 · 조 대만달러, % · 영업이익률 = 영업이익 ÷ 매출</figcaption></figure>
-<p>2023년은 매출이 1년 새 4.5% 줄어 3년 연평균 증가율(18.9%)을 끌어내렸음[5]. 2026년 1~9월 매출은 1년 새 +41.1%임(작성자 계산)[2][3][4].</p>
-<p>2026년 분기별[2][3][4] · 2026년 10~12월 회사 전망 매출 523억~543억 달러 (69.10조~71.74조 원)[16]</p>
+<figure class="chart"><svg viewBox="0 0 760 575" role="img" aria-label="매출은 3년 새 1.7배, 영업이익률은 2025년 50.8%로 5년 중 가장 높음" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">매출은 3년 새 1.7배, 영업이익률은 2025년 50.8%로 5년 중 가장 높음</text><text data-claude-text-id="sub" x="40" y="50" fill="var(--cds-text-secondary)">회계연도: 1월~12월 · 1조 대만달러 = 40.03조 원</text><text data-claude-text-id="p1" x="40" y="84" font-size="13" fill="var(--cds-text-primary)">매출 (조 대만달러)</text><line x1="80" x2="740" y1="220" y2="220" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="revenue"><g><rect x="114" y="173.32404667830562" width="64" height="46.67595332169439" fill="var(--cds-chart-muted)"><title>2021년 매출 1.59조 대만달러</title></rect><text x="146" y="167.32404667830562" text-anchor="middle" fill="var(--cds-text-primary)">1.59</text><text x="146" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="153.43335477349996" width="64" height="66.56664522650004" fill="var(--cds-chart-muted)"><title>2022년 매출 2.26조 대만달러</title></rect><text x="278" y="147.43335477349996" text-anchor="middle" fill="var(--cds-text-primary)">2.26</text><text x="278" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="156.43693834420657" width="64" height="63.563061655793426" fill="var(--cds-chart-muted)"><title>2023년 매출 2.16조 대만달러</title></rect><text x="410" y="150.43693834420657" text-anchor="middle" fill="var(--cds-text-primary)">2.16</text><text x="410" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="134.89670127722138" width="64" height="85.10329872277863" fill="var(--cds-chart-muted)"><title>2024년 매출 2.89조 대만달러</title></rect><text x="542" y="128.89670127722138" text-anchor="middle" fill="var(--cds-text-primary)">2.89</text><text x="542" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="108" width="64" height="112" fill="var(--cds-chart-categorical-1)"><title>2025년 매출 3.81조 대만달러</title></rect><text x="674" y="102" text-anchor="middle" fill="var(--cds-text-primary)">3.81</text><text x="674" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g><text data-claude-text-id="p2" x="40" y="252" font-size="13" fill="var(--cds-text-primary)">영업이익률 (%)</text><line x1="80" x2="740" y1="362" y2="362" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="op-margin"><g><rect x="114" y="284.203197641456" width="64" height="77.79680235854404" fill="var(--cds-chart-muted)"><title>2021년 영업이익률 40.9%</title></rect><text x="146" y="278.203197641456" text-anchor="middle" fill="var(--cds-text-primary)">40.9%</text></g><g><rect x="246" y="267.89507440732547" width="64" height="94.10492559267455" fill="var(--cds-chart-muted)"><title>2022년 영업이익률 49.5%</title></rect><text x="278" y="261.89507440732547" text-anchor="middle" fill="var(--cds-text-primary)">49.5%</text></g><g><rect x="378" y="281.01001045454126" width="64" height="80.98998954545876" fill="var(--cds-chart-muted)"><title>2023년 영업이익률 42.6%</title></rect><text x="410" y="275.01001045454126" text-anchor="middle" fill="var(--cds-text-primary)">42.6%</text></g><g><rect x="510" y="275.21264826504415" width="64" height="86.78735173495583" fill="var(--cds-chart-muted)"><title>2024년 영업이익률 45.7%</title></rect><text x="542" y="269.21264826504415" text-anchor="middle" fill="var(--cds-text-primary)">45.7%</text></g><g><rect x="642" y="265.4254997965372" width="64" height="96.57450020346279" fill="var(--cds-chart-categorical-1)"><title>2025년 영업이익률 50.8%</title></rect><text x="674" y="259.4254997965372" text-anchor="middle" fill="var(--cds-text-primary)">50.8%</text></g></g><text data-claude-text-id="p3" x="40" y="394" font-size="13" fill="var(--cds-text-primary)">순이익 (조 대만달러)</text><line x1="80" x2="740" y1="540" y2="540" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="net-income"><g><rect x="114" y="501.8021049200177" width="64" height="38.1978950799823" fill="var(--cds-chart-muted)"><title>2021년 순이익 0.60조 대만달러</title></rect><text x="146" y="495.8021049200177" text-anchor="middle" fill="var(--cds-text-primary)">0.60</text><text x="146" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="474.909132186183" width="64" height="65.09086781381703" fill="var(--cds-chart-muted)"><title>2022년 순이익 1.02조 대만달러</title></rect><text x="278" y="468.909132186183" text-anchor="middle" fill="var(--cds-text-primary)">1.02</text><text x="278" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="486.3088225021538" width="64" height="53.69117749784618" fill="var(--cds-chart-muted)"><title>2023년 순이익 0.84조 대만달러</title></rect><text x="410" y="480.3088225021538" text-anchor="middle" fill="var(--cds-text-primary)">0.84</text><text x="410" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="464.87269192260226" width="64" height="75.12730807739773" fill="var(--cds-chart-muted)"><title>2024년 순이익 1.17조 대만달러</title></rect><text x="542" y="458.87269192260226" text-anchor="middle" fill="var(--cds-text-primary)">1.17</text><text x="542" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="430" width="64" height="110.00000000000001" fill="var(--cds-chart-categorical-1)"><title>2025년 순이익 1.72조 대만달러</title></rect><text x="674" y="424" text-anchor="middle" fill="var(--cds-text-primary)">1.72</text><text x="674" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g></svg><figcaption>TSMC 경영보고서<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-6">[6]</a> · 2021~2025년 · 조 대만달러, % · 영업이익률 = 영업이익 ÷ 매출</figcaption></figure>
+<p>2023년은 매출이 1년 새 4.5% 줄어 3년 연평균 증가율(18.9%)을 끌어내렸음<a class="fnref" href="#fn-5">[5]</a>. 2026년 1~9월 매출은 1년 새 +41.1%임(작성자 계산)<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-4">[4]</a>.</p>
+<p>2026년 분기별<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-4">[4]</a> · 2026년 10~12월 회사 전망 매출 523억~543억 달러 (69.10조~71.74조 원)<a class="fnref" href="#fn-16">[16]</a></p>
 <div class="tbl"><table>
 <thead><tr><th>분기</th><th>매출</th><th>매출총이익률</th><th>영업이익률</th><th>순이익</th></tr></thead>
 <tbody>
@@ -94,22 +111,22 @@
 </tbody>
 </table></div>
 <h2>4. 경쟁사 비교</h2>
-<p>같은 달 기준 (2026년 7~9월). TSMC 매출이 2위 삼성전자 파운드리의 약 14배임[13].</p>
+<p>같은 달 기준 (2026년 7~9월). TSMC 매출이 2위 삼성전자 파운드리의 약 14배임<a class="fnref" href="#fn-13">[13]</a>.</p>
 <div class="tbl"><table>
 <thead><tr><th>비교 회사</th><th>결산 기간</th><th>비교 회사 파운드리 매출 · 점유율</th><th>TSMC 같은 기간</th></tr></thead>
 <tbody>
-<tr><td>삼성전자 파운드리[13]</td><td>2026년 7~9월 (1~12월 결산, 3분기)</td><td>34.3억 달러 (4.53조 원) · 5.4%, 직전 분기보다 +5.2% (트렌드포스 추정)</td><td>467억 달러 (61.70조 원) · 74%, 직전 분기보다 +16.2%</td></tr>
-<tr><td>SMIC (중국)[13]</td><td>2026년 7~9월 (1~12월 결산, 3분기)</td><td>31.9억 달러 (4.21조 원) · 5.1%, 직전 분기보다 +6.1%</td><td>위와 같음</td></tr>
-<tr><td>인텔 파운드리[14]</td><td>2026년 9월 26일 마감 인텔 3분기</td><td>67억 달러 (8.85조 원), 1년 새 +58% · 영업손실 18.5억 달러 (2.45조 원)</td><td>467.2억 달러 (61.73조 원), 1년 새 +41.2%[3]</td></tr>
+<tr><td>삼성전자 파운드리<a class="fnref" href="#fn-13">[13]</a></td><td>2026년 7~9월 (1~12월 결산, 3분기)</td><td>34.3억 달러 (4.53조 원) · 5.4%, 직전 분기보다 +5.2% (트렌드포스 추정)</td><td>467억 달러 (61.70조 원) · 74%, 직전 분기보다 +16.2%</td></tr>
+<tr><td>SMIC (중국)<a class="fnref" href="#fn-13">[13]</a></td><td>2026년 7~9월 (1~12월 결산, 3분기)</td><td>31.9억 달러 (4.21조 원) · 5.1%, 직전 분기보다 +6.1%</td><td>위와 같음</td></tr>
+<tr><td>인텔 파운드리<a class="fnref" href="#fn-14">[14]</a></td><td>2026년 9월 26일 마감 인텔 3분기</td><td>67억 달러 (8.85조 원), 1년 새 +58% · 영업손실 18.5억 달러 (2.45조 원)</td><td>467.2억 달러 (61.73조 원), 1년 새 +41.2%<a class="fnref" href="#fn-3">[3]</a></td></tr>
 </tbody>
 </table></div>
 <div class="tbl"><table>
 <thead><tr><th>참고</th><th>내용</th></tr></thead>
 <tbody>
-<tr><td>영업이익률 (같은 분기)</td><td>TSMC 58.7%[3], 인텔 파운드리 −27.7% (작성자 계산: 영업손실 ÷ 매출)[14]</td></tr>
-<tr><td>인텔 파운드리 매출</td><td>인텔 자기 제품을 만들어 준 몫이 들어 있어 외부 고객 매출과 바로 비교하기 어려움. 트렌드포스 10위 안에도 없음[13]</td></tr>
-<tr><td>삼성전자 파운드리 이익</td><td>삼성전자는 파운드리만의 매출·이익을 따로 공시하지 않음. 7~9월 매출 증가는 자사 HBM4용 4나노 베이스 다이 생산 덕분이라는 분석임[13]</td></tr>
-<tr><td>상위 10개 합계</td><td>609.4억 달러 (80.51조 원), 직전 분기보다 +13.9%[13]</td></tr>
+<tr><td>영업이익률 (같은 분기)</td><td>TSMC 58.7%<a class="fnref" href="#fn-3">[3]</a>, 인텔 파운드리 −27.7% (작성자 계산: 영업손실 ÷ 매출)<a class="fnref" href="#fn-14">[14]</a></td></tr>
+<tr><td>인텔 파운드리 매출</td><td>인텔 자기 제품을 만들어 준 몫이 들어 있어 외부 고객 매출과 바로 비교하기 어려움. 트렌드포스 10위 안에도 없음<a class="fnref" href="#fn-13">[13]</a></td></tr>
+<tr><td>삼성전자 파운드리 이익</td><td>삼성전자는 파운드리만의 매출·이익을 따로 공시하지 않음. 7~9월 매출 증가는 자사 HBM4용 4나노 베이스 다이 생산 덕분이라는 분석임<a class="fnref" href="#fn-13">[13]</a></td></tr>
+<tr><td>상위 10개 합계</td><td>609.4억 달러 (80.51조 원), 직전 분기보다 +13.9%<a class="fnref" href="#fn-13">[13]</a></td></tr>
 </tbody>
 </table></div>
 <h2>5. 핵심 경쟁력</h2>
@@ -117,13 +134,13 @@
 <div class="tbl"><table>
 <thead><tr><th>구분</th><th>내용</th><th>숫자 근거</th></tr></thead>
 <tbody>
-<tr><td>강점</td><td>압도적 점유율</td><td>세계 파운드리 점유율 74%, 직전 분기 72.5%에서 상승 (2026년 7~9월)[13]</td></tr>
-<tr><td>강점</td><td>앞선 공정</td><td>7나노 이하가 웨이퍼 매출의 79%. 2나노는 출시 두 분기 만에 8%[3]</td></tr>
-<tr><td>강점</td><td>이익률</td><td>2025년 매출총이익률 59.9%, 영업이익률 50.8%. 2026년 7~9월은 66.4%, 58.7%[2][3]</td></tr>
-<tr><td>강점</td><td>현금</td><td>2025년 영업현금흐름 2조 2,750억 대만달러 (91.07조 원), 설비투자 1조 2,724억 대만달러 (50.93조 원)[2][12]. 2026년 9월 말 현금·유가증권 4조 170억 대만달러 (160.80조 원)[3]</td></tr>
-<tr><td>강점</td><td>수요 &gt; 공급</td><td>회사는 수요가 공급 능력을 크게 넘는다고 설명. 2026년 매출 전망을 달러 기준 약 +44%로 올림[16][26]</td></tr>
-<tr><td>약점</td><td>HPC 쏠림</td><td>HPC 비중 2025년 58% → 2026년 7~9월 68%[2][3]</td></tr>
-<tr><td>약점</td><td>대만 집중</td><td>짓고 있는 공장 약 20개 중 대만 13개, 해외 5~6개[26]</td></tr>
+<tr><td>강점</td><td>압도적 점유율</td><td>세계 파운드리 점유율 74%, 직전 분기 72.5%에서 상승 (2026년 7~9월)<a class="fnref" href="#fn-13">[13]</a></td></tr>
+<tr><td>강점</td><td>앞선 공정</td><td>7나노 이하가 웨이퍼 매출의 79%. 2나노는 출시 두 분기 만에 8%<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>강점</td><td>이익률</td><td>2025년 매출총이익률 59.9%, 영업이익률 50.8%. 2026년 7~9월은 66.4%, 58.7%<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>강점</td><td>현금</td><td>2025년 영업현금흐름 2조 2,750억 대만달러 (91.07조 원), 설비투자 1조 2,724억 대만달러 (50.93조 원)<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-12">[12]</a>. 2026년 9월 말 현금·유가증권 4조 170억 대만달러 (160.80조 원)<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>강점</td><td>수요 &gt; 공급</td><td>회사는 수요가 공급 능력을 크게 넘는다고 설명. 2026년 매출 전망을 달러 기준 약 +44%로 올림<a class="fnref" href="#fn-16">[16]</a><a class="fnref" href="#fn-26">[26]</a></td></tr>
+<tr><td>약점</td><td>HPC 쏠림</td><td>HPC 비중 2025년 58% → 2026년 7~9월 68%<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>약점</td><td>대만 집중</td><td>짓고 있는 공장 약 20개 중 대만 13개, 해외 5~6개<a class="fnref" href="#fn-26">[26]</a></td></tr>
 </tbody>
 </table></div>
 <h2>6. Check point &amp; Risk</h2>
@@ -132,23 +149,23 @@
 <div class="tbl"><table>
 <thead><tr><th>언제</th><th>무엇</th><th>지금 숫자</th></tr></thead>
 <tbody>
-<tr><td>2027년 1월 10일 전후</td><td>12월 매출 발표</td><td>11월 매출 5,619억 대만달러 (22.49조 원), 1년 새 +63.5%[17]</td></tr>
-<tr><td>2027년 1월 14일 예상 (회사 미확정)</td><td>2026년 10~12월 실적</td><td>회사 전망 매출 523억~543억 달러 (69.10조~71.74조 원), 매출총이익률 65~67%[16]</td></tr>
-<tr><td>2027년 1월 실적 발표 때</td><td>2027년 설비투자 계획</td><td>2026년 계획 600억~640억 달러 (79.27조~84.56조 원), 9월까지 406.4억 달러 (53.69조 원) 집행[16]</td></tr>
-<tr><td>2027년 동안</td><td>2나노 생산능력 2배 이상, 다음 공정 A14 시험 생산 (양산 2028년)</td><td>2나노 비중 웨이퍼 매출의 8% (2026년 7~9월)[3][26]</td></tr>
-<tr><td>2027년 7~9월</td><td>미국 애리조나 2공장 양산</td><td>애리조나 전체 계획 2,650억 달러 (350.12조 원)[16]</td></tr>
-<tr><td>2027년 4월 8일</td><td>2026년 7~9월분 배당 지급</td><td>주당 9.0대만달러 (360원), 배당락 3월 11일[18]</td></tr>
+<tr><td>2027년 1월 10일 전후</td><td>12월 매출 발표</td><td>11월 매출 5,619억 대만달러 (22.49조 원), 1년 새 +63.5%<a class="fnref" href="#fn-17">[17]</a></td></tr>
+<tr><td>2027년 1월 14일 예상 (회사 미확정)</td><td>2026년 10~12월 실적</td><td>회사 전망 매출 523억~543억 달러 (69.10조~71.74조 원), 매출총이익률 65~67%<a class="fnref" href="#fn-16">[16]</a></td></tr>
+<tr><td>2027년 1월 실적 발표 때</td><td>2027년 설비투자 계획</td><td>2026년 계획 600억~640억 달러 (79.27조~84.56조 원), 9월까지 406.4억 달러 (53.69조 원) 집행<a class="fnref" href="#fn-16">[16]</a></td></tr>
+<tr><td>2027년 동안</td><td>2나노 생산능력 2배 이상, 다음 공정 A14 시험 생산 (양산 2028년)</td><td>2나노 비중 웨이퍼 매출의 8% (2026년 7~9월)<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-26">[26]</a></td></tr>
+<tr><td>2027년 7~9월</td><td>미국 애리조나 2공장 양산</td><td>애리조나 전체 계획 2,650억 달러 (350.12조 원)<a class="fnref" href="#fn-16">[16]</a></td></tr>
+<tr><td>2027년 4월 8일</td><td>2026년 7~9월분 배당 지급</td><td>주당 9.0대만달러 (360원), 배당락 3월 11일<a class="fnref" href="#fn-18">[18]</a></td></tr>
 </tbody>
 </table></div>
 <p>최근 있었던 일</p>
 <div class="tbl"><table>
 <thead><tr><th>날짜</th><th>일</th><th>숫자</th></tr></thead>
 <tbody>
-<tr><td>2026-12-10</td><td>주가[19]</td><td>미국 상장 주식(ADR) 종가 324.26달러 (약 42.8만 원), −5.03%. AI 투자 의문으로 반도체주 동반 하락, 대만에서 외국인 5거래일 연속 순매도</td></tr>
-<tr><td>2026-12-10</td><td>11월 매출 발표[17]</td><td>5,619억 대만달러 (22.49조 원), +63.5%. 1~11월 5조 475억 대만달러 (202.05조 원), +45.3%</td></tr>
-<tr><td>2026-12-10</td><td>3분기 파운드리 순위 (트렌드포스)[13]</td><td>점유율 74%, 역대 최고</td></tr>
-<tr><td>2026-11-10</td><td>이사회 결의[18]</td><td>분기 배당 주당 9.0대만달러. 앤트로픽 상장 주식 최대 5억 달러 (6,606억 원), 오픈AI 우선주 최대 5억 달러 매수 승인. 설비 예산 약 409.3억 달러 (54.07조 원)</td></tr>
-<tr><td>2026-10-15</td><td>3분기 실적[3][16]</td><td>매출 +50.9%, 순이익 +68.7%. 2026년 매출 전망 달러 기준 약 +44%, 설비투자 계획 520억~560억 → 600억~640억 달러</td></tr>
+<tr><td>2026-12-10</td><td>주가<a class="fnref" href="#fn-19">[19]</a></td><td>미국 상장 주식(ADR) 종가 324.26달러 (약 42.8만 원), −5.03%. AI 투자 의문으로 반도체주 동반 하락, 대만에서 외국인 5거래일 연속 순매도</td></tr>
+<tr><td>2026-12-10</td><td>11월 매출 발표<a class="fnref" href="#fn-17">[17]</a></td><td>5,619억 대만달러 (22.49조 원), +63.5%. 1~11월 5조 475억 대만달러 (202.05조 원), +45.3%</td></tr>
+<tr><td>2026-12-10</td><td>3분기 파운드리 순위 (트렌드포스)<a class="fnref" href="#fn-13">[13]</a></td><td>점유율 74%, 역대 최고</td></tr>
+<tr><td>2026-11-10</td><td>이사회 결의<a class="fnref" href="#fn-18">[18]</a></td><td>분기 배당 주당 9.0대만달러. 앤트로픽 상장 주식 최대 5억 달러 (6,606억 원), 오픈AI 우선주 최대 5억 달러 매수 승인. 설비 예산 약 409.3억 달러 (54.07조 원)</td></tr>
+<tr><td>2026-10-15</td><td>3분기 실적<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-16">[16]</a></td><td>매출 +50.9%, 순이익 +68.7%. 2026년 매출 전망 달러 기준 약 +44%, 설비투자 계획 520억~560억 → 600억~640억 달러</td></tr>
 </tbody>
 </table></div>
 <h3>6-2. Risk</h3>
@@ -156,64 +173,79 @@
 <div class="tbl"><table>
 <thead><tr><th>리스크</th><th>영향</th><th>숫자 근거</th></tr></thead>
 <tbody>
-<tr><td>AI 투자 둔화</td><td>큼</td><td>2026년 7~9월 매출의 68%가 HPC[3]. 12월 10일 AI 투자 자금 우려로 ADR −5%[19]</td></tr>
-<tr><td>고객 쏠림</td><td>중간</td><td>최대 고객(엔비디아로 알려짐)이 2025년 매출의 19%, 7,270억 대만달러 (29.10조 원)[15]. 북미 고객 79%[3]</td></tr>
-<tr><td>이익률 희석</td><td>중간</td><td>2나노 초기 생산으로 매출총이익률 67.7% → 66.4%(4~6월 → 7~9월)[3]. 해외 공장으로 인한 희석은 앞으로 몇 년간 3~4%p로 커질 전망[16]</td></tr>
-<tr><td>대만 집중(지정학)</td><td>중간</td><td>짓고 있는 공장 약 20개 중 대만 13개[26]</td></tr>
-<tr><td>미국 관세</td><td>중간</td><td>매출의 79%가 북미 고객[3]. 2026년 2월 미국–대만 무역합의로 반도체 관세 부담을 줄이기로 했다는 보도, 조건 원문 미확인[25]</td></tr>
-<tr><td>대규모 투자 부담</td><td>중간</td><td>2026년 설비투자 600억~640억 달러. 회사는 소비자·가격 민감 시장 때문에 2027년 계획을 신중하게 세운다고 설명[16][26]</td></tr>
-<tr><td>환율</td><td>중간</td><td>매출은 달러, 비용은 대만달러 비중이 큼. 7~9월 평균 1달러 = 31.98대만달러 (1년 전 29.91)[16]</td></tr>
-<tr><td>주가 변동</td><td>중간</td><td>ADR 종가 430.00달러(10월 14일) → 324.26달러(12월 10일), −24.6%(작성자 계산)[16][19]</td></tr>
+<tr><td>AI 투자 둔화</td><td>큼</td><td>2026년 7~9월 매출의 68%가 HPC<a class="fnref" href="#fn-3">[3]</a>. 12월 10일 AI 투자 자금 우려로 ADR −5%<a class="fnref" href="#fn-19">[19]</a></td></tr>
+<tr><td>고객 쏠림</td><td>중간</td><td>최대 고객(엔비디아로 알려짐)이 2025년 매출의 19%, 7,270억 대만달러 (29.10조 원)<a class="fnref" href="#fn-15">[15]</a>. 북미 고객 79%<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>이익률 희석</td><td>중간</td><td>2나노 초기 생산으로 매출총이익률 67.7% → 66.4%(4~6월 → 7~9월)<a class="fnref" href="#fn-3">[3]</a>. 해외 공장으로 인한 희석은 앞으로 몇 년간 3~4%p로 커질 전망<a class="fnref" href="#fn-16">[16]</a></td></tr>
+<tr><td>대만 집중(지정학)</td><td>중간</td><td>짓고 있는 공장 약 20개 중 대만 13개<a class="fnref" href="#fn-26">[26]</a></td></tr>
+<tr><td>미국 관세</td><td>중간</td><td>매출의 79%가 북미 고객<a class="fnref" href="#fn-3">[3]</a>. 2026년 2월 미국–대만 무역합의로 반도체 관세 부담을 줄이기로 했다는 보도, 조건 원문 미확인<a class="fnref" href="#fn-25">[25]</a></td></tr>
+<tr><td>대규모 투자 부담</td><td>중간</td><td>2026년 설비투자 600억~640억 달러. 회사는 소비자·가격 민감 시장 때문에 2027년 계획을 신중하게 세운다고 설명<a class="fnref" href="#fn-16">[16]</a><a class="fnref" href="#fn-26">[26]</a></td></tr>
+<tr><td>환율</td><td>중간</td><td>매출은 달러, 비용은 대만달러 비중이 큼. 7~9월 평균 1달러 = 31.98대만달러 (1년 전 29.91)<a class="fnref" href="#fn-16">[16]</a></td></tr>
+<tr><td>주가 변동</td><td>중간</td><td>ADR 종가 430.00달러(10월 14일) → 324.26달러(12월 10일), −24.6%(작성자 계산)<a class="fnref" href="#fn-16">[16]</a><a class="fnref" href="#fn-19">[19]</a></td></tr>
 </tbody>
 </table></div>
-<h2>주석</h2>
+<section class="notes" id="notes"><h2>주석</h2>
 <ol>
-<li><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>). 1대만달러 = 40.03원은 다른 카드와 같은 공통 기준값임. 확인용으로 12월 9일 1달러 = 33.016대만달러(포커스타이완 <a href="https://focustaiwan.tw/business/202612090018" rel="noopener" target="_blank">보도</a>)로 나누면 약 40.02원임. 전 기간 같은 환율.</li>
-<li><strong>출처, 2025년 4분기 경영보고서:</strong> 2026년 1월 15일 발표. 2024·2025년 연간 손익, 2025년 용도별 비중, 2024·2025년 4분기 손익, 2025년 영업현금흐름·설비투자. <a href="https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-01/00fe50f72b38d74e6b9b066398f020f337cd4e9d/4Q25%20Management%20Report.pdf" rel="noopener" target="_blank">원문</a> · <a href="https://pr.tsmc.com/english/news/3281" rel="noopener" target="_blank">실적 발표문</a></li>
-<li><strong>출처, 2026년 3분기 경영보고서:</strong> 2026년 10월 15일 발표. 2025년 3분기·2026년 2·3분기 손익, 공정·용도·지역별 비중, 현금. <a href="https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 2026년 1분기 경영보고서:</strong> 2026년 4월 16일 발표. 2025·2026년 1분기 손익. <a href="https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-04/5508a9df8981f587c73dbfaf9f577f142e22bbb1/1Q26ManagementReport.pdf" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 2023년 4분기 경영보고서:</strong> 2024년 1월 발표. 2022·2023년 연간 손익. <a href="https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2024-01/894c1f6b900634fd7f369ef213bdfbf11c617297/4Q23ManagementReport.pdf" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 2021년 4분기 경영보고서:</strong> 2022년 1월 발표. 2021년 연간 손익. <a href="https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2022-01/f7c72d6d88b224476ab812fc3ba28169ec091a86/4Q21ManagementReport.pdf" rel="noopener" target="_blank">원문</a></li>
-<li><strong>파운드리(위탁생산):</strong> 칩 설계는 고객이 하고, 공장에서 만드는 일만 맡는 사업임. 반대로 설계만 하고 공장이 없는 회사를 '팜리스'라고 함(엔비디아·브로드컴 등).</li>
-<li><strong>주식예탁증서(ADR):</strong> 해외 회사 주식을 미국 시장에서 사고팔 수 있게 만든 증서임. TSMC ADR 1주 = 대만 보통주 5주로 알려져 있음(이번에 원문 재확인은 못 함).</li>
-<li><strong>매출총이익률:</strong> 매출에서 제품 원가를 빼고 남은 돈의 비율임.</li>
-<li><strong>영업이익·영업이익률:</strong> 매출총이익에서 연구개발비·판매관리비 같은 영업비용을 뺀 돈이 영업이익, 이를 매출로 나눈 값이 영업이익률임.</li>
-<li><strong>부채비율:</strong> 부채총계 ÷ 자본총계. 2025년 말 부채 2조 4,722억 대만달러(98.96조 원), 자본 5조 4,608억 대만달러(218.60조 원) → 45.3%. 출처: 2025년 연결재무제표(감사 완료) <a href="https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-02/cb73d5f4e019a8f6d7a494a0f8f6c6da2dfc4ee2/FS.pdf" rel="noopener" target="_blank">원문</a>.</li>
-<li><strong>영업현금흐름·잉여현금흐름:</strong> 영업으로 실제 들어온 현금이 영업현금흐름, 여기서 설비투자를 뺀 것이 잉여현금흐름임. 2025년 잉여현금흐름 약 1조 26억 대만달러(약 40.13조 원, 작성자 계산)[2].</li>
-<li><strong>출처, 파운드리 순위:</strong> 트렌드포스, 2026년 12월 10일. 2026년 3분기 상위 10개 회사 매출·점유율(연구기관 추정). <a href="https://www.trendforce.com/presscenter/news/20261210-13349.html" rel="noopener" target="_blank">자료</a>. 직전 분기 TSMC 점유율 72.5%는 포커스타이완 <a href="https://focustaiwan.tw/business/202612120011" rel="noopener" target="_blank">보도</a>, 2026년 12월 12일.</li>
-<li><strong>출처, 인텔 3분기 실적:</strong> 2026년 10월 29일 발표(비즈니스와이어, 모닝스타 게재). 인텔 파운드리 매출 67억 달러(+58%), 영업손실 18.5억 달러. <a href="https://www.morningstar.com/news/business-wire/20261029327355/intel-reports-third-quarter-2026-financial-results" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 최대 고객:</strong> 우크테크, 2026년 2월 27일. TSMC 연간 공시를 인용해 엔비디아가 2025년 매출의 19%, 7,269.7억 대만달러라고 보도. <a href="https://wccftech.com/nvidia-officially-overtakes-apple-as-tsmc-largest-customer/amp/" rel="noopener" target="_blank">기사</a></li>
-<li><strong>출처, 3분기 실적 정리:</strong> 아베린, 2026년 10월 15일. 4분기 전망, 2026년 설비투자 계획 상향, 연간 매출 전망 약 +44%, 애리조나 2공장·해외 공장 희석, 환율, 10월 14일 ADR 종가. <a href="https://averin.com/en/journal/ruslan-averin-tsmc-tsm-q3-2026-earnings-results-ai-demand-guidance" rel="noopener" target="_blank">기사</a></li>
-<li><strong>출처, 11월 매출:</strong> TSMC 발표, 2026년 12월 10일. <a href="https://pr.tsmc.com/english/news/3361" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 이사회 결의:</strong> TSMC 발표, 2026년 11월 10일. 배당, 설비 예산, 전략 투자. <a href="https://pr.tsmc.com/english/news/3352" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 주가:</strong> 칩디스패치, 2026년 12월 11일. 12월 10일 ADR 종가 324.26달러(−5.03%) <a href="https://chipdispatch.com/articles/tsmc-shares-drop-5-03-despite-63-5-revenue-jump" rel="noopener" target="_blank">기사</a>, 같은 날 324.36달러라고 쓴 기사도 있음 <a href="https://chipdispatch.com/articles/tsmc-adr-drops-5-to-324-36-squeezing-taiwan-premium-to-1-5" rel="noopener" target="_blank">기사</a>. 시가총액은 324.26달러 ÷ 5 × 발행주식 약 259.3억 주로 작성자 계산.</li>
-<li><strong>공정(나노):</strong> 칩 안 회로의 세대를 나타내는 이름임. 숫자가 작을수록 최신이고, 같은 크기에 더 많은 회로를 넣어 성능이 좋고 전기를 덜 씀.</li>
-<li><strong>HPC(고성능 컴퓨팅):</strong> TSMC가 쓰는 용도 구분으로, AI 가속기·서버 CPU·PC용 칩 등을 묶은 것임.</li>
-<li><strong>CoWoS:</strong> 그래픽 칩과 메모리(HBM)를 한 판 위에 붙여 하나처럼 쓰게 하는 TSMC의 첨단 패키징 기술임. 회사는 3분기 발표에서 '고객의 첫 선택'이라고 설명했음[26].</li>
-<li><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통, 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금(차입금, 리스부채 제외 − 현금·단기금융상품) ÷ EBITDA(영업이익 + 감가상각비), 순현금 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, EBITDA가 마이너스면 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출 증가율(직전 4분기 대비) 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 근거를 못 찾은 입력은 그 구간의 가운데 점수(20점 축 12, 10점 칸 6)를 주고 '추정'으로 표시. 총점 = 6칸 합(120점) × 100/120, 반올림. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
-<li><strong>이 카드의 축별 숫자(2025년):</strong> 성장성 12점: 매출 2조 2,639억 대만달러(90.62조 원, 2022년) → 3조 8,090억 대만달러(152.48조 원, 2025년), 연평균 +18.9%[5][2]. 수익성 20점: 영업이익 1조 9,361억 대만달러 ÷ 매출 = 50.8%[2]. 재무 안정성 20점: 2025년 말 현금·유가증권 3조 686억 대만달러(122.84조 원) − 이자 붙는 차입금 1조 330억 대만달러(41.35조 원) = 순현금 2조 356억 대만달러(81.49조 원)라 최고 구간임. 참고로 EBITDA는 영업이익 1조 9,361억 + 감가상각비 6,881억 = 2조 6,242억 대만달러(105.05조 원). 영업현금흐름 +2조 2,750억 대만달러(91.07조 원), 감점 없음[2]. 경쟁력 20점: 파운드리 점유율 74%(2026년 7~9월) 10점[13], 2025년 연간 점유율을 못 찾아 가장 최근 분기를 썼음 + 매출총이익률 59.9% 10점(매출총이익 2조 2,813억 대만달러(91.32조 원) ÷ 매출)[2]. 리스크 14점: 영업적자 0번 10점(영업이익 2021년 6,500억, 2022년 1조 1,213억, 2023년 9,215억, 2024년 1조 3,221억, 2025년 1조 9,361억 대만달러[6][5][2]) + 쏠림 정도 4점: 더 높은 쪽인 HPC 58%(2025년)[2] 적용, 최대 고객 19%[15]. TSMC는 사업이 파운드리 하나라 용도별 비중을 사업 비중으로 썼음. 성장 속도 20점: 최근 4분기(2025년 10월~2026년 9월) 매출 4조 9,448억 대만달러(197.94조 원) vs 직전 4분기 3조 6,314억 대만달러(145.37조 원), +36.2%로 30% 이상 구간[2][3][4]. 직전 4분기 = 2024년 4분기 8,685억 + 2025년 1분기 8,393억 + 2분기 9,338억 + 3분기 9,899억 대만달러. 2026-12-22 채점 기준 변경 반영(고마진 묶음): 쏠림은 최대 고객 비중만 봄: 최대 고객 19% → 10점(리스크 14→20), 제품·사업 비중은 점수에서 뺌. 합계 112점(120점 만점) × 100/120 → 93점.</li>
-<li><strong>출처, 미국–대만 무역합의:</strong> 우크테크, 2026년 2월 14일. 미국–대만 무역합의와 반도체 관세에 대한 대만 언론 보도 인용. <a href="https://wccftech.com/the-us-taiwan-trade-agreement-boosts-investment-climate-for-america-chip-supply-chain/amp/" rel="noopener" target="_blank">기사</a></li>
-<li><strong>출처, 3분기 실적 18가지:</strong> vlsi.kr, 3분기 실적 발표 뒤 정리 글. 수요·공급, 짓고 있는 공장 수, 2나노·A14 일정, CoWoS, 2027년 신중 계획. <a href="https://www.vlsi.kr/en/tsmc-q3-2026-earnings-18-facts-en/" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-1"><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>). 1대만달러 = 40.03원은 다른 카드와 같은 공통 기준값임. 확인용으로 12월 9일 1달러 = 33.016대만달러(포커스타이완 <a href="https://focustaiwan.tw/business/202612090018" rel="noopener" target="_blank">보도</a>)로 나누면 약 40.02원임. 전 기간 같은 환율.</li>
+<li id="fn-2"><strong>출처, 2025년 4분기 경영보고서:</strong> 2026년 1월 15일 발표. 2024·2025년 연간 손익, 2025년 용도별 비중, 2024·2025년 4분기 손익, 2025년 영업현금흐름·설비투자. <a href="https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-01/00fe50f72b38d74e6b9b066398f020f337cd4e9d/4Q25%20Management%20Report.pdf" rel="noopener" target="_blank">원문</a> · <a href="https://pr.tsmc.com/english/news/3281" rel="noopener" target="_blank">실적 발표문</a></li>
+<li id="fn-3"><strong>출처, 2026년 3분기 경영보고서:</strong> 2026년 10월 15일 발표. 2025년 3분기·2026년 2·3분기 손익, 공정·용도·지역별 비중, 현금. <a href="https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-4"><strong>출처, 2026년 1분기 경영보고서:</strong> 2026년 4월 16일 발표. 2025·2026년 1분기 손익. <a href="https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-04/5508a9df8981f587c73dbfaf9f577f142e22bbb1/1Q26ManagementReport.pdf" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-5"><strong>출처, 2023년 4분기 경영보고서:</strong> 2024년 1월 발표. 2022·2023년 연간 손익. <a href="https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2024-01/894c1f6b900634fd7f369ef213bdfbf11c617297/4Q23ManagementReport.pdf" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-6"><strong>출처, 2021년 4분기 경영보고서:</strong> 2022년 1월 발표. 2021년 연간 손익. <a href="https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2022-01/f7c72d6d88b224476ab812fc3ba28169ec091a86/4Q21ManagementReport.pdf" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-7"><strong>파운드리(위탁생산):</strong> 칩 설계는 고객이 하고, 공장에서 만드는 일만 맡는 사업임. 반대로 설계만 하고 공장이 없는 회사를 '팜리스'라고 함(엔비디아·브로드컴 등).</li>
+<li id="fn-8"><strong>주식예탁증서(ADR):</strong> 해외 회사 주식을 미국 시장에서 사고팔 수 있게 만든 증서임. TSMC ADR 1주 = 대만 보통주 5주로 알려져 있음(이번에 원문 재확인은 못 함).</li>
+<li id="fn-9"><strong>매출총이익률:</strong> 매출에서 제품 원가를 빼고 남은 돈의 비율임.</li>
+<li id="fn-10"><strong>영업이익·영업이익률:</strong> 매출총이익에서 연구개발비·판매관리비 같은 영업비용을 뺀 돈이 영업이익, 이를 매출로 나눈 값이 영업이익률임.</li>
+<li id="fn-11"><strong>부채비율:</strong> 부채총계 ÷ 자본총계. 2025년 말 부채 2조 4,722억 대만달러(98.96조 원), 자본 5조 4,608억 대만달러(218.60조 원) → 45.3%. 출처: 2025년 연결재무제표(감사 완료) <a href="https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-02/cb73d5f4e019a8f6d7a494a0f8f6c6da2dfc4ee2/FS.pdf" rel="noopener" target="_blank">원문</a>.</li>
+<li id="fn-12"><strong>영업현금흐름·잉여현금흐름:</strong> 영업으로 실제 들어온 현금이 영업현금흐름, 여기서 설비투자를 뺀 것이 잉여현금흐름임. 2025년 잉여현금흐름 약 1조 26억 대만달러(약 40.13조 원, 작성자 계산)<a class="fnref" href="#fn-2">[2]</a>.</li>
+<li id="fn-13"><strong>출처, 파운드리 순위:</strong> 트렌드포스, 2026년 12월 10일. 2026년 3분기 상위 10개 회사 매출·점유율(연구기관 추정). <a href="https://www.trendforce.com/presscenter/news/20261210-13349.html" rel="noopener" target="_blank">자료</a>. 직전 분기 TSMC 점유율 72.5%는 포커스타이완 <a href="https://focustaiwan.tw/business/202612120011" rel="noopener" target="_blank">보도</a>, 2026년 12월 12일.</li>
+<li id="fn-14"><strong>출처, 인텔 3분기 실적:</strong> 2026년 10월 29일 발표(비즈니스와이어, 모닝스타 게재). 인텔 파운드리 매출 67억 달러(+58%), 영업손실 18.5억 달러. <a href="https://www.morningstar.com/news/business-wire/20261029327355/intel-reports-third-quarter-2026-financial-results" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-15"><strong>출처, 최대 고객:</strong> 우크테크, 2026년 2월 27일. TSMC 연간 공시를 인용해 엔비디아가 2025년 매출의 19%, 7,269.7억 대만달러라고 보도. <a href="https://wccftech.com/nvidia-officially-overtakes-apple-as-tsmc-largest-customer/amp/" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-16"><strong>출처, 3분기 실적 정리:</strong> 아베린, 2026년 10월 15일. 4분기 전망, 2026년 설비투자 계획 상향, 연간 매출 전망 약 +44%, 애리조나 2공장·해외 공장 희석, 환율, 10월 14일 ADR 종가. <a href="https://averin.com/en/journal/ruslan-averin-tsmc-tsm-q3-2026-earnings-results-ai-demand-guidance" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-17"><strong>출처, 11월 매출:</strong> TSMC 발표, 2026년 12월 10일. <a href="https://pr.tsmc.com/english/news/3361" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-18"><strong>출처, 이사회 결의:</strong> TSMC 발표, 2026년 11월 10일. 배당, 설비 예산, 전략 투자. <a href="https://pr.tsmc.com/english/news/3352" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-19"><strong>출처, 주가:</strong> 칩디스패치, 2026년 12월 11일. 12월 10일 ADR 종가 324.26달러(−5.03%) <a href="https://chipdispatch.com/articles/tsmc-shares-drop-5-03-despite-63-5-revenue-jump" rel="noopener" target="_blank">기사</a>, 같은 날 324.36달러라고 쓴 기사도 있음 <a href="https://chipdispatch.com/articles/tsmc-adr-drops-5-to-324-36-squeezing-taiwan-premium-to-1-5" rel="noopener" target="_blank">기사</a>. 시가총액은 324.26달러 ÷ 5 × 발행주식 약 259.3억 주로 작성자 계산.</li>
+<li id="fn-20"><strong>공정(나노):</strong> 칩 안 회로의 세대를 나타내는 이름임. 숫자가 작을수록 최신이고, 같은 크기에 더 많은 회로를 넣어 성능이 좋고 전기를 덜 씀.</li>
+<li id="fn-21"><strong>HPC(고성능 컴퓨팅):</strong> TSMC가 쓰는 용도 구분으로, AI 가속기·서버 CPU·PC용 칩 등을 묶은 것임.</li>
+<li id="fn-22"><strong>CoWoS:</strong> 그래픽 칩과 메모리(HBM)를 한 판 위에 붙여 하나처럼 쓰게 하는 TSMC의 첨단 패키징 기술임. 회사는 3분기 발표에서 '고객의 첫 선택'이라고 설명했음<a class="fnref" href="#fn-26">[26]</a>.</li>
+<li id="fn-23"><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통, 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금(차입금, 리스부채 제외 − 현금·단기금융상품) ÷ EBITDA(영업이익 + 감가상각비), 순현금 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, EBITDA가 마이너스면 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출 증가율(직전 4분기 대비) 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 근거를 못 찾은 입력은 그 구간의 가운데 점수(20점 축 12, 10점 칸 6)를 주고 '추정'으로 표시. 총점 = 6칸 합(120점) × 100/120, 반올림. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
+<li id="fn-24"><strong>이 카드의 축별 숫자(2025년):</strong> 성장성 12점: 매출 2조 2,639억 대만달러(90.62조 원, 2022년) → 3조 8,090억 대만달러(152.48조 원, 2025년), 연평균 +18.9%<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-2">[2]</a>. 수익성 20점: 영업이익 1조 9,361억 대만달러 ÷ 매출 = 50.8%<a class="fnref" href="#fn-2">[2]</a>. 재무 안정성 20점: 2025년 말 현금·유가증권 3조 686억 대만달러(122.84조 원) − 이자 붙는 차입금 1조 330억 대만달러(41.35조 원) = 순현금 2조 356억 대만달러(81.49조 원)라 최고 구간임. 참고로 EBITDA는 영업이익 1조 9,361억 + 감가상각비 6,881억 = 2조 6,242억 대만달러(105.05조 원). 영업현금흐름 +2조 2,750억 대만달러(91.07조 원), 감점 없음<a class="fnref" href="#fn-2">[2]</a>. 경쟁력 20점: 파운드리 점유율 74%(2026년 7~9월) 10점<a class="fnref" href="#fn-13">[13]</a>, 2025년 연간 점유율을 못 찾아 가장 최근 분기를 썼음 + 매출총이익률 59.9% 10점(매출총이익 2조 2,813억 대만달러(91.32조 원) ÷ 매출)<a class="fnref" href="#fn-2">[2]</a>. 리스크 14점: 영업적자 0번 10점(영업이익 2021년 6,500억, 2022년 1조 1,213억, 2023년 9,215억, 2024년 1조 3,221억, 2025년 1조 9,361억 대만달러<a class="fnref" href="#fn-6">[6]</a><a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-2">[2]</a>) + 쏠림 정도 4점: 더 높은 쪽인 HPC 58%(2025년)<a class="fnref" href="#fn-2">[2]</a> 적용, 최대 고객 19%<a class="fnref" href="#fn-15">[15]</a>. TSMC는 사업이 파운드리 하나라 용도별 비중을 사업 비중으로 썼음. 성장 속도 20점: 최근 4분기(2025년 10월~2026년 9월) 매출 4조 9,448억 대만달러(197.94조 원) vs 직전 4분기 3조 6,314억 대만달러(145.37조 원), +36.2%로 30% 이상 구간<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-4">[4]</a>. 직전 4분기 = 2024년 4분기 8,685억 + 2025년 1분기 8,393억 + 2분기 9,338억 + 3분기 9,899억 대만달러. 2026-12-22 채점 기준 변경 반영(고마진 묶음): 쏠림은 최대 고객 비중만 봄: 최대 고객 19% → 10점(리스크 14→20), 제품·사업 비중은 점수에서 뺌. 합계 112점(120점 만점) × 100/120 → 93점.</li>
+<li id="fn-25"><strong>출처, 미국–대만 무역합의:</strong> 우크테크, 2026년 2월 14일. 미국–대만 무역합의와 반도체 관세에 대한 대만 언론 보도 인용. <a href="https://wccftech.com/the-us-taiwan-trade-agreement-boosts-investment-climate-for-america-chip-supply-chain/amp/" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-26"><strong>출처, 3분기 실적 18가지:</strong> vlsi.kr, 3분기 실적 발표 뒤 정리 글. 수요·공급, 짓고 있는 공장 수, 2나노·A14 일정, CoWoS, 2027년 신중 계획. <a href="https://www.vlsi.kr/en/tsmc-q3-2026-earnings-18-facts-en/" rel="noopener" target="_blank">기사</a></li>
 </ol>
-<h2>찾지 못한 근거</h2>
+</section><h2>찾지 못한 근거</h2>
 <ul>
-<li><strong>2025년 연간 파운드리 점유율:</strong> 분기 숫자만 확인. 가장 최근 분기 74%를 썼고, 경쟁력 점수 근거가 '기사'인 이유[13]</li>
-<li><strong>최대 고객 이름·비중 원문:</strong> 회사 연차보고서(20-F) 원문을 열어보지 못하고 기사 인용 숫자를 썼음[15]. 쏠림 점수는 HPC 58%로 정해져 점수 영향 없음</li>
-<li><strong>2025년 2분기 매출:</strong> 분기 보고서 대신 연간 매출에서 1·3·4분기를 뺀 작성자 계산[2][3][4]</li>
+<li><strong>2025년 연간 파운드리 점유율:</strong> 분기 숫자만 확인. 가장 최근 분기 74%를 썼고, 경쟁력 점수 근거가 '기사'인 이유<a class="fnref" href="#fn-13">[13]</a></li>
+<li><strong>최대 고객 이름·비중 원문:</strong> 회사 연차보고서(20-F) 원문을 열어보지 못하고 기사 인용 숫자를 썼음<a class="fnref" href="#fn-15">[15]</a>. 쏠림 점수는 HPC 58%로 정해져 점수 영향 없음</li>
+<li><strong>2025년 2분기 매출:</strong> 분기 보고서 대신 연간 매출에서 1·3·4분기를 뺀 작성자 계산<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-4">[4]</a></li>
 <li><strong>시가총액:</strong> 발행주식 수(약 259.3억 주)와 ADR 비율(1:5)을 이번에 원문으로 확인하지 못해 추정</li>
-<li><strong>12월 10일·11일 주가:</strong> 12월 10일 종가가 기사마다 다름(324.26달러 vs 324.36달러). 12월 11일 주가는 찾지 못함[19]</li>
-<li><strong>삼성전자 파운드리 이익·공식 매출:</strong> 회사 미공시. 매출은 트렌드포스 추정[13]</li>
+<li><strong>12월 10일·11일 주가:</strong> 12월 10일 종가가 기사마다 다름(324.26달러 vs 324.36달러). 12월 11일 주가는 찾지 못함<a class="fnref" href="#fn-19">[19]</a></li>
+<li><strong>삼성전자 파운드리 이익·공식 매출:</strong> 회사 미공시. 매출은 트렌드포스 추정<a class="fnref" href="#fn-13">[13]</a></li>
 <li><strong>CoWoS 등 패키징 매출 비중:</strong> 회사 미공개</li>
-<li><strong>미국 반도체 관세 조건:</strong> 무역합의 원문 미확인, 기사가 대만 언론을 재인용[25]</li>
+<li><strong>미국 반도체 관세 조건:</strong> 무역합의 원문 미확인, 기사가 대만 언론을 재인용<a class="fnref" href="#fn-25">[25]</a></li>
 <li><strong>2026년 10~12월 실적 발표일:</strong> 회사 공지 전. 1월 14일은 예년 패턴으로 만든 예상일</li>
-<li><strong>2026년 1~9월 매출 증가율 +41.1%:</strong> 분기 보고서 숫자를 더한 작성자 계산[2][3][4]</li>
+<li><strong>2026년 1~9월 매출 증가율 +41.1%:</strong> 분기 보고서 숫자를 더한 작성자 계산<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-4">[4]</a></li>
 </ul>
 
 </article>
+<aside class="fnbox" aria-label="주석"><div class="fnin"></div></aside>
 </main>
 <footer class="site"><div class="wrap">
  <p class="notice"><strong>투자 권유 아님</strong> · 점수는 <a href="../criteria.html">정해 둔 기준</a>에 따른 개인 의견이고, 숫자는 틀리거나 지난 것일 수 있음. 투자 판단과 책임은 본인에게 있음.</p>
  <p class="small">갱신 2026년 12월 23일</p>
 </div></footer>
+<script id="cardnotes-js">
+(function(){
+var sec=document.getElementById('notes'),box=document.querySelector('.fnbox'),main=document.querySelector('main.card');if(!sec||!box||!main)return;
+var ph=document.createComment('notes'),inn=box.querySelector('.fnin'),mq=window.matchMedia('(min-width:1200px)');
+sec.parentNode.insertBefore(ph,sec);
+function place(){if(mq.matches){if(sec.parentNode!==inn){inn.appendChild(sec);main.classList.add('fnwide');}}else{if(sec.parentNode!==ph.parentNode){ph.parentNode.insertBefore(sec,ph.nextSibling);main.classList.remove('fnwide');}}}
+place();if(mq.addEventListener)mq.addEventListener('change',place);else mq.addListener(place);
+var t;document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.fnref');if(!a)return;var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;
+ ev.preventDefault();[].forEach.call(sec.querySelectorAll('li.hl'),function(x){x.classList.remove('hl');});li.classList.add('hl');
+ if(mq.matches){inn.scrollTo({top:li.offsetTop-inn.offsetTop-8,behavior:'smooth'});}else{li.scrollIntoView({behavior:'smooth',block:'center'});}
+ clearTimeout(t);t=setTimeout(function(){li.classList.remove('hl');},2400);});
+})();
+</script>
+<!--cardnotes-->
 </body>
 </html>

@@ -8,6 +8,23 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css?v=56c5eea8">
+<style id="cardnotes-css">
+.doc .fnref{color:inherit;text-decoration:none;font-variant-numeric:tabular-nums}
+.doc .fnref:hover{color:var(--acc);text-decoration:underline}
+.notes li.hl{background:var(--cell);box-shadow:inset 3px 0 0 var(--acc);transition:background .3s}
+.fnbox{display:none}
+@media(min-width:1200px){
+ main.card.fnwide{max-width:1240px;display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:40px;align-items:stretch}
+ main.card.fnwide>*{grid-column:1}
+ main.card.fnwide>.fnbox{display:block;grid-column:2;grid-row:1/span 20}
+ .fnbox .fnin{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px;margin-top:24px;font-size:13px;line-height:1.55}
+ .fnbox h2{font-size:15px;margin:0 0 6px;padding:0;border:0;font-weight:800}
+ .fnbox p{font-size:12px;color:var(--mut);margin:0 0 6px}
+ .fnbox ol,.fnbox ul{margin:0;padding-left:18px}
+ .fnbox li{margin:0 0 8px;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}
+ .fnbox a{color:var(--acc)}
+}
+</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -19,12 +36,12 @@
 <article class="doc">
 <h1>캐터필러 기업분석</h1>
 <p>업데이트: 2026-12-22</p>
-<p>굴착기·광산 트럭 같은 중장비와 발전기·엔진을 파는 회사임. 2025년 매출은 675.9억 달러(약 89.30조 원)로 4.3% 늘었고, 영업이익률은 16.5%임[4]. 2026년에는 데이터센터용 발전 설비가 늘며 9개월 매출이 21.0% 늘었음[2].</p>
+<p>굴착기·광산 트럭 같은 중장비와 발전기·엔진을 파는 회사임. 2025년 매출은 675.9억 달러(약 89.30조 원)로 4.3% 늘었고, 영업이익률은 16.5%임<a class="fnref" href="#fn-4">[4]</a>. 2026년에는 데이터센터용 발전 설비가 늘며 9개월 매출이 21.0% 늘었음<a class="fnref" href="#fn-2">[2]</a>.</p>
 <ul>
 <li><strong>분류:</strong> 미국 · 뉴욕증권거래소 CAT</li>
 <li><strong>결산 기간:</strong> 1~12월</li>
-<li><strong>금액:</strong> 달러 (원화) · 1달러 = 1,321.2원 (12월 10일 기준)[1]</li>
-<li><strong>숫자 기준:</strong> 회사 실적 발표문(미국 증권거래위원회 8-K)[2][3][4] · 최근 2026년 3분기(7~9월), 다음 4분기 발표는 2027년 1월 말~2월 초 예상(날짜 미발표)</li>
+<li><strong>금액:</strong> 달러 (원화) · 1달러 = 1,321.2원 (12월 10일 기준)<a class="fnref" href="#fn-1">[1]</a></li>
+<li><strong>숫자 기준:</strong> 회사 실적 발표문(미국 증권거래위원회 8-K)<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-4">[4]</a> · 최근 2026년 3분기(7~9월), 다음 4분기 발표는 2027년 1월 말~2월 초 예상(날짜 미발표)</li>
 <li><strong>읽는 법:</strong> [숫자] = 주석 번호</li>
 </ul>
 <h2>이번에 달라진 점</h2>
@@ -33,7 +50,7 @@
 <li>최대 고객 비중 확인(2026-12-23): 10-K 부문 주석에 10% 넘는 고객 공시 없음(2025 회계연도) → 쏠림 10점(리스크 16→20), 총점 72점 → 75점</li>
 </ul>
 <h2>1. 캐터필러는,</h2>
-<p>미국 텍사스에 본사를 둔 세계 1위 건설장비 회사임[8]. 건설장비, 광산 장비, 발전기·엔진을 만들어 전 세계 대리점을 통해 팔고, 금융 자회사(캣 파이낸셜)가 장비 구입 자금을 빌려줌[13][14].</p>
+<p>미국 텍사스에 본사를 둔 세계 1위 건설장비 회사임<a class="fnref" href="#fn-8">[8]</a>. 건설장비, 광산 장비, 발전기·엔진을 만들어 전 세계 대리점을 통해 팔고, 금융 자회사(캣 파이낸셜)가 장비 구입 자금을 빌려줌<a class="fnref" href="#fn-13">[13]</a><a class="fnref" href="#fn-14">[14]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -44,32 +61,32 @@
 <tbody>
 <tr>
 <td>매출</td>
-<td>675.9억 달러 (약 89.30조 원)[4]</td>
+<td>675.9억 달러 (약 89.30조 원)<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>영업이익</td>
-<td>111.5억 달러 (약 14.73조 원)[4]</td>
+<td>111.5억 달러 (약 14.73조 원)<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>순이익</td>
-<td>88.8억 달러 (약 11.74조 원)[4]</td>
+<td>88.8억 달러 (약 11.74조 원)<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>영업현금흐름</td>
-<td>117.4억 달러 (약 15.51조 원)[4]</td>
+<td>117.4억 달러 (약 15.51조 원)<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>직원</td>
-<td>약 118,000명 (2025년 말)[7]</td>
+<td>약 118,000명 (2025년 말)<a class="fnref" href="#fn-7">[7]</a></td>
 </tr>
 <tr>
 <td>시가총액</td>
-<td>2,423.1억 달러 (약 320.14조 원), 2026-12-11 종가 기준[9]</td>
+<td>2,423.1억 달러 (약 320.14조 원), 2026-12-11 종가 기준<a class="fnref" href="#fn-9">[9]</a></td>
 </tr>
 </tbody>
 </table></div>
 <h2>2. 어떻게 돈을 벌까</h2>
-<p>건설장비와 전력·에너지 사업이 두 기둥임. 최근 분기에는 데이터센터용 발전 설비 덕에 전력·에너지 사업이 가장 큼[2].</p>
+<p>건설장비와 전력·에너지 사업이 두 기둥임. 최근 분기에는 데이터센터용 발전 설비 덕에 전력·에너지 사업이 가장 큼<a class="fnref" href="#fn-2">[2]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -118,7 +135,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>사업별 매출에는 사업 사이 내부 거래가 들어 있어 비중 합이 100%를 넘음[16].</p>
+<p>사업별 매출에는 사업 사이 내부 거래가 들어 있어 비중 합이 100%를 넘음<a class="fnref" href="#fn-16">[16]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -129,15 +146,15 @@
 <tbody>
 <tr>
 <td>매출총이익률</td>
-<td>33.8% (2024년 38.0%)[4]</td>
+<td>33.8% (2024년 38.0%)<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>발전 설비 매출</td>
-<td>34.2억 달러 (약 4.52조 원), +30%, 2026년 3분기, 주로 데이터센터[2]</td>
+<td>34.2억 달러 (약 4.52조 원), +30%, 2026년 3분기, 주로 데이터센터<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>수주 잔액</td>
-<td>512.0억 달러 (약 67.65조 원), 2025년 말 (1년 전 300.0억 달러)[7]</td>
+<td>512.0억 달러 (약 67.65조 원), 2025년 말 (1년 전 300.0억 달러)<a class="fnref" href="#fn-7">[7]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -185,7 +202,7 @@
 </table></div>
 <figure class="chart"><svg viewBox="0 0 760 575" role="img" aria-label="2025년 매출은 675.9억 달러로 4.3% 늘었음" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">2025년 매출은 675.9억 달러로 4.3% 늘었음</text><text data-claude-text-id="sub" x="40" y="50" fill="var(--cds-text-secondary)">회계연도: 1~12월</text><text data-claude-text-id="p1" x="40" y="84" font-size="13" fill="var(--cds-text-primary)">매출 (억 달러)</text><line x1="80" x2="740" y1="200" y2="200" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="revenue"><g><rect x="114" y="124.58684105401767" width="64" height="75.41315894598233" fill="var(--cds-chart-muted)"><title>2021 매출 509.7 억 달러</title></rect><text x="146" y="118.58684105401767" text-anchor="middle" fill="var(--cds-text-primary)">509.7</text><text x="146" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="112.0759295151578" width="64" height="87.9240704848422" fill="var(--cds-chart-muted)"><title>2022 매출 594.3 억 달러</title></rect><text x="278" y="106.0759295151578" text-anchor="middle" fill="var(--cds-text-primary)">594.3</text><text x="278" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="100.78267173652517" width="64" height="99.21732826347483" fill="var(--cds-chart-muted)"><title>2023 매출 670.6 억 달러</title></rect><text x="410" y="94.78267173652517" text-anchor="middle" fill="var(--cds-text-primary)">670.6</text><text x="410" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="104.11309532616254" width="64" height="95.88690467383746" fill="var(--cds-chart-muted)"><title>2024 매출 648.1 억 달러</title></rect><text x="542" y="98.11309532616254" text-anchor="middle" fill="var(--cds-text-primary)">648.1</text><text x="542" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="100" width="64" height="100" fill="var(--cds-chart-categorical-1)"><title>2025 매출 675.9 억 달러</title></rect><text x="674" y="94" text-anchor="middle" fill="var(--cds-text-primary)">675.9</text><text x="674" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g><text data-claude-text-id="p2" x="40" y="262" font-size="13" fill="var(--cds-text-primary)">영업이익률 (%)</text><line x1="80" x2="740" y1="378" y2="378" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="op-margin"><g><rect x="114" y="311.0990478854141" width="64" height="66.9009521145859" fill="var(--cds-chart-muted)"><title>2021 영업이익률 13.5%</title></rect><text x="146" y="305.0990478854141" text-anchor="middle" fill="var(--cds-text-primary)">13.5%</text></g><g><rect x="246" y="312.0588668293834" width="64" height="65.9411331706166" fill="var(--cds-chart-muted)"><title>2022 영업이익률 13.3%</title></rect><text x="278" y="306.0588668293834" text-anchor="middle" fill="var(--cds-text-primary)">13.3%</text></g><g><rect x="378" y="282.14036978339425" width="64" height="95.85963021660574" fill="var(--cds-chart-muted)"><title>2023 영업이익률 19.3%</title></rect><text x="410" y="276.14036978339425" text-anchor="middle" fill="var(--cds-text-primary)">19.3%</text></g><g><rect x="510" y="278" width="64" height="99.99999999999999" fill="var(--cds-chart-muted)"><title>2024 영업이익률 20.2%</title></rect><text x="542" y="272" text-anchor="middle" fill="var(--cds-text-primary)">20.2%</text></g><g><rect x="642" y="296.20418650413393" width="64" height="81.79581349586608" fill="var(--cds-chart-categorical-1)"><title>2025 영업이익률 16.5%</title></rect><text x="674" y="290.20418650413393" text-anchor="middle" fill="var(--cds-text-primary)">16.5%</text></g></g><text data-claude-text-id="p3" x="40" y="410" font-size="13" fill="var(--cds-text-primary)">순이익 (억 달러)</text><line x1="80" x2="740" y1="526" y2="526" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="net-income"><g><rect x="114" y="465.87212750185324" width="64" height="60.12787249814677" fill="var(--cds-chart-muted)"><title>2021 순이익 64.9 억 달러</title></rect><text x="146" y="459.87212750185324" text-anchor="middle" fill="var(--cds-text-primary)">64.9</text><text x="146" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="463.87064492216456" width="64" height="62.12935507783543" fill="var(--cds-chart-muted)"><title>2022 순이익 67.0 억 달러</title></rect><text x="278" y="457.87064492216456" text-anchor="middle" fill="var(--cds-text-primary)">67.0</text><text x="278" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="430.2346182357302" width="64" height="95.76538176426982" fill="var(--cds-chart-muted)"><title>2023 순이익 103.3 억 달러</title></rect><text x="410" y="424.2346182357302" text-anchor="middle" fill="var(--cds-text-primary)">103.3</text><text x="410" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="426" width="64" height="100" fill="var(--cds-chart-muted)"><title>2024 순이익 107.9 억 달러</title></rect><text x="542" y="420" text-anchor="middle" fill="var(--cds-text-primary)">107.9</text><text x="542" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="443.67976278724984" width="64" height="82.32023721275019" fill="var(--cds-chart-categorical-1)"><title>2025 순이익 88.8 억 달러</title></rect><text x="674" y="437.67976278724984" text-anchor="middle" fill="var(--cds-text-primary)">88.8</text><text x="674" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g></svg><figcaption>회사 실적 발표문 · 2021~2025 회계연도 · 억 달러, % · 영업이익률 = 영업이익 ÷ 매출</figcaption></figure>
 
-<p>5년 동안 적자는 없었음. 영업이익률은 2024년 20.2%가 가장 높았고, 2025년은 관세와 구조조정 비용으로 16.5%로 내려갔음[4][12].</p>
+<p>5년 동안 적자는 없었음. 영업이익률은 2024년 20.2%가 가장 높았고, 2025년은 관세와 구조조정 비용으로 16.5%로 내려갔음<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-12">[12]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -227,9 +244,9 @@
 </tr>
 </tbody>
 </table></div>
-<p>출처: 1분기는 상반기 누계에서 2분기를 빼서 계산[3], 나머지는 각 분기 발표문[4][3][2].</p>
+<p>출처: 1분기는 상반기 누계에서 2분기를 빼서 계산<a class="fnref" href="#fn-3">[3]</a>, 나머지는 각 분기 발표문<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-2">[2]</a>.</p>
 <h2>4. 경쟁사 비교</h2>
-<p>결산 기간이 조금씩 다름. 건설·광산 장비는 고마쓰보다 매출이 2.6배쯤 크고 더 빨리 늘었음. 전력 쪽은 한 분기 매출이 커민스 발전 사업 1년 매출보다 큼[4][10][11].</p>
+<p>결산 기간이 조금씩 다름. 건설·광산 장비는 고마쓰보다 매출이 2.6배쯤 크고 더 빨리 늘었음. 전력 쪽은 한 분기 매출이 커민스 발전 사업 1년 매출보다 큼<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-10">[10]</a><a class="fnref" href="#fn-11">[11]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -245,15 +262,15 @@
 <td>건설·광산 장비</td>
 <td>고마쓰(일본)</td>
 <td>2025.4~2026.3</td>
-<td>회사 전체 4조 1,328억 엔 (약 33.92조 원) · +0.7%[10]</td>
-<td>2025.1~12 회사 전체 675.9억 달러 (약 89.30조 원) · +4.3%[4]</td>
+<td>회사 전체 4조 1,328억 엔 (약 33.92조 원) · +0.7%<a class="fnref" href="#fn-10">[10]</a></td>
+<td>2025.1~12 회사 전체 675.9억 달러 (약 89.30조 원) · +4.3%<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>발전기·엔진</td>
 <td>커민스(미국)</td>
 <td>2025.1~12</td>
-<td>발전 사업 74.6억 달러 (약 9.86조 원) · +16%[11]</td>
-<td>전력·에너지 사업 2025년 4분기 한 분기 94.0억 달러 (약 12.42조 원) · +23%[4]</td>
+<td>발전 사업 74.6억 달러 (약 9.86조 원) · +16%<a class="fnref" href="#fn-11">[11]</a></td>
+<td>전력·에너지 사업 2025년 4분기 한 분기 94.0억 달러 (약 12.42조 원) · +23%<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -267,11 +284,11 @@
 <tbody>
 <tr>
 <td>세계 건설장비 점유율</td>
-<td>캐터필러 15.2%로 1위, 고마쓰 11% (KHL 옐로 테이블, 2025년 매출 기준, 시장 2,466억 달러)[8]</td>
+<td>캐터필러 15.2%로 1위, 고마쓰 11% (KHL 옐로 테이블, 2025년 매출 기준, 시장 2,466억 달러)<a class="fnref" href="#fn-8">[8]</a></td>
 </tr>
 <tr>
 <td>영업이익률</td>
-<td>고마쓰 13.7% (2025.4~2026.3)[10], 캐터필러 16.5% (2025년)[4]</td>
+<td>고마쓰 13.7% (2025.4~2026.3)<a class="fnref" href="#fn-10">[10]</a>, 캐터필러 16.5% (2025년)<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -289,32 +306,32 @@
 <tr>
 <td>강점</td>
 <td>세계 건설장비 1위</td>
-<td>점유율 15.2%, 2위 고마쓰 11% (2025년)[8]</td>
+<td>점유율 15.2%, 2위 고마쓰 11% (2025년)<a class="fnref" href="#fn-8">[8]</a></td>
 </tr>
 <tr>
 <td>강점</td>
 <td>데이터센터 발전 수요</td>
-<td>발전 설비 매출 +30% (2026년 3분기)[2]</td>
+<td>발전 설비 매출 +30% (2026년 3분기)<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>강점</td>
 <td>쌓인 주문</td>
-<td>수주 잔액 512.0억 달러 (약 67.65조 원), 1년 전보다 70.7% 많음 (2025년 말)[7]</td>
+<td>수주 잔액 512.0억 달러 (약 67.65조 원), 1년 전보다 70.7% 많음 (2025년 말)<a class="fnref" href="#fn-7">[7]</a></td>
 </tr>
 <tr>
 <td>강점</td>
 <td>현금 창출</td>
-<td>2025년 영업현금흐름 117.4억 달러 (약 15.51조 원)[4]</td>
+<td>2025년 영업현금흐름 117.4억 달러 (약 15.51조 원)<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>약점</td>
 <td>느린 장기 성장</td>
-<td>2022→2025년 매출 연평균 +4.4%[4][6]</td>
+<td>2022→2025년 매출 연평균 +4.4%<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-6">[6]</a></td>
 </tr>
 <tr>
 <td>약점</td>
 <td>관세로 이익률 하락</td>
-<td>영업이익률 2024년 20.2% → 2025년 16.5%[4][12]</td>
+<td>영업이익률 2024년 20.2% → 2025년 16.5%<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-12">[12]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -333,22 +350,22 @@
 <tr>
 <td>2027년 1월 말~2월 초 예상</td>
 <td>2026년 4분기·연간 실적</td>
-<td>9개월 매출 586.4억 달러 (약 77.48조 원), +21.0%[2]</td>
+<td>9개월 매출 586.4억 달러 (약 77.48조 원), +21.0%<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>2027년 1월 말~2월 초 예상</td>
 <td>2026년 말 수주 잔액</td>
-<td>2025년 말 512.0억 달러 (약 67.65조 원)[7]</td>
+<td>2025년 말 512.0억 달러 (약 67.65조 원)<a class="fnref" href="#fn-7">[7]</a></td>
 </tr>
 <tr>
 <td>매 분기</td>
 <td>데이터센터용 발전 매출</td>
-<td>2026년 3분기 34.2억 달러 (약 4.52조 원), +30%[2]</td>
+<td>2026년 3분기 34.2억 달러 (약 4.52조 원), +30%<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>매 분기</td>
 <td>관세 비용과 이익률</td>
-<td>영업이익률 2025년 4분기 13.9% → 2026년 3분기 20.4%[4][2]</td>
+<td>영업이익률 2025년 4분기 13.9% → 2026년 3분기 20.4%<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -365,22 +382,22 @@
 <tr>
 <td>2026-10-29</td>
 <td>2026년 3분기 발표</td>
-<td>매출 206.8억 달러 (약 27.33조 원), +17.3%. 영업이익 +38.1%[2]</td>
+<td>매출 206.8억 달러 (약 27.33조 원), +17.3%. 영업이익 +38.1%<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>2026-08-04</td>
 <td>2026년 2분기 발표</td>
-<td>매출 205.4억 달러 (약 27.14조 원), +24.0%[3]</td>
+<td>매출 205.4억 달러 (약 27.14조 원), +24.0%<a class="fnref" href="#fn-3">[3]</a></td>
 </tr>
 <tr>
 <td>2026-01-29</td>
 <td>2025년 실적 발표</td>
-<td>매출 675.9억 달러 (약 89.30조 원), +4.3%. 영업이익 −14.7%[4]</td>
+<td>매출 675.9억 달러 (약 89.30조 원), +4.3%. 영업이익 −14.7%<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>2026-01-01</td>
 <td>사업부 개편</td>
-<td>에너지·운송 사업 이름을 전력·에너지로 바꾸고, 철도는 자원 사업으로 옮김[4]</td>
+<td>에너지·운송 사업 이름을 전력·에너지로 바꾸고, 철도는 자원 사업으로 옮김<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -398,59 +415,74 @@
 <tr>
 <td>건설·광산 경기에 따른 주문 출렁임</td>
 <td>큼</td>
-<td>매출 2023년 670.6억 → 2024년 648.1억 달러로 줄었다가 회복[4][5]</td>
+<td>매출 2023년 670.6억 → 2024년 648.1억 달러로 줄었다가 회복<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-5">[5]</a></td>
 </tr>
 <tr>
 <td>데이터센터 투자 둔화</td>
 <td>큼</td>
-<td>전력·에너지 사업이 2026년 3분기 매출의 42.5%[2]</td>
+<td>전력·에너지 사업이 2026년 3분기 매출의 42.5%<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>관세로 원가 상승</td>
 <td>중간</td>
-<td>2025년 4분기 조정 영업이익률 15.6%, 1년 전 18.3%[12]</td>
+<td>2025년 4분기 조정 영업이익률 15.6%, 1년 전 18.3%<a class="fnref" href="#fn-12">[12]</a></td>
 </tr>
 <tr>
 <td>금융 자회사 빚</td>
 <td>중간</td>
-<td>금융 자회사 빚까지 넣은 총차입금 452.0억 달러 (약 59.72조 원), 2026년 9월 말[2]</td>
+<td>금융 자회사 빚까지 넣은 총차입금 452.0억 달러 (약 59.72조 원), 2026년 9월 말<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 </tbody>
 </table></div>
-<h2>주석</h2>
+<section class="notes" id="notes"><h2>주석</h2>
 <ol>
-<li><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>). 100엔 = 820.83원(2026년 12월 10일, 다른 카드와 같은 기준). 전 기간 같은 환율, 다른 카드와 같은 기준.</li>
-<li><strong>2026년 3분기 실적 발표문(8-K 첨부):</strong> 2026-10-29. 3분기·9개월 매출, 매출원가, 영업이익, 순이익, 사업별 매출, 발전 설비 매출, 9월 말 현금·차입금(본업과 금융 자회사 따로). <a href="https://www.sec.gov/Archives/edgar/data/0000018230/000001823026000052/ex991toformcat3q2026earnin.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>2026년 2분기 실적 발표문(8-K 첨부):</strong> 2026-08-04. 2분기·상반기 매출, 매출원가, 영업이익, 순이익. <a href="https://www.sec.gov/Archives/edgar/data/0000018230/000001823026000040/ex991toformcat2q2026earnin.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>2025년 4분기·연간 실적 발표문:</strong> 2026-01-29. 연간·4분기 매출, 매출원가, 영업이익, 순이익, 4분기 사업별 매출, 12월 말 현금·차입금(본업과 금융 자회사 따로), 감가상각·상각, 영업현금흐름, 사업부 개편. <a href="https://www.caterpillar.com/content/dam/caterpillarDotCom/releases/4q25/4q25-caterpillar-inc-financial-results.pdf" rel="noopener" target="_blank">원문 PDF</a> · <a href="https://investors.caterpillar.com/news/news-details/2026/Caterpillar-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx" rel="noopener" target="_blank">발표 페이지</a></li>
-<li><strong>2023년 실적 발표문(8-K 첨부):</strong> 2024-02-05. 2023·2022년 매출, 영업이익, 순이익. <a href="https://www.sec.gov/Archives/edgar/data/0000018230/000001823024000005/cat_exx991x4qx2023xearning.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>2022년 실적 발표문(8-K 첨부):</strong> 2023-01-31. 2022·2021년 매출, 영업이익, 순이익. <a href="https://www.sec.gov/Archives/edgar/data/0000018230/000001823023000005/cat_exx991x4qx2022xearning.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>2025년 연간 보고서(10-K):</strong> 2026-02 제출. 직원 약 118,000명, 수주 잔액 512억 달러(2024년 말 300억 달러). <a href="https://fortune.com/company-assets/1662/quartr/annual-report-10-k-eb5ef-2026-02-13-03-49-19.pdf" rel="noopener" target="_blank">원문</a></li>
-<li><strong>이큅먼트 월드, KHL 옐로 테이블 정리:</strong> 2026-06-15. 2025년 세계 건설장비 매출 2,466억 달러, 캐터필러 375억 달러(15.2%), 고마쓰 11%. <a href="https://www.equipmentworld.com/market-pulse/article/15827092/worlds-largest-construction-equipment-manufacturers-in-2025" rel="noopener" target="_blank">원문</a></li>
-<li><strong>StockAnalysis 통계:</strong> 2026-12-12 갱신(12월 11일 종가). 시가총액. <a href="https://stockanalysis.com/stocks/cat/statistics/" rel="noopener" target="_blank">원문</a></li>
-<li><strong>고마쓰 2025 회계연도 실적 발표:</strong> 2026-04-28. 2025.4~2026.3 매출 4조 1,328억 엔(+0.7%), 영업이익 5,673억 엔(−13.7%), 영업이익률 13.7%. <a href="https://ir.komatsu.com/en-jp/newsroom/pressrelease/20260428_1.html" rel="noopener" target="_blank">원문</a></li>
-<li><strong>커민스 2025년 실적 발표:</strong> 2026-02-05. 회사 매출 337억 달러(−1%). 발전 사업(Power Systems) 74.63억 달러, 2024년 64.08억 달러 대비 +16%(직접 계산). <a href="https://investor.cummins.com/news/detail/689/cummins-reports-strong-fourth-quarter-and-full-year-2025" rel="noopener" target="_blank">원문</a></li>
-<li><strong>야후 파이낸스(벤징가) 기사:</strong> 2026-02-01. 2025년 4분기 원가 상승은 주로 관세 영향, 조정 영업이익률 15.6%(1년 전 18.3%). <a href="https://finance.yahoo.com/news/caterpillar-says-higher-tariffs-impacted-131933676.html" rel="noopener" target="_blank">원문</a></li>
-<li><strong>용어:</strong> 매출총이익률 = (매출 − 매출원가) ÷ 매출. 영업이익률 = 영업이익 ÷ 매출. 모든 이익은 회사가 따로 조정하지 않은 회계 기준(GAAP) 숫자임(주석 12의 조정 이익률만 예외). 본업(MP&amp;E) = 금융 자회사를 뺀 장비·엔진 사업.</li>
-<li><strong>용어:</strong> CI = 건설 사업, RI = 자원(광산·철도) 사업, P&amp;E = 전력·에너지 사업(2025년까지 이름은 에너지·운송). 캣 파이낸셜 = 고객에게 장비 구입 자금을 빌려주는 금융 자회사. 수주 잔액 = 주문은 받았지만 아직 출하하지 않은 금액.</li>
-<li><strong>순차입금 ÷ EBITDA (이 카드 계산):</strong> 캐터필러는 금융 자회사가 고객 대출을 위해 진 빚과 본업 빚을 따로 밝힘. 그래서 본업 빚을 썼음. 2025년 말 본업 순차입금 = 본업 차입금(1년 안 갚을 장기차입금 0.35억 + 장기차입금 109.55억) 109.90억 − 본업 현금 93.33억 = 16.57억 달러(약 2.19조 원)[4]. EBITDA = 영업이익 111.51억 + 감가상각·상각 22.62억 = 134.13억 달러(약 17.72조 원, 회사 전체, 2025년)[4]. 16.57억 ÷ 134.13억 = 0.12배 → 16점. 리스 부채는 넣지 않았음. 금융 자회사 빚까지 넣은 총차입금 기준이면 (단기 55.14억 + 1년 안 갚을 장기 71.20억 + 장기 306.96억 = 433.30억 − 현금 99.80억) ÷ 134.13억 = 2.49배 → 8점임[4]. 영업현금흐름은 +117.39억 달러임[4].</li>
-<li><strong>분기·사업 숫자 계산:</strong> 2026년 1분기 = 상반기 누계 − 2분기(매출 379.58억 − 205.43억 = 174.15억 달러)[3]. 사업별 비중 = 각 사업 매출 ÷ 회사 전체 매출 206.82억 달러(2026년 3분기)[2]. 금융 사업은 회사 손익계산서의 금융 매출임.</li>
-<li><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통, 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금 ÷ EBITDA(최근 4분기 또는 최근 연도) 순현금(순차입금 0 이하) 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). EBITDA가 마이너스면 현금으로 버틸 수 있는 기간 5년 이상 16, 3~5년 12, 1~3년 8, 1년 미만 4. 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출 증가율(직전 4분기 대비) 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 총점 = 6칸 합(120점) × 100/120, 반올림. 근거를 못 찾은 입력은 그 구간의 가운데 점수(20점 축 12, 10점 칸 6)로 매기고 근거를 '추정'으로 표시. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
-<li><strong>이 카드의 축별 숫자(2025 회계연도):</strong> 성장성 8 = 매출 594.27억(2022)[5] → 675.89억 달러(2025)[4], 연평균 +4.4%. 수익성 12 = 111.51억 ÷ 675.89억 = 16.5%[4]. 재무 안정성 16 = 본업 순차입금 0.12배[15]. 경쟁력 12 = 세계 건설장비 점유율 15.2% → 6[8] + 매출총이익률 (675.89억 − 447.52억) ÷ 675.89억 = 33.8% → 6[4]. 리스크 16 = 2021~2025년 영업적자 0번 → 10[4][5][6] + 쏠림: 가장 큰 전력·에너지 사업 비중 2025년 4분기 49.1%(94.00억 ÷ 191.33억), 2026년 3분기 42.5% → 둘 다 35~50% 구간 → 6[4][2]. 성장 속도 16 = 최근 4분기(2025.10~2026.9) 191.33억 + 586.40억 = 777.73억 달러(약 102.75조 원) vs 직전 4분기 162.15억 + 484.56억 = 646.71억 달러(약 85.44조 원), +20.3%[2][4]. 합계 80점(120점 만점) × 100/120 = 66.7 → 67점. 2026-12-22 채점 기준 변경 반영(제조·장비·에너지 묶음): 수익성 12→16(영업이익률 16.5%, 제조·장비·에너지 묶음 구간); 매출총이익률 33.8% → 8점(경쟁력 12→14). 합계 86점(120점 만점) × 100/120 → 72점. 2026-12-23 최대 고객 비중 확인: 10-K 부문 주석에 10% 넘는 고객 공시 없음(2025 회계연도) → 쏠림 10점(리스크 16→20). 합계 90점(120점 만점) × 100/120 → 75점.</li>
+<li id="fn-1"><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>). 100엔 = 820.83원(2026년 12월 10일, 다른 카드와 같은 기준). 전 기간 같은 환율, 다른 카드와 같은 기준.</li>
+<li id="fn-2"><strong>2026년 3분기 실적 발표문(8-K 첨부):</strong> 2026-10-29. 3분기·9개월 매출, 매출원가, 영업이익, 순이익, 사업별 매출, 발전 설비 매출, 9월 말 현금·차입금(본업과 금융 자회사 따로). <a href="https://www.sec.gov/Archives/edgar/data/0000018230/000001823026000052/ex991toformcat3q2026earnin.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-3"><strong>2026년 2분기 실적 발표문(8-K 첨부):</strong> 2026-08-04. 2분기·상반기 매출, 매출원가, 영업이익, 순이익. <a href="https://www.sec.gov/Archives/edgar/data/0000018230/000001823026000040/ex991toformcat2q2026earnin.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-4"><strong>2025년 4분기·연간 실적 발표문:</strong> 2026-01-29. 연간·4분기 매출, 매출원가, 영업이익, 순이익, 4분기 사업별 매출, 12월 말 현금·차입금(본업과 금융 자회사 따로), 감가상각·상각, 영업현금흐름, 사업부 개편. <a href="https://www.caterpillar.com/content/dam/caterpillarDotCom/releases/4q25/4q25-caterpillar-inc-financial-results.pdf" rel="noopener" target="_blank">원문 PDF</a> · <a href="https://investors.caterpillar.com/news/news-details/2026/Caterpillar-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx" rel="noopener" target="_blank">발표 페이지</a></li>
+<li id="fn-5"><strong>2023년 실적 발표문(8-K 첨부):</strong> 2024-02-05. 2023·2022년 매출, 영업이익, 순이익. <a href="https://www.sec.gov/Archives/edgar/data/0000018230/000001823024000005/cat_exx991x4qx2023xearning.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-6"><strong>2022년 실적 발표문(8-K 첨부):</strong> 2023-01-31. 2022·2021년 매출, 영업이익, 순이익. <a href="https://www.sec.gov/Archives/edgar/data/0000018230/000001823023000005/cat_exx991x4qx2022xearning.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-7"><strong>2025년 연간 보고서(10-K):</strong> 2026-02 제출. 직원 약 118,000명, 수주 잔액 512억 달러(2024년 말 300억 달러). <a href="https://fortune.com/company-assets/1662/quartr/annual-report-10-k-eb5ef-2026-02-13-03-49-19.pdf" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-8"><strong>이큅먼트 월드, KHL 옐로 테이블 정리:</strong> 2026-06-15. 2025년 세계 건설장비 매출 2,466억 달러, 캐터필러 375억 달러(15.2%), 고마쓰 11%. <a href="https://www.equipmentworld.com/market-pulse/article/15827092/worlds-largest-construction-equipment-manufacturers-in-2025" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-9"><strong>StockAnalysis 통계:</strong> 2026-12-12 갱신(12월 11일 종가). 시가총액. <a href="https://stockanalysis.com/stocks/cat/statistics/" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-10"><strong>고마쓰 2025 회계연도 실적 발표:</strong> 2026-04-28. 2025.4~2026.3 매출 4조 1,328억 엔(+0.7%), 영업이익 5,673억 엔(−13.7%), 영업이익률 13.7%. <a href="https://ir.komatsu.com/en-jp/newsroom/pressrelease/20260428_1.html" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-11"><strong>커민스 2025년 실적 발표:</strong> 2026-02-05. 회사 매출 337억 달러(−1%). 발전 사업(Power Systems) 74.63억 달러, 2024년 64.08억 달러 대비 +16%(직접 계산). <a href="https://investor.cummins.com/news/detail/689/cummins-reports-strong-fourth-quarter-and-full-year-2025" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-12"><strong>야후 파이낸스(벤징가) 기사:</strong> 2026-02-01. 2025년 4분기 원가 상승은 주로 관세 영향, 조정 영업이익률 15.6%(1년 전 18.3%). <a href="https://finance.yahoo.com/news/caterpillar-says-higher-tariffs-impacted-131933676.html" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-13"><strong>용어:</strong> 매출총이익률 = (매출 − 매출원가) ÷ 매출. 영업이익률 = 영업이익 ÷ 매출. 모든 이익은 회사가 따로 조정하지 않은 회계 기준(GAAP) 숫자임(주석 12의 조정 이익률만 예외). 본업(MP&amp;E) = 금융 자회사를 뺀 장비·엔진 사업.</li>
+<li id="fn-14"><strong>용어:</strong> CI = 건설 사업, RI = 자원(광산·철도) 사업, P&amp;E = 전력·에너지 사업(2025년까지 이름은 에너지·운송). 캣 파이낸셜 = 고객에게 장비 구입 자금을 빌려주는 금융 자회사. 수주 잔액 = 주문은 받았지만 아직 출하하지 않은 금액.</li>
+<li id="fn-15"><strong>순차입금 ÷ EBITDA (이 카드 계산):</strong> 캐터필러는 금융 자회사가 고객 대출을 위해 진 빚과 본업 빚을 따로 밝힘. 그래서 본업 빚을 썼음. 2025년 말 본업 순차입금 = 본업 차입금(1년 안 갚을 장기차입금 0.35억 + 장기차입금 109.55억) 109.90억 − 본업 현금 93.33억 = 16.57억 달러(약 2.19조 원)<a class="fnref" href="#fn-4">[4]</a>. EBITDA = 영업이익 111.51억 + 감가상각·상각 22.62억 = 134.13억 달러(약 17.72조 원, 회사 전체, 2025년)<a class="fnref" href="#fn-4">[4]</a>. 16.57억 ÷ 134.13억 = 0.12배 → 16점. 리스 부채는 넣지 않았음. 금융 자회사 빚까지 넣은 총차입금 기준이면 (단기 55.14억 + 1년 안 갚을 장기 71.20억 + 장기 306.96억 = 433.30억 − 현금 99.80억) ÷ 134.13억 = 2.49배 → 8점임<a class="fnref" href="#fn-4">[4]</a>. 영업현금흐름은 +117.39억 달러임<a class="fnref" href="#fn-4">[4]</a>.</li>
+<li id="fn-16"><strong>분기·사업 숫자 계산:</strong> 2026년 1분기 = 상반기 누계 − 2분기(매출 379.58억 − 205.43억 = 174.15억 달러)<a class="fnref" href="#fn-3">[3]</a>. 사업별 비중 = 각 사업 매출 ÷ 회사 전체 매출 206.82억 달러(2026년 3분기)<a class="fnref" href="#fn-2">[2]</a>. 금융 사업은 회사 손익계산서의 금융 매출임.</li>
+<li id="fn-17"><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통, 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금 ÷ EBITDA(최근 4분기 또는 최근 연도) 순현금(순차입금 0 이하) 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). EBITDA가 마이너스면 현금으로 버틸 수 있는 기간 5년 이상 16, 3~5년 12, 1~3년 8, 1년 미만 4. 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출 증가율(직전 4분기 대비) 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 총점 = 6칸 합(120점) × 100/120, 반올림. 근거를 못 찾은 입력은 그 구간의 가운데 점수(20점 축 12, 10점 칸 6)로 매기고 근거를 '추정'으로 표시. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
+<li id="fn-18"><strong>이 카드의 축별 숫자(2025 회계연도):</strong> 성장성 8 = 매출 594.27억(2022)<a class="fnref" href="#fn-5">[5]</a> → 675.89억 달러(2025)<a class="fnref" href="#fn-4">[4]</a>, 연평균 +4.4%. 수익성 12 = 111.51억 ÷ 675.89억 = 16.5%<a class="fnref" href="#fn-4">[4]</a>. 재무 안정성 16 = 본업 순차입금 0.12배<a class="fnref" href="#fn-15">[15]</a>. 경쟁력 12 = 세계 건설장비 점유율 15.2% → 6<a class="fnref" href="#fn-8">[8]</a> + 매출총이익률 (675.89억 − 447.52억) ÷ 675.89억 = 33.8% → 6<a class="fnref" href="#fn-4">[4]</a>. 리스크 16 = 2021~2025년 영업적자 0번 → 10<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-6">[6]</a> + 쏠림: 가장 큰 전력·에너지 사업 비중 2025년 4분기 49.1%(94.00억 ÷ 191.33억), 2026년 3분기 42.5% → 둘 다 35~50% 구간 → 6<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-2">[2]</a>. 성장 속도 16 = 최근 4분기(2025.10~2026.9) 191.33억 + 586.40억 = 777.73억 달러(약 102.75조 원) vs 직전 4분기 162.15억 + 484.56억 = 646.71억 달러(약 85.44조 원), +20.3%<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-4">[4]</a>. 합계 80점(120점 만점) × 100/120 = 66.7 → 67점. 2026-12-22 채점 기준 변경 반영(제조·장비·에너지 묶음): 수익성 12→16(영업이익률 16.5%, 제조·장비·에너지 묶음 구간); 매출총이익률 33.8% → 8점(경쟁력 12→14). 합계 86점(120점 만점) × 100/120 → 72점. 2026-12-23 최대 고객 비중 확인: 10-K 부문 주석에 10% 넘는 고객 공시 없음(2025 회계연도) → 쏠림 10점(리스크 16→20). 합계 90점(120점 만점) × 100/120 → 75점.</li>
 </ol>
-<h2>찾지 못한 근거</h2>
+</section><h2>찾지 못한 근거</h2>
 <ul>
 <li><strong>2025년 연간 사업별 매출:</strong> 발표문에는 분기 사업별 매출만 있어 연간 숫자를 찾지 못했음. 쏠림은 최근 두 분기(49.1%, 42.5%)로 봤고, 둘 다 같은 구간(6점)이라 점수는 같음.</li>
 <li><strong>최대 고객 비중:</strong> 대리점을 통해 팔아 고객 1곳 비중을 찾지 못했음. 사업 비중이 높은 쪽으로 들어가 점수에는 영향이 없음.</li>
-<li><strong>수주 잔액 최신 숫자:</strong> 2026년 분기 발표문에는 '사상 최대'라는 말만 있고 금액이 없어 2025년 말 숫자를 썼음[7].</li>
-<li><strong>재무 안정성 기준:</strong> 금융 자회사 빚까지 넣으면 16점 → 8점, 총점 67점 → 60점이 됨[15].</li>
+<li><strong>수주 잔액 최신 숫자:</strong> 2026년 분기 발표문에는 '사상 최대'라는 말만 있고 금액이 없어 2025년 말 숫자를 썼음<a class="fnref" href="#fn-7">[7]</a>.</li>
+<li><strong>재무 안정성 기준:</strong> 금융 자회사 빚까지 넣으면 16점 → 8점, 총점 67점 → 60점이 됨<a class="fnref" href="#fn-15">[15]</a>.</li>
 </ul>
 
 </article>
+<aside class="fnbox" aria-label="주석"><div class="fnin"></div></aside>
 </main>
 <footer class="site"><div class="wrap">
  <p class="notice"><strong>투자 권유 아님</strong> · 점수는 <a href="../criteria.html">정해 둔 기준</a>에 따른 개인 의견이고, 숫자는 틀리거나 지난 것일 수 있음. 투자 판단과 책임은 본인에게 있음.</p>
  <p class="small">갱신 2026년 12월 23일</p>
 </div></footer>
+<script id="cardnotes-js">
+(function(){
+var sec=document.getElementById('notes'),box=document.querySelector('.fnbox'),main=document.querySelector('main.card');if(!sec||!box||!main)return;
+var ph=document.createComment('notes'),inn=box.querySelector('.fnin'),mq=window.matchMedia('(min-width:1200px)');
+sec.parentNode.insertBefore(ph,sec);
+function place(){if(mq.matches){if(sec.parentNode!==inn){inn.appendChild(sec);main.classList.add('fnwide');}}else{if(sec.parentNode!==ph.parentNode){ph.parentNode.insertBefore(sec,ph.nextSibling);main.classList.remove('fnwide');}}}
+place();if(mq.addEventListener)mq.addEventListener('change',place);else mq.addListener(place);
+var t;document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.fnref');if(!a)return;var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;
+ ev.preventDefault();[].forEach.call(sec.querySelectorAll('li.hl'),function(x){x.classList.remove('hl');});li.classList.add('hl');
+ if(mq.matches){inn.scrollTo({top:li.offsetTop-inn.offsetTop-8,behavior:'smooth'});}else{li.scrollIntoView({behavior:'smooth',block:'center'});}
+ clearTimeout(t);t=setTimeout(function(){li.classList.remove('hl');},2400);});
+})();
+</script>
+<!--cardnotes-->
 </body>
 </html>

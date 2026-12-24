@@ -8,6 +8,23 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css?v=56c5eea8">
+<style id="cardnotes-css">
+.doc .fnref{color:inherit;text-decoration:none;font-variant-numeric:tabular-nums}
+.doc .fnref:hover{color:var(--acc);text-decoration:underline}
+.notes li.hl{background:var(--cell);box-shadow:inset 3px 0 0 var(--acc);transition:background .3s}
+.fnbox{display:none}
+@media(min-width:1200px){
+ main.card.fnwide{max-width:1240px;display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:40px;align-items:stretch}
+ main.card.fnwide>*{grid-column:1}
+ main.card.fnwide>.fnbox{display:block;grid-column:2;grid-row:1/span 20}
+ .fnbox .fnin{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px;margin-top:24px;font-size:13px;line-height:1.55}
+ .fnbox h2{font-size:15px;margin:0 0 6px;padding:0;border:0;font-weight:800}
+ .fnbox p{font-size:12px;color:var(--mut);margin:0 0 6px}
+ .fnbox ol,.fnbox ul{margin:0;padding-left:18px}
+ .fnbox li{margin:0 0 8px;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}
+ .fnbox a{color:var(--acc)}
+}
+</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -19,12 +36,12 @@
 <article class="doc">
 <h1>아마존 기업분석</h1>
 <p>업데이트: 2026-12-13</p>
-<p>온라인 쇼핑몰과 클라우드(AWS[6])를 운영하는 미국 회사임. 2025년 매출은 7,169.2억 달러 (947.20조 원), 영업이익률은 11.2%이고, 영업이익의 57%를 AWS가 벌었음[3].</p>
+<p>온라인 쇼핑몰과 클라우드(AWS<a class="fnref" href="#fn-6">[6]</a>)를 운영하는 미국 회사임. 2025년 매출은 7,169.2억 달러 (947.20조 원), 영업이익률은 11.2%이고, 영업이익의 57%를 AWS가 벌었음<a class="fnref" href="#fn-3">[3]</a>.</p>
 <ul>
 <li><strong>분류:</strong> 미국 · 나스닥 AMZN</li>
-<li><strong>결산 기간:</strong> 1~12월. 최근 마감 2025년, 2026년은 1~9월까지 발표[2]</li>
-<li><strong>금액:</strong> 달러 (원화) · 1달러 = 1,321.2원 (12월 10일 기준)[1]</li>
-<li><strong>숫자 기준:</strong> SEC 실적 발표문[2][3][4][5] · 최근 2026년 7~9월(3분기), 다음 2027년 2월 초 예상</li>
+<li><strong>결산 기간:</strong> 1~12월. 최근 마감 2025년, 2026년은 1~9월까지 발표<a class="fnref" href="#fn-2">[2]</a></li>
+<li><strong>금액:</strong> 달러 (원화) · 1달러 = 1,321.2원 (12월 10일 기준)<a class="fnref" href="#fn-1">[1]</a></li>
+<li><strong>숫자 기준:</strong> SEC 실적 발표문<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-5">[5]</a> · 최근 2026년 7~9월(3분기), 다음 2027년 2월 초 예상</li>
 <li><strong>읽는 법:</strong> [숫자] = 주석 번호</li>
 </ul>
 <h2>이번에 달라진 점</h2>
@@ -32,35 +49,35 @@
 <li>채점 기준 변경(2026-12-22): 75점 → 87점. 쏠림을 최대 고객 비중만으로 봄(큰 단일 고객 없음 → 10점). 유통·건설·헬스케어 서비스 묶음 구간 적용(영업이익률 11.2% → 20점)</li>
 </ul>
 <h2>1. 아마존은,</h2>
-<p>미국과 해외에서 온라인 쇼핑몰을 운영하고, 다른 판매자에게 물류·결제를 빌려주고, 광고와 유료 멤버십(프라임)도 판매함. 기업에 서버·저장공간·AI 연산을 빌려주는 클라우드 AWS[6]가 이익의 가장 큰 몫을 벌어들임[3]. 앤트로픽의 대주주로, 지분 평가이익이 순이익을 크게 흔듦[16].</p>
+<p>미국과 해외에서 온라인 쇼핑몰을 운영하고, 다른 판매자에게 물류·결제를 빌려주고, 광고와 유료 멤버십(프라임)도 판매함. 기업에 서버·저장공간·AI 연산을 빌려주는 클라우드 AWS<a class="fnref" href="#fn-6">[6]</a>가 이익의 가장 큰 몫을 벌어들임<a class="fnref" href="#fn-3">[3]</a>. 앤트로픽의 대주주로, 지분 평가이익이 순이익을 크게 흔듦<a class="fnref" href="#fn-16">[16]</a>.</p>
 <div class="tbl"><table>
 <thead><tr><th>2025년</th><th>숫자</th></tr></thead>
 <tbody>
-<tr><td>매출</td><td>7,169.2억 달러 (947.20조 원), 1년 새 +12%[3]</td></tr>
-<tr><td>영업이익[9]</td><td>799.8억 달러 (105.66조 원)[3]</td></tr>
-<tr><td>순이익</td><td>776.7억 달러 (102.62조 원)[3]</td></tr>
-<tr><td>AWS 영업이익</td><td>456.1억 달러 (60.25조 원), 회사 영업이익의 57%[3]</td></tr>
-<tr><td>직원</td><td>약 163.8만 명 (2026년 9월 30일)[2]</td></tr>
-<tr><td>시가총액</td><td>약 2.81조 달러 (약 3,712.57조 원, 2026년 12월 8일 종가)[17]</td></tr>
+<tr><td>매출</td><td>7,169.2억 달러 (947.20조 원), 1년 새 +12%<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>영업이익<a class="fnref" href="#fn-9">[9]</a></td><td>799.8억 달러 (105.66조 원)<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>순이익</td><td>776.7억 달러 (102.62조 원)<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>AWS 영업이익</td><td>456.1억 달러 (60.25조 원), 회사 영업이익의 57%<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>직원</td><td>약 163.8만 명 (2026년 9월 30일)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>시가총액</td><td>약 2.81조 달러 (약 3,712.57조 원, 2026년 12월 8일 종가)<a class="fnref" href="#fn-17">[17]</a></td></tr>
 </tbody>
 </table></div>
 <h2>2. 어떻게 돈을 벌까</h2>
-<p>매출의 82%는 쇼핑(북미+해외)이지만, 영업이익의 57%는 매출 18%인 AWS가 벌어들임[3].</p>
+<p>매출의 82%는 쇼핑(북미+해외)이지만, 영업이익의 57%는 매출 18%인 AWS가 벌어들임<a class="fnref" href="#fn-3">[3]</a>.</p>
 <div class="tbl"><table>
 <thead><tr><th>사업</th><th>무엇을 파나</th><th>2025년 매출</th><th>비중</th><th>1년 증가율</th><th>영업이익률</th></tr></thead>
 <tbody>
-<tr><td>북미</td><td>미국·캐나다 쇼핑몰, 판매자 서비스[7], 광고, 프라임</td><td>4,263.1억 달러 (563.23조 원)</td><td>59.5%</td><td>+10.0%</td><td>6.9%</td></tr>
+<tr><td>북미</td><td>미국·캐나다 쇼핑몰, 판매자 서비스<a class="fnref" href="#fn-7">[7]</a>, 광고, 프라임</td><td>4,263.1억 달러 (563.23조 원)</td><td>59.5%</td><td>+10.0%</td><td>6.9%</td></tr>
 <tr><td>해외</td><td>영국·독일·일본 등 쇼핑몰과 같은 서비스</td><td>1,618.9억 달러 (213.89조 원)</td><td>22.6%</td><td>+13.3%</td><td>2.9%</td></tr>
-<tr><td>AWS[6]</td><td>클라우드 서버·저장공간·AI 연산</td><td>1,287.2억 달러 (170.07조 원)</td><td>18.0%</td><td>+19.7%</td><td>35.4%</td></tr>
+<tr><td>AWS<a class="fnref" href="#fn-6">[6]</a></td><td>클라우드 서버·저장공간·AI 연산</td><td>1,287.2억 달러 (170.07조 원)</td><td>18.0%</td><td>+19.7%</td><td>35.4%</td></tr>
 <tr><td>회사 전체</td><td></td><td>7,169.2억 달러 (947.20조 원)</td><td>100%</td><td>+12.4%</td><td>11.2%</td></tr>
 </tbody>
 </table></div>
-<p>품목별로 보면, 2026년 3분기(7~9월)에 AWS가 가장 빨리 늘었고 직접 판매(온라인 스토어)는 거의 그대로였음[2].</p>
+<p>품목별로 보면, 2026년 3분기(7~9월)에 AWS가 가장 빨리 늘었고 직접 판매(온라인 스토어)는 거의 그대로였음<a class="fnref" href="#fn-2">[2]</a>.</p>
 <div class="tbl"><table>
 <thead><tr><th>2026년 3분기 품목</th><th>매출</th><th>비중</th><th>1년 증가율</th></tr></thead>
 <tbody>
 <tr><td>온라인 스토어 (직접 판매)</td><td>684.7억 달러 (90.46조 원)</td><td>33.9%</td><td>+1.6%</td></tr>
-<tr><td>판매자 서비스[7]</td><td>464.9억 달러 (61.43조 원)</td><td>23.0%</td><td>+9.4%</td></tr>
+<tr><td>판매자 서비스<a class="fnref" href="#fn-7">[7]</a></td><td>464.9억 달러 (61.43조 원)</td><td>23.0%</td><td>+9.4%</td></tr>
 <tr><td>AWS</td><td>459.8억 달러 (60.75조 원)</td><td>22.8%</td><td>+39.3%</td></tr>
 <tr><td>광고</td><td>196.4억 달러 (25.94조 원)</td><td>9.7%</td><td>+10.9%</td></tr>
 <tr><td>구독 (프라임 등)</td><td>140.1억 달러 (18.50조 원)</td><td>6.9%</td><td>+11.4%</td></tr>
@@ -68,7 +85,7 @@
 <tr><td>기타</td><td>16.4억 달러 (2.17조 원)</td><td>0.8%</td><td>+16.3%</td></tr>
 </tbody>
 </table></div>
-<p>2026년 3분기 성장률은 프라임데이를 2분기로 옮긴 영향으로 약 4%p 낮게 나왔다고 회사가 설명했음[2].</p>
+<p>2026년 3분기 성장률은 프라임데이를 2분기로 옮긴 영향으로 약 4%p 낮게 나왔다고 회사가 설명했음<a class="fnref" href="#fn-2">[2]</a>.</p>
 <h2>3. 성적표 : 87점</h2><p class="crit"><a href="../criteria.html">채점 기준 보기 →</a><a class="cmpl" href="../compare.html?a=amzn">다른 회사와 비교 →</a></p>
 <figure class="chart"><svg viewBox="0 0 760 500" role="img" aria-label="아마존 능력치" font-size="13"><text data-claude-text-id="title" x="40" y="30" font-size="16" fill="var(--cds-text-primary)">아마존 능력치</text><text x="40" y="54" font-size="15" fill="var(--cds-text-primary)">총점 87 / 100 (104 / 120)</text><text data-claude-text-id="note" x="40" y="76" fill="var(--cds-text-secondary)">개인의견 · 축마다 20점 · 2025년 기준, 재무 안정성·성장 속도는 2026년 9월 말·최근 4분기</text><g data-claude-anchor="grid"><polygon points="380,257 404.24871130596426,271 404.24871130596426,299 380,313 355.75128869403574,299 355.75128869403574,271" fill="none" stroke="var(--cds-chart-grid)"></polygon><polygon points="380,229 428.4974226119286,257 428.4974226119286,313 380,341 331.5025773880714,313 331.5025773880714,257" fill="none" stroke="var(--cds-chart-grid)"></polygon><polygon points="380,201 452.74613391789285,243 452.74613391789285,327 380,369 307.25386608210715,327 307.25386608210715,243" fill="none" stroke="var(--cds-chart-grid)"></polygon><polygon points="380,173 476.99484522385717,229 476.99484522385717,341 380,397 283.00515477614283,341 283.0051547761429,229" fill="none" stroke="var(--cds-chart-grid)"></polygon><polygon points="380,145 501.24355652982143,215 501.24355652982143,355 380,425 258.75644347017857,355 258.7564434701786,215" fill="none" stroke="var(--cds-chart-grid)"></polygon><line x1="380" y1="285" x2="380" y2="145" stroke="var(--cds-chart-grid)"></line><line x1="380" y1="285" x2="501.24355652982143" y2="215" stroke="var(--cds-chart-grid)"></line><line x1="380" y1="285" x2="501.24355652982143" y2="355" stroke="var(--cds-chart-grid)"></line><line x1="380" y1="285" x2="380" y2="425" stroke="var(--cds-chart-grid)"></line><line x1="380" y1="285" x2="258.75644347017857" y2="355" stroke="var(--cds-chart-grid)"></line><line x1="380" y1="285" x2="258.7564434701786" y2="215" stroke="var(--cds-chart-grid)"></line></g><g data-claude-anchor="scores"><polygon points="380,201 501.24355652982143,215 476.99484522385717,341 380,425 258.75644347017857,355 283.0051547761429,229" fill="var(--cds-chart-categorical-1)" fill-opacity="0.25" stroke="var(--cds-chart-categorical-1)" stroke-width="2"></polygon><circle cx="380" cy="201" r="4" fill="var(--cds-chart-categorical-1)"><title>성장성: 12/20 · 2022→2025년 매출 연평균 증가율 11.7%</title></circle><circle cx="501.24355652982143" cy="215" r="4" fill="var(--cds-chart-categorical-1)"><title>수익성: 20/20 · 2025년 영업이익 799.8억 달러, 영업이익률 11.2% · 2026-12-22 기준 변경</title></circle><circle cx="476.99484522385717" cy="341" r="4" fill="var(--cds-chart-categorical-1)"><title>재무 안정성: 16/20 · 2026년 9월 말 순차입금 589.0억 달러 ÷ 최근 4분기 EBITDA 1,837.2억 달러 = 0.32배, 영업현금흐름 +1,683.0억 달러</title></circle><circle cx="380" cy="425" r="4" fill="var(--cds-chart-categorical-1)"><title>경쟁력: 20/20 · 미국 온라인 쇼핑 점유율 약 40% 10점(기사) + 매출총이익률 50.3% 10점</title></circle><circle cx="258.75644347017857" cy="355" r="4" fill="var(--cds-chart-categorical-1)"><title>리스크: 20/20 · 2021~2025년 영업적자 0번 10점 + 북미 매출 비중 59.5% 4점 · 2026-12-22 기준 변경</title></circle><circle cx="283.0051547761429" cy="229" r="4" fill="var(--cds-chart-categorical-1)"><title>성장 속도: 16/20 · 2025년 10월~2026년 9월 매출 7,974.6억 달러, 직전 4분기 6,913.3억 달러 대비 +15.4%</title></circle></g><g data-claude-anchor="axis-labels"><g><text x="380" y="117" text-anchor="middle" fill="var(--cds-text-primary)" font-size="14">성장성</text><text x="380" y="134" text-anchor="middle" fill="var(--cds-text-secondary)">12/20 · 3년 매출 연평균 +11.7%</text></g><g><text x="525.4922678357857" y="201.00000000000003" text-anchor="start" fill="var(--cds-text-primary)" font-size="14">수익성</text><text x="525.4922678357857" y="218.00000000000003" text-anchor="start" fill="var(--cds-text-secondary)">20/20 · 영업이익률 11.2%</text></g><g><text x="525.4922678357857" y="369" text-anchor="start" fill="var(--cds-text-primary)" font-size="14">재무 안정성</text><text x="525.4922678357857" y="386" text-anchor="start" fill="var(--cds-text-secondary)">16/20 · 순차입금 ÷ EBITDA 0.32배</text></g><g><text x="380" y="453" text-anchor="middle" fill="var(--cds-text-primary)" font-size="14">경쟁력</text><text x="380" y="470" text-anchor="middle" fill="var(--cds-text-secondary)">20/20 · 미국 온라인 쇼핑 약 40% · 총이익률 50.3%</text></g><g><text x="234.5077321642143" y="369" text-anchor="end" fill="var(--cds-text-primary)" font-size="14">리스크</text><text x="234.5077321642143" y="386" text-anchor="end" fill="var(--cds-text-secondary)">20/20 · 적자 0년 · 큰 단일 고객 없음</text></g><g><text x="234.5077321642143" y="200.99999999999997" text-anchor="end" fill="var(--cds-text-primary)" font-size="14">성장 속도</text><text x="234.5077321642143" y="217.99999999999997" text-anchor="end" fill="var(--cds-text-secondary)">16/20 · 최근 4분기 +15.4%</text></g></g></svg><figcaption>개인의견 · 2025년(1~12월), 재무 안정성·성장 속도는 2026년 9월 말·최근 4분기 · 기준표 주석 19, 20</figcaption></figure>
 <div class="tbl"><table>
@@ -82,9 +99,9 @@
 <tr><td>성장 속도</td><td>16</td><td>공시</td></tr>
 </tbody>
 </table></div>
-<figure class="chart"><svg viewBox="0 0 760 575" role="img" aria-label="매출은 4년 새 1.5배, 영업이익률은 2025년 11.2%로 5년 중 가장 높음" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">매출은 4년 새 1.5배, 영업이익률은 2025년 11.2%로 5년 중 가장 높음</text><text data-claude-text-id="sub" x="40" y="50" fill="var(--cds-text-secondary)">회계연도: 1~12월</text><text data-claude-text-id="p1" x="40" y="84" font-size="13" fill="var(--cds-text-primary)">매출 (억 달러)</text><line x1="80" x2="740" y1="220" y2="220" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="revenue"><g><rect x="114" y="146.60300952402207" width="64" height="73.39699047597793" fill="var(--cds-chart-muted)"><title>2021년 매출 4698.2억 달러</title></rect><text x="146" y="140.60300952402207" text-anchor="middle" fill="var(--cds-text-primary)">4698.2</text><text x="146" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="139.70404673298702" width="64" height="80.29595326701296" fill="var(--cds-chart-muted)"><title>2022년 매출 5139.8억 달러</title></rect><text x="278" y="133.70404673298702" text-anchor="middle" fill="var(--cds-text-primary)">5139.8</text><text x="278" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="130.20537741796898" width="64" height="89.79462258203102" fill="var(--cds-chart-muted)"><title>2023년 매출 5747.9억 달러</title></rect><text x="410" y="124.20537741796898" text-anchor="middle" fill="var(--cds-text-primary)">5747.9</text><text x="410" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="120.33614720667741" width="64" height="99.66385279332259" fill="var(--cds-chart-muted)"><title>2024년 매출 6379.6억 달러</title></rect><text x="542" y="114.33614720667741" text-anchor="middle" fill="var(--cds-text-primary)">6379.6</text><text x="542" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="108" width="64" height="112" fill="var(--cds-chart-categorical-1)"><title>2025년 매출 7169.2억 달러</title></rect><text x="674" y="102" text-anchor="middle" fill="var(--cds-text-primary)">7169.2</text><text x="674" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g><text data-claude-text-id="p2" x="40" y="252" font-size="13" fill="var(--cds-text-primary)">영업이익률 (%)</text><line x1="80" x2="740" y1="362" y2="362" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="op-margin"><g><rect x="114" y="319.6367219925844" width="64" height="42.36327800741557" fill="var(--cds-chart-muted)"><title>2021년 영업이익률 5.3%</title></rect><text x="146" y="313.6367219925844" text-anchor="middle" fill="var(--cds-text-primary)">5.3%</text></g><g><rect x="246" y="342.9363344702062" width="64" height="19.063665529793788" fill="var(--cds-chart-muted)"><title>2022년 영업이익률 2.4%</title></rect><text x="278" y="336.9363344702062" text-anchor="middle" fill="var(--cds-text-primary)">2.4%</text></g><g><rect x="378" y="310.7084736031734" width="64" height="51.29152639682664" fill="var(--cds-chart-muted)"><title>2023년 영업이익률 6.4%</title></rect><text x="410" y="304.7084736031734" text-anchor="middle" fill="var(--cds-text-primary)">6.4%</text></g><g><rect x="510" y="275.984441006397" width="64" height="86.01555899360302" fill="var(--cds-chart-muted)"><title>2024년 영업이익률 10.8%</title></rect><text x="542" y="269.984441006397" text-anchor="middle" fill="var(--cds-text-primary)">10.8%</text></g><g><rect x="642" y="272.7576256339584" width="64" height="89.24237436604159" fill="var(--cds-chart-categorical-1)"><title>2025년 영업이익률 11.2%</title></rect><text x="674" y="266.7576256339584" text-anchor="middle" fill="var(--cds-text-primary)">11.2%</text></g></g><text data-claude-text-id="p3" x="40" y="394" font-size="13" fill="var(--cds-text-primary)">순이익 (억 달러)</text><line x1="80" x2="740" y1="510" y2="510" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="net-income"><g><rect x="114" y="471.3395133256083" width="64" height="38.660486674391656" fill="var(--cds-chart-muted)"><title>2021년 순이익 333.6억 달러</title></rect><text x="146" y="465.3395133256083" text-anchor="middle" fill="var(--cds-text-primary)">333.6</text><text x="146" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="510" width="64" height="3.1541135573580528" fill="var(--cds-chart-muted)"><title>2022년 순이익 -27.2억 달러</title></rect><text x="278" y="527.1541135573581" text-anchor="middle" fill="var(--cds-text-primary)">-27.2</text><text x="278" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="474.74507531865584" width="64" height="35.25492468134414" fill="var(--cds-chart-muted)"><title>2023년 순이익 304.3억 달러</title></rect><text x="410" y="468.74507531865584" text-anchor="middle" fill="var(--cds-text-primary)">304.3</text><text x="410" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="441.3464658169177" width="64" height="68.65353418308227" fill="var(--cds-chart-muted)"><title>2024년 순이익 592.5억 달러</title></rect><text x="542" y="435.3464658169177" text-anchor="middle" fill="var(--cds-text-primary)">592.5</text><text x="542" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="420" width="64" height="90" fill="var(--cds-chart-categorical-1)"><title>2025년 순이익 776.7억 달러</title></rect><text x="674" y="414" text-anchor="middle" fill="var(--cds-text-primary)">776.7</text><text x="674" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g></svg><figcaption>SEC 실적 발표문[3][4][5] · 2021~2025년 · 억 달러, % · 영업이익률 = 영업이익 ÷ 매출</figcaption></figure>
-<p>2022년은 순손실 27.2억 달러 (−3.60조 원)를 냈지만 영업이익은 122.5억 달러 (16.18조 원)로 흑자였음[5].</p>
-<p>2026년 분기별[2][3] · 2026년 4분기(10~12월) 회사 전망: 매출 2,400~2,470억 달러 (317.09~326.34조 원), 영업이익 285~335억 달러 (37.65~44.26조 원)</p>
+<figure class="chart"><svg viewBox="0 0 760 575" role="img" aria-label="매출은 4년 새 1.5배, 영업이익률은 2025년 11.2%로 5년 중 가장 높음" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">매출은 4년 새 1.5배, 영업이익률은 2025년 11.2%로 5년 중 가장 높음</text><text data-claude-text-id="sub" x="40" y="50" fill="var(--cds-text-secondary)">회계연도: 1~12월</text><text data-claude-text-id="p1" x="40" y="84" font-size="13" fill="var(--cds-text-primary)">매출 (억 달러)</text><line x1="80" x2="740" y1="220" y2="220" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="revenue"><g><rect x="114" y="146.60300952402207" width="64" height="73.39699047597793" fill="var(--cds-chart-muted)"><title>2021년 매출 4698.2억 달러</title></rect><text x="146" y="140.60300952402207" text-anchor="middle" fill="var(--cds-text-primary)">4698.2</text><text x="146" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="139.70404673298702" width="64" height="80.29595326701296" fill="var(--cds-chart-muted)"><title>2022년 매출 5139.8억 달러</title></rect><text x="278" y="133.70404673298702" text-anchor="middle" fill="var(--cds-text-primary)">5139.8</text><text x="278" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="130.20537741796898" width="64" height="89.79462258203102" fill="var(--cds-chart-muted)"><title>2023년 매출 5747.9억 달러</title></rect><text x="410" y="124.20537741796898" text-anchor="middle" fill="var(--cds-text-primary)">5747.9</text><text x="410" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="120.33614720667741" width="64" height="99.66385279332259" fill="var(--cds-chart-muted)"><title>2024년 매출 6379.6억 달러</title></rect><text x="542" y="114.33614720667741" text-anchor="middle" fill="var(--cds-text-primary)">6379.6</text><text x="542" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="108" width="64" height="112" fill="var(--cds-chart-categorical-1)"><title>2025년 매출 7169.2억 달러</title></rect><text x="674" y="102" text-anchor="middle" fill="var(--cds-text-primary)">7169.2</text><text x="674" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g><text data-claude-text-id="p2" x="40" y="252" font-size="13" fill="var(--cds-text-primary)">영업이익률 (%)</text><line x1="80" x2="740" y1="362" y2="362" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="op-margin"><g><rect x="114" y="319.6367219925844" width="64" height="42.36327800741557" fill="var(--cds-chart-muted)"><title>2021년 영업이익률 5.3%</title></rect><text x="146" y="313.6367219925844" text-anchor="middle" fill="var(--cds-text-primary)">5.3%</text></g><g><rect x="246" y="342.9363344702062" width="64" height="19.063665529793788" fill="var(--cds-chart-muted)"><title>2022년 영업이익률 2.4%</title></rect><text x="278" y="336.9363344702062" text-anchor="middle" fill="var(--cds-text-primary)">2.4%</text></g><g><rect x="378" y="310.7084736031734" width="64" height="51.29152639682664" fill="var(--cds-chart-muted)"><title>2023년 영업이익률 6.4%</title></rect><text x="410" y="304.7084736031734" text-anchor="middle" fill="var(--cds-text-primary)">6.4%</text></g><g><rect x="510" y="275.984441006397" width="64" height="86.01555899360302" fill="var(--cds-chart-muted)"><title>2024년 영업이익률 10.8%</title></rect><text x="542" y="269.984441006397" text-anchor="middle" fill="var(--cds-text-primary)">10.8%</text></g><g><rect x="642" y="272.7576256339584" width="64" height="89.24237436604159" fill="var(--cds-chart-categorical-1)"><title>2025년 영업이익률 11.2%</title></rect><text x="674" y="266.7576256339584" text-anchor="middle" fill="var(--cds-text-primary)">11.2%</text></g></g><text data-claude-text-id="p3" x="40" y="394" font-size="13" fill="var(--cds-text-primary)">순이익 (억 달러)</text><line x1="80" x2="740" y1="510" y2="510" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="net-income"><g><rect x="114" y="471.3395133256083" width="64" height="38.660486674391656" fill="var(--cds-chart-muted)"><title>2021년 순이익 333.6억 달러</title></rect><text x="146" y="465.3395133256083" text-anchor="middle" fill="var(--cds-text-primary)">333.6</text><text x="146" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="510" width="64" height="3.1541135573580528" fill="var(--cds-chart-muted)"><title>2022년 순이익 -27.2억 달러</title></rect><text x="278" y="527.1541135573581" text-anchor="middle" fill="var(--cds-text-primary)">-27.2</text><text x="278" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="474.74507531865584" width="64" height="35.25492468134414" fill="var(--cds-chart-muted)"><title>2023년 순이익 304.3억 달러</title></rect><text x="410" y="468.74507531865584" text-anchor="middle" fill="var(--cds-text-primary)">304.3</text><text x="410" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="441.3464658169177" width="64" height="68.65353418308227" fill="var(--cds-chart-muted)"><title>2024년 순이익 592.5억 달러</title></rect><text x="542" y="435.3464658169177" text-anchor="middle" fill="var(--cds-text-primary)">592.5</text><text x="542" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="420" width="64" height="90" fill="var(--cds-chart-categorical-1)"><title>2025년 순이익 776.7억 달러</title></rect><text x="674" y="414" text-anchor="middle" fill="var(--cds-text-primary)">776.7</text><text x="674" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g></svg><figcaption>SEC 실적 발표문<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-5">[5]</a> · 2021~2025년 · 억 달러, % · 영업이익률 = 영업이익 ÷ 매출</figcaption></figure>
+<p>2022년은 순손실 27.2억 달러 (−3.60조 원)를 냈지만 영업이익은 122.5억 달러 (16.18조 원)로 흑자였음<a class="fnref" href="#fn-5">[5]</a>.</p>
+<p>2026년 분기별<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a> · 2026년 4분기(10~12월) 회사 전망: 매출 2,400~2,470억 달러 (317.09~326.34조 원), 영업이익 285~335억 달러 (37.65~44.26조 원)</p>
 <div class="tbl"><table>
 <thead><tr><th>기간</th><th>매출 · 1년 증가율</th><th>영업이익률</th><th>순이익</th></tr></thead>
 <tbody>
@@ -93,23 +110,23 @@
 <tr><td>2025년 4분기 (10~12월)</td><td>2,133.9억 달러 (281.93조 원) · +13.6%</td><td>11.7%</td><td>211.9억 달러 (28.00조 원)</td></tr>
 </tbody>
 </table></div>
-<p>2026년 1~9월 순이익에는 앤트로픽 우선주 평가이익 628.0억 달러 (82.97조 원)가 들어 있음[16]. 3분기 영업이익률 13.9%는 회사 역대 최고임[2].</p>
+<p>2026년 1~9월 순이익에는 앤트로픽 우선주 평가이익 628.0억 달러 (82.97조 원)가 들어 있음<a class="fnref" href="#fn-16">[16]</a>. 3분기 영업이익률 13.9%는 회사 역대 최고임<a class="fnref" href="#fn-2">[2]</a>.</p>
 <h2>4. 경쟁사 비교</h2>
 <p>최근 분기 기준. 쇼핑은 월마트와 비슷한 속도로 늘었고, 클라우드는 구글 클라우드보다 크지만 훨씬 느리게 늘었음.</p>
 <div class="tbl"><table>
 <thead><tr><th>사업</th><th>비교 회사</th><th>결산 기간</th><th>비교 회사 매출 · 1년 증가율</th><th>아마존 같은 사업</th></tr></thead>
 <tbody>
-<tr><td>쇼핑 (온라인·매장)</td><td>월마트[14]</td><td>2026년 8~10월 (월마트 2027 회계연도 3분기, 10월 31일 마감)</td><td>1,888.4억 달러 (249.50조 원) · +5.2%</td><td>북미+해외, 2026년 7~9월 1,559.6억 달러 (206.05조 원) · +6.0%[2]</td></tr>
-<tr><td>클라우드</td><td>구글 클라우드[15]</td><td>2026년 7~9월 (알파벳 3분기)</td><td>307.1억 달러 (40.57조 원) · +103%</td><td>AWS, 같은 기간 459.8억 달러 (60.75조 원) · +39%[2]</td></tr>
+<tr><td>쇼핑 (온라인·매장)</td><td>월마트<a class="fnref" href="#fn-14">[14]</a></td><td>2026년 8~10월 (월마트 2027 회계연도 3분기, 10월 31일 마감)</td><td>1,888.4억 달러 (249.50조 원) · +5.2%</td><td>북미+해외, 2026년 7~9월 1,559.6억 달러 (206.05조 원) · +6.0%<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>클라우드</td><td>구글 클라우드<a class="fnref" href="#fn-15">[15]</a></td><td>2026년 7~9월 (알파벳 3분기)</td><td>307.1억 달러 (40.57조 원) · +103%</td><td>AWS, 같은 기간 459.8억 달러 (60.75조 원) · +39%<a class="fnref" href="#fn-2">[2]</a></td></tr>
 </tbody>
 </table></div>
 <div class="tbl"><table>
 <thead><tr><th>참고</th><th>내용</th></tr></thead>
 <tbody>
-<tr><td>클라우드 점유율 (2026년 7~9월)</td><td>AWS 26% (1년 전 29%), 마이크로소프트 19% (20%), 구글 16% (13%)[12]</td></tr>
-<tr><td>미국 온라인 쇼핑 점유율</td><td>아마존 약 40%, 2028년까지 비슷할 전망[13]</td></tr>
-<tr><td>광고 성장 (최근 분기)</td><td>아마존 광고 +10.9%[2], 월마트 광고 +25%[14]</td></tr>
-<tr><td>이익</td><td>월마트 영업이익 +16%[14], 아마존 쇼핑 부문 영업이익 103.0억 달러 (13.61조 원), 영업이익률 6.6%[2]</td></tr>
+<tr><td>클라우드 점유율 (2026년 7~9월)</td><td>AWS 26% (1년 전 29%), 마이크로소프트 19% (20%), 구글 16% (13%)<a class="fnref" href="#fn-12">[12]</a></td></tr>
+<tr><td>미국 온라인 쇼핑 점유율</td><td>아마존 약 40%, 2028년까지 비슷할 전망<a class="fnref" href="#fn-13">[13]</a></td></tr>
+<tr><td>광고 성장 (최근 분기)</td><td>아마존 광고 +10.9%<a class="fnref" href="#fn-2">[2]</a>, 월마트 광고 +25%<a class="fnref" href="#fn-14">[14]</a></td></tr>
+<tr><td>이익</td><td>월마트 영업이익 +16%<a class="fnref" href="#fn-14">[14]</a>, 아마존 쇼핑 부문 영업이익 103.0억 달러 (13.61조 원), 영업이익률 6.6%<a class="fnref" href="#fn-2">[2]</a></td></tr>
 </tbody>
 </table></div>
 <h2>5. 핵심 경쟁력</h2>
@@ -117,13 +134,13 @@
 <div class="tbl"><table>
 <thead><tr><th>구분</th><th>내용</th><th>숫자 근거</th></tr></thead>
 <tbody>
-<tr><td>강점</td><td>AWS 이익</td><td>2025년 AWS 영업이익 456.1억 달러 (60.25조 원), 회사 전체의 57%[3]. 2026년 3분기 AWS 영업이익률 38.7%[2]</td></tr>
-<tr><td>강점</td><td>쇼핑 규모</td><td>미국 온라인 쇼핑의 약 40%[13]. 2025년 쇼핑(북미+해외) 매출 5,882.0억 달러 (777.13조 원)[3]</td></tr>
-<tr><td>강점</td><td>판매자·광고 매출</td><td>2026년 3분기 판매자 서비스[7] 464.9억 달러 (61.43조 원, +9.4%), 광고 196.4억 달러 (25.94조 원, +10.9%)[2]</td></tr>
-<tr><td>강점</td><td>현금 창출</td><td>2025년 영업현금흐름 1,395.1억 달러 (184.33조 원)[3]</td></tr>
-<tr><td>약점</td><td>투자 부담</td><td>최근 12개월(2025년 10월~2026년 9월) 설비투자 2,151.9억 달러 (284.31조 원)가 영업현금흐름 1,683.0억 달러 (222.36조 원)보다 많아, 잉여현금흐름[11] −423.6억 달러 (−55.96조 원)[2]</td></tr>
-<tr><td>약점</td><td>클라우드 점유율 하락</td><td>29% (2025년 7~9월) → 26% (2026년 7~9월)[12]</td></tr>
-<tr><td>약점</td><td>쇼핑 이익률</td><td>2026년 3분기 영업이익률 북미 7.7%, 해외 3.7%[2]</td></tr>
+<tr><td>강점</td><td>AWS 이익</td><td>2025년 AWS 영업이익 456.1억 달러 (60.25조 원), 회사 전체의 57%<a class="fnref" href="#fn-3">[3]</a>. 2026년 3분기 AWS 영업이익률 38.7%<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>강점</td><td>쇼핑 규모</td><td>미국 온라인 쇼핑의 약 40%<a class="fnref" href="#fn-13">[13]</a>. 2025년 쇼핑(북미+해외) 매출 5,882.0억 달러 (777.13조 원)<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>강점</td><td>판매자·광고 매출</td><td>2026년 3분기 판매자 서비스<a class="fnref" href="#fn-7">[7]</a> 464.9억 달러 (61.43조 원, +9.4%), 광고 196.4억 달러 (25.94조 원, +10.9%)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>강점</td><td>현금 창출</td><td>2025년 영업현금흐름 1,395.1억 달러 (184.33조 원)<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>약점</td><td>투자 부담</td><td>최근 12개월(2025년 10월~2026년 9월) 설비투자 2,151.9억 달러 (284.31조 원)가 영업현금흐름 1,683.0억 달러 (222.36조 원)보다 많아, 잉여현금흐름<a class="fnref" href="#fn-11">[11]</a> −423.6억 달러 (−55.96조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>약점</td><td>클라우드 점유율 하락</td><td>29% (2025년 7~9월) → 26% (2026년 7~9월)<a class="fnref" href="#fn-12">[12]</a></td></tr>
+<tr><td>약점</td><td>쇼핑 이익률</td><td>2026년 3분기 영업이익률 북미 7.7%, 해외 3.7%<a class="fnref" href="#fn-2">[2]</a></td></tr>
 </tbody>
 </table></div>
 <h2>6. Check point &amp; Risk</h2>
@@ -132,21 +149,21 @@
 <div class="tbl"><table>
 <thead><tr><th>언제</th><th>무엇</th><th>지금 숫자</th></tr></thead>
 <tbody>
-<tr><td>2027년 2월 초 예상</td><td>2026년 4분기(10~12월) 실적</td><td>회사 전망 매출 2,400~2,470억 달러 (317.09~326.34조 원), 영업이익 285~335억 달러 (37.65~44.26조 원)[2]</td></tr>
-<tr><td>2026년 4분기 실적 때</td><td>앤트로픽 상장(11월 19일) 뒤 지분 평가</td><td>9월 말 우선주 장부가 925.0억 달러 (122.21조 원), 1~9월 평가이익 628.0억 달러 (82.97조 원)[16]</td></tr>
-<tr><td>2026년 말</td><td>한 해 설비투자</td><td>회사 전망 약 2,200억 달러 (290.66조 원). 2027년은 더 늘 예정[2][16]</td></tr>
-<tr><td>2027년</td><td>AWS 성장률</td><td>2026년 3분기 +39%[2]. 증권사 스티펠은 2027년 42% 전망[17]</td></tr>
+<tr><td>2027년 2월 초 예상</td><td>2026년 4분기(10~12월) 실적</td><td>회사 전망 매출 2,400~2,470억 달러 (317.09~326.34조 원), 영업이익 285~335억 달러 (37.65~44.26조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>2026년 4분기 실적 때</td><td>앤트로픽 상장(11월 19일) 뒤 지분 평가</td><td>9월 말 우선주 장부가 925.0억 달러 (122.21조 원), 1~9월 평가이익 628.0억 달러 (82.97조 원)<a class="fnref" href="#fn-16">[16]</a></td></tr>
+<tr><td>2026년 말</td><td>한 해 설비투자</td><td>회사 전망 약 2,200억 달러 (290.66조 원). 2027년은 더 늘 예정<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-16">[16]</a></td></tr>
+<tr><td>2027년</td><td>AWS 성장률</td><td>2026년 3분기 +39%<a class="fnref" href="#fn-2">[2]</a>. 증권사 스티펠은 2027년 42% 전망<a class="fnref" href="#fn-17">[17]</a></td></tr>
 </tbody>
 </table></div>
 <p>최근 있었던 일</p>
 <div class="tbl"><table>
 <thead><tr><th>날짜</th><th>일</th><th>숫자</th></tr></thead>
 <tbody>
-<tr><td>2026-12-08</td><td>주가[17]</td><td>종가 259.43달러 (약 34.3만 원), +1.6%. 52주 범위 196.00~287.20달러 (약 25.9만~37.9만 원)</td></tr>
-<tr><td>2026년 12월 첫 주</td><td>전환사채 발행[17]</td><td>130억 달러 (17.18조 원)</td></tr>
-<tr><td>2026-12-01</td><td>감원[18]</td><td>도서·킨들·인사 부서 1,000명 미만. 1월에는 16,000명</td></tr>
-<tr><td>2026-10-29</td><td>3분기 실적[2]</td><td>매출 2,019.4억 달러 (266.81조 원), +12%. 영업이익률 13.9%로 역대 최고</td></tr>
-<tr><td>2026년 1~9월</td><td>회사채·대출로 자금 조달[16]</td><td>장기 차입 1,151억 달러 (152.07조 원)</td></tr>
+<tr><td>2026-12-08</td><td>주가<a class="fnref" href="#fn-17">[17]</a></td><td>종가 259.43달러 (약 34.3만 원), +1.6%. 52주 범위 196.00~287.20달러 (약 25.9만~37.9만 원)</td></tr>
+<tr><td>2026년 12월 첫 주</td><td>전환사채 발행<a class="fnref" href="#fn-17">[17]</a></td><td>130억 달러 (17.18조 원)</td></tr>
+<tr><td>2026-12-01</td><td>감원<a class="fnref" href="#fn-18">[18]</a></td><td>도서·킨들·인사 부서 1,000명 미만. 1월에는 16,000명</td></tr>
+<tr><td>2026-10-29</td><td>3분기 실적<a class="fnref" href="#fn-2">[2]</a></td><td>매출 2,019.4억 달러 (266.81조 원), +12%. 영업이익률 13.9%로 역대 최고</td></tr>
+<tr><td>2026년 1~9월</td><td>회사채·대출로 자금 조달<a class="fnref" href="#fn-16">[16]</a></td><td>장기 차입 1,151억 달러 (152.07조 원)</td></tr>
 </tbody>
 </table></div>
 <h3>6-2. Risk</h3>
@@ -154,41 +171,41 @@
 <div class="tbl"><table>
 <thead><tr><th>리스크</th><th>영향</th><th>숫자 근거</th></tr></thead>
 <tbody>
-<tr><td>AI 설비투자 부담</td><td>큼</td><td>최근 12개월 설비투자 2,151.9억 달러 (284.31조 원) &gt; 영업현금흐름 1,683.0억 달러 (222.36조 원)[2]</td></tr>
-<tr><td>빚 증가</td><td>큼</td><td>장기 차입금 656.5억 달러 (86.73조 원, 2025년 말) → 1,731.2억 달러 (228.73조 원, 2026년 9월 말). 3분기 이자비용 16.9억 달러 (2.23조 원), 1년 전 5.4억 달러 (0.71조 원)[2]</td></tr>
-<tr><td>클라우드 경쟁</td><td>큼</td><td>AWS 점유율 29% → 26%, 구글 클라우드 매출 +103%[12][15]</td></tr>
-<tr><td>앤트로픽 평가 변동</td><td>중간</td><td>순이익이 지분 평가로 크게 움직임. 1~9월 평가이익 628.0억 달러 (82.97조 원)[16]</td></tr>
-<tr><td>쇼핑 성장 둔화</td><td>중간</td><td>3분기 온라인 스토어 +1.6%[2]</td></tr>
-<tr><td>주가 변동</td><td>중간</td><td>52주 고점이 저점의 약 1.5배[17]</td></tr>
+<tr><td>AI 설비투자 부담</td><td>큼</td><td>최근 12개월 설비투자 2,151.9억 달러 (284.31조 원) &gt; 영업현금흐름 1,683.0억 달러 (222.36조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>빚 증가</td><td>큼</td><td>장기 차입금 656.5억 달러 (86.73조 원, 2025년 말) → 1,731.2억 달러 (228.73조 원, 2026년 9월 말). 3분기 이자비용 16.9억 달러 (2.23조 원), 1년 전 5.4억 달러 (0.71조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>클라우드 경쟁</td><td>큼</td><td>AWS 점유율 29% → 26%, 구글 클라우드 매출 +103%<a class="fnref" href="#fn-12">[12]</a><a class="fnref" href="#fn-15">[15]</a></td></tr>
+<tr><td>앤트로픽 평가 변동</td><td>중간</td><td>순이익이 지분 평가로 크게 움직임. 1~9월 평가이익 628.0억 달러 (82.97조 원)<a class="fnref" href="#fn-16">[16]</a></td></tr>
+<tr><td>쇼핑 성장 둔화</td><td>중간</td><td>3분기 온라인 스토어 +1.6%<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>주가 변동</td><td>중간</td><td>52주 고점이 저점의 약 1.5배<a class="fnref" href="#fn-17">[17]</a></td></tr>
 </tbody>
 </table></div>
-<h2>주석</h2>
+<section class="notes" id="notes"><h2>주석</h2>
 <ol>
-<li><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>). 전 기간 같은 환율, 다른 카드와 같은 기준.</li>
-<li><strong>출처, 2026년 3분기 실적 발표문:</strong> 2026년 10월 29일 SEC 제출(8-K 첨부). 2025·2026년 3분기와 1~9월 손익, 사업별·품목별 매출, 재무상태표(2025년 말·2026년 9월 말), 최근 12개월 현금흐름, 직원 수, 4분기 전망, 프라임데이 시기 변경 설명. <a href="https://www.sec.gov/Archives/edgar/data/0001018724/000101872426000038/amzn-20260930xex991.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 2025년 4분기 실적 발표문:</strong> 2026년 2월 4일 발표(비즈니스와이어). 2024·2025년 손익과 매출원가, 사업별 매출·영업이익, 2025년 말 재무상태표, 2025년 영업현금흐름·설비투자, 4분기 일회성 비용(이탈리아 세금 분쟁 등 11억 달러, 감원 비용 7.3억 달러). <a href="https://www.businesswire.com/news/home/20260204777163/en/Amazon.com-Announces-Fourth-Quarter-Results" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 2023년 4분기 실적 발표문:</strong> 2024년 2월 SEC 제출. 2022·2023년 손익과 사업별 숫자. <a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872424000006/amzn-20231231xex991.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 2022년 4분기 실적 발표문:</strong> 2023년 2월 SEC 제출. 2021·2022년 손익. <a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872423000002/amzn-20221231xex991.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>AWS(아마존 웹 서비스):</strong> 기업이 서버·저장공간·AI 연산을 직접 사지 않고 인터넷으로 빌려 쓰게 해 주는 클라우드 사업임. 아마존이 만든 AI 칩(트레이니엄)도 여기서 빌려줌.</li>
-<li><strong>판매자 서비스:</strong> 아마존 쇼핑몰에 물건을 올리는 다른 판매자에게 받는 수수료와 배송·보관(풀필먼트) 이용료임.</li>
-<li><strong>매출총이익률:</strong> 매출에서 매출원가를 빼고 남은 돈의 비율임. 아마존은 물류센터 운영비(풀필먼트 비용)를 매출원가가 아닌 영업비용으로 따로 적어서, 이 숫자가 다른 소매회사보다 높게 나옴.</li>
-<li><strong>영업이익·영업이익률:</strong> 매출총이익에서 물류·기술·마케팅 같은 영업비용을 뺀 돈이 영업이익, 이를 매출로 나눈 값이 영업이익률임.</li>
-<li><strong>순차입금·EBITDA·부채비율:</strong> 순차입금 = 차입금(리스부채 제외) − 현금·시장성 증권. EBITDA = 영업이익 + 감가상각비임. 순차입금 ÷ EBITDA는 빚을 몇 년 치 벌이로 갚을 수 있는지 보는 숫자임. 2026년 9월 말 장기 차입금 1,731.2억 달러 (228.73조 원) − 현금 557.8억 달러와 시장성 증권 584.4억 달러 합계 1,142.3억 달러 (150.92조 원) = 순차입금 589.0억 달러 (77.82조 원). 최근 4분기(2025년 10월~2026년 9월) EBITDA = 영업이익 1,043.7억 달러 (137.89조 원) + 감가상각비 793.5억 달러 (104.84조 원) = 1,837.2억 달러 (242.73조 원)[2]. 감가상각비는 발표문 현금흐름표의 감가상각 합계 줄(리스 자산 상각 포함). 부채비율(부채총계 ÷ 자본총계)은 2025년 말 99.0% (부채 4,069.8억 달러, 자본 4,110.6억 달러)[3], 2026년 9월 말 102.6%[2].</li>
-<li><strong>영업현금흐름·잉여현금흐름:</strong> 영업으로 실제 들어온 현금이 영업현금흐름, 여기서 설비투자를 뺀 것이 잉여현금흐름임. 2025년 설비투자 1,318.2억 달러(약 174.16조 원), 잉여현금흐름 111.9억 달러(약 14.79조 원)[3].</li>
-<li><strong>출처, 클라우드 점유율:</strong> 시너지 리서치 자료, CRN 아시아 2026년 11월 4일 보도. 2026년 7~9월 세계 클라우드 인프라 시장 1,680억 달러(+55%), AWS 26%(1년 전 29%), 마이크로소프트 19%(20%), 구글 16%(13%). <a href="https://www.crnasia.com/news-network/2026/cloud-market-share-q3-google-cloud-gains-as-aws-loses-ground-anthropic-and-spacex-crack-into-top-10" rel="noopener" target="_blank">기사</a></li>
-<li><strong>출처, 미국 온라인 쇼핑 점유율:</strong> 이마케터 차트(2026년 6월 1일) '아마존은 2028년까지 미국 온라인 소매 판매의 약 40%' (<a href="https://www.emarketer.com/chart/c/373240/amazon-will-account-about-40-of-us-retail-ecommerce-sales-through-2028-373240" rel="noopener" target="_blank">자료</a>). 연도별 정확한 숫자는 유료 자료라 못 봄. 2024년 40.4% 전망(2024년 4월 17일 <a href="https://www.emarketer.com/content/amazon-will-surpass-40-of-us-ecommerce-sales-this-year" rel="noopener" target="_blank">기사</a>).</li>
-<li><strong>월마트:</strong> 미국 최대 소매회사임. 2026년 8~10월 매출 1,888억 달러(+5.2%), 영업이익 +16%, 미국 온라인 매출 +23%, 세계 광고 +25%. 출처: 슈퍼마켓뉴스 2026년 11월 19일 <a href="https://www.supermarketnews.com/finance/walmart-raises-full-year-outlook-after-strong-third-quarter-sales-ecommerce-growth" rel="noopener" target="_blank">기사</a>.</li>
-<li><strong>구글 클라우드:</strong> 알파벳(구글)의 클라우드 사업임. 2026년 7~9월 매출 307.1억 달러, 1년 전 151.6억 달러에서 +103%. 출처: 9to5구글 2026년 10월 28일 <a href="https://9to5google.com/2026/10/28/alphabet-q3-2026-earnings/" rel="noopener" target="_blank">기사</a>.</li>
-<li><strong>출처, 앤트로픽 투자·설비투자·차입:</strong> 포위크MBA 정리(2026년 3분기 10-Q 기반). 앤트로픽 우선주 9월 말 장부가 925억 달러, 2026년 1~9월 평가이익 628억 달러, 2026년 1~9월 장기 차입 1,151억 달러, 2026년 설비투자 전망 약 2,200억 달러, 2027년 더 늘 예정. <a href="https://fourweekmba.com/amazon-stock/" rel="noopener" target="_blank">자료</a></li>
-<li><strong>출처, 주가:</strong> 2026년 12월 8일 종가 259.43달러, 시가총액 2.81조 달러, 52주 범위 196.00~287.20달러, 스티펠의 2027년 AWS 성장률 42% 전망(고트레이드 12월 9일 <a href="https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-9-2026/" rel="noopener" target="_blank">기사</a>). 130억 달러 전환사채 발행(저널아르타 12월 4일 <a href="https://journalarta.com/en/2026/12/04/amazon-closes-at-258-78-as-ai-financing-concerns-weigh/" rel="noopener" target="_blank">기사</a>).</li>
-<li><strong>출처, 감원:</strong> 로이터 보도 인용, 2026년 12월 1일. re:Invent 주간에 도서·킨들·아마존 비즈니스·인사 부서 1,000명 미만, 2026년 1월 16,000명. <a href="https://fourweekmba.com/ai-amazon-cuts-under-1000-jobs-in-reinvent-week-reuters-says/" rel="noopener" target="_blank">기사</a></li>
-<li><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통, 2026년 12월 13일 고친 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금 ÷ EBITDA(최근 분기 말 차입금, 최근 4분기 또는 최근 연도 EBITDA)[10], 순현금 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, EBITDA가 마이너스면 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출의 직전 4분기 대비 증가율 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 근거를 찾지 못한 입력은 그 항목의 가운데 점수(20점 축 12, 10점 하위 항목 6)로 매기고 근거를 '추정'으로 표시. 총점 = 6칸 합(120점) × 100/120, 반올림. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
-<li><strong>이 카드의 축별 숫자:</strong> 성장성 12점(2025년): 매출 5,139.8억 달러(약 679.07조 원, 2022년) → 7,169.2억 달러(약 947.20조 원), 연평균 +11.7%[5][3]. 수익성 12점(2025년): 영업이익 799.8억 달러(약 105.66조 원) ÷ 매출 = 11.2%[3]. 재무 안정성 16점(2026년 9월 말·최근 4분기): 순차입금 589.0억 달러(약 77.82조 원) ÷ EBITDA 1,837.2억 달러(약 242.73조 원) = 0.32배로 1배 미만[10][2]. 최근 4분기 영업현금흐름 +1,683.0억 달러(약 222.36조 원), 감점 없음[2]. 2025년 말 기준이면 현금이 차입금보다 573.8억 달러(약 75.81조 원) 많아 20점임[3]. 경쟁력 20점(2025년): 주력 사업(쇼핑) 미국 온라인 쇼핑 점유율 약 40%로 40% 이상 10점[13] + 매출총이익률 50.3% 10점(매출 7,169.2억 − 매출원가 3,564.1억 달러(약 470.89조 원))[3]. 리스크 14점(2025년): 영업적자 0번 10점(영업이익 2021년 248.8억, 2022년 122.5억, 2023년 368.5억, 2024년 685.9억, 2025년 799.8억 달러[5][4][3]) + 쏠림 정도 4점: 최대 사업 북미 59.5%(4,263.1억 달러 ÷ 매출[3]), 10% 넘는 단일 고객은 공시에 없음. 성장 속도 16점: 최근 4분기(2025년 10월~2026년 9월) 매출 7,974.6억 달러(약 1,053.60조 원), 직전 4분기 6,913.3억 달러(약 913.39조 원) 대비 +15.4%로 15~30% 구간[2][3]. 15% 선에 가까워, 4분기 실적 뒤 15% 아래로 내려가면 12점임. 근거를 못 찾아 가운데 점수를 준 입력은 없음. 2026-12-22 채점 기준 변경 반영(유통·건설·헬스케어 서비스 묶음): 수익성 12→20(영업이익률 11.2%, 유통·건설·헬스케어 서비스 묶음 구간); 쏠림은 최대 고객 비중만 봄: 10% 넘는 단일 고객 공시 없음 → 10점(리스크 14→20), 제품·사업 비중은 점수에서 뺌. 합계 104점(120점 만점) × 100/120 → 87점.</li>
+<li id="fn-1"><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>). 전 기간 같은 환율, 다른 카드와 같은 기준.</li>
+<li id="fn-2"><strong>출처, 2026년 3분기 실적 발표문:</strong> 2026년 10월 29일 SEC 제출(8-K 첨부). 2025·2026년 3분기와 1~9월 손익, 사업별·품목별 매출, 재무상태표(2025년 말·2026년 9월 말), 최근 12개월 현금흐름, 직원 수, 4분기 전망, 프라임데이 시기 변경 설명. <a href="https://www.sec.gov/Archives/edgar/data/0001018724/000101872426000038/amzn-20260930xex991.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-3"><strong>출처, 2025년 4분기 실적 발표문:</strong> 2026년 2월 4일 발표(비즈니스와이어). 2024·2025년 손익과 매출원가, 사업별 매출·영업이익, 2025년 말 재무상태표, 2025년 영업현금흐름·설비투자, 4분기 일회성 비용(이탈리아 세금 분쟁 등 11억 달러, 감원 비용 7.3억 달러). <a href="https://www.businesswire.com/news/home/20260204777163/en/Amazon.com-Announces-Fourth-Quarter-Results" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-4"><strong>출처, 2023년 4분기 실적 발표문:</strong> 2024년 2월 SEC 제출. 2022·2023년 손익과 사업별 숫자. <a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872424000006/amzn-20231231xex991.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-5"><strong>출처, 2022년 4분기 실적 발표문:</strong> 2023년 2월 SEC 제출. 2021·2022년 손익. <a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872423000002/amzn-20221231xex991.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-6"><strong>AWS(아마존 웹 서비스):</strong> 기업이 서버·저장공간·AI 연산을 직접 사지 않고 인터넷으로 빌려 쓰게 해 주는 클라우드 사업임. 아마존이 만든 AI 칩(트레이니엄)도 여기서 빌려줌.</li>
+<li id="fn-7"><strong>판매자 서비스:</strong> 아마존 쇼핑몰에 물건을 올리는 다른 판매자에게 받는 수수료와 배송·보관(풀필먼트) 이용료임.</li>
+<li id="fn-8"><strong>매출총이익률:</strong> 매출에서 매출원가를 빼고 남은 돈의 비율임. 아마존은 물류센터 운영비(풀필먼트 비용)를 매출원가가 아닌 영업비용으로 따로 적어서, 이 숫자가 다른 소매회사보다 높게 나옴.</li>
+<li id="fn-9"><strong>영업이익·영업이익률:</strong> 매출총이익에서 물류·기술·마케팅 같은 영업비용을 뺀 돈이 영업이익, 이를 매출로 나눈 값이 영업이익률임.</li>
+<li id="fn-10"><strong>순차입금·EBITDA·부채비율:</strong> 순차입금 = 차입금(리스부채 제외) − 현금·시장성 증권. EBITDA = 영업이익 + 감가상각비임. 순차입금 ÷ EBITDA는 빚을 몇 년 치 벌이로 갚을 수 있는지 보는 숫자임. 2026년 9월 말 장기 차입금 1,731.2억 달러 (228.73조 원) − 현금 557.8억 달러와 시장성 증권 584.4억 달러 합계 1,142.3억 달러 (150.92조 원) = 순차입금 589.0억 달러 (77.82조 원). 최근 4분기(2025년 10월~2026년 9월) EBITDA = 영업이익 1,043.7억 달러 (137.89조 원) + 감가상각비 793.5억 달러 (104.84조 원) = 1,837.2억 달러 (242.73조 원)<a class="fnref" href="#fn-2">[2]</a>. 감가상각비는 발표문 현금흐름표의 감가상각 합계 줄(리스 자산 상각 포함). 부채비율(부채총계 ÷ 자본총계)은 2025년 말 99.0% (부채 4,069.8억 달러, 자본 4,110.6억 달러)<a class="fnref" href="#fn-3">[3]</a>, 2026년 9월 말 102.6%<a class="fnref" href="#fn-2">[2]</a>.</li>
+<li id="fn-11"><strong>영업현금흐름·잉여현금흐름:</strong> 영업으로 실제 들어온 현금이 영업현금흐름, 여기서 설비투자를 뺀 것이 잉여현금흐름임. 2025년 설비투자 1,318.2억 달러(약 174.16조 원), 잉여현금흐름 111.9억 달러(약 14.79조 원)<a class="fnref" href="#fn-3">[3]</a>.</li>
+<li id="fn-12"><strong>출처, 클라우드 점유율:</strong> 시너지 리서치 자료, CRN 아시아 2026년 11월 4일 보도. 2026년 7~9월 세계 클라우드 인프라 시장 1,680억 달러(+55%), AWS 26%(1년 전 29%), 마이크로소프트 19%(20%), 구글 16%(13%). <a href="https://www.crnasia.com/news-network/2026/cloud-market-share-q3-google-cloud-gains-as-aws-loses-ground-anthropic-and-spacex-crack-into-top-10" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-13"><strong>출처, 미국 온라인 쇼핑 점유율:</strong> 이마케터 차트(2026년 6월 1일) '아마존은 2028년까지 미국 온라인 소매 판매의 약 40%' (<a href="https://www.emarketer.com/chart/c/373240/amazon-will-account-about-40-of-us-retail-ecommerce-sales-through-2028-373240" rel="noopener" target="_blank">자료</a>). 연도별 정확한 숫자는 유료 자료라 못 봄. 2024년 40.4% 전망(2024년 4월 17일 <a href="https://www.emarketer.com/content/amazon-will-surpass-40-of-us-ecommerce-sales-this-year" rel="noopener" target="_blank">기사</a>).</li>
+<li id="fn-14"><strong>월마트:</strong> 미국 최대 소매회사임. 2026년 8~10월 매출 1,888억 달러(+5.2%), 영업이익 +16%, 미국 온라인 매출 +23%, 세계 광고 +25%. 출처: 슈퍼마켓뉴스 2026년 11월 19일 <a href="https://www.supermarketnews.com/finance/walmart-raises-full-year-outlook-after-strong-third-quarter-sales-ecommerce-growth" rel="noopener" target="_blank">기사</a>.</li>
+<li id="fn-15"><strong>구글 클라우드:</strong> 알파벳(구글)의 클라우드 사업임. 2026년 7~9월 매출 307.1억 달러, 1년 전 151.6억 달러에서 +103%. 출처: 9to5구글 2026년 10월 28일 <a href="https://9to5google.com/2026/10/28/alphabet-q3-2026-earnings/" rel="noopener" target="_blank">기사</a>.</li>
+<li id="fn-16"><strong>출처, 앤트로픽 투자·설비투자·차입:</strong> 포위크MBA 정리(2026년 3분기 10-Q 기반). 앤트로픽 우선주 9월 말 장부가 925억 달러, 2026년 1~9월 평가이익 628억 달러, 2026년 1~9월 장기 차입 1,151억 달러, 2026년 설비투자 전망 약 2,200억 달러, 2027년 더 늘 예정. <a href="https://fourweekmba.com/amazon-stock/" rel="noopener" target="_blank">자료</a></li>
+<li id="fn-17"><strong>출처, 주가:</strong> 2026년 12월 8일 종가 259.43달러, 시가총액 2.81조 달러, 52주 범위 196.00~287.20달러, 스티펠의 2027년 AWS 성장률 42% 전망(고트레이드 12월 9일 <a href="https://www.heygotrade.com/en/news/amazon-amzn-stock-news-december-9-2026/" rel="noopener" target="_blank">기사</a>). 130억 달러 전환사채 발행(저널아르타 12월 4일 <a href="https://journalarta.com/en/2026/12/04/amazon-closes-at-258-78-as-ai-financing-concerns-weigh/" rel="noopener" target="_blank">기사</a>).</li>
+<li id="fn-18"><strong>출처, 감원:</strong> 로이터 보도 인용, 2026년 12월 1일. re:Invent 주간에 도서·킨들·아마존 비즈니스·인사 부서 1,000명 미만, 2026년 1월 16,000명. <a href="https://fourweekmba.com/ai-amazon-cuts-under-1000-jobs-in-reinvent-week-reuters-says/" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-19"><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통, 2026년 12월 13일 고친 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금 ÷ EBITDA(최근 분기 말 차입금, 최근 4분기 또는 최근 연도 EBITDA)<a class="fnref" href="#fn-10">[10]</a>, 순현금 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, EBITDA가 마이너스면 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출의 직전 4분기 대비 증가율 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 근거를 찾지 못한 입력은 그 항목의 가운데 점수(20점 축 12, 10점 하위 항목 6)로 매기고 근거를 '추정'으로 표시. 총점 = 6칸 합(120점) × 100/120, 반올림. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
+<li id="fn-20"><strong>이 카드의 축별 숫자:</strong> 성장성 12점(2025년): 매출 5,139.8억 달러(약 679.07조 원, 2022년) → 7,169.2억 달러(약 947.20조 원), 연평균 +11.7%<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-3">[3]</a>. 수익성 12점(2025년): 영업이익 799.8억 달러(약 105.66조 원) ÷ 매출 = 11.2%<a class="fnref" href="#fn-3">[3]</a>. 재무 안정성 16점(2026년 9월 말·최근 4분기): 순차입금 589.0억 달러(약 77.82조 원) ÷ EBITDA 1,837.2억 달러(약 242.73조 원) = 0.32배로 1배 미만<a class="fnref" href="#fn-10">[10]</a><a class="fnref" href="#fn-2">[2]</a>. 최근 4분기 영업현금흐름 +1,683.0억 달러(약 222.36조 원), 감점 없음<a class="fnref" href="#fn-2">[2]</a>. 2025년 말 기준이면 현금이 차입금보다 573.8억 달러(약 75.81조 원) 많아 20점임<a class="fnref" href="#fn-3">[3]</a>. 경쟁력 20점(2025년): 주력 사업(쇼핑) 미국 온라인 쇼핑 점유율 약 40%로 40% 이상 10점<a class="fnref" href="#fn-13">[13]</a> + 매출총이익률 50.3% 10점(매출 7,169.2억 − 매출원가 3,564.1억 달러(약 470.89조 원))<a class="fnref" href="#fn-3">[3]</a>. 리스크 14점(2025년): 영업적자 0번 10점(영업이익 2021년 248.8억, 2022년 122.5억, 2023년 368.5억, 2024년 685.9억, 2025년 799.8억 달러<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-3">[3]</a>) + 쏠림 정도 4점: 최대 사업 북미 59.5%(4,263.1억 달러 ÷ 매출<a class="fnref" href="#fn-3">[3]</a>), 10% 넘는 단일 고객은 공시에 없음. 성장 속도 16점: 최근 4분기(2025년 10월~2026년 9월) 매출 7,974.6억 달러(약 1,053.60조 원), 직전 4분기 6,913.3억 달러(약 913.39조 원) 대비 +15.4%로 15~30% 구간<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a>. 15% 선에 가까워, 4분기 실적 뒤 15% 아래로 내려가면 12점임. 근거를 못 찾아 가운데 점수를 준 입력은 없음. 2026-12-22 채점 기준 변경 반영(유통·건설·헬스케어 서비스 묶음): 수익성 12→20(영업이익률 11.2%, 유통·건설·헬스케어 서비스 묶음 구간); 쏠림은 최대 고객 비중만 봄: 10% 넘는 단일 고객 공시 없음 → 10점(리스크 14→20), 제품·사업 비중은 점수에서 뺌. 합계 104점(120점 만점) × 100/120 → 87점.</li>
 </ol>
-<h2>찾지 못한 근거</h2>
+</section><h2>찾지 못한 근거</h2>
 <ul>
-<li><strong>2025·2026년 미국 온라인 쇼핑 점유율 정확한 숫자:</strong> 유료 자료라 '약 40%'만 확인[13]. 40%보다 조금이라도 낮으면 경쟁력이 2점 줄어 총점 73점. 경쟁력 근거가 '기사'인 이유</li>
-<li><strong>풀필먼트 비용을 넣은 매출총이익률:</strong> 아마존 방식으로 50.3%라 50% 선을 겨우 넘음[8]. 다른 소매회사 방식이면 더 낮고, 50% 아래면 경쟁력 2점 감점</li>
+<li><strong>2025·2026년 미국 온라인 쇼핑 점유율 정확한 숫자:</strong> 유료 자료라 '약 40%'만 확인<a class="fnref" href="#fn-13">[13]</a>. 40%보다 조금이라도 낮으면 경쟁력이 2점 줄어 총점 73점. 경쟁력 근거가 '기사'인 이유</li>
+<li><strong>풀필먼트 비용을 넣은 매출총이익률:</strong> 아마존 방식으로 50.3%라 50% 선을 겨우 넘음<a class="fnref" href="#fn-8">[8]</a>. 다른 소매회사 방식이면 더 낮고, 50% 아래면 경쟁력 2점 감점</li>
 <li><strong>최대 단일 고객 비중:</strong> 공시 없음. 쏠림 점수는 북미 비중 59.5% 적용</li>
 <li><strong>앤트로픽 상장 뒤 지분 가치:</strong> 4분기 실적(2027년 2월 예상) 전이라 미확인</li>
 <li><strong>1년 안에 갚을 차입금:</strong> 발표문 재무상태표에 따로 없어(기타 미지급금에 포함) 장기 차입금만으로 순차입금을 계산했음. 실제 순차입금은 조금 더 클 수 있지만 0.32배라 1배 선까지는 여유가 있음</li>
@@ -198,10 +215,25 @@
 </ul>
 
 </article>
+<aside class="fnbox" aria-label="주석"><div class="fnin"></div></aside>
 </main>
 <footer class="site"><div class="wrap">
  <p class="notice"><strong>투자 권유 아님</strong> · 점수는 <a href="../criteria.html">정해 둔 기준</a>에 따른 개인 의견이고, 숫자는 틀리거나 지난 것일 수 있음. 투자 판단과 책임은 본인에게 있음.</p>
  <p class="small">갱신 2026년 12월 23일</p>
 </div></footer>
+<script id="cardnotes-js">
+(function(){
+var sec=document.getElementById('notes'),box=document.querySelector('.fnbox'),main=document.querySelector('main.card');if(!sec||!box||!main)return;
+var ph=document.createComment('notes'),inn=box.querySelector('.fnin'),mq=window.matchMedia('(min-width:1200px)');
+sec.parentNode.insertBefore(ph,sec);
+function place(){if(mq.matches){if(sec.parentNode!==inn){inn.appendChild(sec);main.classList.add('fnwide');}}else{if(sec.parentNode!==ph.parentNode){ph.parentNode.insertBefore(sec,ph.nextSibling);main.classList.remove('fnwide');}}}
+place();if(mq.addEventListener)mq.addEventListener('change',place);else mq.addListener(place);
+var t;document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.fnref');if(!a)return;var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;
+ ev.preventDefault();[].forEach.call(sec.querySelectorAll('li.hl'),function(x){x.classList.remove('hl');});li.classList.add('hl');
+ if(mq.matches){inn.scrollTo({top:li.offsetTop-inn.offsetTop-8,behavior:'smooth'});}else{li.scrollIntoView({behavior:'smooth',block:'center'});}
+ clearTimeout(t);t=setTimeout(function(){li.classList.remove('hl');},2400);});
+})();
+</script>
+<!--cardnotes-->
 </body>
 </html>

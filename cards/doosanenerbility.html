@@ -8,6 +8,23 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css?v=56c5eea8">
+<style id="cardnotes-css">
+.doc .fnref{color:inherit;text-decoration:none;font-variant-numeric:tabular-nums}
+.doc .fnref:hover{color:var(--acc);text-decoration:underline}
+.notes li.hl{background:var(--cell);box-shadow:inset 3px 0 0 var(--acc);transition:background .3s}
+.fnbox{display:none}
+@media(min-width:1200px){
+ main.card.fnwide{max-width:1240px;display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:40px;align-items:stretch}
+ main.card.fnwide>*{grid-column:1}
+ main.card.fnwide>.fnbox{display:block;grid-column:2;grid-row:1/span 20}
+ .fnbox .fnin{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px;margin-top:24px;font-size:13px;line-height:1.55}
+ .fnbox h2{font-size:15px;margin:0 0 6px;padding:0;border:0;font-weight:800}
+ .fnbox p{font-size:12px;color:var(--mut);margin:0 0 6px}
+ .fnbox ol,.fnbox ul{margin:0;padding-left:18px}
+ .fnbox li{margin:0 0 8px;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}
+ .fnbox a{color:var(--acc)}
+}
+</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -19,12 +36,12 @@
 <article class="doc">
 <h1>두산에너빌리티 기업분석</h1>
 <p>업데이트: 2026-12-18</p>
-<p>원자력·가스터빈 같은 발전설비를 만들고, 자회사 두산밥캣으로 소형 건설장비를 판매함. 2025년 연결 매출은 17.06조 원으로 5.1% 늘었지만 영업이익률은 4.5%였음[2].</p>
+<p>원자력·가스터빈 같은 발전설비를 만들고, 자회사 두산밥캣으로 소형 건설장비를 판매함. 2025년 연결 매출은 17.06조 원으로 5.1% 늘었지만 영업이익률은 4.5%였음<a class="fnref" href="#fn-2">[2]</a>.</p>
 <ul>
 <li><strong>분류:</strong> 국내 · 코스피 034020</li>
 <li><strong>결산 기간:</strong> 1~12월</li>
-<li><strong>금액:</strong> 원 (달러 금액은 원화 병기 · 1달러 = 1,321.2원, 12월 10일 기준)[1]</li>
-<li><strong>숫자 기준:</strong> 회사 실적 발표 자료[2], StockAnalysis[8][9], 기사[3][4] · 최근 2026년 3분기, 다음 2026년 4분기·연간 실적(2027년 2월 예상, 작년은 2월 12일)</li>
+<li><strong>금액:</strong> 원 (달러 금액은 원화 병기 · 1달러 = 1,321.2원, 12월 10일 기준)<a class="fnref" href="#fn-1">[1]</a></li>
+<li><strong>숫자 기준:</strong> 회사 실적 발표 자료<a class="fnref" href="#fn-2">[2]</a>, StockAnalysis<a class="fnref" href="#fn-8">[8]</a><a class="fnref" href="#fn-9">[9]</a>, 기사<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-4">[4]</a> · 최근 2026년 3분기, 다음 2026년 4분기·연간 실적(2027년 2월 예상, 작년은 2월 12일)</li>
 <li><strong>읽는 법:</strong> [숫자] = 주석 번호</li>
 </ul>
 <h2>이번에 달라진 점</h2>
@@ -32,7 +49,7 @@
 <li>채점 기준 변경(2026-12-22): 50점 → 48점. 쏠림을 최대 고객 비중만으로 봄(최대 고객 미확인 → 6점). 제조·장비·에너지 묶음 구간 적용(영업이익률 4.5% → 4점)</li>
 </ul>
 <h2>1. 두산에너빌리티는,</h2>
-<p>발전소에 들어가는 원자로·증기터빈·가스터빈을 만들고, 발전소를 통째로 지어주기도 함. 두산밥캣 지분을 가진 최대주주라서 밥캣 실적이 연결 실적에 함께 들어감[13]. 그래서 연결 매출의 절반 넘게가 건설장비임[5].</p>
+<p>발전소에 들어가는 원자로·증기터빈·가스터빈을 만들고, 발전소를 통째로 지어주기도 함. 두산밥캣 지분을 가진 최대주주라서 밥캣 실적이 연결 실적에 함께 들어감<a class="fnref" href="#fn-13">[13]</a>. 그래서 연결 매출의 절반 넘게가 건설장비임<a class="fnref" href="#fn-5">[5]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -43,27 +60,27 @@
 <tbody>
 <tr>
 <td>매출</td>
-<td>17.06조 원 (+5.1%)[2]</td>
+<td>17.06조 원 (+5.1%)<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>영업이익</td>
-<td>7,627억 원 (영업이익률 4.5%)[2]</td>
+<td>7,627억 원 (영업이익률 4.5%)<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>당기순이익</td>
-<td>2,052억 원[2] (지배주주 몫 848억 원[8])</td>
+<td>2,052억 원<a class="fnref" href="#fn-2">[2]</a> (지배주주 몫 848억 원<a class="fnref" href="#fn-8">[8]</a>)</td>
 </tr>
 <tr>
 <td>에너빌리티 부문 수주잔고</td>
-<td>23.05조 원 (2025년 말)[2] → 26.58조 원 (2026년 9월 말)[4]</td>
+<td>23.05조 원 (2025년 말)<a class="fnref" href="#fn-2">[2]</a> → 26.58조 원 (2026년 9월 말)<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>직원</td>
-<td>4,734명[10]</td>
+<td>4,734명<a class="fnref" href="#fn-10">[10]</a></td>
 </tr>
 <tr>
 <td>시가총액</td>
-<td>45.70조 원 (2026년 10월 12일)[10]</td>
+<td>45.70조 원 (2026년 10월 12일)<a class="fnref" href="#fn-10">[10]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -83,14 +100,14 @@
 <tr>
 <td>에너빌리티 부문</td>
 <td>원자력 주기기, 증기·가스터빈, 발전소 건설(EPC), 정비</td>
-<td>7.88조 원[2]</td>
+<td>7.88조 원<a class="fnref" href="#fn-2">[2]</a></td>
 <td>46.2%</td>
 <td>+7.0%</td>
 </tr>
 <tr>
 <td>두산밥캣</td>
 <td>소형 굴착기·로더 등 건설장비, 산업차량</td>
-<td>8.79조 원[5]</td>
+<td>8.79조 원<a class="fnref" href="#fn-5">[5]</a></td>
 <td>51.5%</td>
 <td>+3%</td>
 </tr>
@@ -104,7 +121,7 @@
 <tr>
 <td>회사 전체 (연결)</td>
 <td></td>
-<td>17.06조 원[2]</td>
+<td>17.06조 원<a class="fnref" href="#fn-2">[2]</a></td>
 <td>100%</td>
 <td>+5.1%</td>
 </tr>
@@ -121,12 +138,12 @@
 <tbody>
 <tr>
 <td>영업이익</td>
-<td>3,023억 원 (3.8%)[2]</td>
-<td>6,861억 원 (7.8%)[5]</td>
+<td>3,023억 원 (3.8%)<a class="fnref" href="#fn-2">[2]</a></td>
+<td>6,861억 원 (7.8%)<a class="fnref" href="#fn-5">[5]</a></td>
 </tr>
 <tr>
 <td>수주</td>
-<td>14.73조 원 (+106.5%)[2]</td>
+<td>14.73조 원 (+106.5%)<a class="fnref" href="#fn-2">[2]</a></td>
 <td>-</td>
 </tr>
 </tbody>
@@ -175,7 +192,7 @@
 </table></div>
 <figure class="chart"><svg viewBox="0 0 760 575" role="img" aria-label="매출은 5년 새 55% 늘었지만 영업이익률은 7.9%에서 4.1%로 내려왔음" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">매출은 5년 새 55% 늘었지만 영업이익률은 7.9%에서 4.1%로 내려왔음</text><text data-claude-text-id="sub" x="40" y="50" fill="var(--cds-text-secondary)">회계연도: 1~12월 · 연결</text><text data-claude-text-id="p1" x="40" y="84" font-size="13" fill="var(--cds-text-primary)">매출 (조 원)</text><line x1="80" x2="740" y1="200" y2="200" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="revenue"><g><rect x="114" y="137.5213189312109" width="64" height="62.478681068789086" fill="var(--cds-chart-muted)"><title>2021 매출 10.99 조 원</title></rect><text x="146" y="131.5213189312109" text-anchor="middle" fill="var(--cds-text-primary)">10.99</text><text x="146" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="112.33655486071632" width="64" height="87.66344513928368" fill="var(--cds-chart-muted)"><title>2022 매출 15.42 조 원</title></rect><text x="278" y="106.33655486071632" text-anchor="middle" fill="var(--cds-text-primary)">15.42</text><text x="278" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="100" width="64" height="100" fill="var(--cds-chart-muted)"><title>2023 매출 17.59 조 원</title></rect><text x="410" y="94" text-anchor="middle" fill="var(--cds-text-primary)">17.59</text><text x="410" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="107.73166571915861" width="64" height="92.26833428084139" fill="var(--cds-chart-muted)"><title>2024 매출 16.23 조 원</title></rect><text x="542" y="101.73166571915861" text-anchor="middle" fill="var(--cds-text-primary)">16.23</text><text x="542" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="103.01307561114271" width="64" height="96.98692438885729" fill="var(--cds-chart-categorical-1)"><title>2025 매출 17.06 조 원</title></rect><text x="674" y="97.01307561114271" text-anchor="middle" fill="var(--cds-text-primary)">17.06</text><text x="674" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g><text data-claude-text-id="p2" x="40" y="262" font-size="13" fill="var(--cds-text-primary)">영업이익률 (%)</text><line x1="80" x2="740" y1="378" y2="378" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="op-margin"><g><rect x="114" y="278" width="64" height="100" fill="var(--cds-chart-muted)"><title>2021 영업이익률 7.9%</title></rect><text x="146" y="272" text-anchor="middle" fill="var(--cds-text-primary)">7.9%</text></g><g><rect x="246" y="288.1507651202695" width="64" height="89.84923487973049" fill="var(--cds-chart-muted)"><title>2022 영업이익률 7.1%</title></rect><text x="278" y="282.1507651202695" text-anchor="middle" fill="var(--cds-text-primary)">7.1%</text></g><g><rect x="378" y="278.04852290379415" width="64" height="99.95147709620583" fill="var(--cds-chart-muted)"><title>2023 영업이익률 7.9%</title></rect><text x="410" y="272.04852290379415" text-anchor="middle" fill="var(--cds-text-primary)">7.9%</text></g><g><rect x="510" y="300.5231870864398" width="64" height="77.4768129135602" fill="var(--cds-chart-muted)"><title>2024 영업이익률 6.1%</title></rect><text x="542" y="294.5231870864398" text-anchor="middle" fill="var(--cds-text-primary)">6.1%</text></g><g><rect x="642" y="325.5429010304901" width="64" height="52.45709896950988" fill="var(--cds-chart-categorical-1)"><title>2025 영업이익률 4.1%</title></rect><text x="674" y="319.5429010304901" text-anchor="middle" fill="var(--cds-text-primary)">4.1%</text></g></g><text data-claude-text-id="p3" x="40" y="410" font-size="13" fill="var(--cds-text-primary)">순이익 (조 원)</text><line x1="80" x2="740" y1="465.06866614048937" y2="465.06866614048937" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="net-income"><g><rect x="114" y="426" width="64" height="39.06866614048935" fill="var(--cds-chart-muted)"><title>2021 순이익 0.49 조 원</title></rect><text x="146" y="420" text-anchor="middle" fill="var(--cds-text-primary)">0.49</text><text x="146" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="465.06866614048937" width="64" height="60.931333859510666" fill="var(--cds-chart-muted)"><title>2022 순이익 -0.77 조 원</title></rect><text x="278" y="540" text-anchor="middle" fill="var(--cds-text-primary)">-0.77</text><text x="278" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="460.64877663772694" width="64" height="4.419889502762432" fill="var(--cds-chart-muted)"><title>2023 순이익 0.06 조 원</title></rect><text x="410" y="454.64877663772694" text-anchor="middle" fill="var(--cds-text-primary)">0.06</text><text x="410" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="456.3078137332281" width="64" height="8.760852407261249" fill="var(--cds-chart-muted)"><title>2024 순이익 0.11 조 원</title></rect><text x="542" y="450.3078137332281" text-anchor="middle" fill="var(--cds-text-primary)">0.11</text><text x="542" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="458.35990528808213" width="64" height="6.708760852407263" fill="var(--cds-chart-categorical-1)"><title>2025 순이익 0.09 조 원</title></rect><text x="674" y="452.35990528808213" text-anchor="middle" fill="var(--cds-text-primary)">0.09</text><text x="674" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g></svg><figcaption>StockAnalysis(S&P Global) · 2021~2025 회계연도 · 조 원, % · 영업이익률 = 영업이익 ÷ 매출 · 순이익 = 지배주주</figcaption></figure>
 
-<p>5년 동안 영업적자는 없었지만 영업이익률은 2023년 7.9%를 정점으로 내려왔음[8]. 2026년 들어 분기 영업이익률이 5~6%대로 다시 올라왔음[9].</p>
+<p>5년 동안 영업적자는 없었지만 영업이익률은 2023년 7.9%를 정점으로 내려왔음<a class="fnref" href="#fn-8">[8]</a>. 2026년 들어 분기 영업이익률이 5~6%대로 다시 올라왔음<a class="fnref" href="#fn-9">[9]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -217,7 +234,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>출처: StockAnalysis 분기 표[9] (순이익은 지배주주 몫으로 보임). 회사 발표 3분기 영업이익은 2,612억 원, 당기순이익(소수주주 몫 포함)은 149억 원임[3].</p>
+<p>출처: StockAnalysis 분기 표<a class="fnref" href="#fn-9">[9]</a> (순이익은 지배주주 몫으로 보임). 회사 발표 3분기 영업이익은 2,612억 원, 당기순이익(소수주주 몫 포함)은 149억 원임<a class="fnref" href="#fn-3">[3]</a>.</p>
 <h2>4. 경쟁사 비교</h2>
 <p>같은 2025 회계연도 기준으로 발전설비는 GE 버노바와, 건설장비는 캐터필러와 비교했음. 성장률은 비슷하고 규모는 3~10배 차이 남.</p>
 <div class="tbl"><table>
@@ -235,15 +252,15 @@
 <td>발전설비</td>
 <td>GE 버노바 전력(Power) 부문</td>
 <td>2025년 1~12월</td>
-<td>197.7억 달러 (약 26.12조 원) · +9%[11]</td>
-<td>에너빌리티 부문 7.88조 원 · +7.0%[2]</td>
+<td>197.7억 달러 (약 26.12조 원) · +9%<a class="fnref" href="#fn-11">[11]</a></td>
+<td>에너빌리티 부문 7.88조 원 · +7.0%<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>건설장비</td>
 <td>캐터필러 (회사 전체)</td>
 <td>2025년 1~12월</td>
-<td>676억 달러 (약 89.31조 원) · +4%[12]</td>
-<td>두산밥캣 8.79조 원 · +3%[5]</td>
+<td>676억 달러 (약 89.31조 원) · +4%<a class="fnref" href="#fn-12">[12]</a></td>
+<td>두산밥캣 8.79조 원 · +3%<a class="fnref" href="#fn-5">[5]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -257,15 +274,15 @@
 <tbody>
 <tr>
 <td>증기터빈 점유율</td>
-<td>2024~2025년 세계 1위, 51% (회사 자료)[2]</td>
+<td>2024~2025년 세계 1위, 51% (회사 자료)<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>가스터빈</td>
-<td>국내외 누적 16기(8GW) 계약[2]</td>
+<td>국내외 누적 16기(8GW) 계약<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>캐터필러 건설장비 부문</td>
-<td>2025년 4분기 69.3억 달러 (약 9.15조 원), +15%. 연간 부문 숫자는 못 찾았음[12]</td>
+<td>2025년 4분기 69.3억 달러 (약 9.15조 원), +15%. 연간 부문 숫자는 못 찾았음<a class="fnref" href="#fn-12">[12]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -283,32 +300,32 @@
 <tr>
 <td>강점</td>
 <td>수주잔고가 두꺼움</td>
-<td>에너빌리티 부문 26.58조 원(2026년 9월 말), 2025년 부문 매출의 약 3.4배[4][2]</td>
+<td>에너빌리티 부문 26.58조 원(2026년 9월 말), 2025년 부문 매출의 약 3.4배<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>강점</td>
 <td>증기터빈 세계 1위</td>
-<td>점유율 51% (2024~2025년)[2]</td>
+<td>점유율 51% (2024~2025년)<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>강점</td>
 <td>수주가 빠르게 늘어남</td>
-<td>2026년 1~3분기 수주 10.0조 원, +85.5%[4]</td>
+<td>2026년 1~3분기 수주 10.0조 원, +85.5%<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>강점</td>
 <td>밥캣이 이익을 받쳐줌</td>
-<td>2025년 밥캣 영업이익 6,861억 원, 연결 영업이익 7,627억 원과 맞먹음[5][2]</td>
+<td>2025년 밥캣 영업이익 6,861억 원, 연결 영업이익 7,627억 원과 맞먹음<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>약점</td>
 <td>이익률이 낮음</td>
-<td>2025년 연결 매출총이익률 16.1%, 영업이익률 4.5%[8][2]</td>
+<td>2025년 연결 매출총이익률 16.1%, 영업이익률 4.5%<a class="fnref" href="#fn-8">[8]</a><a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>약점</td>
 <td>주주 몫 순이익이 작음</td>
-<td>2025년 지배주주 순이익 848억 원[8]</td>
+<td>2025년 지배주주 순이익 848억 원<a class="fnref" href="#fn-8">[8]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -327,22 +344,22 @@
 <tr>
 <td>2027년 2월 (예상)</td>
 <td>2026년 연간 실적과 2027년 계획</td>
-<td>2026년 수주 목표 13.3조 원 중 1~3분기 10.0조 원 (75.2%)[4]</td>
+<td>2026년 수주 목표 13.3조 원 중 1~3분기 10.0조 원 (75.2%)<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>2026년 4분기</td>
 <td>소형모듈원전(SMR)·복합화력 수주</td>
-<td>목표 SMR 약 1조 원, 복합화력 주기기 약 5,000억 원[4]</td>
+<td>목표 SMR 약 1조 원, 복합화력 주기기 약 5,000억 원<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>재입찰 시점</td>
 <td>체코 두코바니 원전 시공사 재입찰 참여</td>
-<td>주기기 공급 계약은 유지 중[4]</td>
+<td>주기기 공급 계약은 유지 중<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>2027년 1~2월</td>
 <td>두산밥캣 2026년 실적</td>
-<td>1~3분기 매출 48.9억 달러 (약 6.46조 원), 연간 목표 64.5억 달러 (약 8.52조 원)의 75.8%[6]</td>
+<td>1~3분기 매출 48.9억 달러 (약 6.46조 원), 연간 목표 64.5억 달러 (약 8.52조 원)의 75.8%<a class="fnref" href="#fn-6">[6]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -359,27 +376,27 @@
 <tr>
 <td>2026-12-03</td>
 <td>두산밥캣 1~3분기 실적 정리 보도</td>
-<td>영업이익 4.55억 달러 (약 6,011억 원), 미국 관세 환급 8,100만 달러 (약 1,070억 원) 포함[6]</td>
+<td>영업이익 4.55억 달러 (약 6,011억 원), 미국 관세 환급 8,100만 달러 (약 1,070억 원) 포함<a class="fnref" href="#fn-6">[6]</a></td>
 </tr>
 <tr>
 <td>2026-10-29</td>
 <td>3분기 실적 발표</td>
-<td>연결 매출 4.45조 원 (+14.7%), 영업이익 2,612억 원 (+90.6%)[3]</td>
+<td>연결 매출 4.45조 원 (+14.7%), 영업이익 2,612억 원 (+90.6%)<a class="fnref" href="#fn-3">[3]</a></td>
 </tr>
 <tr>
 <td>2026-10-29</td>
 <td>차입금 증가</td>
-<td>순차입금 4.45조 원 (+70.6%), 부채비율 145.6%[4]</td>
+<td>순차입금 4.45조 원 (+70.6%), 부채비율 145.6%<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>2026-02-12</td>
 <td>2025년 실적 발표</td>
-<td>수주 14.73조 원 (+106.5%), 연결 영업이익 7,627억 원 (-25%)[2]</td>
+<td>수주 14.73조 원 (+106.5%), 연결 영업이익 7,627억 원 (-25%)<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>2025년 12월</td>
 <td>체코 두코바니 원자로·터빈발전기 공급 계약</td>
-<td>2025년 수주 급증의 주요 원인[2][4]</td>
+<td>2025년 수주 급증의 주요 원인<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -397,46 +414,46 @@
 <tr>
 <td>차입금이 빠르게 늘었음</td>
 <td>큼</td>
-<td>2026년 9월 말 순차입금 4.45조 원, 2025년 EBITDA로 나누면 약 3.7배 (이 기준이면 재무 안정성 4점)[4][2]</td>
+<td>2026년 9월 말 순차입금 4.45조 원, 2025년 EBITDA로 나누면 약 3.7배 (이 기준이면 재무 안정성 4점)<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>밥캣 관세·수요</td>
 <td>큼</td>
-<td>2025년 밥캣 영업이익 -21%, 관세 영향 언급[5][2]</td>
+<td>2025년 밥캣 영업이익 -21%, 관세 영향 언급<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>체코 원전 시공 협상 결렬</td>
 <td>중간</td>
-<td>한수원이 시공사 재입찰, 주기기 계약은 유지[4]</td>
+<td>한수원이 시공사 재입찰, 주기기 계약은 유지<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>낮은 이익률</td>
 <td>중간</td>
-<td>연결 매출총이익률 16.1% (2025년)[8]</td>
+<td>연결 매출총이익률 16.1% (2025년)<a class="fnref" href="#fn-8">[8]</a></td>
 </tr>
 </tbody>
 </table></div>
-<h2>주석</h2>
+<section class="notes" id="notes"><h2>주석</h2>
 <ol>
-<li><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>). 전 기간 같은 환율, 다른 카드와 같은 기준.</li>
-<li><strong>회사 실적 발표 자료 「2025년 경영실적 및 사업전망」:</strong> 2026-02-12. 연결·에너빌리티 부문·별도 매출, 영업이익, EBITDA, 순차입금, 수주, 수주잔고, 증기터빈 점유율, 가스터빈 계약, 2026 수주 목표. <a href="https://file.alphasquare.co.kr/media/pdfs/company-ir/20260212%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0_2025%EB%85%84_%EA%B2%BD%EC%98%81%EC%8B%A4%EC%A0%81_%EB%B0%8F_%EC%82%AC%EC%97%85%EC%A0%84%EB%A7%9D.pdf" rel="noopener" target="_blank">원문</a></li>
-<li><strong>SBS Biz:</strong> 2026-10-29. 3분기 연결 매출 4조 4,494억 원(+14.7%), 영업이익 2,612억 원(+90.6%), 순이익 149억 원. <a href="https://biz.sbs.co.kr/amp/article/20000343046" rel="noopener" target="_blank">원문</a></li>
-<li><strong>블로터(다음 게재):</strong> 2026-10-29. 1~3분기 수주 9조 9,990억 원(+85.5%), 수주잔고 26조 5,805억 원(+70.9%), 3분기 부문 매출·영업이익, 순차입금 4조 4,548억 원, 부채비율 145.6%, 두코바니 시공 협상 결렬, 4분기 수주 목표. <a href="https://v.daum.net/v/6Sb8aoUZ6X" rel="noopener" target="_blank">원문</a></li>
-<li><strong>쿠키뉴스:</strong> 2026-02-11. 두산밥캣 2025년 매출 8조 7,919억 원(+3%), 영업이익 6,861억 원(-21%, 7.8%), 2026년 목표 64.5억 달러·4.82억 달러. <a href="https://www.kukinews.com/article/view/kuk202602110315" rel="noopener" target="_blank">원문</a></li>
-<li><strong>CEO스코어데일리:</strong> 2026-12-03. 두산밥캣 2026년 1~3분기 매출 48.92억 달러, 영업이익 4.55억 달러(관세 환급 0.81억 달러 포함), 목표 달성률. <a href="https://m.ceoscoredaily.com/page/view/2026120311244248185" rel="noopener" target="_blank">원문</a></li>
-<li><strong>CEO스코어데일리:</strong> 2025-01-10. 밥캣을 떼어 두산로보틱스 자회사로 옮기려던 분할·합병안을 철회했다는 보도. <a href="https://ceoscoredaily.com/page/view/2025011011192892458" rel="noopener" target="_blank">원문</a></li>
-<li><strong>StockAnalysis 연간 손익계산서(S&amp;P Global 자료):</strong> 2026-10-27 확인본. 2021~2025년 매출, 매출총이익, 영업이익, 지배주주 순이익, 감가상각. 이 사이트의 영업이익은 회사 발표와 조금 다름(2025년 7,062억 vs 회사 7,627억 원). <a href="https://stockanalysis.com/quote/krx/034020/financials/income-statement/" rel="noopener" target="_blank">원문</a></li>
-<li><strong>StockAnalysis 분기 손익계산서:</strong> 2026-11-13 갱신본. 2024년 4분기~2026년 3분기 매출·이익. <a href="https://stockanalysis.com/quote/krx/034020/financials/?p=quarterly" rel="noopener" target="_blank">원문</a></li>
-<li><strong>StockAnalysis 재무상태표·현금흐름표·통계:</strong> 2025년 말 차입금·현금·리스부채, 2025년 영업현금흐름 7,518억 원, 시가총액(2026-10-12 종가 기준), 직원 수. <a href="https://stockanalysis.com/quote/krx/034020/financials/balance-sheet/" rel="noopener" target="_blank">재무상태표</a> · <a href="https://stockanalysis.com/quote/krx/034020/financials/cash-flow-statement/" rel="noopener" target="_blank">현금흐름표</a> · <a href="https://stockanalysis.com/quote/krx/034020/statistics" rel="noopener" target="_blank">통계</a></li>
-<li><strong>GE 버노바 실적 발표:</strong> 2026-01-28. 2025년 전력 부문 매출 197.67억 달러(+9%), 회사 전체 381억 달러(+9%). <a href="https://www.gevernova.com/news/press-releases/ge-vernova-reports-fourth-quarter-full-year-2025-financial-results" rel="noopener" target="_blank">원문</a></li>
-<li><strong>캐터필러 실적 발표:</strong> 2026-01-29. 2025년 매출 676억 달러(+4%), 건설장비 부문 4분기 69.26억 달러(+15%). <a href="https://investors.caterpillar.com/news/news-details/2026/Caterpillar-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx" rel="noopener" target="_blank">원문</a></li>
-<li><strong>연결과 부문:</strong> 연결 = 두산에너빌리티와 자회사(두산밥캣, 두산퓨얼셀 등)를 한 회사처럼 합친 숫자. 에너빌리티 부문 = 별도(두산에너빌리티 본체) + 해외 자회사, 밥캣 제외. 점수는 연결 숫자로 매겼음. 2024년 추진한 밥캣 분할·합병은 철회됐고[7], 2026년 3분기에도 밥캣 실적이 연결에 들어가 있음[3][6].</li>
-<li><strong>용어:</strong> 매출총이익률 = (매출 - 매출원가) ÷ 매출. 영업이익률 = 영업이익 ÷ 매출. EBITDA = 영업이익 + 감가상각비(현금이 나가지 않는 비용을 더한 벌이). 순차입금 ÷ EBITDA = 빚을 벌이로 몇 년 만에 갚을 수 있나. 이 카드: 차입금(단기 1.88조 + 유동성 장기 1.03조 + 장기 2.90조, 리스부채 0.43조 제외) 5.81조 - 현금·단기금융상품 3.19조 = 2.62조 원[10] ÷ EBITDA 1.20조 원[2] = 2.2배. 회사 발표 순차입금은 2.61조 원[2].</li>
-<li><strong>용어:</strong> 수주 = 새로 따낸 계약. 수주잔고 = 계약했지만 아직 매출로 잡히지 않은 일감. SMR(소형모듈원전) = 공장에서 모듈로 만드는 작은 원전. EPC = 설계·조달·시공을 한꺼번에 맡는 발전소 건설.</li>
-<li><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통, 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금 ÷ EBITDA(최근 4분기 또는 최근 연도) 순현금(순차입금 0 이하) 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). EBITDA가 마이너스면 현금으로 버틸 수 있는 기간 5년 이상 16, 3~5년 12, 1~3년 8, 1년 미만 4. 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출 증가율(직전 4분기 대비) 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 총점 = 6칸 합(120점) × 100/120, 반올림. 근거를 못 찾은 입력은 그 구간의 가운데 점수(20점 축 12, 10점 칸 6)로 매기고 근거를 '추정'으로 표시. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
-<li><strong>이 카드의 축별 숫자(2025 회계연도, 연결):</strong> 성장성 8 = 매출 15.42조(2022년)[8] → 17.06조 원(2025년)[2], 연평균 +3.4%. 수익성 8 = 영업이익 7,627억 ÷ 매출 17.06조 원 = 4.5%[2]. 재무 안정성 8 = 2.62조 ÷ 1.20조 원 = 2.2배, 영업현금흐름 +7,518억 원이라 감점 없음[10][2][14]. 경쟁력 10 = 주력 사업(매출 최대인 밥캣) 점유율 못 찾음 6 + 매출총이익률 16.1% 4[8]. 리스크 14 = 2021~2025년 영업적자 0번 10[8] + 최대 사업 비중 밥캣 8.79조 ÷ 17.06조 = 51.5% 4[5][2] (최대 고객 비중은 못 찾음). 성장 속도 12 = 2025년 4분기~2026년 3분기 매출 18.30조 원 vs 직전 4분기 16.79조 원 = +9.0%[9]. 합계 60 ÷ 120 × 100 = 50점. 2026-12-22 채점 기준 변경 반영(제조·장비·에너지 묶음): 수익성 8→4(영업이익률 4.5%, 제조·장비·에너지 묶음 구간); 쏠림은 최대 고객 비중만 봄: 최대 고객 비중 못 찾음 → 6점(리스크 14→16), 제품·사업 비중은 점수에서 뺌. 합계 58점(120점 만점) × 100/120 → 48점.</li>
+<li id="fn-1"><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>). 전 기간 같은 환율, 다른 카드와 같은 기준.</li>
+<li id="fn-2"><strong>회사 실적 발표 자료 「2025년 경영실적 및 사업전망」:</strong> 2026-02-12. 연결·에너빌리티 부문·별도 매출, 영업이익, EBITDA, 순차입금, 수주, 수주잔고, 증기터빈 점유율, 가스터빈 계약, 2026 수주 목표. <a href="https://file.alphasquare.co.kr/media/pdfs/company-ir/20260212%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0_2025%EB%85%84_%EA%B2%BD%EC%98%81%EC%8B%A4%EC%A0%81_%EB%B0%8F_%EC%82%AC%EC%97%85%EC%A0%84%EB%A7%9D.pdf" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-3"><strong>SBS Biz:</strong> 2026-10-29. 3분기 연결 매출 4조 4,494억 원(+14.7%), 영업이익 2,612억 원(+90.6%), 순이익 149억 원. <a href="https://biz.sbs.co.kr/amp/article/20000343046" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-4"><strong>블로터(다음 게재):</strong> 2026-10-29. 1~3분기 수주 9조 9,990억 원(+85.5%), 수주잔고 26조 5,805억 원(+70.9%), 3분기 부문 매출·영업이익, 순차입금 4조 4,548억 원, 부채비율 145.6%, 두코바니 시공 협상 결렬, 4분기 수주 목표. <a href="https://v.daum.net/v/6Sb8aoUZ6X" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-5"><strong>쿠키뉴스:</strong> 2026-02-11. 두산밥캣 2025년 매출 8조 7,919억 원(+3%), 영업이익 6,861억 원(-21%, 7.8%), 2026년 목표 64.5억 달러·4.82억 달러. <a href="https://www.kukinews.com/article/view/kuk202602110315" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-6"><strong>CEO스코어데일리:</strong> 2026-12-03. 두산밥캣 2026년 1~3분기 매출 48.92억 달러, 영업이익 4.55억 달러(관세 환급 0.81억 달러 포함), 목표 달성률. <a href="https://m.ceoscoredaily.com/page/view/2026120311244248185" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-7"><strong>CEO스코어데일리:</strong> 2025-01-10. 밥캣을 떼어 두산로보틱스 자회사로 옮기려던 분할·합병안을 철회했다는 보도. <a href="https://ceoscoredaily.com/page/view/2025011011192892458" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-8"><strong>StockAnalysis 연간 손익계산서(S&amp;P Global 자료):</strong> 2026-10-27 확인본. 2021~2025년 매출, 매출총이익, 영업이익, 지배주주 순이익, 감가상각. 이 사이트의 영업이익은 회사 발표와 조금 다름(2025년 7,062억 vs 회사 7,627억 원). <a href="https://stockanalysis.com/quote/krx/034020/financials/income-statement/" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-9"><strong>StockAnalysis 분기 손익계산서:</strong> 2026-11-13 갱신본. 2024년 4분기~2026년 3분기 매출·이익. <a href="https://stockanalysis.com/quote/krx/034020/financials/?p=quarterly" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-10"><strong>StockAnalysis 재무상태표·현금흐름표·통계:</strong> 2025년 말 차입금·현금·리스부채, 2025년 영업현금흐름 7,518억 원, 시가총액(2026-10-12 종가 기준), 직원 수. <a href="https://stockanalysis.com/quote/krx/034020/financials/balance-sheet/" rel="noopener" target="_blank">재무상태표</a> · <a href="https://stockanalysis.com/quote/krx/034020/financials/cash-flow-statement/" rel="noopener" target="_blank">현금흐름표</a> · <a href="https://stockanalysis.com/quote/krx/034020/statistics" rel="noopener" target="_blank">통계</a></li>
+<li id="fn-11"><strong>GE 버노바 실적 발표:</strong> 2026-01-28. 2025년 전력 부문 매출 197.67억 달러(+9%), 회사 전체 381억 달러(+9%). <a href="https://www.gevernova.com/news/press-releases/ge-vernova-reports-fourth-quarter-full-year-2025-financial-results" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-12"><strong>캐터필러 실적 발표:</strong> 2026-01-29. 2025년 매출 676억 달러(+4%), 건설장비 부문 4분기 69.26억 달러(+15%). <a href="https://investors.caterpillar.com/news/news-details/2026/Caterpillar-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-13"><strong>연결과 부문:</strong> 연결 = 두산에너빌리티와 자회사(두산밥캣, 두산퓨얼셀 등)를 한 회사처럼 합친 숫자. 에너빌리티 부문 = 별도(두산에너빌리티 본체) + 해외 자회사, 밥캣 제외. 점수는 연결 숫자로 매겼음. 2024년 추진한 밥캣 분할·합병은 철회됐고<a class="fnref" href="#fn-7">[7]</a>, 2026년 3분기에도 밥캣 실적이 연결에 들어가 있음<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-6">[6]</a>.</li>
+<li id="fn-14"><strong>용어:</strong> 매출총이익률 = (매출 - 매출원가) ÷ 매출. 영업이익률 = 영업이익 ÷ 매출. EBITDA = 영업이익 + 감가상각비(현금이 나가지 않는 비용을 더한 벌이). 순차입금 ÷ EBITDA = 빚을 벌이로 몇 년 만에 갚을 수 있나. 이 카드: 차입금(단기 1.88조 + 유동성 장기 1.03조 + 장기 2.90조, 리스부채 0.43조 제외) 5.81조 - 현금·단기금융상품 3.19조 = 2.62조 원<a class="fnref" href="#fn-10">[10]</a> ÷ EBITDA 1.20조 원<a class="fnref" href="#fn-2">[2]</a> = 2.2배. 회사 발표 순차입금은 2.61조 원<a class="fnref" href="#fn-2">[2]</a>.</li>
+<li id="fn-15"><strong>용어:</strong> 수주 = 새로 따낸 계약. 수주잔고 = 계약했지만 아직 매출로 잡히지 않은 일감. SMR(소형모듈원전) = 공장에서 모듈로 만드는 작은 원전. EPC = 설계·조달·시공을 한꺼번에 맡는 발전소 건설.</li>
+<li id="fn-16"><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통, 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금 ÷ EBITDA(최근 4분기 또는 최근 연도) 순현금(순차입금 0 이하) 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). EBITDA가 마이너스면 현금으로 버틸 수 있는 기간 5년 이상 16, 3~5년 12, 1~3년 8, 1년 미만 4. 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출 증가율(직전 4분기 대비) 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 총점 = 6칸 합(120점) × 100/120, 반올림. 근거를 못 찾은 입력은 그 구간의 가운데 점수(20점 축 12, 10점 칸 6)로 매기고 근거를 '추정'으로 표시. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
+<li id="fn-17"><strong>이 카드의 축별 숫자(2025 회계연도, 연결):</strong> 성장성 8 = 매출 15.42조(2022년)<a class="fnref" href="#fn-8">[8]</a> → 17.06조 원(2025년)<a class="fnref" href="#fn-2">[2]</a>, 연평균 +3.4%. 수익성 8 = 영업이익 7,627억 ÷ 매출 17.06조 원 = 4.5%<a class="fnref" href="#fn-2">[2]</a>. 재무 안정성 8 = 2.62조 ÷ 1.20조 원 = 2.2배, 영업현금흐름 +7,518억 원이라 감점 없음<a class="fnref" href="#fn-10">[10]</a><a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-14">[14]</a>. 경쟁력 10 = 주력 사업(매출 최대인 밥캣) 점유율 못 찾음 6 + 매출총이익률 16.1% 4<a class="fnref" href="#fn-8">[8]</a>. 리스크 14 = 2021~2025년 영업적자 0번 10<a class="fnref" href="#fn-8">[8]</a> + 최대 사업 비중 밥캣 8.79조 ÷ 17.06조 = 51.5% 4<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-2">[2]</a> (최대 고객 비중은 못 찾음). 성장 속도 12 = 2025년 4분기~2026년 3분기 매출 18.30조 원 vs 직전 4분기 16.79조 원 = +9.0%<a class="fnref" href="#fn-9">[9]</a>. 합계 60 ÷ 120 × 100 = 50점. 2026-12-22 채점 기준 변경 반영(제조·장비·에너지 묶음): 수익성 8→4(영업이익률 4.5%, 제조·장비·에너지 묶음 구간); 쏠림은 최대 고객 비중만 봄: 최대 고객 비중 못 찾음 → 6점(리스크 14→16), 제품·사업 비중은 점수에서 뺌. 합계 58점(120점 만점) × 100/120 → 48점.</li>
 </ol>
-<h2>찾지 못한 근거</h2>
+</section><h2>찾지 못한 근거</h2>
 <ul>
 <li><strong>주력 사업 점유율:</strong> 매출이 가장 큰 밥캣(소형 건설장비)의 시장 점유율을 못 찾아 가운데 점수 6점을 줬음. 회사가 밝힌 증기터빈 점유율 51%는 주력 사업이 아니라 참고로만 적었음.</li>
 <li><strong>최대 고객 비중:</strong> 못 찾았음. 사업 비중(51.5%)으로 쏠림 점수를 매겨 점수 영향은 없음.</li>
@@ -445,10 +462,25 @@
 </ul>
 
 </article>
+<aside class="fnbox" aria-label="주석"><div class="fnin"></div></aside>
 </main>
 <footer class="site"><div class="wrap">
  <p class="notice"><strong>투자 권유 아님</strong> · 점수는 <a href="../criteria.html">정해 둔 기준</a>에 따른 개인 의견이고, 숫자는 틀리거나 지난 것일 수 있음. 투자 판단과 책임은 본인에게 있음.</p>
  <p class="small">갱신 2026년 12월 23일</p>
 </div></footer>
+<script id="cardnotes-js">
+(function(){
+var sec=document.getElementById('notes'),box=document.querySelector('.fnbox'),main=document.querySelector('main.card');if(!sec||!box||!main)return;
+var ph=document.createComment('notes'),inn=box.querySelector('.fnin'),mq=window.matchMedia('(min-width:1200px)');
+sec.parentNode.insertBefore(ph,sec);
+function place(){if(mq.matches){if(sec.parentNode!==inn){inn.appendChild(sec);main.classList.add('fnwide');}}else{if(sec.parentNode!==ph.parentNode){ph.parentNode.insertBefore(sec,ph.nextSibling);main.classList.remove('fnwide');}}}
+place();if(mq.addEventListener)mq.addEventListener('change',place);else mq.addListener(place);
+var t;document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.fnref');if(!a)return;var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;
+ ev.preventDefault();[].forEach.call(sec.querySelectorAll('li.hl'),function(x){x.classList.remove('hl');});li.classList.add('hl');
+ if(mq.matches){inn.scrollTo({top:li.offsetTop-inn.offsetTop-8,behavior:'smooth'});}else{li.scrollIntoView({behavior:'smooth',block:'center'});}
+ clearTimeout(t);t=setTimeout(function(){li.classList.remove('hl');},2400);});
+})();
+</script>
+<!--cardnotes-->
 </body>
 </html>

@@ -8,6 +8,23 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css?v=56c5eea8">
+<style id="cardnotes-css">
+.doc .fnref{color:inherit;text-decoration:none;font-variant-numeric:tabular-nums}
+.doc .fnref:hover{color:var(--acc);text-decoration:underline}
+.notes li.hl{background:var(--cell);box-shadow:inset 3px 0 0 var(--acc);transition:background .3s}
+.fnbox{display:none}
+@media(min-width:1200px){
+ main.card.fnwide{max-width:1240px;display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:40px;align-items:stretch}
+ main.card.fnwide>*{grid-column:1}
+ main.card.fnwide>.fnbox{display:block;grid-column:2;grid-row:1/span 20}
+ .fnbox .fnin{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px;margin-top:24px;font-size:13px;line-height:1.55}
+ .fnbox h2{font-size:15px;margin:0 0 6px;padding:0;border:0;font-weight:800}
+ .fnbox p{font-size:12px;color:var(--mut);margin:0 0 6px}
+ .fnbox ol,.fnbox ul{margin:0;padding-left:18px}
+ .fnbox li{margin:0 0 8px;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}
+ .fnbox a{color:var(--acc)}
+}
+</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -19,12 +36,12 @@
 <article class="doc">
 <h1>MP 머티리얼스 기업분석</h1>
 <p>업데이트: 2026-12-18</p>
-<p>미국 마운틴패스 광산에서 희토류를 캐서 분리해 팔고, 텍사스에서 희토류 자석을 만드는 회사임. 2025년 매출은 2.24억 달러 (약 2,965억 원)로 10.1% 늘었지만, 영업이익률은 -66.6%임[2].</p>
+<p>미국 마운틴패스 광산에서 희토류를 캐서 분리해 팔고, 텍사스에서 희토류 자석을 만드는 회사임. 2025년 매출은 2.24억 달러 (약 2,965억 원)로 10.1% 늘었지만, 영업이익률은 -66.6%임<a class="fnref" href="#fn-2">[2]</a>.</p>
 <ul>
 <li><strong>분류:</strong> 미국 · 뉴욕증권거래소 MP</li>
 <li><strong>결산 기간:</strong> 1~12월 (2025 회계연도 = 2025년 1~12월)</li>
-<li><strong>금액:</strong> 달러 (원화) · 1달러 = 1,321.2원 (12월 10일 기준)[1]</li>
-<li><strong>숫자 기준:</strong> 회사 실적 발표문[2][3][4] · 최근 2026년 3분기(7~9월), 다음 4분기 발표는 2027년 2월 말 예상 (작년은 2월 26일)[2]</li>
+<li><strong>금액:</strong> 달러 (원화) · 1달러 = 1,321.2원 (12월 10일 기준)<a class="fnref" href="#fn-1">[1]</a></li>
+<li><strong>숫자 기준:</strong> 회사 실적 발표문<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-4">[4]</a> · 최근 2026년 3분기(7~9월), 다음 4분기 발표는 2027년 2월 말 예상 (작년은 2월 26일)<a class="fnref" href="#fn-2">[2]</a></li>
 <li><strong>읽는 법:</strong> [숫자] = 주석 번호</li>
 </ul>
 <h2>이번에 달라진 점</h2>
@@ -32,7 +49,7 @@
 <li>채점 기준 변경(2026-12-22): 47점 → 52점. 쏠림을 최대 고객 비중만으로 봄(최대 고객 미확인 → 6점). 제조·장비·에너지 묶음 구간 적용(매출총이익률 14.1% → 4점)</li>
 </ul>
 <h2>1. MP 머티리얼스는,</h2>
-<p>미국에서 거의 유일하게 희토류를 대량으로 캐는 회사임[8][11]. 원래는 광석을 농축해 중국에 팔았는데, 2025년 7월 중국 판매를 모두 끊었음[2][8]. 지금은 자석 원료인 NdPr[14]을 직접 분리하고, 텍사스 공장에서 자석까지 만듦.</p>
+<p>미국에서 거의 유일하게 희토류를 대량으로 캐는 회사임<a class="fnref" href="#fn-8">[8]</a><a class="fnref" href="#fn-11">[11]</a>. 원래는 광석을 농축해 중국에 팔았는데, 2025년 7월 중국 판매를 모두 끊었음<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-8">[8]</a>. 지금은 자석 원료인 NdPr<a class="fnref" href="#fn-14">[14]</a>을 직접 분리하고, 텍사스 공장에서 자석까지 만듦.</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -43,24 +60,24 @@
 <tbody>
 <tr>
 <td>매출</td>
-<td>2.24억 달러 (약 2,965억 원)[2]</td>
+<td>2.24억 달러 (약 2,965억 원)<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>영업이익</td>
-<td>-1.49억 달러 (약 -1,974억 원)[2]</td>
+<td>-1.49억 달러 (약 -1,974억 원)<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>순이익</td>
-<td>-0.86억 달러 (약 -1,135억 원)[2]</td>
+<td>-0.86억 달러 (약 -1,135억 원)<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>직원</td>
-<td>998명 (2025년 말)[8]</td>
+<td>998명 (2025년 말)<a class="fnref" href="#fn-8">[8]</a></td>
 </tr>
 </tbody>
 </table></div>
 <h2>2. 어떻게 돈을 벌까</h2>
-<p>매출의 71.5%가 희토류 소재 사업에서 나옴[2].</p>
+<p>매출의 71.5%가 희토류 소재 사업에서 나옴<a class="fnref" href="#fn-2">[2]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -112,15 +129,15 @@
 <tbody>
 <tr>
 <td>매출총이익률 (2025)</td>
-<td>14.1% (감가상각 뺀 매출원가 기준)[2][14]</td>
+<td>14.1% (감가상각 뺀 매출원가 기준)<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-14">[14]</a></td>
 </tr>
 <tr>
 <td>주요 고객</td>
-<td>예전엔 정광 대부분을 중국 유통사 한 곳에 팔았음(비중 미공개). 2025년 7월부터 중국 판매 0[2][8]</td>
+<td>예전엔 정광 대부분을 중국 유통사 한 곳에 팔았음(비중 미공개). 2025년 7월부터 중국 판매 0<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-8">[8]</a></td>
 </tr>
 <tr>
 <td>정부 가격 보전 수입</td>
-<td>2025년 4분기 0.51억 달러 (약 674억 원), 2026년 1~9월 0.68억 달러 (약 898억 원). 매출과 따로 잡힘[2][3]</td>
+<td>2025년 4분기 0.51억 달러 (약 674억 원), 2026년 1~9월 0.68억 달러 (약 898억 원). 매출과 따로 잡힘<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -168,7 +185,7 @@
 </table></div>
 <figure class="chart"><svg viewBox="0 0 760 575" role="img" aria-label="매출이 2022년 5.28억 달러에서 2025년 2.24억 달러로 줄고, 3년 연속 영업적자임" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">매출이 2022년 5.28억 달러에서 2025년 2.24억 달러로 줄고, 3년 연속 영업적자임</text><text data-claude-text-id="sub" x="40" y="50" fill="var(--cds-text-secondary)">회계연도: 1~12월</text><text data-claude-text-id="p1" x="40" y="84" font-size="13" fill="var(--cds-text-primary)">매출 (억 달러)</text><line x1="80" x2="740" y1="200" y2="200" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="revenue"><g><rect x="114" y="137.07228298989594" width="64" height="62.92771701010407" fill="var(--cds-chart-muted)"><title>2021 매출 3.32 억 달러</title></rect><text x="146" y="131.07228298989594" text-anchor="middle" fill="var(--cds-text-primary)">3.32</text><text x="146" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="100.00000000000001" width="64" height="99.99999999999999" fill="var(--cds-chart-muted)"><title>2022 매출 5.28 억 달러</title></rect><text x="278" y="94.00000000000001" text-anchor="middle" fill="var(--cds-text-primary)">5.28</text><text x="278" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="151.95351746886314" width="64" height="48.046482531136846" fill="var(--cds-chart-muted)"><title>2023 매출 2.53 억 달러</title></rect><text x="410" y="145.95351746886314" text-anchor="middle" fill="var(--cds-text-primary)">2.53</text><text x="410" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="161.354287122519" width="64" height="38.645712877480996" fill="var(--cds-chart-muted)"><title>2024 매출 2.04 억 달러</title></rect><text x="542" y="155.354287122519" text-anchor="middle" fill="var(--cds-text-primary)">2.04</text><text x="542" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="157.45293928077194" width="64" height="42.54706071922807" fill="var(--cds-chart-categorical-1)"><title>2025 매출 2.24 억 달러</title></rect><text x="674" y="151.45293928077194" text-anchor="middle" fill="var(--cds-text-primary)">2.24</text><text x="674" y="230" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g><text data-claude-text-id="p2" x="40" y="262" font-size="13" fill="var(--cds-text-primary)">영업이익률 (%)</text><line x1="80" x2="740" y1="320.7523851487926" y2="320.7523851487926" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="op-margin"><g><rect x="114" y="286.44160189259867" width="64" height="34.310783256193915" fill="var(--cds-chart-muted)"><title>2021 영업이익률 49.8%</title></rect><text x="146" y="280.44160189259867" text-anchor="middle" fill="var(--cds-text-primary)">49.8%</text></g><g><rect x="246" y="278" width="64" height="42.75238514879258" fill="var(--cds-chart-muted)"><title>2022 영업이익률 62.1%</title></rect><text x="278" y="272" text-anchor="middle" fill="var(--cds-text-primary)">62.1%</text></g><g><rect x="378" y="320.7523851487926" width="64" height="4.815823127947814" fill="var(--cds-chart-muted)"><title>2023 영업이익률 -7.0%</title></rect><text x="410" y="339.5682082767404" text-anchor="middle" fill="var(--cds-text-primary)">-7.0%</text></g><g><rect x="510" y="320.7523851487926" width="64" height="57.247614851207416" fill="var(--cds-chart-muted)"><title>2024 영업이익률 -83.1%</title></rect><text x="542" y="392" text-anchor="middle" fill="var(--cds-text-primary)">-83.1%</text></g><g><rect x="642" y="320.7523851487926" width="64" height="45.841859637343596" fill="var(--cds-chart-categorical-1)"><title>2025 영업이익률 -66.6%</title></rect><text x="674" y="380.5942447861362" text-anchor="middle" fill="var(--cds-text-primary)">-66.6%</text></g></g><text data-claude-text-id="p3" x="40" y="410" font-size="13" fill="var(--cds-text-primary)">순이익 (억 달러)</text><line x1="80" x2="740" y1="503.0933923760237" y2="503.0933923760237" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="net-income"><g><rect x="114" y="467.07023768239657" width="64" height="36.02315469362712" fill="var(--cds-chart-muted)"><title>2021 순이익 1.35 억 달러</title></rect><text x="146" y="461.07023768239657" text-anchor="middle" fill="var(--cds-text-primary)">1.35</text><text x="146" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="426" width="64" height="77.09339237602369" fill="var(--cds-chart-muted)"><title>2022 순이익 2.89 억 달러</title></rect><text x="278" y="420" text-anchor="middle" fill="var(--cds-text-primary)">2.89</text><text x="278" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="496.60847760556993" width="64" height="6.484914770453757" fill="var(--cds-chart-muted)"><title>2023 순이익 0.24 억 달러</title></rect><text x="410" y="490.60847760556993" text-anchor="middle" fill="var(--cds-text-primary)">0.24</text><text x="410" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="503.0933923760237" width="64" height="17.451383146157333" fill="var(--cds-chart-muted)"><title>2024 순이익 -0.65 억 달러</title></rect><text x="542" y="534.544775522181" text-anchor="middle" fill="var(--cds-text-primary)">-0.65</text><text x="542" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="503.0933923760237" width="64" height="22.90660762397631" fill="var(--cds-chart-categorical-1)"><title>2025 순이익 -0.86 억 달러</title></rect><text x="674" y="540" text-anchor="middle" fill="var(--cds-text-primary)">-0.86</text><text x="674" y="556" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g></svg><figcaption>회사 실적 발표문 · 2021~2025 회계연도 · 억 달러, % · 영업이익률 = 영업이익 ÷ 매출</figcaption></figure>
 
-<p>2022년엔 영업이익률 62.1%였지만, 정광 값이 떨어지고 중국 판매를 끊으면서 2023~2025년 3년 연속 적자임[2][5][6].</p>
+<p>2022년엔 영업이익률 62.1%였지만, 정광 값이 떨어지고 중국 판매를 끊으면서 2023~2025년 3년 연속 적자임<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-6">[6]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -210,9 +227,9 @@
 </tr>
 </tbody>
 </table></div>
-<p>출처 [2][3][4] · 2026년 1분기는 상반기에서 2분기를 뺀 값 · 매출총이익률은 감가상각을 뺀 매출원가 기준임.</p>
+<p>출처 <a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-4">[4]</a> · 2026년 1분기는 상반기에서 2분기를 뺀 값 · 매출총이익률은 감가상각을 뺀 매출원가 기준임.</p>
 <h2>4. 경쟁사 비교</h2>
-<p>같은 2025년 7월~2026년 6월 기준, 매출은 라이너스가 2배 넘게 크고 더 빨리 늘었음[2][4][7][12].</p>
+<p>같은 2025년 7월~2026년 6월 기준, 매출은 라이너스가 2배 넘게 크고 더 빨리 늘었음<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-7">[7]</a><a class="fnref" href="#fn-12">[12]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -243,15 +260,15 @@
 <tbody>
 <tr>
 <td>호주달러 환산</td>
-<td>1호주달러 = 867.8원 (2026년 12월 4일)[13]</td>
+<td>1호주달러 = 867.8원 (2026년 12월 4일)<a class="fnref" href="#fn-13">[13]</a></td>
 </tr>
 <tr>
 <td>세계 희토류 광산 생산 점유율 (2025)</td>
-<td>MP 13.0% (50,692톤 ÷ 세계 39만 톤), 중국 69.2% (27만 톤)[2][11]</td>
+<td>MP 13.0% (50,692톤 ÷ 세계 39만 톤), 중국 69.2% (27만 톤)<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-11">[11]</a></td>
 </tr>
 <tr>
 <td>미국 안 점유율 (2025)</td>
-<td>미국 추정 생산 5.1만 톤 중 약 99%가 MP[2][11]</td>
+<td>미국 추정 생산 5.1만 톤 중 약 99%가 MP<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-11">[11]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -269,32 +286,32 @@
 <tr>
 <td>강점</td>
 <td>미국 안 사실상 유일한 대형 희토류 광산</td>
-<td>2025 생산 50,692톤 = 미국 추정 생산의 약 99%[2][11]</td>
+<td>2025 생산 50,692톤 = 미국 추정 생산의 약 99%<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-11">[11]</a></td>
 </tr>
 <tr>
 <td>강점</td>
 <td>정부가 값 하한을 보장</td>
-<td>NdPr 1kg당 110달러 (약 14.5만 원), 10년[9]</td>
+<td>NdPr 1kg당 110달러 (약 14.5만 원), 10년<a class="fnref" href="#fn-9">[9]</a></td>
 </tr>
 <tr>
 <td>강점</td>
 <td>정해진 큰 고객</td>
-<td>국방부가 10X 공장 자석 100%를 10년간 사줌, 애플과 5억 달러 (약 6,606억 원) 계약[9][10]</td>
+<td>국방부가 10X 공장 자석 100%를 10년간 사줌, 애플과 5억 달러 (약 6,606억 원) 계약<a class="fnref" href="#fn-9">[9]</a><a class="fnref" href="#fn-10">[10]</a></td>
 </tr>
 <tr>
 <td>강점</td>
 <td>빚보다 많은 현금</td>
-<td>2026년 9월 말 현금·단기투자 13.38억 달러 (약 1.77조 원) vs 차입금 9.36억 달러 (약 1.24조 원)[3]</td>
+<td>2026년 9월 말 현금·단기투자 13.38억 달러 (약 1.77조 원) vs 차입금 9.36억 달러 (약 1.24조 원)<a class="fnref" href="#fn-3">[3]</a></td>
 </tr>
 <tr>
 <td>약점</td>
 <td>3년 연속 영업적자</td>
-<td>2025 영업손실 1.49억 달러 (약 1,974억 원)[2]</td>
+<td>2025 영업손실 1.49억 달러 (약 1,974억 원)<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>약점</td>
 <td>낮은 이익률</td>
-<td>2025 매출총이익률 14.1%[2]</td>
+<td>2025 매출총이익률 14.1%<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -313,27 +330,27 @@
 <tr>
 <td>2027년 2월 말 (예상)</td>
 <td>2026년 4분기·연간 실적</td>
-<td>2026년 1~9월 매출 3.47억 달러 (약 4,582억 원), +101.9%[3]</td>
+<td>2026년 1~9월 매출 3.47억 달러 (약 4,582억 원), +101.9%<a class="fnref" href="#fn-3">[3]</a></td>
 </tr>
 <tr>
 <td>2026년 4분기부터</td>
 <td>GM에 자석 판매 시작</td>
-<td>3분기에 GM 자석 인증 끝남, 매출은 4분기부터[3]</td>
+<td>3분기에 GM 자석 인증 끝남, 매출은 4분기부터<a class="fnref" href="#fn-3">[3]</a></td>
 </tr>
 <tr>
 <td>2027년</td>
 <td>애플용 자석 출하 시작</td>
-<td>계약 5억 달러 (약 6,606억 원)[10]</td>
+<td>계약 5억 달러 (약 6,606억 원)<a class="fnref" href="#fn-10">[10]</a></td>
 </tr>
 <tr>
 <td>2028년</td>
 <td>10X 자석 공장 가동 시작</td>
-<td>미국 자석 생산능력 목표 1만 톤[9]</td>
+<td>미국 자석 생산능력 목표 1만 톤<a class="fnref" href="#fn-9">[9]</a></td>
 </tr>
 <tr>
 <td>분기마다</td>
 <td>NdPr 값과 정부 가격 보전 수입</td>
-<td>2026년 1~9월 보전 수입 0.68억 달러 (약 898억 원)[3]</td>
+<td>2026년 1~9월 보전 수입 0.68억 달러 (약 898억 원)<a class="fnref" href="#fn-3">[3]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -350,27 +367,27 @@
 <tr>
 <td>2026-11-05</td>
 <td>3분기 실적 발표</td>
-<td>매출 1.48억 달러 (약 1,951억 원), +175.7% · NdPr 생산 1,018톤, +41%[3]</td>
+<td>매출 1.48억 달러 (약 1,951억 원), +175.7% · NdPr 생산 1,018톤, +41%<a class="fnref" href="#fn-3">[3]</a></td>
 </tr>
 <tr>
 <td>2026-08-06</td>
 <td>2분기 실적 발표</td>
-<td>매출 1.08억 달러 (약 1,433억 원), +89.0%[4]</td>
+<td>매출 1.08억 달러 (약 1,433억 원), +89.0%<a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>2026-02-26</td>
 <td>2025년 실적 발표</td>
-<td>매출 2.24억 달러 (약 2,965억 원), +10.1% · 2025년 12월 텍사스 공장 첫 자석 생산[2][4]</td>
+<td>매출 2.24억 달러 (약 2,965억 원), +10.1% · 2025년 12월 텍사스 공장 첫 자석 생산<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-4">[4]</a></td>
 </tr>
 <tr>
 <td>2025-07-15</td>
 <td>애플과 재활용 희토류 자석 계약</td>
-<td>5억 달러 (약 6,606억 원), 출하 2027년부터[10]</td>
+<td>5억 달러 (약 6,606억 원), 출하 2027년부터<a class="fnref" href="#fn-10">[10]</a></td>
 </tr>
 <tr>
 <td>2025-07-10</td>
 <td>국방부와 협력 계약, 중국 판매 중단(7월)</td>
-<td>우선주 4억 달러 (약 5,285억 원), 전환 시 지분 약 15%, 대출 1.5억 달러[2][9]</td>
+<td>우선주 4억 달러 (약 5,285억 원), 전환 시 지분 약 15%, 대출 1.5억 달러<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-9">[9]</a></td>
 </tr>
 </tbody>
 </table></div>
@@ -388,51 +405,51 @@
 <tr>
 <td>NdPr 값과 정부 보전에 기대는 이익</td>
 <td>큼</td>
-<td>2026년 1~9월 보전 수입 0.68억 달러인데도 영업손실 0.78억 달러 (약 1,033억 원)[3]</td>
+<td>2026년 1~9월 보전 수입 0.68억 달러인데도 영업손실 0.78억 달러 (약 1,033억 원)<a class="fnref" href="#fn-3">[3]</a></td>
 </tr>
 <tr>
 <td>자석 공장 투자 부담</td>
 <td>큼</td>
-<td>2025 설비 투자 1.72억 달러 (약 2,277억 원), 영업현금흐름 -1.56억 달러 (약 -2,058억 원)[2]</td>
+<td>2025 설비 투자 1.72억 달러 (약 2,277억 원), 영업현금흐름 -1.56억 달러 (약 -2,058억 원)<a class="fnref" href="#fn-2">[2]</a></td>
 </tr>
 <tr>
 <td>미·중 희토류 정책 변화</td>
 <td>중간</td>
-<td>중국이 2025년 4월 수출 통제 강화, 11월 일부 1년 유예[11]</td>
+<td>중국이 2025년 4월 수출 통제 강화, 11월 일부 1년 유예<a class="fnref" href="#fn-11">[11]</a></td>
 </tr>
 <tr>
 <td>주주 지분 희석</td>
 <td>중간</td>
-<td>국방부 우선주·워런트 전환 시 지분 약 15%[9]</td>
+<td>국방부 우선주·워런트 전환 시 지분 약 15%<a class="fnref" href="#fn-9">[9]</a></td>
 </tr>
 <tr>
 <td>일회성 큰 판매</td>
 <td>중간</td>
-<td>2026년 3분기 매출 중 0.32억 달러 (약 417억 원)가 방산 고객 한 곳 단건 판매[3]</td>
+<td>2026년 3분기 매출 중 0.32억 달러 (약 417억 원)가 방산 고객 한 곳 단건 판매<a class="fnref" href="#fn-3">[3]</a></td>
 </tr>
 </tbody>
 </table></div>
-<h2>주석</h2>
+<section class="notes" id="notes"><h2>주석</h2>
 <ol>
-<li><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>). 전 기간 같은 환율, 다른 카드와 같은 기준.</li>
-<li><strong>2025년 4분기·연간 실적 발표문:</strong> 2026-02-26. 2025·2024 매출(사업별), 매출원가, 영업손실, 순손실, 감가상각, 영업현금흐름, 설비 투자, 2025년 말 현금·차입금, 희토류 생산량, 가격 보전 계약, 중국 판매 중단, 2025년 4분기 숫자. <a href="https://www.sec.gov/Archives/edgar/data/1801368/000180136826000007/mpmcq42025er.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>2026년 3분기 실적 발표문:</strong> 2026-11-05. 3분기·1~9월 매출, 매출원가, 영업손실, 순손실, 가격 보전 수입, 9월 말 현금·차입금, 1~9월 영업현금흐름, NdPr 생산, GM 자석 인증, 단건 판매. <a href="https://www.sec.gov/Archives/edgar/data/0001801368/000180136826000056/mpmcq32026er.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>2026년 2분기 실적 발표문:</strong> 2026-08-06. 2분기·상반기 매출, 매출원가, 영업손실, 순손실, 가격 보전 수입, 2025년 12월 자석 생산 시작. <a href="https://www.sec.gov/Archives/edgar/data/0001801368/000180136826000047/mpmcq22026er.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>2023년 4분기·연간 실적 발표문:</strong> 2024-02-22. 2023 매출, 영업손실, 순이익. <a href="https://www.sec.gov/Archives/edgar/data/1801368/000180136824000006/mpmcq42023er.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>2022년 4분기·연간 실적 발표문:</strong> 2023-02-23. 2022·2021 매출, 영업이익, 순이익. <a href="https://www.sec.gov/Archives/edgar/data/1801368/000180136823000005/mpmcq42022er.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>2025년 3분기 실적 발표문:</strong> 2025-11-06. 2024년 3분기 매출 0.63억 달러, 2025년 1~9월 영업현금흐름. <a href="https://www.nasdaq.com/press-release/mp-materials-reports-third-quarter-2025-results-2025-11-06" rel="noopener" target="_blank">원문</a></li>
-<li><strong>2025 연간 보고서(10-K):</strong> 2026-02-26 제출. 직원 수, 과거 중국 유통사 한 곳에 정광 대부분 판매, 2025년 7월 중국 판매 중단, 국방부의 10X 공장 EBITDA 1.4억 달러 보장. <a href="https://s25.q4cdn.com/570172628/files/doc_financials/2025/q4/MP-Materials-2025-10K-FINAL.pdf" rel="noopener" target="_blank">원문</a></li>
-<li><strong>국방부 협력 발표문:</strong> 2025-07-10. 우선주 4억 달러, 워런트(주당 30.03달러), 지분 약 15%, NdPr 1kg당 110달러 10년 하한, 10X 공장 자석 100% 구매, 대출 1.5억 달러, 2028년 가동, 자석 생산능력 1만 톤. <a href="https://mpmaterials.com/articles/mp-materials-announces-transformational-public-private-partnership-with-the-department-of-defense-to-accelerate-u-s-rare-earth-magnet-independence/" rel="noopener" target="_blank">원문</a></li>
-<li><strong>애플 협력 발표문:</strong> 2025-07-15. 5억 달러 협력, 2027년 출하 시작, 마운틴패스 재활용 라인. <a href="https://mpmaterials.com/news/mp-materials-and-apple-announce-500-million-partnership-to-produce-recycled-rare-earth-magnets-in-the-united-states" rel="noopener" target="_blank">원문</a></li>
-<li><strong>미국 지질조사국(USGS) 광물 요약 2026, 희토류:</strong> 2026년 발간. 2025 미국 추정 생산 5.1만 톤, 세계 39만 톤, 중국 27만 톤(산화물 환산), 중국 수출 통제. <a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf" rel="noopener" target="_blank">원문</a></li>
-<li><strong>라이너스 2026 회계연도 실적 기사(Motley Fool 호주):</strong> 2026-08-26. 2025년 7월~2026년 6월 매출 9.779억 호주달러, +76%. <a href="https://www.fool.com.au/2026/08/26/lynas-rare-earths-posts-record-fy26-profit-and-revenue-as-growth-ramps-up/" rel="noopener" target="_blank">원문</a></li>
-<li><strong>호주달러 환율:</strong> 1호주달러 = 867.78원(2026-12-04, fxexchangerate.com 과거 환율표). <a href="https://kr.fxexchangerate.com/aud/krw-exchange-rates-history.html" rel="noopener" target="_blank">원문</a></li>
-<li><strong>용어:</strong> 희토류 = 자석·모터에 들어가는 17가지 금속 원소. 정광 = 광석에서 희토류 성분을 모은 가루. NdPr = 네오디뮴·프라세오디뮴, 전기차 모터·풍력 발전기용 강력 자석의 핵심 원료. 매출총이익률 = (매출 - 매출원가) ÷ 매출, 이 회사는 매출원가에 감가상각을 넣지 않고 따로 적음. 영업이익률 = 영업이익 ÷ 매출. 가격 보전 수입 = NdPr 시장값이 1kg당 110달러보다 낮으면 국방부가 차액을 주는 돈(2025년 10월 시작). EBITDA = 영업이익 + 감가상각.</li>
-<li><strong>재무 안정성 계산:</strong> 2025 EBITDA = 영업손실 -1.4937억 + 감가상각 0.8927억 = -0.6011억 달러로 마이너스라 현금으로 버틸 수 있는 기간을 썼음. 2025년 말 현금 11.6601억 + 단기투자 6.6428억 = 18.3029억 달러 (약 2.42조 원) ÷ 연간 현금 소진(영업현금흐름 -1.5576억 + 설비 투자 -1.7238억 = 3.2813억 달러) = 약 5.6년[2]. 소진에 영업현금흐름이 들어가 있어 4점 빼기는 따로 하지 않았음. 참고로 최근 4분기 기준으로 보면 2026년 9월 말 순현금 4.02억 달러(현금·단기투자 13.38억 - 차입금 9.36억), 최근 4분기 EBITDA 0.46억 달러로 플러스, 영업현금흐름 -0.55억 달러라 20 - 4 = 16점으로 같음[2][3][7].</li>
-<li><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통, 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금 ÷ EBITDA(최근 4분기 또는 최근 연도) 순현금(순차입금 0 이하) 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). EBITDA가 마이너스면 현금으로 버틸 수 있는 기간 5년 이상 16, 3~5년 12, 1~3년 8, 1년 미만 4. 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출 증가율(직전 4분기 대비) 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 총점 = 6칸 합(120점) × 100/120, 반올림. 근거를 못 찾은 입력은 그 구간의 가운데 점수(20점 축 12, 10점 칸 6)로 매기고 근거를 '추정'으로 표시. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
-<li><strong>이 카드의 축별 숫자(2025 회계연도):</strong> 성장성 4 = 2022 매출 5.2751억 → 2025 2.2444억 달러, 3년 연평균 -24.8%[2][6]. 수익성 4 = 영업손실 -1.4937억 ÷ 매출 2.2444억 = -66.6%[2]. 재무 안정성 16 = 현금으로 약 5.6년(주석 15). 경쟁력 6 = 세계 희토류 광산 생산 점유율 13.0%(MP 2025 생산 50,692톤 ÷ USGS 세계 39만 톤) 4[2][11] + 매출총이익률 14.1%((2.2444억 - 매출원가 1.9279억) ÷ 2.2444억) 2[2]. 리스크 6 = 2021~2025 영업적자 3번(2023·2024·2025, 영업이익 1.65억·3.27억·-0.18억·-1.69억·-1.49억 달러) 4[2][5][6] + 쏠림 2: 소재 사업 1.6037억 ÷ 2.2444억 = 71.5%[2]. 성장 속도 20 = 2025년 4분기~2026년 3분기 매출 3.9948억 vs 2024년 4분기~2025년 3분기 2.3274억 달러, +71.6%[2][3][7]. 2026-12-22 채점 기준 변경 반영(제조·장비·에너지 묶음): 매출총이익률 14.1% → 4점(경쟁력 6→8); 쏠림은 최대 고객 비중만 봄: 최대 고객 비중 못 찾음 → 6점(리스크 6→10), 제품·사업 비중은 점수에서 뺌. 합계 62점(120점 만점) × 100/120 → 52점.</li>
+<li id="fn-1"><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>). 전 기간 같은 환율, 다른 카드와 같은 기준.</li>
+<li id="fn-2"><strong>2025년 4분기·연간 실적 발표문:</strong> 2026-02-26. 2025·2024 매출(사업별), 매출원가, 영업손실, 순손실, 감가상각, 영업현금흐름, 설비 투자, 2025년 말 현금·차입금, 희토류 생산량, 가격 보전 계약, 중국 판매 중단, 2025년 4분기 숫자. <a href="https://www.sec.gov/Archives/edgar/data/1801368/000180136826000007/mpmcq42025er.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-3"><strong>2026년 3분기 실적 발표문:</strong> 2026-11-05. 3분기·1~9월 매출, 매출원가, 영업손실, 순손실, 가격 보전 수입, 9월 말 현금·차입금, 1~9월 영업현금흐름, NdPr 생산, GM 자석 인증, 단건 판매. <a href="https://www.sec.gov/Archives/edgar/data/0001801368/000180136826000056/mpmcq32026er.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-4"><strong>2026년 2분기 실적 발표문:</strong> 2026-08-06. 2분기·상반기 매출, 매출원가, 영업손실, 순손실, 가격 보전 수입, 2025년 12월 자석 생산 시작. <a href="https://www.sec.gov/Archives/edgar/data/0001801368/000180136826000047/mpmcq22026er.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-5"><strong>2023년 4분기·연간 실적 발표문:</strong> 2024-02-22. 2023 매출, 영업손실, 순이익. <a href="https://www.sec.gov/Archives/edgar/data/1801368/000180136824000006/mpmcq42023er.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-6"><strong>2022년 4분기·연간 실적 발표문:</strong> 2023-02-23. 2022·2021 매출, 영업이익, 순이익. <a href="https://www.sec.gov/Archives/edgar/data/1801368/000180136823000005/mpmcq42022er.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-7"><strong>2025년 3분기 실적 발표문:</strong> 2025-11-06. 2024년 3분기 매출 0.63억 달러, 2025년 1~9월 영업현금흐름. <a href="https://www.nasdaq.com/press-release/mp-materials-reports-third-quarter-2025-results-2025-11-06" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-8"><strong>2025 연간 보고서(10-K):</strong> 2026-02-26 제출. 직원 수, 과거 중국 유통사 한 곳에 정광 대부분 판매, 2025년 7월 중국 판매 중단, 국방부의 10X 공장 EBITDA 1.4억 달러 보장. <a href="https://s25.q4cdn.com/570172628/files/doc_financials/2025/q4/MP-Materials-2025-10K-FINAL.pdf" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-9"><strong>국방부 협력 발표문:</strong> 2025-07-10. 우선주 4억 달러, 워런트(주당 30.03달러), 지분 약 15%, NdPr 1kg당 110달러 10년 하한, 10X 공장 자석 100% 구매, 대출 1.5억 달러, 2028년 가동, 자석 생산능력 1만 톤. <a href="https://mpmaterials.com/articles/mp-materials-announces-transformational-public-private-partnership-with-the-department-of-defense-to-accelerate-u-s-rare-earth-magnet-independence/" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-10"><strong>애플 협력 발표문:</strong> 2025-07-15. 5억 달러 협력, 2027년 출하 시작, 마운틴패스 재활용 라인. <a href="https://mpmaterials.com/news/mp-materials-and-apple-announce-500-million-partnership-to-produce-recycled-rare-earth-magnets-in-the-united-states" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-11"><strong>미국 지질조사국(USGS) 광물 요약 2026, 희토류:</strong> 2026년 발간. 2025 미국 추정 생산 5.1만 톤, 세계 39만 톤, 중국 27만 톤(산화물 환산), 중국 수출 통제. <a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-12"><strong>라이너스 2026 회계연도 실적 기사(Motley Fool 호주):</strong> 2026-08-26. 2025년 7월~2026년 6월 매출 9.779억 호주달러, +76%. <a href="https://www.fool.com.au/2026/08/26/lynas-rare-earths-posts-record-fy26-profit-and-revenue-as-growth-ramps-up/" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-13"><strong>호주달러 환율:</strong> 1호주달러 = 867.78원(2026-12-04, fxexchangerate.com 과거 환율표). <a href="https://kr.fxexchangerate.com/aud/krw-exchange-rates-history.html" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-14"><strong>용어:</strong> 희토류 = 자석·모터에 들어가는 17가지 금속 원소. 정광 = 광석에서 희토류 성분을 모은 가루. NdPr = 네오디뮴·프라세오디뮴, 전기차 모터·풍력 발전기용 강력 자석의 핵심 원료. 매출총이익률 = (매출 - 매출원가) ÷ 매출, 이 회사는 매출원가에 감가상각을 넣지 않고 따로 적음. 영업이익률 = 영업이익 ÷ 매출. 가격 보전 수입 = NdPr 시장값이 1kg당 110달러보다 낮으면 국방부가 차액을 주는 돈(2025년 10월 시작). EBITDA = 영업이익 + 감가상각.</li>
+<li id="fn-15"><strong>재무 안정성 계산:</strong> 2025 EBITDA = 영업손실 -1.4937억 + 감가상각 0.8927억 = -0.6011억 달러로 마이너스라 현금으로 버틸 수 있는 기간을 썼음. 2025년 말 현금 11.6601억 + 단기투자 6.6428억 = 18.3029억 달러 (약 2.42조 원) ÷ 연간 현금 소진(영업현금흐름 -1.5576억 + 설비 투자 -1.7238억 = 3.2813억 달러) = 약 5.6년<a class="fnref" href="#fn-2">[2]</a>. 소진에 영업현금흐름이 들어가 있어 4점 빼기는 따로 하지 않았음. 참고로 최근 4분기 기준으로 보면 2026년 9월 말 순현금 4.02억 달러(현금·단기투자 13.38억 - 차입금 9.36억), 최근 4분기 EBITDA 0.46억 달러로 플러스, 영업현금흐름 -0.55억 달러라 20 - 4 = 16점으로 같음<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-7">[7]</a>.</li>
+<li id="fn-16"><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통, 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금 ÷ EBITDA(최근 4분기 또는 최근 연도) 순현금(순차입금 0 이하) 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). EBITDA가 마이너스면 현금으로 버틸 수 있는 기간 5년 이상 16, 3~5년 12, 1~3년 8, 1년 미만 4. 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출 증가율(직전 4분기 대비) 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 총점 = 6칸 합(120점) × 100/120, 반올림. 근거를 못 찾은 입력은 그 구간의 가운데 점수(20점 축 12, 10점 칸 6)로 매기고 근거를 '추정'으로 표시. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
+<li id="fn-17"><strong>이 카드의 축별 숫자(2025 회계연도):</strong> 성장성 4 = 2022 매출 5.2751억 → 2025 2.2444억 달러, 3년 연평균 -24.8%<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-6">[6]</a>. 수익성 4 = 영업손실 -1.4937억 ÷ 매출 2.2444억 = -66.6%<a class="fnref" href="#fn-2">[2]</a>. 재무 안정성 16 = 현금으로 약 5.6년(주석 15). 경쟁력 6 = 세계 희토류 광산 생산 점유율 13.0%(MP 2025 생산 50,692톤 ÷ USGS 세계 39만 톤) 4<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-11">[11]</a> + 매출총이익률 14.1%((2.2444억 - 매출원가 1.9279억) ÷ 2.2444억) 2<a class="fnref" href="#fn-2">[2]</a>. 리스크 6 = 2021~2025 영업적자 3번(2023·2024·2025, 영업이익 1.65억·3.27억·-0.18억·-1.69억·-1.49억 달러) 4<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-6">[6]</a> + 쏠림 2: 소재 사업 1.6037억 ÷ 2.2444억 = 71.5%<a class="fnref" href="#fn-2">[2]</a>. 성장 속도 20 = 2025년 4분기~2026년 3분기 매출 3.9948억 vs 2024년 4분기~2025년 3분기 2.3274억 달러, +71.6%<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-7">[7]</a>. 2026-12-22 채점 기준 변경 반영(제조·장비·에너지 묶음): 매출총이익률 14.1% → 4점(경쟁력 6→8); 쏠림은 최대 고객 비중만 봄: 최대 고객 비중 못 찾음 → 6점(리스크 6→10), 제품·사업 비중은 점수에서 뺌. 합계 62점(120점 만점) × 100/120 → 52점.</li>
 </ol>
-<h2>찾지 못한 근거</h2>
+</section><h2>찾지 못한 근거</h2>
 <ul>
 <li><strong>최대 고객 비중:</strong> 10-K는 예전에 중국 유통사 한 곳에 정광 대부분을 팔았다고만 적었고 퍼센트는 이번에 읽은 부분에 없었음. 소재 사업 비중이 71.5%라 쏠림 점수(2점)는 바뀌지 않음.</li>
 <li><strong>점유율 기준:</strong> 10-K는 2025년 세계 희토류 시장을 약 25.2만 톤(업계 조사)으로 적어, 이 기준이면 MP 점유율은 약 20%(6점)임. 같은 생산 기준끼리 비교하려고 USGS 세계 광산 생산(39만 톤)을 썼음.</li>
@@ -441,10 +458,25 @@
 </ul>
 
 </article>
+<aside class="fnbox" aria-label="주석"><div class="fnin"></div></aside>
 </main>
 <footer class="site"><div class="wrap">
  <p class="notice"><strong>투자 권유 아님</strong> · 점수는 <a href="../criteria.html">정해 둔 기준</a>에 따른 개인 의견이고, 숫자는 틀리거나 지난 것일 수 있음. 투자 판단과 책임은 본인에게 있음.</p>
  <p class="small">갱신 2026년 12월 23일</p>
 </div></footer>
+<script id="cardnotes-js">
+(function(){
+var sec=document.getElementById('notes'),box=document.querySelector('.fnbox'),main=document.querySelector('main.card');if(!sec||!box||!main)return;
+var ph=document.createComment('notes'),inn=box.querySelector('.fnin'),mq=window.matchMedia('(min-width:1200px)');
+sec.parentNode.insertBefore(ph,sec);
+function place(){if(mq.matches){if(sec.parentNode!==inn){inn.appendChild(sec);main.classList.add('fnwide');}}else{if(sec.parentNode!==ph.parentNode){ph.parentNode.insertBefore(sec,ph.nextSibling);main.classList.remove('fnwide');}}}
+place();if(mq.addEventListener)mq.addEventListener('change',place);else mq.addListener(place);
+var t;document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.fnref');if(!a)return;var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;
+ ev.preventDefault();[].forEach.call(sec.querySelectorAll('li.hl'),function(x){x.classList.remove('hl');});li.classList.add('hl');
+ if(mq.matches){inn.scrollTo({top:li.offsetTop-inn.offsetTop-8,behavior:'smooth'});}else{li.scrollIntoView({behavior:'smooth',block:'center'});}
+ clearTimeout(t);t=setTimeout(function(){li.classList.remove('hl');},2400);});
+})();
+</script>
+<!--cardnotes-->
 </body>
 </html>

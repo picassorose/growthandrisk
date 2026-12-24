@@ -8,6 +8,23 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css?v=56c5eea8">
+<style id="cardnotes-css">
+.doc .fnref{color:inherit;text-decoration:none;font-variant-numeric:tabular-nums}
+.doc .fnref:hover{color:var(--acc);text-decoration:underline}
+.notes li.hl{background:var(--cell);box-shadow:inset 3px 0 0 var(--acc);transition:background .3s}
+.fnbox{display:none}
+@media(min-width:1200px){
+ main.card.fnwide{max-width:1240px;display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:40px;align-items:stretch}
+ main.card.fnwide>*{grid-column:1}
+ main.card.fnwide>.fnbox{display:block;grid-column:2;grid-row:1/span 20}
+ .fnbox .fnin{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px;margin-top:24px;font-size:13px;line-height:1.55}
+ .fnbox h2{font-size:15px;margin:0 0 6px;padding:0;border:0;font-weight:800}
+ .fnbox p{font-size:12px;color:var(--mut);margin:0 0 6px}
+ .fnbox ol,.fnbox ul{margin:0;padding-left:18px}
+ .fnbox li{margin:0 0 8px;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}
+ .fnbox a{color:var(--acc)}
+}
+</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -19,11 +36,11 @@
 <article class="doc">
 <h1>LS일렉트릭 기업분석</h1>
 <p>업데이트: 2026-12-13</p>
-<p>전기를 나눠 보내는 배전 설비와 공장 자동화 기기를 만드는 한국 회사임. 2026년 7~9월 매출이 1년 새 54% 늘었고, 영업이익률은 12.4%임[4].</p>
+<p>전기를 나눠 보내는 배전 설비와 공장 자동화 기기를 만드는 한국 회사임. 2026년 7~9월 매출이 1년 새 54% 늘었고, 영업이익률은 12.4%임<a class="fnref" href="#fn-4">[4]</a>.</p>
 <ul>
-<li><strong>분류:</strong> 국내 · 코스피 010120 · 1달러 = 1,321.2원 (12월 10일 기준)[1]</li>
+<li><strong>분류:</strong> 국내 · 코스피 010120 · 1달러 = 1,321.2원 (12월 10일 기준)<a class="fnref" href="#fn-1">[1]</a></li>
 <li><strong>결산 기간:</strong> 1~12월</li>
-<li><strong>숫자 기준:</strong> 연결. 회사 실적 발표와 사업보고서를 옮긴 기사·자료[2][3][4] · 최근 2026년 7~9월(3분기), 다음 2027년 1월 말 예상</li>
+<li><strong>숫자 기준:</strong> 연결. 회사 실적 발표와 사업보고서를 옮긴 기사·자료<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-4">[4]</a> · 최근 2026년 7~9월(3분기), 다음 2027년 1월 말 예상</li>
 <li><strong>읽는 법:</strong> [숫자] = 주석 번호</li>
 </ul>
 <h2>이번에 달라진 점</h2>
@@ -31,34 +48,34 @@
 <li>채점 기준 변경(2026-12-22): 67점 → 70점. 쏠림을 최대 고객 비중만으로 봄(최대 고객 미확인 → 6점). 제조·장비·에너지 묶음 구간 적용(매출총이익률 21.2% → 6점)</li>
 </ul>
 <h2>1. LS일렉트릭은,</h2>
-<p>건물·공장·데이터센터에 전기를 나눠 주는 배전[17] 설비(배전반·차단기)와 발전소 전기를 멀리 보낼 때 쓰는 초고압 변압기를 만듦. 공장 자동화 기기(PLC·인버터)도 판매함. 북미 매출이 2025년 처음 1조 원을 넘었음[2][9].</p>
+<p>건물·공장·데이터센터에 전기를 나눠 주는 배전<a class="fnref" href="#fn-17">[17]</a> 설비(배전반·차단기)와 발전소 전기를 멀리 보낼 때 쓰는 초고압 변압기를 만듦. 공장 자동화 기기(PLC·인버터)도 판매함. 북미 매출이 2025년 처음 1조 원을 넘었음<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-9">[9]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>항목</th><th>숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>2025년 매출</td><td>4조 9,658억 원, 1년 새 +9.1%[2]</td></tr>
-<tr><td>2025년 영업이익[20]</td><td>4,264억 원, 영업이익률 8.6%[2]</td></tr>
-<tr><td>2026년 1~9월 매출</td><td>4조 8,313억 원, 1년 새 +40.4%[4]</td></tr>
-<tr><td>수주잔고[18]</td><td>7조 430억 원 (2026년 9월 말), 1년 새 +73%[4]</td></tr>
-<tr><td>북미 매출</td><td>2025년 1조 원 넘음 (2024년 약 7,700억 원)[2]. 2026년 7~9월 약 5,000억 원[4]</td></tr>
-<tr><td>시가총액</td><td>약 21.9조 원 (2026년 12월 11일 종가 145,900원 × 1억 5,000만 주)[16]</td></tr>
+<tr><td>2025년 매출</td><td>4조 9,658억 원, 1년 새 +9.1%<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>2025년 영업이익<a class="fnref" href="#fn-20">[20]</a></td><td>4,264억 원, 영업이익률 8.6%<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>2026년 1~9월 매출</td><td>4조 8,313억 원, 1년 새 +40.4%<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>수주잔고<a class="fnref" href="#fn-18">[18]</a></td><td>7조 430억 원 (2026년 9월 말), 1년 새 +73%<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>북미 매출</td><td>2025년 1조 원 넘음 (2024년 약 7,700억 원)<a class="fnref" href="#fn-2">[2]</a>. 2026년 7~9월 약 5,000억 원<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>시가총액</td><td>약 21.9조 원 (2026년 12월 11일 종가 145,900원 × 1억 5,000만 주)<a class="fnref" href="#fn-16">[16]</a></td></tr>
 </tbody>
 </table></div>
 <h2>2. 어떻게 돈을 벌까</h2>
-<p>매출의 약 70%가 전력 부문임. 2026년 7~9월 전력 매출은 1년 새 75% 늘었음[4].</p>
+<p>매출의 약 70%가 전력 부문임. 2026년 7~9월 전력 매출은 1년 새 75% 늘었음<a class="fnref" href="#fn-4">[4]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>부문</th><th>무엇을 파나</th><th>2026년 7~9월 매출</th><th>비중</th><th>1년 증가율</th><th>영업이익률</th></tr>
 </thead>
 <tbody>
-<tr><td>전력</td><td>배전반·배전기기(차단기 등), 초고압 변압기, 가스절연개폐장치(GIS[17]), 태양광·ESS 설비</td><td>1조 2,924억 원</td><td>68.8%</td><td>+75.4%</td><td>15.0%</td></tr>
-<tr><td>자동화</td><td>PLC·인버터 등 공장 자동화 기기</td><td>861억 원</td><td>4.6%</td><td>−2.0%[7]</td><td>7.4%</td></tr>
-<tr><td>자회사·연결조정</td><td>LS메탈, LS파워솔루션(변압기)[13], 북미·베트남·중국 법인 등</td><td>4,993억 원</td><td>26.6%</td><td>+27.5%</td><td>6.7%</td></tr>
+<tr><td>전력</td><td>배전반·배전기기(차단기 등), 초고압 변압기, 가스절연개폐장치(GIS<a class="fnref" href="#fn-17">[17]</a>), 태양광·ESS 설비</td><td>1조 2,924억 원</td><td>68.8%</td><td>+75.4%</td><td>15.0%</td></tr>
+<tr><td>자동화</td><td>PLC·인버터 등 공장 자동화 기기</td><td>861억 원</td><td>4.6%</td><td>−2.0%<a class="fnref" href="#fn-7">[7]</a></td><td>7.4%</td></tr>
+<tr><td>자회사·연결조정</td><td>LS메탈, LS파워솔루션(변압기)<a class="fnref" href="#fn-13">[13]</a>, 북미·베트남·중국 법인 등</td><td>4,993억 원</td><td>26.6%</td><td>+27.5%</td><td>6.7%</td></tr>
 <tr><td>회사 전체</td><td></td><td>1조 8,778억 원</td><td>100%</td><td>+54.4%</td><td>12.4%</td></tr>
 </tbody>
 </table></div>
-<p>전력 부문 주요 제품 (2026년 7~9월)[4]</p>
+<p>전력 부문 주요 제품 (2026년 7~9월)<a class="fnref" href="#fn-4">[4]</a></p>
 <div class="tbl"><table>
 <thead>
 <tr><th>제품</th><th>매출</th><th>1년 증가율</th></tr>
@@ -76,9 +93,9 @@
 <tr><th>항목</th><th>숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>매출총이익률[19]</td><td>2025년 21.2%[3], 2026년 1~9월 22.3%[5]</td></tr>
-<tr><td>수주잔고 구성</td><td>7조 430억 원 중 초고압 변압기 3조 1,670억 원, 배전반 2조 2,472억 원 (합계 76.9%)[4]</td></tr>
-<tr><td>주요 고객</td><td>미국 빅테크 데이터센터. 회사가 고객 이름 공개 안 함[15]</td></tr>
+<tr><td>매출총이익률<a class="fnref" href="#fn-19">[19]</a></td><td>2025년 21.2%<a class="fnref" href="#fn-3">[3]</a>, 2026년 1~9월 22.3%<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>수주잔고 구성</td><td>7조 430억 원 중 초고압 변압기 3조 1,670억 원, 배전반 2조 2,472억 원 (합계 76.9%)<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>주요 고객</td><td>미국 빅테크 데이터센터. 회사가 고객 이름 공개 안 함<a class="fnref" href="#fn-15">[15]</a></td></tr>
 </tbody>
 </table></div>
 <h2>3. 성적표 : 70점</h2><p class="crit"><a href="../criteria.html">채점 기준 보기 →</a><a class="cmpl" href="../compare.html?a=lselectric">다른 회사와 비교 →</a></p>
@@ -96,8 +113,8 @@
 <tr><td>성장 속도</td><td>20 / 20</td><td>기사</td></tr>
 </tbody>
 </table></div>
-<figure class="chart"><svg viewBox="0 0 760 552" role="img" aria-label="매출은 4년 새 1.9배, 영업이익률은 5.8%에서 8.6%로 올랐음" font-size="13"><text data-claude-text-id="title" x="40" y="30" font-size="16" fill="var(--cds-text-primary)">매출은 4년 새 1.9배, 영업이익률은 5.8%에서 8.6%로 올랐음</text><text data-claude-text-id="sub" x="40" y="54" fill="var(--cds-text-secondary)">LS일렉트릭 연결 · 1~12월 결산</text><text data-claude-text-id="p1" x="40" y="86" fill="var(--cds-text-secondary)">매출 (조 원)</text><g data-claude-anchor="revenue"><g><rect x="114" y="159.81843811671834" width="64" height="60.18156188328165" fill="var(--cds-chart-muted)"><title>2021년 매출: 26,683억 원</title></rect><text x="146" y="153.81843811671834" text-anchor="middle" fill="var(--cds-text-primary)">2.7</text></g><g><rect x="246" y="143.8319706794474" width="64" height="76.16802932055258" fill="var(--cds-chart-muted)"><title>2022년 매출: 33,771억 원</title></rect><text x="278" y="137.8319706794474" text-anchor="middle" fill="var(--cds-text-primary)">3.4</text></g><g><rect x="378" y="124.58415562447138" width="64" height="95.41584437552862" fill="var(--cds-chart-muted)"><title>2023년 매출: 42,305억 원</title></rect><text x="410" y="118.58415562447138" text-anchor="middle" fill="var(--cds-text-primary)">4.2</text></g><g><rect x="510" y="117.33746828305611" width="64" height="102.66253171694389" fill="var(--cds-chart-muted)"><title>2024년 매출: 45,518억 원</title></rect><text x="542" y="111.33746828305611" text-anchor="middle" fill="var(--cds-text-primary)">4.6</text></g><g><rect x="642" y="108" width="64" height="112" fill="var(--cds-chart-categorical-1)"><title>2025년 매출: 49,658억 원</title></rect><text x="674" y="102" text-anchor="middle" fill="var(--cds-text-primary)">5.0</text></g><line x1="60" x2="740" y1="220" y2="220" stroke="var(--cds-chart-axis)"></line></g><text data-claude-text-id="p2" x="40" y="246" fill="var(--cds-text-secondary)">영업이익률 (%)</text><g data-claude-anchor="margin"><g><rect x="114" y="299.6012034561289" width="64" height="62.3987965438711" fill="var(--cds-chart-muted)"><title>2021년 영업이익률: 5.8%</title></rect><text x="146" y="293.6012034561289" text-anchor="middle" fill="var(--cds-text-primary)">5.8%</text></g><g><rect x="246" y="302.48193974836477" width="64" height="59.51806025163524" fill="var(--cds-chart-muted)"><title>2022년 영업이익률: 5.6%</title></rect><text x="278" y="296.48193974836477" text-anchor="middle" fill="var(--cds-text-primary)">5.6%</text></g><g><rect x="378" y="279.7155316535664" width="64" height="82.28446834643357" fill="var(--cds-chart-muted)"><title>2023년 영업이익률: 7.7%</title></rect><text x="410" y="273.7155316535664" text-anchor="middle" fill="var(--cds-text-primary)">7.7%</text></g><g><rect x="510" y="270.27090901177" width="64" height="91.72909098822997" fill="var(--cds-chart-muted)"><title>2024년 영업이익률: 8.6%</title></rect><text x="542" y="264.27090901177" text-anchor="middle" fill="var(--cds-text-primary)">8.6%</text></g><g><rect x="642" y="270" width="64" height="92" fill="var(--cds-chart-categorical-1)"><title>2025년 영업이익률: 8.6%</title></rect><text x="674" y="264" text-anchor="middle" fill="var(--cds-text-primary)">8.6%</text></g><line x1="60" x2="740" y1="362" y2="362" stroke="var(--cds-chart-axis)"></line></g><text data-claude-text-id="p3" x="40" y="392" fill="var(--cds-text-secondary)">영업이익 (억 원)</text><g data-claude-anchor="op-income"><g><rect x="114" y="478.47091932457784" width="64" height="33.529080675422136" fill="var(--cds-chart-muted)"><title>2021년 영업이익: 1,554억 원</title></rect><text x="146" y="472.47091932457784" text-anchor="middle" fill="var(--cds-text-primary)">1,554</text><text x="146" y="534" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="471.5234521575985" width="64" height="40.4765478424015" fill="var(--cds-chart-muted)"><title>2022년 영업이익: 1,876억 원</title></rect><text x="278" y="465.5234521575985" text-anchor="middle" fill="var(--cds-text-primary)">1,876</text><text x="278" y="534" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="441.8996247654784" width="64" height="70.10037523452158" fill="var(--cds-chart-muted)"><title>2023년 영업이익: 3,249억 원</title></rect><text x="410" y="435.8996247654784" text-anchor="middle" fill="var(--cds-text-primary)">3,249</text><text x="410" y="534" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="427.9183864915572" width="64" height="84.08161350844279" fill="var(--cds-chart-muted)"><title>2024년 영업이익: 3,897억 원</title></rect><text x="542" y="421.9183864915572" text-anchor="middle" fill="var(--cds-text-primary)">3,897</text><text x="542" y="534" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="420" width="64" height="92" fill="var(--cds-chart-categorical-1)"><title>2025년 영업이익: 4,264억 원</title></rect><text x="674" y="414" text-anchor="middle" fill="var(--cds-text-primary)">4,264</text><text x="674" y="534" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g><line x1="60" x2="740" y1="512" y2="512" stroke="var(--cds-chart-axis)"></line></g></svg><figcaption>쿠키뉴스[2]·StockAnalysis[3] · 2021~2025년 연결 · 억 원, % · 영업이익률 = 영업이익 ÷ 매출</figcaption></figure>
-<p>2026년 분기 실적 (연결)[4][5][6]</p>
+<figure class="chart"><svg viewBox="0 0 760 552" role="img" aria-label="매출은 4년 새 1.9배, 영업이익률은 5.8%에서 8.6%로 올랐음" font-size="13"><text data-claude-text-id="title" x="40" y="30" font-size="16" fill="var(--cds-text-primary)">매출은 4년 새 1.9배, 영업이익률은 5.8%에서 8.6%로 올랐음</text><text data-claude-text-id="sub" x="40" y="54" fill="var(--cds-text-secondary)">LS일렉트릭 연결 · 1~12월 결산</text><text data-claude-text-id="p1" x="40" y="86" fill="var(--cds-text-secondary)">매출 (조 원)</text><g data-claude-anchor="revenue"><g><rect x="114" y="159.81843811671834" width="64" height="60.18156188328165" fill="var(--cds-chart-muted)"><title>2021년 매출: 26,683억 원</title></rect><text x="146" y="153.81843811671834" text-anchor="middle" fill="var(--cds-text-primary)">2.7</text></g><g><rect x="246" y="143.8319706794474" width="64" height="76.16802932055258" fill="var(--cds-chart-muted)"><title>2022년 매출: 33,771억 원</title></rect><text x="278" y="137.8319706794474" text-anchor="middle" fill="var(--cds-text-primary)">3.4</text></g><g><rect x="378" y="124.58415562447138" width="64" height="95.41584437552862" fill="var(--cds-chart-muted)"><title>2023년 매출: 42,305억 원</title></rect><text x="410" y="118.58415562447138" text-anchor="middle" fill="var(--cds-text-primary)">4.2</text></g><g><rect x="510" y="117.33746828305611" width="64" height="102.66253171694389" fill="var(--cds-chart-muted)"><title>2024년 매출: 45,518억 원</title></rect><text x="542" y="111.33746828305611" text-anchor="middle" fill="var(--cds-text-primary)">4.6</text></g><g><rect x="642" y="108" width="64" height="112" fill="var(--cds-chart-categorical-1)"><title>2025년 매출: 49,658억 원</title></rect><text x="674" y="102" text-anchor="middle" fill="var(--cds-text-primary)">5.0</text></g><line x1="60" x2="740" y1="220" y2="220" stroke="var(--cds-chart-axis)"></line></g><text data-claude-text-id="p2" x="40" y="246" fill="var(--cds-text-secondary)">영업이익률 (%)</text><g data-claude-anchor="margin"><g><rect x="114" y="299.6012034561289" width="64" height="62.3987965438711" fill="var(--cds-chart-muted)"><title>2021년 영업이익률: 5.8%</title></rect><text x="146" y="293.6012034561289" text-anchor="middle" fill="var(--cds-text-primary)">5.8%</text></g><g><rect x="246" y="302.48193974836477" width="64" height="59.51806025163524" fill="var(--cds-chart-muted)"><title>2022년 영업이익률: 5.6%</title></rect><text x="278" y="296.48193974836477" text-anchor="middle" fill="var(--cds-text-primary)">5.6%</text></g><g><rect x="378" y="279.7155316535664" width="64" height="82.28446834643357" fill="var(--cds-chart-muted)"><title>2023년 영업이익률: 7.7%</title></rect><text x="410" y="273.7155316535664" text-anchor="middle" fill="var(--cds-text-primary)">7.7%</text></g><g><rect x="510" y="270.27090901177" width="64" height="91.72909098822997" fill="var(--cds-chart-muted)"><title>2024년 영업이익률: 8.6%</title></rect><text x="542" y="264.27090901177" text-anchor="middle" fill="var(--cds-text-primary)">8.6%</text></g><g><rect x="642" y="270" width="64" height="92" fill="var(--cds-chart-categorical-1)"><title>2025년 영업이익률: 8.6%</title></rect><text x="674" y="264" text-anchor="middle" fill="var(--cds-text-primary)">8.6%</text></g><line x1="60" x2="740" y1="362" y2="362" stroke="var(--cds-chart-axis)"></line></g><text data-claude-text-id="p3" x="40" y="392" fill="var(--cds-text-secondary)">영업이익 (억 원)</text><g data-claude-anchor="op-income"><g><rect x="114" y="478.47091932457784" width="64" height="33.529080675422136" fill="var(--cds-chart-muted)"><title>2021년 영업이익: 1,554억 원</title></rect><text x="146" y="472.47091932457784" text-anchor="middle" fill="var(--cds-text-primary)">1,554</text><text x="146" y="534" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="471.5234521575985" width="64" height="40.4765478424015" fill="var(--cds-chart-muted)"><title>2022년 영업이익: 1,876억 원</title></rect><text x="278" y="465.5234521575985" text-anchor="middle" fill="var(--cds-text-primary)">1,876</text><text x="278" y="534" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="441.8996247654784" width="64" height="70.10037523452158" fill="var(--cds-chart-muted)"><title>2023년 영업이익: 3,249억 원</title></rect><text x="410" y="435.8996247654784" text-anchor="middle" fill="var(--cds-text-primary)">3,249</text><text x="410" y="534" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="427.9183864915572" width="64" height="84.08161350844279" fill="var(--cds-chart-muted)"><title>2024년 영업이익: 3,897억 원</title></rect><text x="542" y="421.9183864915572" text-anchor="middle" fill="var(--cds-text-primary)">3,897</text><text x="542" y="534" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="420" width="64" height="92" fill="var(--cds-chart-categorical-1)"><title>2025년 영업이익: 4,264억 원</title></rect><text x="674" y="414" text-anchor="middle" fill="var(--cds-text-primary)">4,264</text><text x="674" y="534" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g><line x1="60" x2="740" y1="512" y2="512" stroke="var(--cds-chart-axis)"></line></g></svg><figcaption>쿠키뉴스<a class="fnref" href="#fn-2">[2]</a>·StockAnalysis<a class="fnref" href="#fn-3">[3]</a> · 2021~2025년 연결 · 억 원, % · 영업이익률 = 영업이익 ÷ 매출</figcaption></figure>
+<p>2026년 분기 실적 (연결)<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-6">[6]</a></p>
 <div class="tbl"><table>
 <thead>
 <tr><th>분기</th><th>매출</th><th>1년 증가율</th><th>영업이익률</th><th>순이익</th></tr>
@@ -115,8 +132,8 @@
 <tr><th>사업</th><th>비교 회사</th><th>결산 기간</th><th>비교 회사 매출 · 1년 증가율</th><th>LS일렉트릭 같은 기간</th></tr>
 </thead>
 <tbody>
-<tr><td>전력</td><td>HD현대일렉트릭[11]</td><td>1~12월 결산, 2026년 3분기(7~9월)</td><td>1조 1,799억 원 · +18.5% · 영업이익률 24.1% (회사 전체)</td><td>전력 부문 1조 2,924억 원 · +75.4% · 영업이익률 15.0%[4]</td></tr>
-<tr><td>자동화</td><td>로크웰 오토메이션 (미국)[12]</td><td>10~9월 결산, 2026 회계연도 4분기(2026년 7~9월)</td><td>23.3억 달러 (약 3조 800억 원) · +1% · 세전이익률 18.6%, 매출총이익률 51.9%</td><td>자동화 부문 861억 원 · −2.0% · 영업이익률 7.4%[4][7]</td></tr>
+<tr><td>전력</td><td>HD현대일렉트릭<a class="fnref" href="#fn-11">[11]</a></td><td>1~12월 결산, 2026년 3분기(7~9월)</td><td>1조 1,799억 원 · +18.5% · 영업이익률 24.1% (회사 전체)</td><td>전력 부문 1조 2,924억 원 · +75.4% · 영업이익률 15.0%<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>자동화</td><td>로크웰 오토메이션 (미국)<a class="fnref" href="#fn-12">[12]</a></td><td>10~9월 결산, 2026 회계연도 4분기(2026년 7~9월)</td><td>23.3억 달러 (약 3조 800억 원) · +1% · 세전이익률 18.6%, 매출총이익률 51.9%</td><td>자동화 부문 861억 원 · −2.0% · 영업이익률 7.4%<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-7">[7]</a></td></tr>
 </tbody>
 </table></div>
 <p>참고</p>
@@ -125,8 +142,8 @@
 <tr><th>항목</th><th>LS일렉트릭</th><th>HD현대일렉트릭</th><th>효성중공업</th></tr>
 </thead>
 <tbody>
-<tr><td>2025년 영업이익률</td><td>8.6%</td><td>24.4%</td><td>16.8%[10]</td></tr>
-<tr><td>수주잔고 ÷ 분기 매출 (2026년 3월 말)</td><td>약 4.1배</td><td>약 11.5배</td><td>약 17.1배[15]</td></tr>
+<tr><td>2025년 영업이익률</td><td>8.6%</td><td>24.4%</td><td>16.8%<a class="fnref" href="#fn-10">[10]</a></td></tr>
+<tr><td>수주잔고 ÷ 분기 매출 (2026년 3월 말)</td><td>약 4.1배</td><td>약 11.5배</td><td>약 17.1배<a class="fnref" href="#fn-15">[15]</a></td></tr>
 </tbody>
 </table></div>
 <h2>5. 핵심 경쟁력</h2>
@@ -136,12 +153,12 @@
 <tr><th>구분</th><th>내용</th><th>숫자 근거</th></tr>
 </thead>
 <tbody>
-<tr><td>강점</td><td>국내 데이터센터용 배전 시장 1위 (회사 주장)</td><td>점유율 70% (회사 IR, 2025년 7월)[8]</td></tr>
-<tr><td>강점</td><td>쌓여 있는 주문</td><td>수주잔고 7조 430억 원 = 2025년 매출의 1.4배[4][2]</td></tr>
-<tr><td>강점</td><td>꾸준한 흑자</td><td>2001~2025년 25년 연속 연간 영업흑자[2]</td></tr>
-<tr><td>강점</td><td>변압기 공장 증설</td><td>부산 생산능력 연 2,000억 → 6,000억 원 (2026년 5월)[15], 2028년 1조 원 목표[5]</td></tr>
-<tr><td>약점</td><td>이익률</td><td>2025년 영업이익률 8.6%, 매출총이익률 21.2% (HD현대일렉트릭 24.4%, 효성중공업 16.8%)[2][3][10]</td></tr>
-<tr><td>약점</td><td>자동화 정체</td><td>본사 자동화 매출 3,923억(2023) → 3,335억 원(2025)[2]</td></tr>
+<tr><td>강점</td><td>국내 데이터센터용 배전 시장 1위 (회사 주장)</td><td>점유율 70% (회사 IR, 2025년 7월)<a class="fnref" href="#fn-8">[8]</a></td></tr>
+<tr><td>강점</td><td>쌓여 있는 주문</td><td>수주잔고 7조 430억 원 = 2025년 매출의 1.4배<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>강점</td><td>꾸준한 흑자</td><td>2001~2025년 25년 연속 연간 영업흑자<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>강점</td><td>변압기 공장 증설</td><td>부산 생산능력 연 2,000억 → 6,000억 원 (2026년 5월)<a class="fnref" href="#fn-15">[15]</a>, 2028년 1조 원 목표<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>약점</td><td>이익률</td><td>2025년 영업이익률 8.6%, 매출총이익률 21.2% (HD현대일렉트릭 24.4%, 효성중공업 16.8%)<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-10">[10]</a></td></tr>
+<tr><td>약점</td><td>자동화 정체</td><td>본사 자동화 매출 3,923억(2023) → 3,335억 원(2025)<a class="fnref" href="#fn-2">[2]</a></td></tr>
 </tbody>
 </table></div>
 <h2>6. Check point &amp; Risk</h2>
@@ -152,11 +169,11 @@
 <tr><th>언제</th><th>무엇</th><th>지금 숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>2027년 1월 말 (예상)</td><td>4분기·2026년 연간 실적</td><td>1~9월 매출 4조 8,313억 원, 영업이익 5,386억 원 (+81.5%)[4]</td></tr>
-<tr><td>2026-12-17</td><td>LS파워솔루션(변압기 자회사) 지분 대금 지급</td><td>591.8억 원, 지분 51% → 62.77%[13]</td></tr>
-<tr><td>2027년 하반기</td><td>미국 유타 배전반 공장 완공 목표</td><td>확장 공사 중[5][15]</td></tr>
-<tr><td>2028년</td><td>부산 초고압 변압기 생산능력</td><td>연 1조 원 목표[5]</td></tr>
-<tr><td>2030년</td><td>회사 목표</td><td>매출 10조 원, 영업이익 1조 원[2]</td></tr>
+<tr><td>2027년 1월 말 (예상)</td><td>4분기·2026년 연간 실적</td><td>1~9월 매출 4조 8,313억 원, 영업이익 5,386억 원 (+81.5%)<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>2026-12-17</td><td>LS파워솔루션(변압기 자회사) 지분 대금 지급</td><td>591.8억 원, 지분 51% → 62.77%<a class="fnref" href="#fn-13">[13]</a></td></tr>
+<tr><td>2027년 하반기</td><td>미국 유타 배전반 공장 완공 목표</td><td>확장 공사 중<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-15">[15]</a></td></tr>
+<tr><td>2028년</td><td>부산 초고압 변압기 생산능력</td><td>연 1조 원 목표<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>2030년</td><td>회사 목표</td><td>매출 10조 원, 영업이익 1조 원<a class="fnref" href="#fn-2">[2]</a></td></tr>
 </tbody>
 </table></div>
 <p>최근 있었던 일</p>
@@ -165,12 +182,12 @@
 <tr><th>날짜</th><th>일</th><th>숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>2026-12-11</td><td>주가 하락 (코스피 −5.4% 동반)</td><td>145,900원, 하루 −4.95%[16]</td></tr>
-<tr><td>2026-12-04</td><td>LS파워솔루션 지분 추가 취득 결정</td><td>36만 주, 591.8억 원[13]</td></tr>
-<tr><td>2026-10-21</td><td>3분기 실적 발표</td><td>매출 +54.4%, 신규 수주 1조 5,928억 원 (+133%)[4]</td></tr>
-<tr><td>2026-08-26 (보도)</td><td>GE버노바와 HVDC[17] 합작사 '그리드엑스 테크놀로지' 설립</td><td>지분·투자액 비공개[14]</td></tr>
-<tr><td>2026년 4~5월</td><td>북미 데이터센터 전력 설비 계약 (고객 비공개)</td><td>약 1,700억 원 (1억 1,497만 달러)[15]</td></tr>
-<tr><td>2026-04-13</td><td>5대1 액면분할 후 거래 재개</td><td>주식 수 3천만 → 1억 5천만 주, 첫날 180,800원[16]</td></tr>
+<tr><td>2026-12-11</td><td>주가 하락 (코스피 −5.4% 동반)</td><td>145,900원, 하루 −4.95%<a class="fnref" href="#fn-16">[16]</a></td></tr>
+<tr><td>2026-12-04</td><td>LS파워솔루션 지분 추가 취득 결정</td><td>36만 주, 591.8억 원<a class="fnref" href="#fn-13">[13]</a></td></tr>
+<tr><td>2026-10-21</td><td>3분기 실적 발표</td><td>매출 +54.4%, 신규 수주 1조 5,928억 원 (+133%)<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>2026-08-26 (보도)</td><td>GE버노바와 HVDC<a class="fnref" href="#fn-17">[17]</a> 합작사 '그리드엑스 테크놀로지' 설립</td><td>지분·투자액 비공개<a class="fnref" href="#fn-14">[14]</a></td></tr>
+<tr><td>2026년 4~5월</td><td>북미 데이터센터 전력 설비 계약 (고객 비공개)</td><td>약 1,700억 원 (1억 1,497만 달러)<a class="fnref" href="#fn-15">[15]</a></td></tr>
+<tr><td>2026-04-13</td><td>5대1 액면분할 후 거래 재개</td><td>주식 수 3천만 → 1억 5천만 주, 첫날 180,800원<a class="fnref" href="#fn-16">[16]</a></td></tr>
 </tbody>
 </table></div>
 <h3>6-2. Risk</h3>
@@ -180,42 +197,42 @@
 <tr><th>리스크</th><th>영향</th><th>숫자 근거</th></tr>
 </thead>
 <tbody>
-<tr><td>AI 데이터센터 투자 둔화</td><td>큼</td><td>수주잔고 중 변압기·배전반 76.9%[4]. 2026년 11월 무렵 미국 AI 투자 둔화 우려로 전력기기주 장중 10~17% 하락[16]</td></tr>
-<tr><td>현금 흐름</td><td>큼</td><td>2025년 7월~2026년 6월 영업현금흐름 −29억 원, 부채비율 131%(2025년 말) → 172%(2026년 6월 말)[3][21][22]. 9월 말 순차입금 7,050억 원 (순차입금비율 27%)[4]</td></tr>
-<tr><td>미국 의존</td><td>중간</td><td>전력 매출 중 미국 비중 2024년 20% → 2025년 2분기 33%[8]</td></tr>
-<tr><td>중국 자회사 적자</td><td>중간</td><td>2025년 영업손실 487억 원 (4분기 435억 원)[7]</td></tr>
-<tr><td>이익률 경쟁</td><td>중간</td><td>영업이익률 8.6% vs HD현대일렉트릭 24.4%[10]</td></tr>
-<tr><td>주가 변동</td><td>중간</td><td>2026-04-13 180,800원 → 12-11 145,900원 (−19%)[16]</td></tr>
+<tr><td>AI 데이터센터 투자 둔화</td><td>큼</td><td>수주잔고 중 변압기·배전반 76.9%<a class="fnref" href="#fn-4">[4]</a>. 2026년 11월 무렵 미국 AI 투자 둔화 우려로 전력기기주 장중 10~17% 하락<a class="fnref" href="#fn-16">[16]</a></td></tr>
+<tr><td>현금 흐름</td><td>큼</td><td>2025년 7월~2026년 6월 영업현금흐름 −29억 원, 부채비율 131%(2025년 말) → 172%(2026년 6월 말)<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-21">[21]</a><a class="fnref" href="#fn-22">[22]</a>. 9월 말 순차입금 7,050억 원 (순차입금비율 27%)<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>미국 의존</td><td>중간</td><td>전력 매출 중 미국 비중 2024년 20% → 2025년 2분기 33%<a class="fnref" href="#fn-8">[8]</a></td></tr>
+<tr><td>중국 자회사 적자</td><td>중간</td><td>2025년 영업손실 487억 원 (4분기 435억 원)<a class="fnref" href="#fn-7">[7]</a></td></tr>
+<tr><td>이익률 경쟁</td><td>중간</td><td>영업이익률 8.6% vs HD현대일렉트릭 24.4%<a class="fnref" href="#fn-10">[10]</a></td></tr>
+<tr><td>주가 변동</td><td>중간</td><td>2026-04-13 180,800원 → 12-11 145,900원 (−19%)<a class="fnref" href="#fn-16">[16]</a></td></tr>
 </tbody>
 </table></div>
-<h2>주석</h2>
+<section class="notes" id="notes"><h2>주석</h2>
 <ol>
-<li><strong>환율:</strong> 1달러 = 1,321.2원, 2026년 12월 10일 서울 외환시장 종가 (연합뉴스 인용 기사). 모든 연도 같은 환율 적용. <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">원문</a></li>
-<li><strong>연간 실적 (2023~2025년):</strong> 쿠키뉴스, 2026-09-23. 사업보고서 기준 매출·영업이익, 본사 전력·자동화 매출, 25년 연속 흑자, 북미 매출 1조 원, 2030년 목표. <a href="https://v.daum.net/v/4sxtIxyOoG" rel="noopener" target="_blank">원문</a></li>
-<li><strong>StockAnalysis (재무제표 모음):</strong> 2021·2022년 매출·영업이익, 2025년 매출총이익 1조 514억 원, 부채·자본, 영업현금흐름, 감가상각비(2025년 7월~2026년 6월 1,407억 원), 2026년 6월 말 부채·자본. 기준일 2026-12-12 조회. <a href="https://stockanalysis.com/quote/krx/010120/financials/" rel="noopener" target="_blank">손익</a> · <a href="https://stockanalysis.com/quote/krx/010120/balance-sheet/" rel="noopener" target="_blank">재무상태</a> · <a href="https://stockanalysis.com/quote/krx/010120/financials/cash-flow-statement/" rel="noopener" target="_blank">현금흐름</a></li>
-<li><strong>2026년 3분기 실적:</strong> 비즈니스워치, 2026-10-21. 매출·영업이익·순이익, 부문·제품별 매출, 북미 매출, 수주·수주잔고, 순차입금. <a href="https://news.bizwatch.co.kr/article/industry/2026/10/21/0034/" rel="noopener" target="_blank">원문</a></li>
-<li><strong>실적 발표 자료 요약:</strong> Quartr. 2026년 1분기(2026-05-14)·3분기(2026-10-21) 발표. 1~9월 매출총이익 1조 793억 원(22.3%), 1분기 순이익·영업이익률, 부산 변압기 2028년 1조 원, 유타 공장 2027년 하반기. <a href="https://quartr.com/events/ls-electric-co-ltd-010120-q1-2026_FM0ZTIN9" rel="noopener" target="_blank">1분기</a> · <a href="https://quartr.com/events/ls-electric-co-ltd-010120-q3-2026_FM0ZTIcJ" rel="noopener" target="_blank">3분기</a></li>
-<li><strong>2026년 2분기 실적:</strong> SBS Biz, 2026-07-23. <a href="https://biz.sbs.co.kr/amp/article/20000324160" rel="noopener" target="_blank">원문</a></li>
-<li><strong>증권사 보고서:</strong> LS증권, 2026-01-28 (4분기 2025 리뷰). 2024~2025년 분기 실적, 2025년 3분기 자동화 매출 879억 원, 중국 자회사 손실. <a href="https://file.alphasquare.co.kr/media/pdfs/company-report/LS%20ELECTRIC_4Q25%20Review_260128%E2%98%86%28%EC%88%98%EC%A0%95%29.pdf" rel="noopener" target="_blank">원문</a></li>
-<li><strong>회사 IR 자료:</strong> 2025년 2분기 경영실적 발표, 2025-07-24. 국내 데이터센터향 배전 점유율 70%, 전력 매출 중 미국 비중. 회사가 밝힌 숫자. <a href="https://file.alphasquare.co.kr/media/pdfs/company-ir/20250724엘에스일렉트릭_2025년_2분기_경영실적_발표.pdf" rel="noopener" target="_blank">원문</a></li>
-<li><strong>2025년 잠정 실적:</strong> 비즈니스워치, 2026-01-27. 수주잔고 5조 150억 원, 부산 생산능력 계획. <a href="https://news.bizwatch.co.kr/article/industry/2026/01/27/0030" rel="noopener" target="_blank">원문</a></li>
-<li><strong>전력기기 3사 이익률:</strong> 비즈니스워치, 2026-02-18 보도 (2025년 영업이익률). <a href="https://news.bizwatch.co.kr/article/industry/2026/02/12/0049" rel="noopener" target="_blank">원문</a></li>
-<li><strong>HD현대일렉트릭 3분기 실적:</strong> 비즈니스워치, 2026-10-28. <a href="https://news.bizwatch.co.kr/article/industry/2026/10/28/0036" rel="noopener" target="_blank">원문</a></li>
-<li><strong>로크웰 오토메이션 실적:</strong> 미국 증권거래위원회 공시(8-K), 2026-11-05. 2026 회계연도 4분기 매출 23억 3,200만 달러(약 3조 810억 원). <a href="https://www.sec.gov/Archives/edgar/data/0001024478/000102447826000045/fy2026ex99.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>LS파워솔루션 지분 취득:</strong> 사태경제, 2026-12-05. 이사회 결의 12월 4일, 대금 591억 7,896만 원, 지급일 12월 17일. <a href="https://sateconomy.co.kr/news/view/1065575178209154" rel="noopener" target="_blank">원문</a></li>
-<li><strong>GE버노바 합작사:</strong> 코리아타임스, 2026-08-26. <a href="https://koreatimes.co.kr/business/companies/20260826/ls-electric-ge-vernova-form-hvdc-joint-venture" rel="noopener" target="_blank">원문</a></li>
-<li><strong>1분기 수주·계약·생산능력:</strong> 인사이트, 2026-05-20. 수주잔고 5조 6,425억 원, 북미 데이터센터 계약, 부산 생산능력, 3사 수주잔고 ÷ 분기 매출. <a href="https://www.insight.co.kr/news/554927" rel="noopener" target="_blank">원문</a></li>
-<li><strong>주가·주식 수:</strong> 12월 11일 종가와 하락 폭, 11월 전력기기주 급락은 마이데일리바이트 종목 뉴스(2026-12-12 조회). 액면분할·첫날 주가는 서울경제 영문판 2026-04-13. 시가총액 = 종가 × 1억 5천만 주, 작성자 계산. <a href="https://www.mydailybyte.com/littlebit/stock/010120/stock-news" rel="noopener" target="_blank">주가</a> · <a href="https://en.sedaily.com/finance/2026/04/13/ls-electric-surges-16-percent-on-first-day-of-stock-split" rel="noopener" target="_blank">액면분할</a></li>
-<li><strong>용어:</strong> 송전 = 발전소 전기를 먼 곳까지 보내는 일, 배전 = 그 전기를 건물·공장에 나눠 주는 일. 배전반 = 차단기·계량기를 모아 둔 함. 차단기 = 사고 때 전기를 끊는 장치. 초고압 변압기 = 송전용으로 전압을 크게 바꾸는 설비. GIS = 가스로 절연한 개폐 장치. HVDC = 전기를 직류로 멀리 보내는 기술.</li>
-<li><strong>수주잔고:</strong> 계약은 맺었지만 아직 매출로 잡지 않은 주문 금액.</li>
-<li><strong>매출총이익률:</strong> (매출 − 제품 원가) ÷ 매출. 2025년 1조 514억 ÷ 4조 9,658억 = 21.2%[3].</li>
-<li><strong>영업이익·영업이익률:</strong> 영업이익 = 본업으로 번 이익. 영업이익률 = 영업이익 ÷ 매출.</li>
-<li><strong>부채비율:</strong> 부채 ÷ 자본. 2025년 말 2조 8,121억 ÷ 2조 1,446억 = 131.1%. 2026년 6월 말 3조 7,838억 ÷ 2조 2,017억 = 171.9%[3].</li>
-<li><strong>영업현금흐름:</strong> 본업에서 실제로 들어오고 나간 현금. 2025년 +2,999억 원, 2025년 7월~2026년 6월 −29억 원[3].</li>
-<li><strong>성적표 기준표 (개인의견, 2026-12-13 개정):</strong> 성장성 = 3년 매출 연평균 증가율 30% 이상 20 / 20~30% 16 / 10~20% 12 / 0~10% 8 / 감소 4. 수익성 = 영업이익률 같은 구간, 적자 4. 재무 안정성 = 순차입금 ÷ EBITDA(최근 4분기), 순현금 20 / 1배 미만 16 / 1~2배 12 / 2~3배 8 / 3배 이상 4, 영업현금흐름 마이너스면 −4 (최저 4), EBITDA 마이너스면 4. 경쟁력 = 점유율 40% 이상 10 / 25~40% 8 / 15~25% 6 / 5~15% 4 / 5% 미만 2 + 매출총이익률 50% 이상 10 / 40~50% 8 / 30~40% 6 / 15~30% 4 / 15% 미만 2. 리스크 = 최근 5년 영업적자 연수 0년 10 / 1년 8 / 2년 6 / 3년 4 / 4년 이상 2 + 쏠림(최대 고객 비중과 최대 제품·부문 비중 중 큰 쪽) 20% 미만 10 / 20~35% 8 / 35~50% 6 / 50~70% 4 / 70% 이상 2. 성장 속도 = 최근 4분기 매출의 1년 증가율, 30% 이상 20 / 15~30% 16 / 5~15% 12 / 0~5% 8 / 감소 4. 근거를 못 찾은 입력은 가운데 점수(20점 축 12, 10점 항목 6)와 '추정'. 6개 축 합계 120점을 100점으로 환산. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
-<li><strong>축별 숫자:</strong> 성장성 = 2022년 3조 3,771억 → 2025년 4조 9,658억, 연평균 +13.7% → 12점. 수익성 = 4,264억 ÷ 4조 9,658억 = 8.6% → 8점. 재무 안정성 = 2026년 9월 말 순차입금 7,050억 원(회사 발표)[4] ÷ EBITDA 약 8,090억 원 = 0.87배 → 16점. EBITDA = 2025년 10월~2026년 9월 영업이익 6,683억(2025년 연간 4,264억 − 1~9월 2,967억 + 2026년 1~9월 5,386억)[2][4][5] + 감가상각비 1,407억(2025년 7월~2026년 6월)[3]. 영업현금흐름이 2025년 7월~2026년 6월 −29억 원[3]이라 −4 → 12점. 경쟁력 = 국내 데이터센터 배전 점유율 70%(회사 주장) 10점 + 매출총이익률 21.2% 4점 = 14점. 리스크 = 2021~2025년 적자 0년 10점 + 쏠림: 본사 전력 매출 3조 1,292억 ÷ 전체 4조 9,658억 = 63.0% 4점 = 14점 (최대 고객 비중은 못 찾았지만 찾은 쪽이 이미 더 낮은 점수). 성장 속도 = 2025년 10월~2026년 9월 매출 6조 3,557억 ÷ 1년 전 같은 기간 4조 8,010억 = +32.4% → 20점 (4분기 매출은 연간에서 1~9월을 빼 작성자 계산[2][4][7]). 합계 80 / 120 → 67점. 9월까지 1년 영업현금흐름이 플러스로 돌아섰다면 재무 안정성 16점, 총점 70점. 2026-12-22 채점 기준 변경 반영(제조·장비·에너지 묶음): 매출총이익률 21.2% → 6점(경쟁력 14→16); 쏠림은 최대 고객 비중만 봄: 최대 고객 비중 못 찾음 → 6점(리스크 14→16), 제품·사업 비중은 점수에서 뺌. 합계 84점(120점 만점) × 100/120 → 70점.</li>
+<li id="fn-1"><strong>환율:</strong> 1달러 = 1,321.2원, 2026년 12월 10일 서울 외환시장 종가 (연합뉴스 인용 기사). 모든 연도 같은 환율 적용. <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-2"><strong>연간 실적 (2023~2025년):</strong> 쿠키뉴스, 2026-09-23. 사업보고서 기준 매출·영업이익, 본사 전력·자동화 매출, 25년 연속 흑자, 북미 매출 1조 원, 2030년 목표. <a href="https://v.daum.net/v/4sxtIxyOoG" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-3"><strong>StockAnalysis (재무제표 모음):</strong> 2021·2022년 매출·영업이익, 2025년 매출총이익 1조 514억 원, 부채·자본, 영업현금흐름, 감가상각비(2025년 7월~2026년 6월 1,407억 원), 2026년 6월 말 부채·자본. 기준일 2026-12-12 조회. <a href="https://stockanalysis.com/quote/krx/010120/financials/" rel="noopener" target="_blank">손익</a> · <a href="https://stockanalysis.com/quote/krx/010120/balance-sheet/" rel="noopener" target="_blank">재무상태</a> · <a href="https://stockanalysis.com/quote/krx/010120/financials/cash-flow-statement/" rel="noopener" target="_blank">현금흐름</a></li>
+<li id="fn-4"><strong>2026년 3분기 실적:</strong> 비즈니스워치, 2026-10-21. 매출·영업이익·순이익, 부문·제품별 매출, 북미 매출, 수주·수주잔고, 순차입금. <a href="https://news.bizwatch.co.kr/article/industry/2026/10/21/0034/" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-5"><strong>실적 발표 자료 요약:</strong> Quartr. 2026년 1분기(2026-05-14)·3분기(2026-10-21) 발표. 1~9월 매출총이익 1조 793억 원(22.3%), 1분기 순이익·영업이익률, 부산 변압기 2028년 1조 원, 유타 공장 2027년 하반기. <a href="https://quartr.com/events/ls-electric-co-ltd-010120-q1-2026_FM0ZTIN9" rel="noopener" target="_blank">1분기</a> · <a href="https://quartr.com/events/ls-electric-co-ltd-010120-q3-2026_FM0ZTIcJ" rel="noopener" target="_blank">3분기</a></li>
+<li id="fn-6"><strong>2026년 2분기 실적:</strong> SBS Biz, 2026-07-23. <a href="https://biz.sbs.co.kr/amp/article/20000324160" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-7"><strong>증권사 보고서:</strong> LS증권, 2026-01-28 (4분기 2025 리뷰). 2024~2025년 분기 실적, 2025년 3분기 자동화 매출 879억 원, 중국 자회사 손실. <a href="https://file.alphasquare.co.kr/media/pdfs/company-report/LS%20ELECTRIC_4Q25%20Review_260128%E2%98%86%28%EC%88%98%EC%A0%95%29.pdf" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-8"><strong>회사 IR 자료:</strong> 2025년 2분기 경영실적 발표, 2025-07-24. 국내 데이터센터향 배전 점유율 70%, 전력 매출 중 미국 비중. 회사가 밝힌 숫자. <a href="https://file.alphasquare.co.kr/media/pdfs/company-ir/20250724엘에스일렉트릭_2025년_2분기_경영실적_발표.pdf" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-9"><strong>2025년 잠정 실적:</strong> 비즈니스워치, 2026-01-27. 수주잔고 5조 150억 원, 부산 생산능력 계획. <a href="https://news.bizwatch.co.kr/article/industry/2026/01/27/0030" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-10"><strong>전력기기 3사 이익률:</strong> 비즈니스워치, 2026-02-18 보도 (2025년 영업이익률). <a href="https://news.bizwatch.co.kr/article/industry/2026/02/12/0049" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-11"><strong>HD현대일렉트릭 3분기 실적:</strong> 비즈니스워치, 2026-10-28. <a href="https://news.bizwatch.co.kr/article/industry/2026/10/28/0036" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-12"><strong>로크웰 오토메이션 실적:</strong> 미국 증권거래위원회 공시(8-K), 2026-11-05. 2026 회계연도 4분기 매출 23억 3,200만 달러(약 3조 810억 원). <a href="https://www.sec.gov/Archives/edgar/data/0001024478/000102447826000045/fy2026ex99.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-13"><strong>LS파워솔루션 지분 취득:</strong> 사태경제, 2026-12-05. 이사회 결의 12월 4일, 대금 591억 7,896만 원, 지급일 12월 17일. <a href="https://sateconomy.co.kr/news/view/1065575178209154" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-14"><strong>GE버노바 합작사:</strong> 코리아타임스, 2026-08-26. <a href="https://koreatimes.co.kr/business/companies/20260826/ls-electric-ge-vernova-form-hvdc-joint-venture" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-15"><strong>1분기 수주·계약·생산능력:</strong> 인사이트, 2026-05-20. 수주잔고 5조 6,425억 원, 북미 데이터센터 계약, 부산 생산능력, 3사 수주잔고 ÷ 분기 매출. <a href="https://www.insight.co.kr/news/554927" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-16"><strong>주가·주식 수:</strong> 12월 11일 종가와 하락 폭, 11월 전력기기주 급락은 마이데일리바이트 종목 뉴스(2026-12-12 조회). 액면분할·첫날 주가는 서울경제 영문판 2026-04-13. 시가총액 = 종가 × 1억 5천만 주, 작성자 계산. <a href="https://www.mydailybyte.com/littlebit/stock/010120/stock-news" rel="noopener" target="_blank">주가</a> · <a href="https://en.sedaily.com/finance/2026/04/13/ls-electric-surges-16-percent-on-first-day-of-stock-split" rel="noopener" target="_blank">액면분할</a></li>
+<li id="fn-17"><strong>용어:</strong> 송전 = 발전소 전기를 먼 곳까지 보내는 일, 배전 = 그 전기를 건물·공장에 나눠 주는 일. 배전반 = 차단기·계량기를 모아 둔 함. 차단기 = 사고 때 전기를 끊는 장치. 초고압 변압기 = 송전용으로 전압을 크게 바꾸는 설비. GIS = 가스로 절연한 개폐 장치. HVDC = 전기를 직류로 멀리 보내는 기술.</li>
+<li id="fn-18"><strong>수주잔고:</strong> 계약은 맺었지만 아직 매출로 잡지 않은 주문 금액.</li>
+<li id="fn-19"><strong>매출총이익률:</strong> (매출 − 제품 원가) ÷ 매출. 2025년 1조 514억 ÷ 4조 9,658억 = 21.2%<a class="fnref" href="#fn-3">[3]</a>.</li>
+<li id="fn-20"><strong>영업이익·영업이익률:</strong> 영업이익 = 본업으로 번 이익. 영업이익률 = 영업이익 ÷ 매출.</li>
+<li id="fn-21"><strong>부채비율:</strong> 부채 ÷ 자본. 2025년 말 2조 8,121억 ÷ 2조 1,446억 = 131.1%. 2026년 6월 말 3조 7,838억 ÷ 2조 2,017억 = 171.9%<a class="fnref" href="#fn-3">[3]</a>.</li>
+<li id="fn-22"><strong>영업현금흐름:</strong> 본업에서 실제로 들어오고 나간 현금. 2025년 +2,999억 원, 2025년 7월~2026년 6월 −29억 원<a class="fnref" href="#fn-3">[3]</a>.</li>
+<li id="fn-23"><strong>성적표 기준표 (개인의견, 2026-12-13 개정):</strong> 성장성 = 3년 매출 연평균 증가율 30% 이상 20 / 20~30% 16 / 10~20% 12 / 0~10% 8 / 감소 4. 수익성 = 영업이익률 같은 구간, 적자 4. 재무 안정성 = 순차입금 ÷ EBITDA(최근 4분기), 순현금 20 / 1배 미만 16 / 1~2배 12 / 2~3배 8 / 3배 이상 4, 영업현금흐름 마이너스면 −4 (최저 4), EBITDA 마이너스면 4. 경쟁력 = 점유율 40% 이상 10 / 25~40% 8 / 15~25% 6 / 5~15% 4 / 5% 미만 2 + 매출총이익률 50% 이상 10 / 40~50% 8 / 30~40% 6 / 15~30% 4 / 15% 미만 2. 리스크 = 최근 5년 영업적자 연수 0년 10 / 1년 8 / 2년 6 / 3년 4 / 4년 이상 2 + 쏠림(최대 고객 비중과 최대 제품·부문 비중 중 큰 쪽) 20% 미만 10 / 20~35% 8 / 35~50% 6 / 50~70% 4 / 70% 이상 2. 성장 속도 = 최근 4분기 매출의 1년 증가율, 30% 이상 20 / 15~30% 16 / 5~15% 12 / 0~5% 8 / 감소 4. 근거를 못 찾은 입력은 가운데 점수(20점 축 12, 10점 항목 6)와 '추정'. 6개 축 합계 120점을 100점으로 환산. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
+<li id="fn-24"><strong>축별 숫자:</strong> 성장성 = 2022년 3조 3,771억 → 2025년 4조 9,658억, 연평균 +13.7% → 12점. 수익성 = 4,264억 ÷ 4조 9,658억 = 8.6% → 8점. 재무 안정성 = 2026년 9월 말 순차입금 7,050억 원(회사 발표)<a class="fnref" href="#fn-4">[4]</a> ÷ EBITDA 약 8,090억 원 = 0.87배 → 16점. EBITDA = 2025년 10월~2026년 9월 영업이익 6,683억(2025년 연간 4,264억 − 1~9월 2,967억 + 2026년 1~9월 5,386억)<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-5">[5]</a> + 감가상각비 1,407억(2025년 7월~2026년 6월)<a class="fnref" href="#fn-3">[3]</a>. 영업현금흐름이 2025년 7월~2026년 6월 −29억 원<a class="fnref" href="#fn-3">[3]</a>이라 −4 → 12점. 경쟁력 = 국내 데이터센터 배전 점유율 70%(회사 주장) 10점 + 매출총이익률 21.2% 4점 = 14점. 리스크 = 2021~2025년 적자 0년 10점 + 쏠림: 본사 전력 매출 3조 1,292억 ÷ 전체 4조 9,658억 = 63.0% 4점 = 14점 (최대 고객 비중은 못 찾았지만 찾은 쪽이 이미 더 낮은 점수). 성장 속도 = 2025년 10월~2026년 9월 매출 6조 3,557억 ÷ 1년 전 같은 기간 4조 8,010억 = +32.4% → 20점 (4분기 매출은 연간에서 1~9월을 빼 작성자 계산<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-7">[7]</a>). 합계 80 / 120 → 67점. 9월까지 1년 영업현금흐름이 플러스로 돌아섰다면 재무 안정성 16점, 총점 70점. 2026-12-22 채점 기준 변경 반영(제조·장비·에너지 묶음): 매출총이익률 21.2% → 6점(경쟁력 14→16); 쏠림은 최대 고객 비중만 봄: 최대 고객 비중 못 찾음 → 6점(리스크 14→16), 제품·사업 비중은 점수에서 뺌. 합계 84점(120점 만점) × 100/120 → 70점.</li>
 </ol>
-<h2>찾지 못한 근거</h2>
+</section><h2>찾지 못한 근거</h2>
 <ul>
 <li>전자공시(DART)·한국거래소(KIND) 원문 사이트에 접속하지 못했음. 그래서 숫자 대부분을 공시를 옮긴 기사·자료에서 가져왔고, 근거를 '기사'로 적었음.</li>
 <li>국내 배전 시장 전체 점유율과 세계 점유율은 찾지 못했음. 회사가 밝힌 국내 데이터센터향 70%로 대신해 경쟁력은 '추정'임.</li>
@@ -230,10 +247,25 @@
 </ul>
 
 </article>
+<aside class="fnbox" aria-label="주석"><div class="fnin"></div></aside>
 </main>
 <footer class="site"><div class="wrap">
  <p class="notice"><strong>투자 권유 아님</strong> · 점수는 <a href="../criteria.html">정해 둔 기준</a>에 따른 개인 의견이고, 숫자는 틀리거나 지난 것일 수 있음. 투자 판단과 책임은 본인에게 있음.</p>
  <p class="small">갱신 2026년 12월 23일</p>
 </div></footer>
+<script id="cardnotes-js">
+(function(){
+var sec=document.getElementById('notes'),box=document.querySelector('.fnbox'),main=document.querySelector('main.card');if(!sec||!box||!main)return;
+var ph=document.createComment('notes'),inn=box.querySelector('.fnin'),mq=window.matchMedia('(min-width:1200px)');
+sec.parentNode.insertBefore(ph,sec);
+function place(){if(mq.matches){if(sec.parentNode!==inn){inn.appendChild(sec);main.classList.add('fnwide');}}else{if(sec.parentNode!==ph.parentNode){ph.parentNode.insertBefore(sec,ph.nextSibling);main.classList.remove('fnwide');}}}
+place();if(mq.addEventListener)mq.addEventListener('change',place);else mq.addListener(place);
+var t;document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.fnref');if(!a)return;var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;
+ ev.preventDefault();[].forEach.call(sec.querySelectorAll('li.hl'),function(x){x.classList.remove('hl');});li.classList.add('hl');
+ if(mq.matches){inn.scrollTo({top:li.offsetTop-inn.offsetTop-8,behavior:'smooth'});}else{li.scrollIntoView({behavior:'smooth',block:'center'});}
+ clearTimeout(t);t=setTimeout(function(){li.classList.remove('hl');},2400);});
+})();
+</script>
+<!--cardnotes-->
 </body>
 </html>

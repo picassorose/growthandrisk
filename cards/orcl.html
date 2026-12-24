@@ -8,6 +8,23 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css?v=56c5eea8">
+<style id="cardnotes-css">
+.doc .fnref{color:inherit;text-decoration:none;font-variant-numeric:tabular-nums}
+.doc .fnref:hover{color:var(--acc);text-decoration:underline}
+.notes li.hl{background:var(--cell);box-shadow:inset 3px 0 0 var(--acc);transition:background .3s}
+.fnbox{display:none}
+@media(min-width:1200px){
+ main.card.fnwide{max-width:1240px;display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:40px;align-items:stretch}
+ main.card.fnwide>*{grid-column:1}
+ main.card.fnwide>.fnbox{display:block;grid-column:2;grid-row:1/span 20}
+ .fnbox .fnin{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px;margin-top:24px;font-size:13px;line-height:1.55}
+ .fnbox h2{font-size:15px;margin:0 0 6px;padding:0;border:0;font-weight:800}
+ .fnbox p{font-size:12px;color:var(--mut);margin:0 0 6px}
+ .fnbox ol,.fnbox ul{margin:0;padding-left:18px}
+ .fnbox li{margin:0 0 8px;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}
+ .fnbox a{color:var(--acc)}
+}
+</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -19,57 +36,57 @@
 <article class="doc">
 <h1>오라클 기업분석</h1>
 <p>업데이트: 2026-12-15</p>
-<p>데이터베이스·업무용 소프트웨어 회사에서 AI용 클라우드 서버 임대로 빠르게 커지는 미국 회사임. 2026 회계연도 매출이 1년 새 17% 늘었고, 서버 투자가 커서 잉여현금흐름은 마이너스임[2][5]. 2026년 9~11월 매출은 1년 새 38% 늘었음[24].</p>
+<p>데이터베이스·업무용 소프트웨어 회사에서 AI용 클라우드 서버 임대로 빠르게 커지는 미국 회사임. 2026 회계연도 매출이 1년 새 17% 늘었고, 서버 투자가 커서 잉여현금흐름은 마이너스임<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-5">[5]</a>. 2026년 9~11월 매출은 1년 새 38% 늘었음<a class="fnref" href="#fn-24">[24]</a>.</p>
 <ul>
 <li><strong>분류:</strong> 미국 · 뉴욕증권거래소 ORCL</li>
 <li><strong>결산 기간:</strong> 6월~다음 해 5월 (2026 회계연도 = 2025년 6월~2026년 5월)</li>
-<li><strong>금액:</strong> 달러 (원화) · 1달러 = 1,321.2원 (12월 10일 기준), 1유로 = 1,435.4원 (12월 9일 기준)[1]</li>
-<li><strong>숫자 기준:</strong> SEC 연차보고서·분기보고서[2][3], 실적 발표[24] · 최근 2026년 9~11월 (12월 14일 발표), 다음 2027년 3월 (날짜 미정)</li>
+<li><strong>금액:</strong> 달러 (원화) · 1달러 = 1,321.2원 (12월 10일 기준), 1유로 = 1,435.4원 (12월 9일 기준)<a class="fnref" href="#fn-1">[1]</a></li>
+<li><strong>숫자 기준:</strong> SEC 연차보고서·분기보고서<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a>, 실적 발표<a class="fnref" href="#fn-24">[24]</a> · 최근 2026년 9~11월 (12월 14일 발표), 다음 2027년 3월 (날짜 미정)</li>
 <li><strong>읽는 법:</strong> [숫자] = 주석 번호</li>
 </ul>
 <h2>이번에 달라진 점</h2>
 <ul>
-<li>2026년 9~11월 매출 220.9억 달러 (29.18조 원), 1년 새 +38%. OCI +146%, 남은 계약은 6,640억 → 6,380억 달러 (842.93조 원)[24]</li>
+<li>2026년 9~11월 매출 220.9억 달러 (29.18조 원), 1년 새 +38%. OCI +146%, 남은 계약은 6,640억 → 6,380억 달러 (842.93조 원)<a class="fnref" href="#fn-24">[24]</a></li>
 <li>점수 65 → 68: 재무 안정성 4 → 8 (순차입금 ÷ 최근 4분기 EBITDA 3.3배 → 2.6배). 다른 축은 그대로</li>
-<li>새 이슈: 200억 달러 (26.42조 원) 조달 완료(주식·채권 반반), 구글·메타 등과 새 OCI 계약 420억 달러 (55.49조 원), 연간 설비투자 전망 900~950억 달러 (118.91~125.51조 원)[24]</li>
+<li>새 이슈: 200억 달러 (26.42조 원) 조달 완료(주식·채권 반반), 구글·메타 등과 새 OCI 계약 420억 달러 (55.49조 원), 연간 설비투자 전망 900~950억 달러 (118.91~125.51조 원)<a class="fnref" href="#fn-24">[24]</a></li>
 <li>채점 기준 변경(2026-12-22): 68점 → 73점. 쏠림을 최대 고객 비중만으로 봄(큰 단일 고객 없음 → 10점)</li>
 </ul>
 <h2>1. 오라클은,</h2>
-<p>기업용 데이터베이스와 회계·인사 같은 업무 소프트웨어를 팔아 온 회사임. 지금은 AI 회사에 서버를 빌려주는 클라우드 인프라(OCI[6])가 가장 빨리 커지는 사업임[4].</p>
+<p>기업용 데이터베이스와 회계·인사 같은 업무 소프트웨어를 팔아 온 회사임. 지금은 AI 회사에 서버를 빌려주는 클라우드 인프라(OCI<a class="fnref" href="#fn-6">[6]</a>)가 가장 빨리 커지는 사업임<a class="fnref" href="#fn-4">[4]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>2026 회계연도</th><th>숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>매출</td><td>673.6억 달러 (약 88.99조 원)[2]</td></tr>
-<tr><td>영업이익[10]</td><td>206.1억 달러 (약 27.22조 원)[2]</td></tr>
-<tr><td>순이익</td><td>170.9억 달러 (약 22.58조 원)[2]</td></tr>
-<tr><td>남은 계약 금액(RPO[8])</td><td>6,380억 달러 (842.93조 원, 2026년 5월 말) → 6,640억 달러 (877.28조 원, 8월 말) → 6,380억 달러 (842.93조 원, 11월 말)[2][4][24]</td></tr>
-<tr><td>직원</td><td>약 14.1만 명 (2026년 5월 말, 1년 새 약 2.1만 명 감소)[21]</td></tr>
+<tr><td>매출</td><td>673.6억 달러 (약 88.99조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>영업이익<a class="fnref" href="#fn-10">[10]</a></td><td>206.1억 달러 (약 27.22조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>순이익</td><td>170.9억 달러 (약 22.58조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>남은 계약 금액(RPO<a class="fnref" href="#fn-8">[8]</a>)</td><td>6,380억 달러 (842.93조 원, 2026년 5월 말) → 6,640억 달러 (877.28조 원, 8월 말) → 6,380억 달러 (842.93조 원, 11월 말)<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-24">[24]</a></td></tr>
+<tr><td>직원</td><td>약 14.1만 명 (2026년 5월 말, 1년 새 약 2.1만 명 감소)<a class="fnref" href="#fn-21">[21]</a></td></tr>
 </tbody>
 </table></div>
 <h2>2. 어떻게 돈을 벌까</h2>
-<p>매출의 절반이 클라우드임. 그중 AI 서버를 빌려주는 OCI[6]가 1년 새 77% 늘었음[5].</p>
+<p>매출의 절반이 클라우드임. 그중 AI 서버를 빌려주는 OCI<a class="fnref" href="#fn-6">[6]</a>가 1년 새 77% 늘었음<a class="fnref" href="#fn-5">[5]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>사업</th><th>무엇을 파나</th><th>2026 회계연도 매출</th><th>비중</th><th>1년 새</th></tr>
 </thead>
 <tbody>
-<tr><td>클라우드</td><td>서버 임대(OCI[6]), 인터넷으로 쓰는 업무 소프트웨어(SaaS[7])</td><td>339.9억 달러 (44.91조 원)</td><td>50.5%</td><td>+39%</td></tr>
+<tr><td>클라우드</td><td>서버 임대(OCI<a class="fnref" href="#fn-6">[6]</a>), 인터넷으로 쓰는 업무 소프트웨어(SaaS<a class="fnref" href="#fn-7">[7]</a>)</td><td>339.9억 달러 (44.91조 원)</td><td>50.5%</td><td>+39%</td></tr>
 <tr><td>소프트웨어</td><td>데이터베이스 등 라이선스 판매와 유지보수</td><td>245.4억 달러 (32.42조 원)</td><td>36.4%</td><td>-1%</td></tr>
 <tr><td>서비스</td><td>컨설팅, 교육</td><td>57.4억 달러 (7.59조 원)</td><td>8.5%</td><td>+10%</td></tr>
 <tr><td>하드웨어</td><td>서버, 저장장치</td><td>30.8억 달러 (4.07조 원)</td><td>4.6%</td><td>+5%</td></tr>
 <tr><td>회사 전체</td><td></td><td>673.6억 달러 (88.99조 원)</td><td>100%</td><td>+17%</td></tr>
 </tbody>
 </table></div>
-<p>출처: 연차보고서 손익계산서[2]</p>
+<p>출처: 연차보고서 손익계산서<a class="fnref" href="#fn-2">[2]</a></p>
 <div class="tbl"><table>
 <thead>
 <tr><th>클라우드 안</th><th>2026 회계연도</th><th>2027 회계연도 2분기 (2026년 9~11월)</th></tr>
 </thead>
 <tbody>
-<tr><td>OCI[6]</td><td>181.0억 달러 (23.91조 원), +77%[5]</td><td>100.4억 달러 (13.26조 원), +146%[24]</td></tr>
-<tr><td>SaaS[7]</td><td>159.0억 달러 (21.01조 원), +11%[5]</td><td>42.9억 달러 (5.67조 원), +10%[24]</td></tr>
+<tr><td>OCI<a class="fnref" href="#fn-6">[6]</a></td><td>181.0억 달러 (23.91조 원), +77%<a class="fnref" href="#fn-5">[5]</a></td><td>100.4억 달러 (13.26조 원), +146%<a class="fnref" href="#fn-24">[24]</a></td></tr>
+<tr><td>SaaS<a class="fnref" href="#fn-7">[7]</a></td><td>159.0억 달러 (21.01조 원), +11%<a class="fnref" href="#fn-5">[5]</a></td><td>42.9억 달러 (5.67조 원), +10%<a class="fnref" href="#fn-24">[24]</a></td></tr>
 </tbody>
 </table></div>
 <h2>3. 성적표 : 73점</h2><p class="crit"><a href="../criteria.html">채점 기준 보기 →</a><a class="cmpl" href="../compare.html?a=orcl">다른 회사와 비교 →</a></p>
@@ -87,9 +104,9 @@
 <tr><td>성장 속도</td><td>16</td><td>공시</td></tr>
 </tbody>
 </table></div>
-<p>2027 회계연도 2분기(2026년 9~11월) 매출 220.9억 달러 (29.18조 원), 1년 전보다 +38% · 재무 안정성·성장 속도는 최근 4분기로 반영, 나머지 축은 연간 마감 뒤 반영[24]</p>
-<figure class="chart"><svg viewBox="0 0 760 615" role="img" aria-label="매출은 4년 새 1.6배, 서버 투자로 잉여현금흐름은 2025 회계연도부터 마이너스임" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">매출은 4년 새 1.6배, 서버 투자로 잉여현금흐름은 2025 회계연도부터 마이너스임</text><text data-claude-text-id="sub" x="40" y="50" fill="var(--cds-text-secondary)">회계연도: 전년 6월~그해 5월</text><text data-claude-text-id="p1" x="40" y="84" font-size="13" fill="var(--cds-text-primary)">매출 (억 달러)</text><line x1="80" x2="740" y1="220" y2="220" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="revenue"><g><rect x="114" y="149.43153644016212" width="64" height="70.56846355983788" fill="var(--cds-chart-muted)"><title>2022 회계연도 매출 424.4억 달러</title></rect><text x="146" y="143.43153644016212" text-anchor="middle" fill="var(--cds-text-primary)">424.4</text><text x="146" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="246" y="136.9373932924566" width="64" height="83.0626067075434" fill="var(--cds-chart-muted)"><title>2023 회계연도 매출 499.5억 달러</title></rect><text x="278" y="130.9373932924566" text-anchor="middle" fill="var(--cds-text-primary)">499.5</text><text x="278" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="378" y="131.93740813872353" width="64" height="88.06259186127649" fill="var(--cds-chart-muted)"><title>2024 회계연도 매출 529.6억 달러</title></rect><text x="410" y="125.93740813872353" text-anchor="middle" fill="var(--cds-text-primary)">529.6</text><text x="410" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="510" y="124.55798209540211" width="64" height="95.44201790459789" fill="var(--cds-chart-muted)"><title>2025 회계연도 매출 574.0억 달러</title></rect><text x="542" y="118.55798209540211" text-anchor="middle" fill="var(--cds-text-primary)">574.0</text><text x="542" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g><g><rect x="642" y="108" width="64" height="112" fill="var(--cds-chart-categorical-1)"><title>2026 회계연도 매출 673.6억 달러</title></rect><text x="674" y="102" text-anchor="middle" fill="var(--cds-text-primary)">673.6</text><text x="674" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2026</text></g></g><text data-claude-text-id="p2" x="40" y="256" font-size="13" fill="var(--cds-text-primary)">영업이익률 (%)</text><line x1="80" x2="740" y1="372" y2="372" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="op-margin"><g><rect x="114" y="294.76625824693684" width="64" height="77.23374175306316" fill="var(--cds-chart-muted)"><title>2022 회계연도 영업이익률 25.7%</title></rect><text x="146" y="288.76625824693684" text-anchor="middle" fill="var(--cds-text-primary)">25.7%</text></g><g><rect x="246" y="293.3696600872803" width="64" height="78.6303399127197" fill="var(--cds-chart-muted)"><title>2023 회계연도 영업이익률 26.2%</title></rect><text x="278" y="287.3696600872803" text-anchor="middle" fill="var(--cds-text-primary)">26.2%</text></g><g><rect x="378" y="285.0322312645154" width="64" height="86.9677687354846" fill="var(--cds-chart-muted)"><title>2024 회계연도 영업이익률 29.0%</title></rect><text x="410" y="279.0322312645154" text-anchor="middle" fill="var(--cds-text-primary)">29.0%</text></g><g><rect x="510" y="279.60466210212724" width="64" height="92.39533789787278" fill="var(--cds-chart-muted)"><title>2025 회계연도 영업이익률 30.8%</title></rect><text x="542" y="273.60466210212724" text-anchor="middle" fill="var(--cds-text-primary)">30.8%</text></g><g><rect x="642" y="280.2233472393367" width="64" height="91.77665276066332" fill="var(--cds-chart-categorical-1)"><title>2026 회계연도 영업이익률 30.6%</title></rect><text x="674" y="274.2233472393367" text-anchor="middle" fill="var(--cds-text-primary)">30.6%</text></g></g><text data-claude-text-id="p3" x="40" y="402" font-size="13" fill="var(--cds-text-primary)">잉여현금흐름 (억 달러, 영업현금흐름 − 설비투자)</text><line x1="80" x2="740" y1="470" y2="470" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="free-cash-flow"><g><rect x="114" y="452.402" width="64" height="17.598" fill="var(--cds-chart-muted)"><title>2022 회계연도 잉여현금흐름 50.3억 달러</title></rect><text x="146" y="446.402" text-anchor="middle" fill="var(--cds-text-primary)">50.3</text><text x="146" y="600" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="246" y="440.355" width="64" height="29.645" fill="var(--cds-chart-muted)"><title>2023 회계연도 잉여현금흐름 84.7억 달러</title></rect><text x="278" y="434.355" text-anchor="middle" fill="var(--cds-text-primary)">84.7</text><text x="278" y="600" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="378" y="428.6755" width="64" height="41.32449999999999" fill="var(--cds-chart-muted)"><title>2024 회계연도 잉여현금흐름 118.1억 달러</title></rect><text x="410" y="422.6755" text-anchor="middle" fill="var(--cds-text-primary)">118.1</text><text x="410" y="600" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="510" y="470" width="64" height="1.379" fill="var(--cds-chart-muted)"><title>2025 회계연도 잉여현금흐름 -3.9억 달러</title></rect><text x="542" y="487.379" text-anchor="middle" fill="var(--cds-text-primary)">-3.9</text><text x="542" y="600" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g><g><rect x="642" y="470" width="64" height="82.901" fill="var(--cds-chart-categorical-1)"><title>2026 회계연도 잉여현금흐름 -236.9억 달러</title></rect><text x="674" y="568.901" text-anchor="middle" fill="var(--cds-text-primary)">-236.9</text><text x="674" y="600" text-anchor="middle" fill="var(--cds-text-secondary)">2026</text></g></g></svg><figcaption>SEC 연차보고서 · 2022~2026 회계연도(각 전년 6월~그해 5월) · 억 달러, % · 영업이익률 = 영업이익 ÷ 매출[3][12]</figcaption></figure>
-<p>최근 5개 분기[3][24]</p>
+<p>2027 회계연도 2분기(2026년 9~11월) 매출 220.9억 달러 (29.18조 원), 1년 전보다 +38% · 재무 안정성·성장 속도는 최근 4분기로 반영, 나머지 축은 연간 마감 뒤 반영<a class="fnref" href="#fn-24">[24]</a></p>
+<figure class="chart"><svg viewBox="0 0 760 615" role="img" aria-label="매출은 4년 새 1.6배, 서버 투자로 잉여현금흐름은 2025 회계연도부터 마이너스임" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">매출은 4년 새 1.6배, 서버 투자로 잉여현금흐름은 2025 회계연도부터 마이너스임</text><text data-claude-text-id="sub" x="40" y="50" fill="var(--cds-text-secondary)">회계연도: 전년 6월~그해 5월</text><text data-claude-text-id="p1" x="40" y="84" font-size="13" fill="var(--cds-text-primary)">매출 (억 달러)</text><line x1="80" x2="740" y1="220" y2="220" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="revenue"><g><rect x="114" y="149.43153644016212" width="64" height="70.56846355983788" fill="var(--cds-chart-muted)"><title>2022 회계연도 매출 424.4억 달러</title></rect><text x="146" y="143.43153644016212" text-anchor="middle" fill="var(--cds-text-primary)">424.4</text><text x="146" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="246" y="136.9373932924566" width="64" height="83.0626067075434" fill="var(--cds-chart-muted)"><title>2023 회계연도 매출 499.5억 달러</title></rect><text x="278" y="130.9373932924566" text-anchor="middle" fill="var(--cds-text-primary)">499.5</text><text x="278" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="378" y="131.93740813872353" width="64" height="88.06259186127649" fill="var(--cds-chart-muted)"><title>2024 회계연도 매출 529.6억 달러</title></rect><text x="410" y="125.93740813872353" text-anchor="middle" fill="var(--cds-text-primary)">529.6</text><text x="410" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="510" y="124.55798209540211" width="64" height="95.44201790459789" fill="var(--cds-chart-muted)"><title>2025 회계연도 매출 574.0억 달러</title></rect><text x="542" y="118.55798209540211" text-anchor="middle" fill="var(--cds-text-primary)">574.0</text><text x="542" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g><g><rect x="642" y="108" width="64" height="112" fill="var(--cds-chart-categorical-1)"><title>2026 회계연도 매출 673.6억 달러</title></rect><text x="674" y="102" text-anchor="middle" fill="var(--cds-text-primary)">673.6</text><text x="674" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2026</text></g></g><text data-claude-text-id="p2" x="40" y="256" font-size="13" fill="var(--cds-text-primary)">영업이익률 (%)</text><line x1="80" x2="740" y1="372" y2="372" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="op-margin"><g><rect x="114" y="294.76625824693684" width="64" height="77.23374175306316" fill="var(--cds-chart-muted)"><title>2022 회계연도 영업이익률 25.7%</title></rect><text x="146" y="288.76625824693684" text-anchor="middle" fill="var(--cds-text-primary)">25.7%</text></g><g><rect x="246" y="293.3696600872803" width="64" height="78.6303399127197" fill="var(--cds-chart-muted)"><title>2023 회계연도 영업이익률 26.2%</title></rect><text x="278" y="287.3696600872803" text-anchor="middle" fill="var(--cds-text-primary)">26.2%</text></g><g><rect x="378" y="285.0322312645154" width="64" height="86.9677687354846" fill="var(--cds-chart-muted)"><title>2024 회계연도 영업이익률 29.0%</title></rect><text x="410" y="279.0322312645154" text-anchor="middle" fill="var(--cds-text-primary)">29.0%</text></g><g><rect x="510" y="279.60466210212724" width="64" height="92.39533789787278" fill="var(--cds-chart-muted)"><title>2025 회계연도 영업이익률 30.8%</title></rect><text x="542" y="273.60466210212724" text-anchor="middle" fill="var(--cds-text-primary)">30.8%</text></g><g><rect x="642" y="280.2233472393367" width="64" height="91.77665276066332" fill="var(--cds-chart-categorical-1)"><title>2026 회계연도 영업이익률 30.6%</title></rect><text x="674" y="274.2233472393367" text-anchor="middle" fill="var(--cds-text-primary)">30.6%</text></g></g><text data-claude-text-id="p3" x="40" y="402" font-size="13" fill="var(--cds-text-primary)">잉여현금흐름 (억 달러, 영업현금흐름 − 설비투자)</text><line x1="80" x2="740" y1="470" y2="470" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="free-cash-flow"><g><rect x="114" y="452.402" width="64" height="17.598" fill="var(--cds-chart-muted)"><title>2022 회계연도 잉여현금흐름 50.3억 달러</title></rect><text x="146" y="446.402" text-anchor="middle" fill="var(--cds-text-primary)">50.3</text><text x="146" y="600" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="246" y="440.355" width="64" height="29.645" fill="var(--cds-chart-muted)"><title>2023 회계연도 잉여현금흐름 84.7억 달러</title></rect><text x="278" y="434.355" text-anchor="middle" fill="var(--cds-text-primary)">84.7</text><text x="278" y="600" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="378" y="428.6755" width="64" height="41.32449999999999" fill="var(--cds-chart-muted)"><title>2024 회계연도 잉여현금흐름 118.1억 달러</title></rect><text x="410" y="422.6755" text-anchor="middle" fill="var(--cds-text-primary)">118.1</text><text x="410" y="600" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="510" y="470" width="64" height="1.379" fill="var(--cds-chart-muted)"><title>2025 회계연도 잉여현금흐름 -3.9억 달러</title></rect><text x="542" y="487.379" text-anchor="middle" fill="var(--cds-text-primary)">-3.9</text><text x="542" y="600" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g><g><rect x="642" y="470" width="64" height="82.901" fill="var(--cds-chart-categorical-1)"><title>2026 회계연도 잉여현금흐름 -236.9억 달러</title></rect><text x="674" y="568.901" text-anchor="middle" fill="var(--cds-text-primary)">-236.9</text><text x="674" y="600" text-anchor="middle" fill="var(--cds-text-secondary)">2026</text></g></g></svg><figcaption>SEC 연차보고서 · 2022~2026 회계연도(각 전년 6월~그해 5월) · 억 달러, % · 영업이익률 = 영업이익 ÷ 매출<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-12">[12]</a></figcaption></figure>
+<p>최근 5개 분기<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-24">[24]</a></p>
 <div class="tbl"><table>
 <thead>
 <tr><th>분기</th><th>매출</th><th>영업이익률</th><th>순이익</th></tr>
@@ -110,10 +127,10 @@
 <tr><th>사업</th><th>비교 회사</th><th>결산 기간</th><th>비교 회사 매출 · 증가율</th><th>오라클 2026년 6~8월</th></tr>
 </thead>
 <tbody>
-<tr><td>클라우드 인프라</td><td>아마존 AWS[14]</td><td>1~12월 · 2026년 7~9월 (3분기)</td><td>460.0억 달러 (60.78조 원) · +39%, 영업이익률 38.7%</td><td>OCI 73.9억 달러 (9.76조 원) · +121%, 이익률 미공개[4]</td></tr>
-<tr><td>클라우드 업무 소프트웨어</td><td>세일즈포스[15]</td><td>2~다음 해 1월 · 2026년 8~10월 (2027 회계연도 3분기)</td><td>116.3억 달러 (15.37조 원) · +13%, 영업이익률 22.8%</td><td>SaaS 42.2억 달러 (5.57조 원) · +10%[4]</td></tr>
-<tr><td>소프트웨어 라이선스·유지보수</td><td>SAP[16]</td><td>1~12월 · 2026년 7~9월 (3분기)</td><td>25.81억 유로 (3.70조 원) · -5%</td><td>55.5억 달러 (7.33조 원) · -3%[4]</td></tr>
-<tr><td>하드웨어·서비스</td><td>비교 회사 없음</td><td></td><td></td><td>21.9억 달러 (2.89조 원)[4]</td></tr>
+<tr><td>클라우드 인프라</td><td>아마존 AWS<a class="fnref" href="#fn-14">[14]</a></td><td>1~12월 · 2026년 7~9월 (3분기)</td><td>460.0억 달러 (60.78조 원) · +39%, 영업이익률 38.7%</td><td>OCI 73.9억 달러 (9.76조 원) · +121%, 이익률 미공개<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>클라우드 업무 소프트웨어</td><td>세일즈포스<a class="fnref" href="#fn-15">[15]</a></td><td>2~다음 해 1월 · 2026년 8~10월 (2027 회계연도 3분기)</td><td>116.3억 달러 (15.37조 원) · +13%, 영업이익률 22.8%</td><td>SaaS 42.2억 달러 (5.57조 원) · +10%<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>소프트웨어 라이선스·유지보수</td><td>SAP<a class="fnref" href="#fn-16">[16]</a></td><td>1~12월 · 2026년 7~9월 (3분기)</td><td>25.81억 유로 (3.70조 원) · -5%</td><td>55.5억 달러 (7.33조 원) · -3%<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>하드웨어·서비스</td><td>비교 회사 없음</td><td></td><td></td><td>21.9억 달러 (2.89조 원)<a class="fnref" href="#fn-4">[4]</a></td></tr>
 </tbody>
 </table></div>
 <div class="tbl"><table>
@@ -121,8 +138,8 @@
 <tr><th>참고</th><th>내용</th></tr>
 </thead>
 <tbody>
-<tr><td>세계 클라우드 인프라 점유율 (2026년 7~9월)</td><td>AWS 26%, 마이크로소프트 19%, 구글 16%, 오라클 4% (4위)[13]</td></tr>
-<tr><td>시장 규모</td><td>1,680억 달러 (221.96조 원), 1년 새 +55%[13]</td></tr>
+<tr><td>세계 클라우드 인프라 점유율 (2026년 7~9월)</td><td>AWS 26%, 마이크로소프트 19%, 구글 16%, 오라클 4% (4위)<a class="fnref" href="#fn-13">[13]</a></td></tr>
+<tr><td>시장 규모</td><td>1,680억 달러 (221.96조 원), 1년 새 +55%<a class="fnref" href="#fn-13">[13]</a></td></tr>
 </tbody>
 </table></div>
 <h2>5. 핵심 경쟁력</h2>
@@ -132,12 +149,12 @@
 <tr><th>구분</th><th>내용</th><th>숫자 근거</th></tr>
 </thead>
 <tbody>
-<tr><td>강점</td><td>남은 계약 금액</td><td>RPO[8] 6,380억 달러 (842.93조 원, 2026년 11월 말), 1년 새 +1,150억 달러 (151.94조 원). 2026년 9~11월 구글·메타 등과 새 OCI 계약 420억 달러 (55.49조 원)[24]</td></tr>
-<tr><td>강점</td><td>OCI 성장</td><td>2026년 9~11월 매출 +146%[24]</td></tr>
-<tr><td>강점</td><td>이익률</td><td>영업이익률 30.6%, 매출총이익률 65.8% (2026 회계연도)[2][9]</td></tr>
-<tr><td>강점</td><td>데이터베이스 고객 기반</td><td>소프트웨어 매출 246.9억 → 247.2억 → 245.4억 달러 (2024~2026 회계연도, 2026년 32.42조 원)[2]</td></tr>
-<tr><td>약점</td><td>클라우드 점유율</td><td>4%, AWS 26% (2026년 7~9월)[13]</td></tr>
-<tr><td>약점</td><td>빚</td><td>차입금 1,348.5억 달러 (178.17조 원), 부채비율 316% (2026년 11월 말)[11][24]</td></tr>
+<tr><td>강점</td><td>남은 계약 금액</td><td>RPO<a class="fnref" href="#fn-8">[8]</a> 6,380억 달러 (842.93조 원, 2026년 11월 말), 1년 새 +1,150억 달러 (151.94조 원). 2026년 9~11월 구글·메타 등과 새 OCI 계약 420억 달러 (55.49조 원)<a class="fnref" href="#fn-24">[24]</a></td></tr>
+<tr><td>강점</td><td>OCI 성장</td><td>2026년 9~11월 매출 +146%<a class="fnref" href="#fn-24">[24]</a></td></tr>
+<tr><td>강점</td><td>이익률</td><td>영업이익률 30.6%, 매출총이익률 65.8% (2026 회계연도)<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-9">[9]</a></td></tr>
+<tr><td>강점</td><td>데이터베이스 고객 기반</td><td>소프트웨어 매출 246.9억 → 247.2억 → 245.4억 달러 (2024~2026 회계연도, 2026년 32.42조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>약점</td><td>클라우드 점유율</td><td>4%, AWS 26% (2026년 7~9월)<a class="fnref" href="#fn-13">[13]</a></td></tr>
+<tr><td>약점</td><td>빚</td><td>차입금 1,348.5억 달러 (178.17조 원), 부채비율 316% (2026년 11월 말)<a class="fnref" href="#fn-11">[11]</a><a class="fnref" href="#fn-24">[24]</a></td></tr>
 </tbody>
 </table></div>
 <h2>6. Check point &amp; Risk</h2>
@@ -148,11 +165,11 @@
 <tr><th>언제</th><th>무엇</th><th>지금 숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>2027년 3월 (날짜 미정)</td><td>2027 회계연도 3분기(2026년 12월~2027년 2월) 실적</td><td>회사 전망(달러 기준): 매출 +36~40%, 클라우드 +75~81%[24]</td></tr>
-<tr><td>매 분기</td><td>남은 계약 금액(RPO[8])과 새 계약</td><td>6,380억 달러 (842.93조 원, 2026년 11월 말), 3개월 새 -260억 달러 (-34.35조 원)[24]</td></tr>
-<tr><td>매 분기</td><td>설비투자·잉여현금흐름[12]</td><td>2026년 9~11월 설비투자 308.3억 달러 (40.73조 원), 잉여현금흐름 -244.2억 달러 (-32.26조 원). 회사는 2026년 12월~2027년 5월 잉여현금흐름 약 -50억 달러 (-6.61조 원) 예상[24]</td></tr>
-<tr><td>2027 회계연도 중</td><td>자금 조달</td><td>계획 약 400억 달러 (52.85조 원)[5] 중 200억 달러 (26.42조 원) 조달 완료: 주식 약 100억 달러 (13.21조 원, 주당 116달러) + 채권 100억 달러 (13.21조 원)[24]</td></tr>
-<tr><td>2027년 6월 (지난해 6월 10일)</td><td>2027 회계연도 연간 실적</td><td>회사 전망 매출 900억 달러 (118.91조 원) 넘게, 설비투자 900~950억 달러 (118.91~125.51조 원)[24]</td></tr>
+<tr><td>2027년 3월 (날짜 미정)</td><td>2027 회계연도 3분기(2026년 12월~2027년 2월) 실적</td><td>회사 전망(달러 기준): 매출 +36~40%, 클라우드 +75~81%<a class="fnref" href="#fn-24">[24]</a></td></tr>
+<tr><td>매 분기</td><td>남은 계약 금액(RPO<a class="fnref" href="#fn-8">[8]</a>)과 새 계약</td><td>6,380억 달러 (842.93조 원, 2026년 11월 말), 3개월 새 -260억 달러 (-34.35조 원)<a class="fnref" href="#fn-24">[24]</a></td></tr>
+<tr><td>매 분기</td><td>설비투자·잉여현금흐름<a class="fnref" href="#fn-12">[12]</a></td><td>2026년 9~11월 설비투자 308.3억 달러 (40.73조 원), 잉여현금흐름 -244.2억 달러 (-32.26조 원). 회사는 2026년 12월~2027년 5월 잉여현금흐름 약 -50억 달러 (-6.61조 원) 예상<a class="fnref" href="#fn-24">[24]</a></td></tr>
+<tr><td>2027 회계연도 중</td><td>자금 조달</td><td>계획 약 400억 달러 (52.85조 원)<a class="fnref" href="#fn-5">[5]</a> 중 200억 달러 (26.42조 원) 조달 완료: 주식 약 100억 달러 (13.21조 원, 주당 116달러) + 채권 100억 달러 (13.21조 원)<a class="fnref" href="#fn-24">[24]</a></td></tr>
+<tr><td>2027년 6월 (지난해 6월 10일)</td><td>2027 회계연도 연간 실적</td><td>회사 전망 매출 900억 달러 (118.91조 원) 넘게, 설비투자 900~950억 달러 (118.91~125.51조 원)<a class="fnref" href="#fn-24">[24]</a></td></tr>
 </tbody>
 </table></div>
 <p>최근 있었던 일</p>
@@ -161,11 +178,11 @@
 <tr><th>날짜</th><th>일</th><th>숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>2026-12-14</td><td>2027 회계연도 2분기 실적[24]</td><td>매출 +38%, OCI +146%, 영업현금흐름 64.1억 달러 (8.46조 원), 설비투자 308.3억 달러 (40.73조 원). 텍사스 애빌린 AI 데이터센터 완공</td></tr>
-<tr><td>2026-12-07</td><td>2분기 실적 발표일 공지[17]</td><td>12월 14일 발표</td></tr>
-<tr><td>2026-12-04</td><td>주가 급락[18][19]</td><td>97.52달러 (약 12.9만 원), 하루 -9.4%. 오픈AI 매출이 내부 목표에 못 미친다는 월스트리트저널 보도 뒤. 2026년 들어 -50%</td></tr>
-<tr><td>2026-09-10</td><td>2027 회계연도 1분기 실적[4]</td><td>매출 +30%, OCI +121%, 영업현금흐름 231.0억 달러 (30.52조 원)</td></tr>
-<tr><td>2026-06-22</td><td>2026 회계연도 연차보고서[2][21]</td><td>직원 약 2.1만 명 감소, 구조조정 비용 18.4억 달러 (2.43조 원)</td></tr>
+<tr><td>2026-12-14</td><td>2027 회계연도 2분기 실적<a class="fnref" href="#fn-24">[24]</a></td><td>매출 +38%, OCI +146%, 영업현금흐름 64.1억 달러 (8.46조 원), 설비투자 308.3억 달러 (40.73조 원). 텍사스 애빌린 AI 데이터센터 완공</td></tr>
+<tr><td>2026-12-07</td><td>2분기 실적 발표일 공지<a class="fnref" href="#fn-17">[17]</a></td><td>12월 14일 발표</td></tr>
+<tr><td>2026-12-04</td><td>주가 급락<a class="fnref" href="#fn-18">[18]</a><a class="fnref" href="#fn-19">[19]</a></td><td>97.52달러 (약 12.9만 원), 하루 -9.4%. 오픈AI 매출이 내부 목표에 못 미친다는 월스트리트저널 보도 뒤. 2026년 들어 -50%</td></tr>
+<tr><td>2026-09-10</td><td>2027 회계연도 1분기 실적<a class="fnref" href="#fn-4">[4]</a></td><td>매출 +30%, OCI +121%, 영업현금흐름 231.0억 달러 (30.52조 원)</td></tr>
+<tr><td>2026-06-22</td><td>2026 회계연도 연차보고서<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-21">[21]</a></td><td>직원 약 2.1만 명 감소, 구조조정 비용 18.4억 달러 (2.43조 원)</td></tr>
 </tbody>
 </table></div>
 <h3>6-2. Risk</h3>
@@ -175,60 +192,75 @@
 <tr><th>리스크</th><th>영향</th><th>숫자 근거</th></tr>
 </thead>
 <tbody>
-<tr><td>빚 증가</td><td>큼</td><td>차입금 925.7억 달러 (122.30조 원) → 1,295.4억 달러 (171.15조 원) (2025→2026년 5월 말) → 1,348.5억 달러 (178.17조 원, 11월 말)[24]. 이자비용 45.99억 달러 (6.08조 원), 1년 전 35.78억 달러 (4.73조 원)[2], 2026년 9~11월 15.31억 달러 (2.02조 원)[24]</td></tr>
-<tr><td>신용도</td><td>큼</td><td>S&amp;P 신용등급 BBB- (투자등급 마지막 단계), 2031년 만기 채권 금리 8.47%, 부도 보험료(CDS) 사상 최고 (12월 4일)[19]</td></tr>
-<tr><td>현금 유출</td><td>큼</td><td>잉여현금흐름 -236.9억 달러 (-31.29조 원, 2026 회계연도), -54.0억 달러 (-7.13조 원, 2026년 6~8월)[3][4], -244.2억 달러 (-32.26조 원, 9~11월)[24]</td></tr>
-<tr><td>한 고객에 기대는 계약</td><td>큼</td><td>오픈AI의 OCI 계약 3,000억 달러 (396.36조 원) 넘게, 2027년부터 공급[20]. RPO 6,380억 달러(2026년 11월 말)의 47% 이상 (작성자 계산). 매출 10% 넘는 단일 고객은 없음 (2026 회계연도)[2]</td></tr>
-<tr><td>주식 수 증가</td><td>중간</td><td>주식 약 100억 달러 (13.21조 원, 8,620만 주) 발행 완료 (2026년 9~11월)[24], 전환우선주 49.5억 달러 (6.55조 원) 발행 (2026 회계연도)[2]</td></tr>
-<tr><td>소프트웨어 매출 정체</td><td>중간</td><td>2026 회계연도 -1%, 2026년 6~8월 -3%, 9~11월 -4%[2][4][24]</td></tr>
-<tr><td>주가 변동</td><td>중간</td><td>52주 범위 96.66~250.25달러 (약 12.8만~33.1만 원)[18]</td></tr>
+<tr><td>빚 증가</td><td>큼</td><td>차입금 925.7억 달러 (122.30조 원) → 1,295.4억 달러 (171.15조 원) (2025→2026년 5월 말) → 1,348.5억 달러 (178.17조 원, 11월 말)<a class="fnref" href="#fn-24">[24]</a>. 이자비용 45.99억 달러 (6.08조 원), 1년 전 35.78억 달러 (4.73조 원)<a class="fnref" href="#fn-2">[2]</a>, 2026년 9~11월 15.31억 달러 (2.02조 원)<a class="fnref" href="#fn-24">[24]</a></td></tr>
+<tr><td>신용도</td><td>큼</td><td>S&amp;P 신용등급 BBB- (투자등급 마지막 단계), 2031년 만기 채권 금리 8.47%, 부도 보험료(CDS) 사상 최고 (12월 4일)<a class="fnref" href="#fn-19">[19]</a></td></tr>
+<tr><td>현금 유출</td><td>큼</td><td>잉여현금흐름 -236.9억 달러 (-31.29조 원, 2026 회계연도), -54.0억 달러 (-7.13조 원, 2026년 6~8월)<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-4">[4]</a>, -244.2억 달러 (-32.26조 원, 9~11월)<a class="fnref" href="#fn-24">[24]</a></td></tr>
+<tr><td>한 고객에 기대는 계약</td><td>큼</td><td>오픈AI의 OCI 계약 3,000억 달러 (396.36조 원) 넘게, 2027년부터 공급<a class="fnref" href="#fn-20">[20]</a>. RPO 6,380억 달러(2026년 11월 말)의 47% 이상 (작성자 계산). 매출 10% 넘는 단일 고객은 없음 (2026 회계연도)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>주식 수 증가</td><td>중간</td><td>주식 약 100억 달러 (13.21조 원, 8,620만 주) 발행 완료 (2026년 9~11월)<a class="fnref" href="#fn-24">[24]</a>, 전환우선주 49.5억 달러 (6.55조 원) 발행 (2026 회계연도)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>소프트웨어 매출 정체</td><td>중간</td><td>2026 회계연도 -1%, 2026년 6~8월 -3%, 9~11월 -4%<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-24">[24]</a></td></tr>
+<tr><td>주가 변동</td><td>중간</td><td>52주 범위 96.66~250.25달러 (약 12.8만~33.1만 원)<a class="fnref" href="#fn-18">[18]</a></td></tr>
 </tbody>
 </table></div>
-<h2>주석</h2>
+<section class="notes" id="notes"><h2>주석</h2>
 <ol>
-<li><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>), 1유로 = 1,435.4원(2026년 12월 9일, 이 채널 다른 카드와 같은 기준). 전 기간 같은 환율.</li>
-<li><strong>출처, 2026 회계연도 연차보고서(10-K):</strong> 2026년 6월 22일 SEC 제출. <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/R4.htm" rel="noopener" target="_blank">손익계산서</a>(사업별 매출·비용·이자비용), <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/R2.htm" rel="noopener" target="_blank">재무상태표</a>(차입금·부채·자본·우선주), <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/R12.htm" rel="noopener" target="_blank">주석 1</a>(10% 넘는 단일 고객 없음, RPO, 앰피어 매각 이익).</li>
-<li><strong>출처, 연도별·분기별 숫자:</strong> SEC 재무 데이터(XBRL). 매출·영업이익·순이익·영업현금흐름·설비투자·자본, 2022~2026 회계연도(10-K)와 2025년 6월~2026년 8월 분기(10-Q, 2026년 9월 11일 제출이 최신). <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/Revenues.json" rel="noopener" target="_blank">매출</a>, <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json" rel="noopener" target="_blank">분기 매출</a>, <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/OperatingIncomeLoss.json" rel="noopener" target="_blank">영업이익</a></li>
-<li><strong>출처, 2027 회계연도 1분기 실적(2026년 6~8월):</strong> 오라클 실적 발표, 2026년 9월 10일. 사업별 매출, OCI·SaaS 증가율, RPO, 영업현금흐름·설비투자·잉여현금흐름, 2분기 전망, 연간 매출 전망. <a href="https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 2026 회계연도 실적:</strong> 오라클 실적 발표, 2026년 6월 10일. 클라우드·OCI·SaaS 연간 매출과 증가율, 잉여현금흐름, 2027 회계연도 자금 조달 계획. <a href="https://www.oracle.com/news/announcement/q4fy26-earnings-release-2026-06-10/" rel="noopener" target="_blank">원문</a></li>
-<li><strong>OCI(Oracle Cloud Infrastructure):</strong> AI 학습·추론에 쓰는 서버와 저장공간을 빌려주는 오라클의 클라우드 인프라 사업임.</li>
-<li><strong>SaaS:</strong> 회계·인사·공급망 관리 같은 업무 프로그램을 설치하지 않고 인터넷으로 빌려 쓰는 방식임.</li>
-<li><strong>RPO(남은 계약 금액):</strong> 이미 계약했지만 아직 매출로 잡히지 않은 금액임. 2026년 5월 말 6,380억 달러 중 약 12%가 12개월 안에 매출이 될 예정[2].</li>
-<li><strong>매출총이익률:</strong> 매출에서 제품·서비스 원가를 빼고 남은 돈의 비율임. 오라클은 매출총이익을 따로 공시하지 않음. 매출 673.6억 달러에서 클라우드·소프트웨어 비용 176.0억, 하드웨어 비용 8.7억, 서비스 비용 45.6억 달러를 뺀 443.4억 달러(약 58.58조 원) ÷ 매출 = 65.8%, 작성자 계산. 회사가 따로 적는 무형자산 상각비는 제외[2].</li>
-<li><strong>영업이익·영업이익률:</strong> 매출에서 원가와 연구개발비·판매관리비 같은 영업비용을 뺀 돈이 영업이익, 이를 매출로 나눈 값이 영업이익률임. 2026 회계연도 순이익에는 반도체 회사 앰피어 매각 이익 27억 달러(약 3.57조 원)가 포함됨[2].</li>
-<li><strong>부채비율:</strong> 부채총계 ÷ 자본총계(비지배지분 포함). 2026년 5월 말 부채 2,187.0억 달러(약 288.95조 원, 부채·자본 합계 2,617.6억 달러에서 자본을 뺀 값), 자본 430.6억 달러(약 56.89조 원)[2]. 2026년 8월 말에는 자본 672.0억 달러(약 88.78조 원)로 늘어 부채비율 351%[3]. 2026년 11월 말에는 부채 2,578.7억 달러(약 340.70조 원), 자본 817.1억 달러(약 107.96조 원)로 부채비율 316%[24].</li>
-<li><strong>영업현금흐름·잉여현금흐름·설비투자:</strong> 영업현금흐름은 영업으로 실제 들어온 현금, 설비투자는 데이터센터·장비에 쓴 돈, 잉여현금흐름은 그 차이임. 2026 회계연도 영업현금흐름 319.8억 달러(약 42.25조 원), 설비투자 556.6억 달러(약 73.54조 원), 잉여현금흐름 -236.9억 달러(약 -31.29조 원)[3][5].</li>
-<li><strong>출처, 클라우드 인프라 점유율:</strong> 시너지 리서치 집계를 인용한 CRN 아시아, 2026년 11월 4일. 점유율은 정수 %로만 나옴. <a href="https://www.crnasia.com/news-network/2026/cloud-market-share-q3-google-cloud-gains-as-aws-loses-ground-anthropic-and-spacex-crack-into-top-10" rel="noopener" target="_blank">기사</a>. 시장 규모·증가율은 테크인사이츠(시너지 리서치), 2026년 10월 30일. <a href="https://techinsights.com/blog/global-cloud-market-q3-2026-growth" rel="noopener" target="_blank">자료</a></li>
-<li><strong>아마존 AWS:</strong> 아마존의 클라우드 사업 부문임. 2026년 7~9월 매출 460억 달러, 영업이익 178억 달러(약 23.52조 원). 영업이익률 38.7%는 작성자 계산. 아마존 실적 발표, 2026년 10월 29일. <a href="https://aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report" rel="noopener" target="_blank">원문</a></li>
-<li><strong>세일즈포스:</strong> 고객관리(CRM) 업무 소프트웨어를 인터넷으로 파는 미국 회사임. 2026년 10월 31일까지 3개월 매출 116.3억 달러, 영업이익 26.57억 달러(약 3.51조 원). 실적 발표(SEC 8-K), 2026년 12월 2일. <a href="https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000258/crm-q3fy27xexhibit991.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>SAP:</strong> 독일 업무 소프트웨어 회사임. 2026년 7~9월 소프트웨어 라이선스 1.47억 유로 + 유지보수 24.34억 유로 = 25.81억 유로. 회사 전체 매출 102.7억 유로(약 14.74조 원), +13%. SAP 분기 보고서(SEC 6-K), 2026년 10월 21일. <a href="https://www.sec.gov/Archives/edgar/data/0001000184/000110465926118617/tm2628113d1_ex99-1.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 2분기 실적 발표일:</strong> 오라클 공지, 2026년 12월 7일. 12월 14일 월요일 미국 장 마감 후 발표. <a href="https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 주가:</strong> 2026년 12월 4일 종가 97.52달러, 전날 107.69달러. 52주 범위 96.66~250.25달러. <a href="https://www.heygotrade.com/en/news/oracle-orcl-stock-news-december-7-2026/" rel="noopener" target="_blank">기사</a></li>
-<li><strong>출처, 신용도·연초 대비 주가:</strong> 스톡애널리시스, 2026년 12월 4일. 2025년 말 종가 194.91달러(약 25.8만 원) 대비 -50%, S&amp;P BBB-, 2031년 만기 채권 금리 8.47%, 5년 CDS 3.64% → 3.85%. <a href="https://stockanalysis.com/news/oracle-worst-year-since-2001-debt-costs-record/" rel="noopener" target="_blank">기사</a></li>
-<li><strong>출처, 오픈AI 계약:</strong> 모닝스타 2분기 실적 미리보기(2026년 12월, 날짜 미표기). 오픈AI가 OCI 용량을 3,000억 달러 넘게 계약, 2027년부터 공급 시작. <a href="https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries" rel="noopener" target="_blank">기사</a></li>
-<li><strong>출처, 직원 수:</strong> 연차보고서를 인용한 버딕트, 2026년 6월 23일. 약 14.1만 명, 1년 전 약 16.2만 명. <a href="https://www.verdict.co.uk/oracle-slashes-21000-jobs/" rel="noopener" target="_blank">기사</a></li>
-<li><strong>능력치 점수 기준(개인의견</strong><strong>, 2026년 12월 13일 개정</strong><strong>):</strong> 모든 카드 공통, 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금(차입금 − 현금·단기금융상품, 리스부채 제외) ÷ EBITDA(영업이익 + 감가상각비 + 무형자산 상각비) 순현금 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, EBITDA가 마이너스면 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출 증가율(직전 4분기 대비) 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 근거를 못 찾은 입력은 가운데 점수(20점 축 12, 10점 항목 6)로 매기고 근거는 추정. 총점 = 6칸 합(120점) × 100/120, 반올림. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
-<li><strong>이 카드의 축별 숫자(2026 회계연도</strong><strong>, 재무 안정성·성장 속도는 최근 4분기</strong><strong>):</strong> 성장성 12점: 매출 499.5억 달러(약 66.00조 원, 2023 회계연도) → 673.6억 달러(약 88.99조 원), 연평균 +10.5%[3]. 수익성 20점: 영업이익 206.1억 달러(약 27.22조 원) ÷ 매출 = 30.6%[2]. 재무 안정성 8점: 2026년 11월 말 순차입금 1,001.1억 달러(약 132.27조 원) = 차입금 1,348.5억 달러 − 현금 338.8억 달러 − 유가증권 8.5억 달러[24], 최근 4분기(2025년 12월~2026년 11월) EBITDA 388.7억 달러(약 51.35조 원) = 영업이익 257.5억 + 감가상각비·무형자산 상각비 131.2억 달러(2026 회계연도 값에서 2025년 6~11월을 빼고 2026년 6~11월을 더함, 작성자 계산)[2][3][24][25], 순차입금 ÷ EBITDA = 2.6배. 2026년 5월 말 기준으로는 3.3배(4점)였음. 최근 4분기 영업현금흐름 +512.8억 달러(약 67.75조 원)라 감점 없음[24]. 경쟁력 12점: 주력 사업인 클라우드 중 큰 쪽인 클라우드 인프라 세계 점유율 4% 2점[13] + 매출총이익률 65.8% 10점[9]. 리스크 14점: 영업적자 0번 10점(영업이익 2022 회계연도 109.3억, 2023 130.9억, 2024 153.5억, 2025 176.8억, 2026 206.1억 달러[3]) + 쏠림 정도 4점: 최대 사업 클라우드 50.5%(339.9억 달러(약 44.91조 원) ÷ 매출[2]), 10% 넘는 단일 고객 없음[2]. 성장 속도 16점: 최근 4분기(2025년 12월~2026년 11월) 매출 778.0억 달러(약 102.79조 원), 1년 전 4분기 610.2억 달러(약 80.62조 원) 대비 +27.5%[3][24]. 3~5월 분기 매출은 연간 매출에서 6~2월 누적 매출을 뺀 값. 2026-12-22 채점 기준 변경 반영(고마진 묶음): 쏠림은 최대 고객 비중만 봄: 10% 넘는 단일 고객 없음 → 10점(리스크 14→20), 제품·사업 비중은 점수에서 뺌. 합계 88점(120점 만점) × 100/120 → 73점.</li>
-<li><strong>출처, 2027 회계연도 2분기 실적(2026년 9~11월):</strong> 오라클 실적 발표, 2026년 12월 14일(PR Newswire 배포본). 사업별 매출·증가율, 영업이익, 순이익, RPO, 영업현금흐름·설비투자·잉여현금흐름, 11월 말 현금·차입금·부채·자본, 6개월 감가상각비·상각비, 이자비용, 3분기·연간 전망, 200억 달러(26.42조 원) 조달, 새 OCI 계약. <a href="https://www.tradingview.com/news/prnewswire:0a41fc5b3bd08:0-oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion/" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 2026 회계연도 2분기 실적:</strong> 오라클 실적 발표, 2025년 12월. 2025년 6~11월 감가상각비 30.6억 달러(약 4.04조 원), 무형자산 상각비 8.3억 달러(약 1.09조 원), 2025년 9~11월 영업이익 47.3억 달러(약 6.25조 원). <a href="https://investor.oracle.com/investor-news/news-details/2025/Oracle-Announces-Fiscal-Year-2026-Second-Quarter-Financial-Results/default.aspx" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-1"><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>), 1유로 = 1,435.4원(2026년 12월 9일, 이 채널 다른 카드와 같은 기준). 전 기간 같은 환율.</li>
+<li id="fn-2"><strong>출처, 2026 회계연도 연차보고서(10-K):</strong> 2026년 6월 22일 SEC 제출. <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/R4.htm" rel="noopener" target="_blank">손익계산서</a>(사업별 매출·비용·이자비용), <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/R2.htm" rel="noopener" target="_blank">재무상태표</a>(차입금·부채·자본·우선주), <a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/R12.htm" rel="noopener" target="_blank">주석 1</a>(10% 넘는 단일 고객 없음, RPO, 앰피어 매각 이익).</li>
+<li id="fn-3"><strong>출처, 연도별·분기별 숫자:</strong> SEC 재무 데이터(XBRL). 매출·영업이익·순이익·영업현금흐름·설비투자·자본, 2022~2026 회계연도(10-K)와 2025년 6월~2026년 8월 분기(10-Q, 2026년 9월 11일 제출이 최신). <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/Revenues.json" rel="noopener" target="_blank">매출</a>, <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json" rel="noopener" target="_blank">분기 매출</a>, <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/OperatingIncomeLoss.json" rel="noopener" target="_blank">영업이익</a></li>
+<li id="fn-4"><strong>출처, 2027 회계연도 1분기 실적(2026년 6~8월):</strong> 오라클 실적 발표, 2026년 9월 10일. 사업별 매출, OCI·SaaS 증가율, RPO, 영업현금흐름·설비투자·잉여현금흐름, 2분기 전망, 연간 매출 전망. <a href="https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-5"><strong>출처, 2026 회계연도 실적:</strong> 오라클 실적 발표, 2026년 6월 10일. 클라우드·OCI·SaaS 연간 매출과 증가율, 잉여현금흐름, 2027 회계연도 자금 조달 계획. <a href="https://www.oracle.com/news/announcement/q4fy26-earnings-release-2026-06-10/" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-6"><strong>OCI(Oracle Cloud Infrastructure):</strong> AI 학습·추론에 쓰는 서버와 저장공간을 빌려주는 오라클의 클라우드 인프라 사업임.</li>
+<li id="fn-7"><strong>SaaS:</strong> 회계·인사·공급망 관리 같은 업무 프로그램을 설치하지 않고 인터넷으로 빌려 쓰는 방식임.</li>
+<li id="fn-8"><strong>RPO(남은 계약 금액):</strong> 이미 계약했지만 아직 매출로 잡히지 않은 금액임. 2026년 5월 말 6,380억 달러 중 약 12%가 12개월 안에 매출이 될 예정<a class="fnref" href="#fn-2">[2]</a>.</li>
+<li id="fn-9"><strong>매출총이익률:</strong> 매출에서 제품·서비스 원가를 빼고 남은 돈의 비율임. 오라클은 매출총이익을 따로 공시하지 않음. 매출 673.6억 달러에서 클라우드·소프트웨어 비용 176.0억, 하드웨어 비용 8.7억, 서비스 비용 45.6억 달러를 뺀 443.4억 달러(약 58.58조 원) ÷ 매출 = 65.8%, 작성자 계산. 회사가 따로 적는 무형자산 상각비는 제외<a class="fnref" href="#fn-2">[2]</a>.</li>
+<li id="fn-10"><strong>영업이익·영업이익률:</strong> 매출에서 원가와 연구개발비·판매관리비 같은 영업비용을 뺀 돈이 영업이익, 이를 매출로 나눈 값이 영업이익률임. 2026 회계연도 순이익에는 반도체 회사 앰피어 매각 이익 27억 달러(약 3.57조 원)가 포함됨<a class="fnref" href="#fn-2">[2]</a>.</li>
+<li id="fn-11"><strong>부채비율:</strong> 부채총계 ÷ 자본총계(비지배지분 포함). 2026년 5월 말 부채 2,187.0억 달러(약 288.95조 원, 부채·자본 합계 2,617.6억 달러에서 자본을 뺀 값), 자본 430.6억 달러(약 56.89조 원)<a class="fnref" href="#fn-2">[2]</a>. 2026년 8월 말에는 자본 672.0억 달러(약 88.78조 원)로 늘어 부채비율 351%<a class="fnref" href="#fn-3">[3]</a>. 2026년 11월 말에는 부채 2,578.7억 달러(약 340.70조 원), 자본 817.1억 달러(약 107.96조 원)로 부채비율 316%<a class="fnref" href="#fn-24">[24]</a>.</li>
+<li id="fn-12"><strong>영업현금흐름·잉여현금흐름·설비투자:</strong> 영업현금흐름은 영업으로 실제 들어온 현금, 설비투자는 데이터센터·장비에 쓴 돈, 잉여현금흐름은 그 차이임. 2026 회계연도 영업현금흐름 319.8억 달러(약 42.25조 원), 설비투자 556.6억 달러(약 73.54조 원), 잉여현금흐름 -236.9억 달러(약 -31.29조 원)<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-5">[5]</a>.</li>
+<li id="fn-13"><strong>출처, 클라우드 인프라 점유율:</strong> 시너지 리서치 집계를 인용한 CRN 아시아, 2026년 11월 4일. 점유율은 정수 %로만 나옴. <a href="https://www.crnasia.com/news-network/2026/cloud-market-share-q3-google-cloud-gains-as-aws-loses-ground-anthropic-and-spacex-crack-into-top-10" rel="noopener" target="_blank">기사</a>. 시장 규모·증가율은 테크인사이츠(시너지 리서치), 2026년 10월 30일. <a href="https://techinsights.com/blog/global-cloud-market-q3-2026-growth" rel="noopener" target="_blank">자료</a></li>
+<li id="fn-14"><strong>아마존 AWS:</strong> 아마존의 클라우드 사업 부문임. 2026년 7~9월 매출 460억 달러, 영업이익 178억 달러(약 23.52조 원). 영업이익률 38.7%는 작성자 계산. 아마존 실적 발표, 2026년 10월 29일. <a href="https://aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-15"><strong>세일즈포스:</strong> 고객관리(CRM) 업무 소프트웨어를 인터넷으로 파는 미국 회사임. 2026년 10월 31일까지 3개월 매출 116.3억 달러, 영업이익 26.57억 달러(약 3.51조 원). 실적 발표(SEC 8-K), 2026년 12월 2일. <a href="https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000258/crm-q3fy27xexhibit991.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-16"><strong>SAP:</strong> 독일 업무 소프트웨어 회사임. 2026년 7~9월 소프트웨어 라이선스 1.47억 유로 + 유지보수 24.34억 유로 = 25.81억 유로. 회사 전체 매출 102.7억 유로(약 14.74조 원), +13%. SAP 분기 보고서(SEC 6-K), 2026년 10월 21일. <a href="https://www.sec.gov/Archives/edgar/data/0001000184/000110465926118617/tm2628113d1_ex99-1.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-17"><strong>출처, 2분기 실적 발표일:</strong> 오라클 공지, 2026년 12월 7일. 12월 14일 월요일 미국 장 마감 후 발표. <a href="https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-18"><strong>출처, 주가:</strong> 2026년 12월 4일 종가 97.52달러, 전날 107.69달러. 52주 범위 96.66~250.25달러. <a href="https://www.heygotrade.com/en/news/oracle-orcl-stock-news-december-7-2026/" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-19"><strong>출처, 신용도·연초 대비 주가:</strong> 스톡애널리시스, 2026년 12월 4일. 2025년 말 종가 194.91달러(약 25.8만 원) 대비 -50%, S&amp;P BBB-, 2031년 만기 채권 금리 8.47%, 5년 CDS 3.64% → 3.85%. <a href="https://stockanalysis.com/news/oracle-worst-year-since-2001-debt-costs-record/" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-20"><strong>출처, 오픈AI 계약:</strong> 모닝스타 2분기 실적 미리보기(2026년 12월, 날짜 미표기). 오픈AI가 OCI 용량을 3,000억 달러 넘게 계약, 2027년부터 공급 시작. <a href="https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-21"><strong>출처, 직원 수:</strong> 연차보고서를 인용한 버딕트, 2026년 6월 23일. 약 14.1만 명, 1년 전 약 16.2만 명. <a href="https://www.verdict.co.uk/oracle-slashes-21000-jobs/" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-22"><strong>능력치 점수 기준(개인의견</strong><strong>, 2026년 12월 13일 개정</strong><strong>):</strong> 모든 카드 공통, 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금(차입금 − 현금·단기금융상품, 리스부채 제외) ÷ EBITDA(영업이익 + 감가상각비 + 무형자산 상각비) 순현금 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, EBITDA가 마이너스면 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출 증가율(직전 4분기 대비) 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 근거를 못 찾은 입력은 가운데 점수(20점 축 12, 10점 항목 6)로 매기고 근거는 추정. 총점 = 6칸 합(120점) × 100/120, 반올림. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
+<li id="fn-23"><strong>이 카드의 축별 숫자(2026 회계연도</strong><strong>, 재무 안정성·성장 속도는 최근 4분기</strong><strong>):</strong> 성장성 12점: 매출 499.5억 달러(약 66.00조 원, 2023 회계연도) → 673.6억 달러(약 88.99조 원), 연평균 +10.5%<a class="fnref" href="#fn-3">[3]</a>. 수익성 20점: 영업이익 206.1억 달러(약 27.22조 원) ÷ 매출 = 30.6%<a class="fnref" href="#fn-2">[2]</a>. 재무 안정성 8점: 2026년 11월 말 순차입금 1,001.1억 달러(약 132.27조 원) = 차입금 1,348.5억 달러 − 현금 338.8억 달러 − 유가증권 8.5억 달러<a class="fnref" href="#fn-24">[24]</a>, 최근 4분기(2025년 12월~2026년 11월) EBITDA 388.7억 달러(약 51.35조 원) = 영업이익 257.5억 + 감가상각비·무형자산 상각비 131.2억 달러(2026 회계연도 값에서 2025년 6~11월을 빼고 2026년 6~11월을 더함, 작성자 계산)<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-24">[24]</a><a class="fnref" href="#fn-25">[25]</a>, 순차입금 ÷ EBITDA = 2.6배. 2026년 5월 말 기준으로는 3.3배(4점)였음. 최근 4분기 영업현금흐름 +512.8억 달러(약 67.75조 원)라 감점 없음<a class="fnref" href="#fn-24">[24]</a>. 경쟁력 12점: 주력 사업인 클라우드 중 큰 쪽인 클라우드 인프라 세계 점유율 4% 2점<a class="fnref" href="#fn-13">[13]</a> + 매출총이익률 65.8% 10점<a class="fnref" href="#fn-9">[9]</a>. 리스크 14점: 영업적자 0번 10점(영업이익 2022 회계연도 109.3억, 2023 130.9억, 2024 153.5억, 2025 176.8억, 2026 206.1억 달러<a class="fnref" href="#fn-3">[3]</a>) + 쏠림 정도 4점: 최대 사업 클라우드 50.5%(339.9억 달러(약 44.91조 원) ÷ 매출<a class="fnref" href="#fn-2">[2]</a>), 10% 넘는 단일 고객 없음<a class="fnref" href="#fn-2">[2]</a>. 성장 속도 16점: 최근 4분기(2025년 12월~2026년 11월) 매출 778.0억 달러(약 102.79조 원), 1년 전 4분기 610.2억 달러(약 80.62조 원) 대비 +27.5%<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-24">[24]</a>. 3~5월 분기 매출은 연간 매출에서 6~2월 누적 매출을 뺀 값. 2026-12-22 채점 기준 변경 반영(고마진 묶음): 쏠림은 최대 고객 비중만 봄: 10% 넘는 단일 고객 없음 → 10점(리스크 14→20), 제품·사업 비중은 점수에서 뺌. 합계 88점(120점 만점) × 100/120 → 73점.</li>
+<li id="fn-24"><strong>출처, 2027 회계연도 2분기 실적(2026년 9~11월):</strong> 오라클 실적 발표, 2026년 12월 14일(PR Newswire 배포본). 사업별 매출·증가율, 영업이익, 순이익, RPO, 영업현금흐름·설비투자·잉여현금흐름, 11월 말 현금·차입금·부채·자본, 6개월 감가상각비·상각비, 이자비용, 3분기·연간 전망, 200억 달러(26.42조 원) 조달, 새 OCI 계약. <a href="https://www.tradingview.com/news/prnewswire:0a41fc5b3bd08:0-oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion/" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-25"><strong>출처, 2026 회계연도 2분기 실적:</strong> 오라클 실적 발표, 2025년 12월. 2025년 6~11월 감가상각비 30.6억 달러(약 4.04조 원), 무형자산 상각비 8.3억 달러(약 1.09조 원), 2025년 9~11월 영업이익 47.3억 달러(약 6.25조 원). <a href="https://investor.oracle.com/investor-news/news-details/2025/Oracle-Announces-Fiscal-Year-2026-Second-Quarter-Financial-Results/default.aspx" rel="noopener" target="_blank">원문</a></li>
 </ol>
-<h2>찾지 못한 근거</h2>
+</section><h2>찾지 못한 근거</h2>
 <ul>
-<li><strong>매출총이익률:</strong> 오라클은 공시하지 않음. 손익계산서 비용 항목으로 작성자가 계산했음[9].</li>
+<li><strong>매출총이익률:</strong> 오라클은 공시하지 않음. 손익계산서 비용 항목으로 작성자가 계산했음<a class="fnref" href="#fn-9">[9]</a>.</li>
 <li><strong>OCI 이익률:</strong> 회사가 사업별 이익을 따로 밝히지 않아 OCI가 얼마나 남기는지 알 수 없음.</li>
-<li><strong>오픈AI 계약 비중:</strong> RPO 가운데 오픈AI 몫은 회사가 밝히지 않았음. 3,000억 달러 넘는 계약은 기사 기준이고, 비중은 작성자 계산임[20].</li>
-<li><strong>클라우드 점유율:</strong> 오라클 공시가 아니라 조사기관 집계를 인용한 기사이고, 정수 %로만 나옴[13].</li>
-<li><strong>최근 주가:</strong> 12월 10~11일 종가는 찾지 못해 12월 4일 종가를 썼음[18].</li>
-<li><strong>유로 환율:</strong> 원문을 다시 확인하지 못해 이 채널 다른 카드와 같은 1,435.4원(12월 9일)을 썼음[1].</li>
-<li><strong>직원 수:</strong> 연차보고서 원문이 아니라 이를 인용한 기사 기준임[21].</li>
-<li><strong>2027 회계연도 2분기 실적:</strong> 분기보고서(10-Q)는 아직 보지 못해 실적 발표 기준임. 최근 4분기 영업이익과 상각비는 발표된 값을 더하고 빼서 작성자가 계산했음[24][25].</li>
+<li><strong>오픈AI 계약 비중:</strong> RPO 가운데 오픈AI 몫은 회사가 밝히지 않았음. 3,000억 달러 넘는 계약은 기사 기준이고, 비중은 작성자 계산임<a class="fnref" href="#fn-20">[20]</a>.</li>
+<li><strong>클라우드 점유율:</strong> 오라클 공시가 아니라 조사기관 집계를 인용한 기사이고, 정수 %로만 나옴<a class="fnref" href="#fn-13">[13]</a>.</li>
+<li><strong>최근 주가:</strong> 12월 10~11일 종가는 찾지 못해 12월 4일 종가를 썼음<a class="fnref" href="#fn-18">[18]</a>.</li>
+<li><strong>유로 환율:</strong> 원문을 다시 확인하지 못해 이 채널 다른 카드와 같은 1,435.4원(12월 9일)을 썼음<a class="fnref" href="#fn-1">[1]</a>.</li>
+<li><strong>직원 수:</strong> 연차보고서 원문이 아니라 이를 인용한 기사 기준임<a class="fnref" href="#fn-21">[21]</a>.</li>
+<li><strong>2027 회계연도 2분기 실적:</strong> 분기보고서(10-Q)는 아직 보지 못해 실적 발표 기준임. 최근 4분기 영업이익과 상각비는 발표된 값을 더하고 빼서 작성자가 계산했음<a class="fnref" href="#fn-24">[24]</a><a class="fnref" href="#fn-25">[25]</a>.</li>
 </ul>
 
 </article>
+<aside class="fnbox" aria-label="주석"><div class="fnin"></div></aside>
 </main>
 <footer class="site"><div class="wrap">
  <p class="notice"><strong>투자 권유 아님</strong> · 점수는 <a href="../criteria.html">정해 둔 기준</a>에 따른 개인 의견이고, 숫자는 틀리거나 지난 것일 수 있음. 투자 판단과 책임은 본인에게 있음.</p>
  <p class="small">갱신 2026년 12월 23일</p>
 </div></footer>
+<script id="cardnotes-js">
+(function(){
+var sec=document.getElementById('notes'),box=document.querySelector('.fnbox'),main=document.querySelector('main.card');if(!sec||!box||!main)return;
+var ph=document.createComment('notes'),inn=box.querySelector('.fnin'),mq=window.matchMedia('(min-width:1200px)');
+sec.parentNode.insertBefore(ph,sec);
+function place(){if(mq.matches){if(sec.parentNode!==inn){inn.appendChild(sec);main.classList.add('fnwide');}}else{if(sec.parentNode!==ph.parentNode){ph.parentNode.insertBefore(sec,ph.nextSibling);main.classList.remove('fnwide');}}}
+place();if(mq.addEventListener)mq.addEventListener('change',place);else mq.addListener(place);
+var t;document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.fnref');if(!a)return;var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;
+ ev.preventDefault();[].forEach.call(sec.querySelectorAll('li.hl'),function(x){x.classList.remove('hl');});li.classList.add('hl');
+ if(mq.matches){inn.scrollTo({top:li.offsetTop-inn.offsetTop-8,behavior:'smooth'});}else{li.scrollIntoView({behavior:'smooth',block:'center'});}
+ clearTimeout(t);t=setTimeout(function(){li.classList.remove('hl');},2400);});
+})();
+</script>
+<!--cardnotes-->
 </body>
 </html>

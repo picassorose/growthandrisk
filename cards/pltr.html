@@ -8,6 +8,23 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css?v=56c5eea8">
+<style id="cardnotes-css">
+.doc .fnref{color:inherit;text-decoration:none;font-variant-numeric:tabular-nums}
+.doc .fnref:hover{color:var(--acc);text-decoration:underline}
+.notes li.hl{background:var(--cell);box-shadow:inset 3px 0 0 var(--acc);transition:background .3s}
+.fnbox{display:none}
+@media(min-width:1200px){
+ main.card.fnwide{max-width:1240px;display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:40px;align-items:stretch}
+ main.card.fnwide>*{grid-column:1}
+ main.card.fnwide>.fnbox{display:block;grid-column:2;grid-row:1/span 20}
+ .fnbox .fnin{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px;margin-top:24px;font-size:13px;line-height:1.55}
+ .fnbox h2{font-size:15px;margin:0 0 6px;padding:0;border:0;font-weight:800}
+ .fnbox p{font-size:12px;color:var(--mut);margin:0 0 6px}
+ .fnbox ol,.fnbox ul{margin:0;padding-left:18px}
+ .fnbox li{margin:0 0 8px;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}
+ .fnbox a{color:var(--acc)}
+}
+</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -19,12 +36,12 @@
 <article class="doc">
 <h1>팔란티어 기업분석</h1>
 <p>업데이트: 2026-12-13</p>
-<p>정부와 기업에 데이터 분석·AI 소프트웨어를 파는 미국 회사임. 2025년 매출이 1년 새 56% 늘었고, 영업이익률은 31.6%임[4].</p>
+<p>정부와 기업에 데이터 분석·AI 소프트웨어를 파는 미국 회사임. 2025년 매출이 1년 새 56% 늘었고, 영업이익률은 31.6%임<a class="fnref" href="#fn-4">[4]</a>.</p>
 <ul>
 <li><strong>분류:</strong> 미국 · 나스닥 PLTR</li>
-<li><strong>결산 기간:</strong> 1월~12월 (달력과 같음)[7]</li>
-<li><strong>금액:</strong> 달러 (원화) · 1달러 = 1,321.2원 (12월 10일 기준)[1]</li>
-<li><strong>숫자 기준:</strong> SEC 실적 발표문·보고서[2][3][4][5][6][7][8] · 최근 2026년 7~9월(3분기), 다음 2027년 2월 초 예상</li>
+<li><strong>결산 기간:</strong> 1월~12월 (달력과 같음)<a class="fnref" href="#fn-7">[7]</a></li>
+<li><strong>금액:</strong> 달러 (원화) · 1달러 = 1,321.2원 (12월 10일 기준)<a class="fnref" href="#fn-1">[1]</a></li>
+<li><strong>숫자 기준:</strong> SEC 실적 발표문·보고서<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-6">[6]</a><a class="fnref" href="#fn-7">[7]</a><a class="fnref" href="#fn-8">[8]</a> · 최근 2026년 7~9월(3분기), 다음 2027년 2월 초 예상</li>
 <li><strong>읽는 법:</strong> [숫자] = 주석 번호</li>
 </ul>
 <h2>이번에 달라진 점</h2>
@@ -32,30 +49,30 @@
 <li>채점 기준 변경(2026-12-22): 87점 → 92점. 쏠림을 최대 고객 비중만으로 봄(큰 단일 고객 없음 → 10점)</li>
 </ul>
 <h2>1. 팔란티어는,</h2>
-<p>흩어진 데이터를 한곳에 모아 분석하고, 그 결과로 AI가 현장 결정을 돕게 하는 소프트웨어를 만듦. 정부·군대용은 고담[10], 기업용은 파운드리[9]와 AIP[9]임. 2026년 7~9월에는 처음으로 미국 기업 매출이 미국 정부 매출을 넘었음[2][21].</p>
+<p>흩어진 데이터를 한곳에 모아 분석하고, 그 결과로 AI가 현장 결정을 돕게 하는 소프트웨어를 만듦. 정부·군대용은 고담<a class="fnref" href="#fn-10">[10]</a>, 기업용은 파운드리<a class="fnref" href="#fn-9">[9]</a>와 AIP<a class="fnref" href="#fn-9">[9]</a>임. 2026년 7~9월에는 처음으로 미국 기업 매출이 미국 정부 매출을 넘었음<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-21">[21]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>2025년</th><th>숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>매출</td><td>44.8억 달러 (약 5.91조 원), 1년 새 +56%[4]</td></tr>
-<tr><td>영업이익[12]</td><td>14.1억 달러 (약 1.87조 원)[4]</td></tr>
-<tr><td>순이익</td><td>16.3억 달러 (약 2.15조 원)[4]</td></tr>
-<tr><td>고객 수</td><td>954곳 (2025년 12월 31일)[7]</td></tr>
-<tr><td>직원</td><td>4,429명 (2025년 12월 31일)[7]</td></tr>
-<tr><td>시가총액</td><td>약 4,104억 달러 (약 542.2조 원, 2026년 12월 8일 기사)[18]</td></tr>
+<tr><td>매출</td><td>44.8억 달러 (약 5.91조 원), 1년 새 +56%<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>영업이익<a class="fnref" href="#fn-12">[12]</a></td><td>14.1억 달러 (약 1.87조 원)<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>순이익</td><td>16.3억 달러 (약 2.15조 원)<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>고객 수</td><td>954곳 (2025년 12월 31일)<a class="fnref" href="#fn-7">[7]</a></td></tr>
+<tr><td>직원</td><td>4,429명 (2025년 12월 31일)<a class="fnref" href="#fn-7">[7]</a></td></tr>
+<tr><td>시가총액</td><td>약 4,104억 달러 (약 542.2조 원, 2026년 12월 8일 기사)<a class="fnref" href="#fn-18">[18]</a></td></tr>
 </tbody>
 </table></div>
 <h2>2. 어떻게 돈을 벌까</h2>
-<p>정부와 기업에 소프트웨어 사용권과 설치·운영 지원을 판매함. 2025년 매출의 54%가 정부, 46%가 기업이고, 74%가 미국에서 나옴[7].</p>
+<p>정부와 기업에 소프트웨어 사용권과 설치·운영 지원을 판매함. 2025년 매출의 54%가 정부, 46%가 기업이고, 74%가 미국에서 나옴<a class="fnref" href="#fn-7">[7]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>사업</th><th>무엇을 파나</th><th>2025년 매출 비중</th><th>2026년 7~9월 미국 매출 · 1년 증가율</th></tr>
 </thead>
 <tbody>
-<tr><td>정부</td><td>국방·정보기관·행정기관용 고담[10], 국방 AI 메이븐[10], 데이터 통합</td><td>54% (약 24.2억 달러, 3.19조 원, 작성자 계산)[7]</td><td>미국 정부 9.5억 달러 (1.26조 원) · +96%[2]</td></tr>
-<tr><td>상업(기업)</td><td>제조·금융·의료 기업용 파운드리[9]·AIP[9]</td><td>46% (약 20.6억 달러, 2.72조 원, 작성자 계산)[7]</td><td>미국 기업 9.8억 달러 (1.30조 원) · +148%[2]</td></tr>
-<tr><td>회사 전체</td><td></td><td>100% (44.8억 달러, 5.91조 원)[4]</td><td>전체 23.1억 달러 (3.06조 원) · +96%. 미국 밖 약 3.8억 달러 (4,968억 원, 작성자 계산)[2]</td></tr>
+<tr><td>정부</td><td>국방·정보기관·행정기관용 고담<a class="fnref" href="#fn-10">[10]</a>, 국방 AI 메이븐<a class="fnref" href="#fn-10">[10]</a>, 데이터 통합</td><td>54% (약 24.2억 달러, 3.19조 원, 작성자 계산)<a class="fnref" href="#fn-7">[7]</a></td><td>미국 정부 9.5억 달러 (1.26조 원) · +96%<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>상업(기업)</td><td>제조·금융·의료 기업용 파운드리<a class="fnref" href="#fn-9">[9]</a>·AIP<a class="fnref" href="#fn-9">[9]</a></td><td>46% (약 20.6억 달러, 2.72조 원, 작성자 계산)<a class="fnref" href="#fn-7">[7]</a></td><td>미국 기업 9.8억 달러 (1.30조 원) · +148%<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>회사 전체</td><td></td><td>100% (44.8억 달러, 5.91조 원)<a class="fnref" href="#fn-4">[4]</a></td><td>전체 23.1억 달러 (3.06조 원) · +96%. 미국 밖 약 3.8억 달러 (4,968억 원, 작성자 계산)<a class="fnref" href="#fn-2">[2]</a></td></tr>
 </tbody>
 </table></div>
 <div class="tbl"><table>
@@ -63,11 +80,11 @@
 <tr><th>항목</th><th>숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>매출총이익률[11]</td><td>2025년 82.4% (매출총이익 36.9억 달러, 4.87조 원)[4]</td></tr>
-<tr><td>큰 고객 비중</td><td>상위 3개 고객이 매출의 16% (2025년). 10%를 넘는 단일 고객 없음 (2026년 1~9월)[7][8]</td></tr>
-<tr><td>상위 20개 고객</td><td>1곳당 평균 연 매출 9,390만 달러 (1,241억 원, 2025년)[7]</td></tr>
-<tr><td>앞으로 받을 계약</td><td>미국 기업 남은 계약 금액(RDV[23]) 65.2억 달러 (8.61조 원), 1년 새 +79% (2026년 9월 말)[2]</td></tr>
-<tr><td>배당</td><td>없음[4]</td></tr>
+<tr><td>매출총이익률<a class="fnref" href="#fn-11">[11]</a></td><td>2025년 82.4% (매출총이익 36.9억 달러, 4.87조 원)<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>큰 고객 비중</td><td>상위 3개 고객이 매출의 16% (2025년). 10%를 넘는 단일 고객 없음 (2026년 1~9월)<a class="fnref" href="#fn-7">[7]</a><a class="fnref" href="#fn-8">[8]</a></td></tr>
+<tr><td>상위 20개 고객</td><td>1곳당 평균 연 매출 9,390만 달러 (1,241억 원, 2025년)<a class="fnref" href="#fn-7">[7]</a></td></tr>
+<tr><td>앞으로 받을 계약</td><td>미국 기업 남은 계약 금액(RDV<a class="fnref" href="#fn-23">[23]</a>) 65.2억 달러 (8.61조 원), 1년 새 +79% (2026년 9월 말)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>배당</td><td>없음<a class="fnref" href="#fn-4">[4]</a></td></tr>
 </tbody>
 </table></div>
 <h2>3. 성적표 : 92점</h2><p class="crit"><a href="../criteria.html">채점 기준 보기 →</a><a class="cmpl" href="../compare.html?a=pltr">다른 회사와 비교 →</a></p>
@@ -85,9 +102,9 @@
 <tr><td>성장 속도</td><td>20</td><td>공시</td></tr>
 </tbody>
 </table></div>
-<figure class="chart"><svg viewBox="0 0 760 580" role="img" aria-label="매출은 4년 새 2.9배, 영업이익률은 2025년 31.6%로 5년 중 가장 높음" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">매출은 4년 새 2.9배, 영업이익률은 2025년 31.6%로 5년 중 가장 높음</text><text data-claude-text-id="sub" x="40" y="50" fill="var(--cds-text-secondary)">회계연도 = 1~12월 · 2021·2022년은 영업적자</text><text data-claude-text-id="p1" x="40" y="80" font-size="13" fill="var(--cds-text-primary)">매출 (억 달러)</text><line x1="80" x2="740" y1="210" y2="210" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="revenue"><g><rect x="114" y="172.09608938547487" width="64" height="37.90391061452514" fill="var(--cds-chart-muted)"><title>2021년 매출 15.4억 달러</title></rect><text x="146" y="166.09608938547487" text-anchor="middle" fill="var(--cds-text-primary)">15.4</text><text x="146" y="228" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="163.1486033519553" width="64" height="46.85139664804469" fill="var(--cds-chart-muted)"><title>2022년 매출 19.1억 달러</title></rect><text x="278" y="157.1486033519553" text-anchor="middle" fill="var(--cds-text-primary)">19.1</text><text x="278" y="228" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="155.3072625698324" width="64" height="54.6927374301676" fill="var(--cds-chart-muted)"><title>2023년 매출 22.3억 달러</title></rect><text x="410" y="149.3072625698324" text-anchor="middle" fill="var(--cds-text-primary)">22.3</text><text x="410" y="228" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="139.5508379888268" width="64" height="70.44916201117319" fill="var(--cds-chart-muted)"><title>2024년 매출 28.7억 달러</title></rect><text x="542" y="133.5508379888268" text-anchor="middle" fill="var(--cds-text-primary)">28.7</text><text x="542" y="228" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="100" width="64" height="110" fill="var(--cds-chart-categorical-1)"><title>2025년 매출 44.8억 달러</title></rect><text x="674" y="94" text-anchor="middle" fill="var(--cds-text-primary)">44.8</text><text x="674" y="228" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g><text data-claude-text-id="p2" x="40" y="250" font-size="13" fill="var(--cds-text-primary)">영업이익률 (%)</text><line x1="80" x2="740" y1="335" y2="335" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="op-margin"><g><rect x="114" y="335" width="64" height="55.9727626459144" fill="var(--cds-chart-muted)"><title>2021년 영업이익률 -26.7%</title></rect><text x="146" y="405.9727626459144" text-anchor="middle" fill="var(--cds-text-primary)">-26.7%</text></g><g><rect x="246" y="335" width="64" height="17.738719832109133" fill="var(--cds-chart-muted)"><title>2022년 영업이익률 -8.4%</title></rect><text x="278" y="367.73871983210915" text-anchor="middle" fill="var(--cds-text-primary)">-8.4%</text></g><g><rect x="378" y="323.6741573033708" width="64" height="11.325842696629215" fill="var(--cds-chart-muted)"><title>2023년 영업이익률 5.4%</title></rect><text x="410" y="317.6741573033708" text-anchor="middle" fill="var(--cds-text-primary)">5.4%</text></g><g><rect x="510" y="312.2854152128402" width="64" height="22.714584787159804" fill="var(--cds-chart-muted)"><title>2024년 영업이익률 10.8%</title></rect><text x="542" y="306.2854152128402" text-anchor="middle" fill="var(--cds-text-primary)">10.8%</text></g><g><rect x="642" y="268.64469273743015" width="64" height="66.35530726256984" fill="var(--cds-chart-categorical-1)"><title>2025년 영업이익률 31.6%</title></rect><text x="674" y="262.64469273743015" text-anchor="middle" fill="var(--cds-text-primary)">31.6%</text></g></g><text data-claude-text-id="p3" x="40" y="420" font-size="13" fill="var(--cds-text-primary)">순이익 (억 달러)</text><line x1="80" x2="740" y1="505" y2="505" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="net-income"><g><rect x="114" y="505" width="64" height="22.880000000000003" fill="var(--cds-chart-muted)"><title>2021년 순이익 -5.2억 달러</title></rect><text x="146" y="542.88" text-anchor="middle" fill="var(--cds-text-primary)">-5.2</text><text x="146" y="568" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="505" width="64" height="16.456000000000003" fill="var(--cds-chart-muted)"><title>2022년 순이익 -3.7억 달러</title></rect><text x="278" y="536.456" text-anchor="middle" fill="var(--cds-text-primary)">-3.7</text><text x="278" y="568" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="495.76" width="64" height="9.240000000000002" fill="var(--cds-chart-muted)"><title>2023년 순이익 2.1억 달러</title></rect><text x="410" y="489.76" text-anchor="middle" fill="var(--cds-text-primary)">2.1</text><text x="410" y="568" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="484.672" width="64" height="20.328000000000003" fill="var(--cds-chart-muted)"><title>2024년 순이익 4.6억 달러</title></rect><text x="542" y="478.672" text-anchor="middle" fill="var(--cds-text-primary)">4.6</text><text x="542" y="568" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="433.5" width="64" height="71.5" fill="var(--cds-chart-categorical-1)"><title>2025년 순이익 16.3억 달러</title></rect><text x="674" y="427.5" text-anchor="middle" fill="var(--cds-text-primary)">16.3</text><text x="674" y="568" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g></svg><figcaption>SEC 실적 발표문[4][5][6] · 2021~2025년 · 억 달러, % · 영업이익률 = 영업이익 ÷ 매출 · 순이익은 지배주주 몫</figcaption></figure>
-<p>2021·2022년은 영업적자였고, 2023년부터 흑자로 돌아섰음[5][6]. 2025년은 순이익(16.3억 달러)이 영업이익(14.1억 달러)보다 큼[4].</p>
-<p>2026년 분기별[2][3] · 2026년 10~12월(4분기) 회사 전망 매출 약 26.5억 달러 (3.50조 원)</p>
+<figure class="chart"><svg viewBox="0 0 760 580" role="img" aria-label="매출은 4년 새 2.9배, 영업이익률은 2025년 31.6%로 5년 중 가장 높음" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">매출은 4년 새 2.9배, 영업이익률은 2025년 31.6%로 5년 중 가장 높음</text><text data-claude-text-id="sub" x="40" y="50" fill="var(--cds-text-secondary)">회계연도 = 1~12월 · 2021·2022년은 영업적자</text><text data-claude-text-id="p1" x="40" y="80" font-size="13" fill="var(--cds-text-primary)">매출 (억 달러)</text><line x1="80" x2="740" y1="210" y2="210" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="revenue"><g><rect x="114" y="172.09608938547487" width="64" height="37.90391061452514" fill="var(--cds-chart-muted)"><title>2021년 매출 15.4억 달러</title></rect><text x="146" y="166.09608938547487" text-anchor="middle" fill="var(--cds-text-primary)">15.4</text><text x="146" y="228" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="163.1486033519553" width="64" height="46.85139664804469" fill="var(--cds-chart-muted)"><title>2022년 매출 19.1억 달러</title></rect><text x="278" y="157.1486033519553" text-anchor="middle" fill="var(--cds-text-primary)">19.1</text><text x="278" y="228" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="155.3072625698324" width="64" height="54.6927374301676" fill="var(--cds-chart-muted)"><title>2023년 매출 22.3억 달러</title></rect><text x="410" y="149.3072625698324" text-anchor="middle" fill="var(--cds-text-primary)">22.3</text><text x="410" y="228" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="139.5508379888268" width="64" height="70.44916201117319" fill="var(--cds-chart-muted)"><title>2024년 매출 28.7억 달러</title></rect><text x="542" y="133.5508379888268" text-anchor="middle" fill="var(--cds-text-primary)">28.7</text><text x="542" y="228" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="100" width="64" height="110" fill="var(--cds-chart-categorical-1)"><title>2025년 매출 44.8억 달러</title></rect><text x="674" y="94" text-anchor="middle" fill="var(--cds-text-primary)">44.8</text><text x="674" y="228" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g><text data-claude-text-id="p2" x="40" y="250" font-size="13" fill="var(--cds-text-primary)">영업이익률 (%)</text><line x1="80" x2="740" y1="335" y2="335" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="op-margin"><g><rect x="114" y="335" width="64" height="55.9727626459144" fill="var(--cds-chart-muted)"><title>2021년 영업이익률 -26.7%</title></rect><text x="146" y="405.9727626459144" text-anchor="middle" fill="var(--cds-text-primary)">-26.7%</text></g><g><rect x="246" y="335" width="64" height="17.738719832109133" fill="var(--cds-chart-muted)"><title>2022년 영업이익률 -8.4%</title></rect><text x="278" y="367.73871983210915" text-anchor="middle" fill="var(--cds-text-primary)">-8.4%</text></g><g><rect x="378" y="323.6741573033708" width="64" height="11.325842696629215" fill="var(--cds-chart-muted)"><title>2023년 영업이익률 5.4%</title></rect><text x="410" y="317.6741573033708" text-anchor="middle" fill="var(--cds-text-primary)">5.4%</text></g><g><rect x="510" y="312.2854152128402" width="64" height="22.714584787159804" fill="var(--cds-chart-muted)"><title>2024년 영업이익률 10.8%</title></rect><text x="542" y="306.2854152128402" text-anchor="middle" fill="var(--cds-text-primary)">10.8%</text></g><g><rect x="642" y="268.64469273743015" width="64" height="66.35530726256984" fill="var(--cds-chart-categorical-1)"><title>2025년 영업이익률 31.6%</title></rect><text x="674" y="262.64469273743015" text-anchor="middle" fill="var(--cds-text-primary)">31.6%</text></g></g><text data-claude-text-id="p3" x="40" y="420" font-size="13" fill="var(--cds-text-primary)">순이익 (억 달러)</text><line x1="80" x2="740" y1="505" y2="505" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="net-income"><g><rect x="114" y="505" width="64" height="22.880000000000003" fill="var(--cds-chart-muted)"><title>2021년 순이익 -5.2억 달러</title></rect><text x="146" y="542.88" text-anchor="middle" fill="var(--cds-text-primary)">-5.2</text><text x="146" y="568" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="505" width="64" height="16.456000000000003" fill="var(--cds-chart-muted)"><title>2022년 순이익 -3.7억 달러</title></rect><text x="278" y="536.456" text-anchor="middle" fill="var(--cds-text-primary)">-3.7</text><text x="278" y="568" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="495.76" width="64" height="9.240000000000002" fill="var(--cds-chart-muted)"><title>2023년 순이익 2.1억 달러</title></rect><text x="410" y="489.76" text-anchor="middle" fill="var(--cds-text-primary)">2.1</text><text x="410" y="568" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="484.672" width="64" height="20.328000000000003" fill="var(--cds-chart-muted)"><title>2024년 순이익 4.6억 달러</title></rect><text x="542" y="478.672" text-anchor="middle" fill="var(--cds-text-primary)">4.6</text><text x="542" y="568" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="433.5" width="64" height="71.5" fill="var(--cds-chart-categorical-1)"><title>2025년 순이익 16.3억 달러</title></rect><text x="674" y="427.5" text-anchor="middle" fill="var(--cds-text-primary)">16.3</text><text x="674" y="568" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g></svg><figcaption>SEC 실적 발표문<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-6">[6]</a> · 2021~2025년 · 억 달러, % · 영업이익률 = 영업이익 ÷ 매출 · 순이익은 지배주주 몫</figcaption></figure>
+<p>2021·2022년은 영업적자였고, 2023년부터 흑자로 돌아섰음<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-6">[6]</a>. 2025년은 순이익(16.3억 달러)이 영업이익(14.1억 달러)보다 큼<a class="fnref" href="#fn-4">[4]</a>.</p>
+<p>2026년 분기별<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a> · 2026년 10~12월(4분기) 회사 전망 매출 약 26.5억 달러 (3.50조 원)</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>분기</th><th>매출 · 1년 증가율</th><th>매출총이익률</th><th>영업이익률</th><th>순이익</th></tr>
@@ -105,8 +122,8 @@
 <tr><th>사업</th><th>비교 회사</th><th>결산 기간</th><th>비교 회사 매출 · 1년 증가율</th><th>팔란티어 같은 시기</th></tr>
 </thead>
 <tbody>
-<tr><td>정부 (국방·정보기관 데이터·AI)</td><td>부즈앨런 해밀턴[15]</td><td>2026년 7~9월 (부즈앨런 2027 회계연도 2분기, 9월 30일 마감)</td><td>27.8억 달러 (3.67조 원) · −3.9%</td><td>미국 정부 9.5억 달러 (1.26조 원) · +96%[2]</td></tr>
-<tr><td>상업 (기업 데이터·AI 플랫폼)</td><td>스노우플레이크[16]</td><td>2026년 8~10월 (스노우플레이크 2027 회계연도 3분기, 10월 31일 마감)</td><td>17.4억 달러 (2.29조 원) · +43%</td><td>2026년 7~9월 미국 기업 9.8억 달러 (1.30조 원) · +148%[2]</td></tr>
+<tr><td>정부 (국방·정보기관 데이터·AI)</td><td>부즈앨런 해밀턴<a class="fnref" href="#fn-15">[15]</a></td><td>2026년 7~9월 (부즈앨런 2027 회계연도 2분기, 9월 30일 마감)</td><td>27.8억 달러 (3.67조 원) · −3.9%</td><td>미국 정부 9.5억 달러 (1.26조 원) · +96%<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>상업 (기업 데이터·AI 플랫폼)</td><td>스노우플레이크<a class="fnref" href="#fn-16">[16]</a></td><td>2026년 8~10월 (스노우플레이크 2027 회계연도 3분기, 10월 31일 마감)</td><td>17.4억 달러 (2.29조 원) · +43%</td><td>2026년 7~9월 미국 기업 9.8억 달러 (1.30조 원) · +148%<a class="fnref" href="#fn-2">[2]</a></td></tr>
 </tbody>
 </table></div>
 <div class="tbl"><table>
@@ -114,9 +131,9 @@
 <tr><th>참고</th><th>내용</th></tr>
 </thead>
 <tbody>
-<tr><td>영업이익률 (같은 시기)</td><td>부즈앨런 8.8% (작성자 계산)[15], 스노우플레이크 −12.9% (영업적자)[16], 팔란티어 회사 전체 46.9%[2]</td></tr>
-<tr><td>매출총이익률 (같은 시기)</td><td>스노우플레이크 65.9% (작성자 계산)[16], 팔란티어 회사 전체 83.4%[2]</td></tr>
-<tr><td>AI 플랫폼 소프트웨어 시장 점유율</td><td>2023년 마이크로소프트 13.8%, 팔란티어 7.5% (2위), 오픈AI 5.8% (IDC, 2024년 8월 기사)[17]</td></tr>
+<tr><td>영업이익률 (같은 시기)</td><td>부즈앨런 8.8% (작성자 계산)<a class="fnref" href="#fn-15">[15]</a>, 스노우플레이크 −12.9% (영업적자)<a class="fnref" href="#fn-16">[16]</a>, 팔란티어 회사 전체 46.9%<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>매출총이익률 (같은 시기)</td><td>스노우플레이크 65.9% (작성자 계산)<a class="fnref" href="#fn-16">[16]</a>, 팔란티어 회사 전체 83.4%<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>AI 플랫폼 소프트웨어 시장 점유율</td><td>2023년 마이크로소프트 13.8%, 팔란티어 7.5% (2위), 오픈AI 5.8% (IDC, 2024년 8월 기사)<a class="fnref" href="#fn-17">[17]</a></td></tr>
 </tbody>
 </table></div>
 <h2>5. 핵심 경쟁력</h2>
@@ -126,12 +143,12 @@
 <tr><th>구분</th><th>내용</th><th>숫자 근거</th></tr>
 </thead>
 <tbody>
-<tr><td>강점</td><td>미국 기업 매출 급증</td><td>2026년 7~9월 미국 기업 매출 9.8억 달러 (1.30조 원), 1년 새 +148%. 처음으로 미국 정부 매출을 넘음[2][21]</td></tr>
-<tr><td>강점</td><td>이익률</td><td>2026년 7~9월 영업이익률 46.9%, 매출총이익률 83.4%[2]</td></tr>
-<tr><td>강점</td><td>현금 창출</td><td>2026년 1~9월 영업현금흐름[14] 33.2억 달러 (4.39조 원)[2]. 현금·단기 유가증권 105.6억 달러 (13.95조 원, 9월 말)[8]</td></tr>
-<tr><td>강점</td><td>빌린 돈 없음</td><td>2026년 9월 말 은행 등에서 빌린 돈 0[8]. 2025년 말 부채비율 19.1%[13]</td></tr>
-<tr><td>약점</td><td>정부 의존</td><td>2025년 매출의 54%가 정부[7]</td></tr>
-<tr><td>약점</td><td>주식 보상비</td><td>2026년 7~9월 주식 보상비 3.2억 달러 (4,213억 원), 1년 전 1.7억 달러 (2,276억 원)[8]</td></tr>
+<tr><td>강점</td><td>미국 기업 매출 급증</td><td>2026년 7~9월 미국 기업 매출 9.8억 달러 (1.30조 원), 1년 새 +148%. 처음으로 미국 정부 매출을 넘음<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-21">[21]</a></td></tr>
+<tr><td>강점</td><td>이익률</td><td>2026년 7~9월 영업이익률 46.9%, 매출총이익률 83.4%<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>강점</td><td>현금 창출</td><td>2026년 1~9월 영업현금흐름<a class="fnref" href="#fn-14">[14]</a> 33.2억 달러 (4.39조 원)<a class="fnref" href="#fn-2">[2]</a>. 현금·단기 유가증권 105.6억 달러 (13.95조 원, 9월 말)<a class="fnref" href="#fn-8">[8]</a></td></tr>
+<tr><td>강점</td><td>빌린 돈 없음</td><td>2026년 9월 말 은행 등에서 빌린 돈 0<a class="fnref" href="#fn-8">[8]</a>. 2025년 말 부채비율 19.1%<a class="fnref" href="#fn-13">[13]</a></td></tr>
+<tr><td>약점</td><td>정부 의존</td><td>2025년 매출의 54%가 정부<a class="fnref" href="#fn-7">[7]</a></td></tr>
+<tr><td>약점</td><td>주식 보상비</td><td>2026년 7~9월 주식 보상비 3.2억 달러 (4,213억 원), 1년 전 1.7억 달러 (2,276억 원)<a class="fnref" href="#fn-8">[8]</a></td></tr>
 </tbody>
 </table></div>
 <h2>6. Check point &amp; Risk</h2>
@@ -142,10 +159,10 @@
 <tr><th>언제</th><th>무엇</th><th>지금 숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>2027년 2월 초 예상</td><td>2026년 4분기(10~12월)·연간 실적</td><td>회사 전망 4분기 매출 약 26.5억 달러 (3.50조 원), 연간 85.3억 달러 (11.27조 원, +91%)[2]</td></tr>
-<tr><td>2026년 연간</td><td>미국 기업 매출 전망 달성 여부</td><td>35.6억 달러 (4.70조 원) 이상, +143% 이상[2]</td></tr>
-<tr><td>다음 분기들</td><td>새 계약 증가가 다시 빨라지는지</td><td>3분기 총계약금액(TCV[23]) 29.2억 달러 (3.86조 원), +6% (1년 전엔 +151%)[21]. 남은 이행의무(RPO[23]) 49.0억 달러 (6.47조 원)[8]</td></tr>
-<tr><td>2026년 11월부터 5년</td><td>폴란드 국방 AI 계약</td><td>5년간 약 3억 달러 (3,964억 원)[19]</td></tr>
+<tr><td>2027년 2월 초 예상</td><td>2026년 4분기(10~12월)·연간 실적</td><td>회사 전망 4분기 매출 약 26.5억 달러 (3.50조 원), 연간 85.3억 달러 (11.27조 원, +91%)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>2026년 연간</td><td>미국 기업 매출 전망 달성 여부</td><td>35.6억 달러 (4.70조 원) 이상, +143% 이상<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>다음 분기들</td><td>새 계약 증가가 다시 빨라지는지</td><td>3분기 총계약금액(TCV<a class="fnref" href="#fn-23">[23]</a>) 29.2억 달러 (3.86조 원), +6% (1년 전엔 +151%)<a class="fnref" href="#fn-21">[21]</a>. 남은 이행의무(RPO<a class="fnref" href="#fn-23">[23]</a>) 49.0억 달러 (6.47조 원)<a class="fnref" href="#fn-8">[8]</a></td></tr>
+<tr><td>2026년 11월부터 5년</td><td>폴란드 국방 AI 계약</td><td>5년간 약 3억 달러 (3,964억 원)<a class="fnref" href="#fn-19">[19]</a></td></tr>
 </tbody>
 </table></div>
 <p>최근 있었던 일</p>
@@ -154,12 +171,12 @@
 <tr><th>날짜</th><th>일</th><th>숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>2026-12-10</td><td>주가[18]</td><td>−3.22%. 소프트웨어주 동반 약세, 최고기술책임자 약 2,010만 달러 (266억 원) 주식 매도 보도</td></tr>
-<tr><td>2026-12-09</td><td>주가[18]</td><td>종가 188.41달러 (약 24.9만 원), +2.16%</td></tr>
-<tr><td>2026-12-01</td><td>이탈리아 제약원료 회사 FIS와 5년 AI 협약[20]</td><td>금액 미공개. 당일 주가 7% 넘게 상승</td></tr>
-<tr><td>2026-11-27</td><td>폴란드 국방부와 메이븐[10] 계약[19]</td><td>5년, 약 3억 달러 (3,964억 원)</td></tr>
-<tr><td>2026-11-02</td><td>3분기 실적, 연간 전망 올해 세 번째 상향[2][21]</td><td>매출 23.1억 달러 (3.06조 원), +96%. 미국 기업 매출이 처음으로 미국 정부 매출 추월</td></tr>
-<tr><td>2026년 6월</td><td>프랑스 국내정보국 계약 종료[19]</td><td>데이터 주권 우려가 이유</td></tr>
+<tr><td>2026-12-10</td><td>주가<a class="fnref" href="#fn-18">[18]</a></td><td>−3.22%. 소프트웨어주 동반 약세, 최고기술책임자 약 2,010만 달러 (266억 원) 주식 매도 보도</td></tr>
+<tr><td>2026-12-09</td><td>주가<a class="fnref" href="#fn-18">[18]</a></td><td>종가 188.41달러 (약 24.9만 원), +2.16%</td></tr>
+<tr><td>2026-12-01</td><td>이탈리아 제약원료 회사 FIS와 5년 AI 협약<a class="fnref" href="#fn-20">[20]</a></td><td>금액 미공개. 당일 주가 7% 넘게 상승</td></tr>
+<tr><td>2026-11-27</td><td>폴란드 국방부와 메이븐<a class="fnref" href="#fn-10">[10]</a> 계약<a class="fnref" href="#fn-19">[19]</a></td><td>5년, 약 3억 달러 (3,964억 원)</td></tr>
+<tr><td>2026-11-02</td><td>3분기 실적, 연간 전망 올해 세 번째 상향<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-21">[21]</a></td><td>매출 23.1억 달러 (3.06조 원), +96%. 미국 기업 매출이 처음으로 미국 정부 매출 추월</td></tr>
+<tr><td>2026년 6월</td><td>프랑스 국내정보국 계약 종료<a class="fnref" href="#fn-19">[19]</a></td><td>데이터 주권 우려가 이유</td></tr>
 </tbody>
 </table></div>
 <h3>6-2. Risk</h3>
@@ -169,42 +186,42 @@
 <tr><th>리스크</th><th>영향</th><th>숫자 근거</th></tr>
 </thead>
 <tbody>
-<tr><td>정부 지출 변화</td><td>큼</td><td>2025년 매출의 54%가 정부[7]. 정부 지출·계약 시점에 대한 시장 우려 (12월 기사)[18]</td></tr>
-<tr><td>새 계약 증가 둔화</td><td>큼</td><td>3분기 총계약금액 증가율 +6% (1년 전 +151%)[21]. RPO 49.0억 달러가 직전 분기와 비슷하다는 기사[18]</td></tr>
-<tr><td>데이터 주권 논쟁</td><td>중간</td><td>프랑스 국내정보국 계약 종료(2026년 6월), 유럽의 미국 기술 의존 논쟁[19]. 미국 밖 매출 26% (2025년)[7]</td></tr>
-<tr><td>주식 보상비·지분 희석</td><td>중간</td><td>3분기 주식 보상비 3.2억 달러 (4,213억 원). 앞으로 반영될 보상비 중 주식(RSU) 약 14억 달러 (1.85조 원)[8]</td></tr>
-<tr><td>주가 변동</td><td>중간</td><td>지난 12개월 이익의 약 119배 (12월 8일 기사)[18]. 3개월 범위 142.28~212.94달러 (약 18.8만~28.1만 원)[18]</td></tr>
+<tr><td>정부 지출 변화</td><td>큼</td><td>2025년 매출의 54%가 정부<a class="fnref" href="#fn-7">[7]</a>. 정부 지출·계약 시점에 대한 시장 우려 (12월 기사)<a class="fnref" href="#fn-18">[18]</a></td></tr>
+<tr><td>새 계약 증가 둔화</td><td>큼</td><td>3분기 총계약금액 증가율 +6% (1년 전 +151%)<a class="fnref" href="#fn-21">[21]</a>. RPO 49.0억 달러가 직전 분기와 비슷하다는 기사<a class="fnref" href="#fn-18">[18]</a></td></tr>
+<tr><td>데이터 주권 논쟁</td><td>중간</td><td>프랑스 국내정보국 계약 종료(2026년 6월), 유럽의 미국 기술 의존 논쟁<a class="fnref" href="#fn-19">[19]</a>. 미국 밖 매출 26% (2025년)<a class="fnref" href="#fn-7">[7]</a></td></tr>
+<tr><td>주식 보상비·지분 희석</td><td>중간</td><td>3분기 주식 보상비 3.2억 달러 (4,213억 원). 앞으로 반영될 보상비 중 주식(RSU) 약 14억 달러 (1.85조 원)<a class="fnref" href="#fn-8">[8]</a></td></tr>
+<tr><td>주가 변동</td><td>중간</td><td>지난 12개월 이익의 약 119배 (12월 8일 기사)<a class="fnref" href="#fn-18">[18]</a>. 3개월 범위 142.28~212.94달러 (약 18.8만~28.1만 원)<a class="fnref" href="#fn-18">[18]</a></td></tr>
 </tbody>
 </table></div>
-<h2>주석</h2>
+<section class="notes" id="notes"><h2>주석</h2>
 <ol>
-<li><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>). 전 기간 같은 환율, 다른 카드와 같은 기준.</li>
-<li><strong>출처, 2026년 3분기 실적 발표문:</strong> 2026년 11월 2일 발표(SEC 8-K 첨부). 3분기·9개월 손익, 미국 기업·정부 매출, 영업현금흐름, 재무상태표, 4분기·연간 전망, 총계약금액, 미국 기업 남은 계약 금액. 미국 밖 매출은 전체에서 미국 매출 19.37억 달러를 뺀 작성자 계산. <a href="https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000045/a2026q3ex991pressrelease.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 2026년 2분기 실적 발표문:</strong> 2026년 8월 SEC 제출. 2분기·상반기 손익. 1분기 숫자는 상반기에서 2분기를 뺀 작성자 계산. 1분기 증가율의 2025년 1분기 매출 8.8억 달러(약 1.17조 원)도 9개월 누계에서 뺀 작성자 계산. <a href="https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000039/a2026q2ex991pressrelease.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 2025년 실적 발표문:</strong> 2026년 2월 2일 SEC 제출(8-K). 2024·2025년과 4분기 손익, 영업현금흐름 21.3억 달러(약 2.82조 원), 재무상태표. <a href="https://www.sec.gov/Archives/edgar/data/1321655/000132165526000004/pltr-20260202.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 2023년 실적 발표문:</strong> 2024년 2월 SEC 제출. 2022·2023년 손익. <a href="https://www.sec.gov/Archives/edgar/data/0001321655/000132165524000010/a2023q4ex991earningsrelease.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 2022년 실적 발표문:</strong> 2023년 2월 SEC 제출. 2021·2022년 손익. <a href="https://www.sec.gov/Archives/edgar/data/1321655/000132165523000005/a2022q4ex991pressrelease.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 2025년 연차보고서(10-K):</strong> 매출 중 정부 54%·상업 46%, 미국 74%, 고객 954곳, 직원 4,429명(28%가 미국 밖), 상위 3개 고객 합계 16%(2024년 17%), 상위 20개 고객 평균 연 매출 9,390만 달러. 사업별 달러 금액은 비중 × 매출의 작성자 계산. <a href="https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000011/pltr-20251231.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 2026년 3분기 분기보고서(10-Q):</strong> 남은 이행의무 49억 달러(44%는 12개월 안에 매출로 잡힐 예정), 매출의 10%를 넘는 단일 고객 없음(2025·2026년 1~9월), 3분기 주식 보상비 3.19억 달러(1년 전 1.72억 달러), 앞으로 반영될 RSU 보상비 약 14억 달러. 9월 말 빌린 돈 0(5억 달러 신용한도 미사용), 현금 36.2억 달러, 단기 유가증권 69.4억 달러. <a href="https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000048/pltr-20260930.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>파운드리·AIP:</strong> 파운드리는 회사 곳곳의 데이터를 한곳에 묶어 분석하는 기업용 소프트웨어임. AIP는 그 위에서 생성형 AI를 실제 업무 흐름에 붙여 쓰게 해 주는 플랫폼임.</li>
-<li><strong>고담·메이븐:</strong> 고담은 정부·국방·정보기관용 분석 소프트웨어, 메이븐은 지휘관의 판단을 돕는 국방용 AI 시스템임[19].</li>
-<li><strong>매출총이익률:</strong> 매출에서 제품·서비스 원가를 빼고 남은 돈의 비율임.</li>
-<li><strong>영업이익·영업이익률:</strong> 매출총이익에서 연구개발비·판매관리비 같은 영업비용을 뺀 돈이 영업이익, 이를 매출로 나눈 값이 영업이익률임.</li>
-<li><strong>부채비율:</strong> 부채총계 ÷ 자본총계. 2025년 말 부채 14.1억 달러(약 1.87조 원), 지배주주 자본 73.9억 달러(약 9.76조 원)[4].</li>
-<li><strong>영업현금흐름:</strong> 영업으로 실제 들어온 현금임.</li>
-<li><strong>부즈앨런 해밀턴:</strong> 미국 국방·정보기관에 IT·데이터·컨설팅을 파는 회사임. 2026년 7~9월 매출 27.78억 달러(−3.9%), 영업이익 2.45억 달러(3,237억 원). 영업이익률은 작성자 계산. 출처: SEC 8-K, 2026년 10월 23일, <a href="https://www.sec.gov/Archives/edgar/data/0001443646/000162828026066971/bahexhibit991q2fy27.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>스노우플레이크:</strong> 기업 데이터를 클라우드에 모아 분석·AI에 쓰게 하는 미국 회사임. 2026년 8~10월 매출 17.35억 달러(+43%), 매출총이익 11.44억 달러, 영업손실 2.25억 달러(2,966억 원). 매출총이익률은 작성자 계산. 출처: SEC 8-K, 2026년 12월 2일, <a href="https://www.sec.gov/Archives/edgar/data/0001640147/000164014726000046/fy2027q3earnings.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, AI 플랫폼 시장 점유율:</strong> 컴퓨터보헤, 2024년 8월 17일. IDC 기준 2023년 AI 플랫폼 소프트웨어 시장 마이크로소프트 13.8%, 팔란티어 7.5%, 오픈AI 5.8%. <a href="https://www.computerwoche.de/article/3487876/weiterhin-starke-nachfrage-nach-ki-plattformen.html" rel="noopener" target="_blank">기사</a>. IDC는 2021년 기준으로는 팔란티어를 1위로 발표(2022년 9월 20일, <a href="https://www.stocktitan.net/news/PLTR/palantir-ranked-no-1-in-worldwide-artificial-intelligence-software-5ogzibzzefmg.html" rel="noopener" target="_blank">보도자료</a>).</li>
-<li><strong>출처, 주가:</strong> 12월 9일 종가 188.41달러(+2.16%), 3개월 범위 142.28~212.94달러(저널아르타, <a href="https://journalarta.com/en/2026/12/10/palantir-pltr-stock-latest-climbs-2-16-on/" rel="noopener" target="_blank">기사</a>). 12월 10일 −3.22%, 최고기술책임자 약 2,010만 달러 주식 매도, RPO 정체, 정부 지출 우려(트레이딩키, <a href="https://www.tradingkey.com/news/market-movers/262344488-market-movers-pltr-20261210" rel="noopener" target="_blank">기사</a>). 12월 8일 주가 177.92달러, 시가총액 약 4,104억 달러, 지난 12개월 이익 대비 약 119배(24/7 월스트리트, <a href="https://247wallst.com/investing/2026/12/08/how-much-could-you-make-if-palantir-reached-a-1-trillion-market-cap/" rel="noopener" target="_blank">기사</a>).</li>
-<li><strong>출처, 폴란드 계약·프랑스 계약 종료:</strong> 폴리티컬, 2026년 11월 27일. 폴란드 국방부가 메이븐을 5년 약 3억 달러에 도입, 프랑스 국내정보국은 2026년 6월 데이터 주권 우려로 계약 종료. <a href="https://political.org/2026/11/27/poland-signs-300-million-five-year-palantir-deal-for-military-ai-software/" rel="noopener" target="_blank">기사</a></li>
-<li><strong>출처, FIS 협약:</strong> 스톡트윗츠, 2026년 12월 1일. 이탈리아 제약원료 회사 FIS가 파운드리·AIP를 5년간 쓰기로 함, 금액 미공개. <a href="https://stocktwits.com/news-articles/markets/equity/palantir-strikes-five-year-ai-deal-with-bain-capital-backed-fis-to-optimize-drug-manufacturing/cNP60DzR9ox" rel="noopener" target="_blank">기사</a></li>
-<li><strong>출처, 3분기 실적 기사:</strong> 실리콘앵글, 2026년 11월 2일. 미국 기업 매출이 처음으로 미국 정부 매출 추월, 총계약금액 +6%(1년 전 +151%), 현금·미국 국채 104억 달러, 연간 전망 세 번째 상향. <a href="https://siliconangle.com/2026/11/02/palantir-beats-q3-forecasts-as-us-commercial-revenue-overtakes-government-for-first-time/" rel="noopener" target="_blank">기사</a></li>
-<li><strong>GAAP·조정 숫자:</strong> 이 카드의 숫자는 모두 GAAP(미국 회계기준 그대로)임. 회사가 따로 내는 '조정 영업이익'은 주식 보상비 등을 뺀 숫자라 더 큼.</li>
-<li><strong>TCV·RDV·RPO:</strong> TCV는 그 분기에 새로 맺은 계약의 총액, RDV는 미국 기업 고객과 맺은 계약 중 아직 매출로 잡지 않은 금액, RPO는 해지할 수 없는 계약 중 앞으로 매출로 잡힐 금액임.</li>
-<li><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통, 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금(빌린 돈 − 현금·단기 금융상품, 리스부채 제외) ÷ EBITDA(최근 4분기 또는 최근 연도), 순현금 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, EBITDA가 마이너스면 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출 증가율(직전 4분기 대비) 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 총점 = 6칸 합(120점) × 100/120, 반올림. 입력값을 못 찾으면 그 항목의 가운데 점수(20점 칸 12, 10점 칸 6)를 주고 근거는 '추정'. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
-<li><strong>이 카드의 축별 숫자(2025년, 성장 속도·재무 안정성은 2026년 9월):</strong> 성장성 20점: 매출 19.1억 달러(약 2.52조 원, 2022년) → 44.8억 달러(약 5.91조 원), 연평균 +32.9%[6][4]. 수익성 20점: 영업이익 14.1억 달러(약 1.87조 원) ÷ 매출 = 31.6%[4]. 재무 안정성 20점: 2026년 9월 말 빌린 돈 0, 현금 36.2억 달러 + 단기 유가증권 69.4억 달러 = 105.6억 달러(약 13.95조 원)라 순현금 → EBITDA와 관계없이 20점[8]. 2025년 영업현금흐름 +21.3억 달러(약 2.82조 원)라 감점 없음[4]. 경쟁력 14점: AI 플랫폼 소프트웨어 점유율 7.5%(IDC 2023년, 기사) 4점[17] + 매출총이익률 82.4% 10점(매출총이익 36.9억 달러(약 4.87조 원) ÷ 매출)[4]. 리스크 10점: 영업적자 2번 6점(영업이익 2021년 −4.1억, 2022년 −1.6억, 2023년 1.2억, 2024년 3.1억, 2025년 14.1억 달러[6][5][4]) + 쏠림 정도 4점: 최대 사업 정부 54%[7] 적용, 상위 3개 고객 합계 16%[7]. 성장 속도 20점: 최근 4분기(2025년 10월~2026년 9월) 매출 72.9억 달러(약 9.63조 원) ÷ 직전 4분기 39.0억 달러(약 5.15조 원) = +87.1%, 30% 이상[4][2]. 합계 104/120 → 87점. 2026-12-22 채점 기준 변경 반영(고마진 묶음): 쏠림은 최대 고객 비중만 봄: 10% 넘는 단일 고객 없음(상위 3곳 합계 16%) → 10점(리스크 10→16), 제품·사업 비중은 점수에서 뺌. 합계 110점(120점 만점) × 100/120 → 92점.</li>
+<li id="fn-1"><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>). 전 기간 같은 환율, 다른 카드와 같은 기준.</li>
+<li id="fn-2"><strong>출처, 2026년 3분기 실적 발표문:</strong> 2026년 11월 2일 발표(SEC 8-K 첨부). 3분기·9개월 손익, 미국 기업·정부 매출, 영업현금흐름, 재무상태표, 4분기·연간 전망, 총계약금액, 미국 기업 남은 계약 금액. 미국 밖 매출은 전체에서 미국 매출 19.37억 달러를 뺀 작성자 계산. <a href="https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000045/a2026q3ex991pressrelease.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-3"><strong>출처, 2026년 2분기 실적 발표문:</strong> 2026년 8월 SEC 제출. 2분기·상반기 손익. 1분기 숫자는 상반기에서 2분기를 뺀 작성자 계산. 1분기 증가율의 2025년 1분기 매출 8.8억 달러(약 1.17조 원)도 9개월 누계에서 뺀 작성자 계산. <a href="https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000039/a2026q2ex991pressrelease.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-4"><strong>출처, 2025년 실적 발표문:</strong> 2026년 2월 2일 SEC 제출(8-K). 2024·2025년과 4분기 손익, 영업현금흐름 21.3억 달러(약 2.82조 원), 재무상태표. <a href="https://www.sec.gov/Archives/edgar/data/1321655/000132165526000004/pltr-20260202.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-5"><strong>출처, 2023년 실적 발표문:</strong> 2024년 2월 SEC 제출. 2022·2023년 손익. <a href="https://www.sec.gov/Archives/edgar/data/0001321655/000132165524000010/a2023q4ex991earningsrelease.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-6"><strong>출처, 2022년 실적 발표문:</strong> 2023년 2월 SEC 제출. 2021·2022년 손익. <a href="https://www.sec.gov/Archives/edgar/data/1321655/000132165523000005/a2022q4ex991pressrelease.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-7"><strong>출처, 2025년 연차보고서(10-K):</strong> 매출 중 정부 54%·상업 46%, 미국 74%, 고객 954곳, 직원 4,429명(28%가 미국 밖), 상위 3개 고객 합계 16%(2024년 17%), 상위 20개 고객 평균 연 매출 9,390만 달러. 사업별 달러 금액은 비중 × 매출의 작성자 계산. <a href="https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000011/pltr-20251231.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-8"><strong>출처, 2026년 3분기 분기보고서(10-Q):</strong> 남은 이행의무 49억 달러(44%는 12개월 안에 매출로 잡힐 예정), 매출의 10%를 넘는 단일 고객 없음(2025·2026년 1~9월), 3분기 주식 보상비 3.19억 달러(1년 전 1.72억 달러), 앞으로 반영될 RSU 보상비 약 14억 달러. 9월 말 빌린 돈 0(5억 달러 신용한도 미사용), 현금 36.2억 달러, 단기 유가증권 69.4억 달러. <a href="https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000048/pltr-20260930.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-9"><strong>파운드리·AIP:</strong> 파운드리는 회사 곳곳의 데이터를 한곳에 묶어 분석하는 기업용 소프트웨어임. AIP는 그 위에서 생성형 AI를 실제 업무 흐름에 붙여 쓰게 해 주는 플랫폼임.</li>
+<li id="fn-10"><strong>고담·메이븐:</strong> 고담은 정부·국방·정보기관용 분석 소프트웨어, 메이븐은 지휘관의 판단을 돕는 국방용 AI 시스템임<a class="fnref" href="#fn-19">[19]</a>.</li>
+<li id="fn-11"><strong>매출총이익률:</strong> 매출에서 제품·서비스 원가를 빼고 남은 돈의 비율임.</li>
+<li id="fn-12"><strong>영업이익·영업이익률:</strong> 매출총이익에서 연구개발비·판매관리비 같은 영업비용을 뺀 돈이 영업이익, 이를 매출로 나눈 값이 영업이익률임.</li>
+<li id="fn-13"><strong>부채비율:</strong> 부채총계 ÷ 자본총계. 2025년 말 부채 14.1억 달러(약 1.87조 원), 지배주주 자본 73.9억 달러(약 9.76조 원)<a class="fnref" href="#fn-4">[4]</a>.</li>
+<li id="fn-14"><strong>영업현금흐름:</strong> 영업으로 실제 들어온 현금임.</li>
+<li id="fn-15"><strong>부즈앨런 해밀턴:</strong> 미국 국방·정보기관에 IT·데이터·컨설팅을 파는 회사임. 2026년 7~9월 매출 27.78억 달러(−3.9%), 영업이익 2.45억 달러(3,237억 원). 영업이익률은 작성자 계산. 출처: SEC 8-K, 2026년 10월 23일, <a href="https://www.sec.gov/Archives/edgar/data/0001443646/000162828026066971/bahexhibit991q2fy27.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-16"><strong>스노우플레이크:</strong> 기업 데이터를 클라우드에 모아 분석·AI에 쓰게 하는 미국 회사임. 2026년 8~10월 매출 17.35억 달러(+43%), 매출총이익 11.44억 달러, 영업손실 2.25억 달러(2,966억 원). 매출총이익률은 작성자 계산. 출처: SEC 8-K, 2026년 12월 2일, <a href="https://www.sec.gov/Archives/edgar/data/0001640147/000164014726000046/fy2027q3earnings.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-17"><strong>출처, AI 플랫폼 시장 점유율:</strong> 컴퓨터보헤, 2024년 8월 17일. IDC 기준 2023년 AI 플랫폼 소프트웨어 시장 마이크로소프트 13.8%, 팔란티어 7.5%, 오픈AI 5.8%. <a href="https://www.computerwoche.de/article/3487876/weiterhin-starke-nachfrage-nach-ki-plattformen.html" rel="noopener" target="_blank">기사</a>. IDC는 2021년 기준으로는 팔란티어를 1위로 발표(2022년 9월 20일, <a href="https://www.stocktitan.net/news/PLTR/palantir-ranked-no-1-in-worldwide-artificial-intelligence-software-5ogzibzzefmg.html" rel="noopener" target="_blank">보도자료</a>).</li>
+<li id="fn-18"><strong>출처, 주가:</strong> 12월 9일 종가 188.41달러(+2.16%), 3개월 범위 142.28~212.94달러(저널아르타, <a href="https://journalarta.com/en/2026/12/10/palantir-pltr-stock-latest-climbs-2-16-on/" rel="noopener" target="_blank">기사</a>). 12월 10일 −3.22%, 최고기술책임자 약 2,010만 달러 주식 매도, RPO 정체, 정부 지출 우려(트레이딩키, <a href="https://www.tradingkey.com/news/market-movers/262344488-market-movers-pltr-20261210" rel="noopener" target="_blank">기사</a>). 12월 8일 주가 177.92달러, 시가총액 약 4,104억 달러, 지난 12개월 이익 대비 약 119배(24/7 월스트리트, <a href="https://247wallst.com/investing/2026/12/08/how-much-could-you-make-if-palantir-reached-a-1-trillion-market-cap/" rel="noopener" target="_blank">기사</a>).</li>
+<li id="fn-19"><strong>출처, 폴란드 계약·프랑스 계약 종료:</strong> 폴리티컬, 2026년 11월 27일. 폴란드 국방부가 메이븐을 5년 약 3억 달러에 도입, 프랑스 국내정보국은 2026년 6월 데이터 주권 우려로 계약 종료. <a href="https://political.org/2026/11/27/poland-signs-300-million-five-year-palantir-deal-for-military-ai-software/" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-20"><strong>출처, FIS 협약:</strong> 스톡트윗츠, 2026년 12월 1일. 이탈리아 제약원료 회사 FIS가 파운드리·AIP를 5년간 쓰기로 함, 금액 미공개. <a href="https://stocktwits.com/news-articles/markets/equity/palantir-strikes-five-year-ai-deal-with-bain-capital-backed-fis-to-optimize-drug-manufacturing/cNP60DzR9ox" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-21"><strong>출처, 3분기 실적 기사:</strong> 실리콘앵글, 2026년 11월 2일. 미국 기업 매출이 처음으로 미국 정부 매출 추월, 총계약금액 +6%(1년 전 +151%), 현금·미국 국채 104억 달러, 연간 전망 세 번째 상향. <a href="https://siliconangle.com/2026/11/02/palantir-beats-q3-forecasts-as-us-commercial-revenue-overtakes-government-for-first-time/" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-22"><strong>GAAP·조정 숫자:</strong> 이 카드의 숫자는 모두 GAAP(미국 회계기준 그대로)임. 회사가 따로 내는 '조정 영업이익'은 주식 보상비 등을 뺀 숫자라 더 큼.</li>
+<li id="fn-23"><strong>TCV·RDV·RPO:</strong> TCV는 그 분기에 새로 맺은 계약의 총액, RDV는 미국 기업 고객과 맺은 계약 중 아직 매출로 잡지 않은 금액, RPO는 해지할 수 없는 계약 중 앞으로 매출로 잡힐 금액임.</li>
+<li id="fn-24"><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통, 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금(빌린 돈 − 현금·단기 금융상품, 리스부채 제외) ÷ EBITDA(최근 4분기 또는 최근 연도), 순현금 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, EBITDA가 마이너스면 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출 증가율(직전 4분기 대비) 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 총점 = 6칸 합(120점) × 100/120, 반올림. 입력값을 못 찾으면 그 항목의 가운데 점수(20점 칸 12, 10점 칸 6)를 주고 근거는 '추정'. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
+<li id="fn-25"><strong>이 카드의 축별 숫자(2025년, 성장 속도·재무 안정성은 2026년 9월):</strong> 성장성 20점: 매출 19.1억 달러(약 2.52조 원, 2022년) → 44.8억 달러(약 5.91조 원), 연평균 +32.9%<a class="fnref" href="#fn-6">[6]</a><a class="fnref" href="#fn-4">[4]</a>. 수익성 20점: 영업이익 14.1억 달러(약 1.87조 원) ÷ 매출 = 31.6%<a class="fnref" href="#fn-4">[4]</a>. 재무 안정성 20점: 2026년 9월 말 빌린 돈 0, 현금 36.2억 달러 + 단기 유가증권 69.4억 달러 = 105.6억 달러(약 13.95조 원)라 순현금 → EBITDA와 관계없이 20점<a class="fnref" href="#fn-8">[8]</a>. 2025년 영업현금흐름 +21.3억 달러(약 2.82조 원)라 감점 없음<a class="fnref" href="#fn-4">[4]</a>. 경쟁력 14점: AI 플랫폼 소프트웨어 점유율 7.5%(IDC 2023년, 기사) 4점<a class="fnref" href="#fn-17">[17]</a> + 매출총이익률 82.4% 10점(매출총이익 36.9억 달러(약 4.87조 원) ÷ 매출)<a class="fnref" href="#fn-4">[4]</a>. 리스크 10점: 영업적자 2번 6점(영업이익 2021년 −4.1억, 2022년 −1.6억, 2023년 1.2억, 2024년 3.1억, 2025년 14.1억 달러<a class="fnref" href="#fn-6">[6]</a><a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-4">[4]</a>) + 쏠림 정도 4점: 최대 사업 정부 54%<a class="fnref" href="#fn-7">[7]</a> 적용, 상위 3개 고객 합계 16%<a class="fnref" href="#fn-7">[7]</a>. 성장 속도 20점: 최근 4분기(2025년 10월~2026년 9월) 매출 72.9억 달러(약 9.63조 원) ÷ 직전 4분기 39.0억 달러(약 5.15조 원) = +87.1%, 30% 이상<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-2">[2]</a>. 합계 104/120 → 87점. 2026-12-22 채점 기준 변경 반영(고마진 묶음): 쏠림은 최대 고객 비중만 봄: 10% 넘는 단일 고객 없음(상위 3곳 합계 16%) → 10점(리스크 10→16), 제품·사업 비중은 점수에서 뺌. 합계 110점(120점 만점) × 100/120 → 92점.</li>
 </ol>
-<h2>찾지 못한 근거</h2>
+</section><h2>찾지 못한 근거</h2>
 <ul>
 <li><strong>팔란티어 지금 점유율:</strong> IDC 2023년 숫자(기사)만 찾음. 2024~2025년 숫자를 못 찾아 경쟁력 근거가 '기사'</li>
 <li><strong>사업별 달러 금액과 이익:</strong> 10-K에서 비중(정부 54%·상업 46%)만 확인. 2026년 분기의 미국 밖 포함 정부·상업 매출은 발표문에 없음</li>
@@ -216,10 +233,25 @@
 </ul>
 
 </article>
+<aside class="fnbox" aria-label="주석"><div class="fnin"></div></aside>
 </main>
 <footer class="site"><div class="wrap">
  <p class="notice"><strong>투자 권유 아님</strong> · 점수는 <a href="../criteria.html">정해 둔 기준</a>에 따른 개인 의견이고, 숫자는 틀리거나 지난 것일 수 있음. 투자 판단과 책임은 본인에게 있음.</p>
  <p class="small">갱신 2026년 12월 23일</p>
 </div></footer>
+<script id="cardnotes-js">
+(function(){
+var sec=document.getElementById('notes'),box=document.querySelector('.fnbox'),main=document.querySelector('main.card');if(!sec||!box||!main)return;
+var ph=document.createComment('notes'),inn=box.querySelector('.fnin'),mq=window.matchMedia('(min-width:1200px)');
+sec.parentNode.insertBefore(ph,sec);
+function place(){if(mq.matches){if(sec.parentNode!==inn){inn.appendChild(sec);main.classList.add('fnwide');}}else{if(sec.parentNode!==ph.parentNode){ph.parentNode.insertBefore(sec,ph.nextSibling);main.classList.remove('fnwide');}}}
+place();if(mq.addEventListener)mq.addEventListener('change',place);else mq.addListener(place);
+var t;document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.fnref');if(!a)return;var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;
+ ev.preventDefault();[].forEach.call(sec.querySelectorAll('li.hl'),function(x){x.classList.remove('hl');});li.classList.add('hl');
+ if(mq.matches){inn.scrollTo({top:li.offsetTop-inn.offsetTop-8,behavior:'smooth'});}else{li.scrollIntoView({behavior:'smooth',block:'center'});}
+ clearTimeout(t);t=setTimeout(function(){li.classList.remove('hl');},2400);});
+})();
+</script>
+<!--cardnotes-->
 </body>
 </html>

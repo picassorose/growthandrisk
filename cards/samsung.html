@@ -8,6 +8,23 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css?v=56c5eea8">
+<style id="cardnotes-css">
+.doc .fnref{color:inherit;text-decoration:none;font-variant-numeric:tabular-nums}
+.doc .fnref:hover{color:var(--acc);text-decoration:underline}
+.notes li.hl{background:var(--cell);box-shadow:inset 3px 0 0 var(--acc);transition:background .3s}
+.fnbox{display:none}
+@media(min-width:1200px){
+ main.card.fnwide{max-width:1240px;display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:40px;align-items:stretch}
+ main.card.fnwide>*{grid-column:1}
+ main.card.fnwide>.fnbox{display:block;grid-column:2;grid-row:1/span 20}
+ .fnbox .fnin{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px;margin-top:24px;font-size:13px;line-height:1.55}
+ .fnbox h2{font-size:15px;margin:0 0 6px;padding:0;border:0;font-weight:800}
+ .fnbox p{font-size:12px;color:var(--mut);margin:0 0 6px}
+ .fnbox ol,.fnbox ul{margin:0;padding-left:18px}
+ .fnbox li{margin:0 0 8px;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}
+ .fnbox a{color:var(--acc)}
+}
+</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -22,8 +39,8 @@
 <ul>
 <li><strong>분류:</strong> 국내, 유가증권시장 상장</li>
 <li><strong>결산 기간:</strong> 1월~12월</li>
-<li><strong>금액 단위:</strong> 원 · 1달러 = 1,321.2원, 1대만달러 = 40.03원 (12월 10일 기준), 1위안 = 198.6원 (12월 11일 기준)[4]</li>
-<li><strong>숫자 기준:</strong> 연결 재무제표[5], 2026년 3분기(7~9월)까지</li>
+<li><strong>금액 단위:</strong> 원 · 1달러 = 1,321.2원, 1대만달러 = 40.03원 (12월 10일 기준), 1위안 = 198.6원 (12월 11일 기준)<a class="fnref" href="#fn-4">[4]</a></li>
+<li><strong>숫자 기준:</strong> 연결 재무제표<a class="fnref" href="#fn-5">[5]</a>, 2026년 3분기(7~9월)까지</li>
 <li><strong>읽는 법:</strong> [숫자] = 주석 번호</li>
 </ul>
 <h2>이번에 달라진 점</h2>
@@ -37,35 +54,35 @@
 <tr><th>항목</th><th>내용</th></tr>
 </thead>
 <tbody>
-<tr><td>주력 제품</td><td>메모리 칩: D램[6], 낸드[7], HBM[8]</td></tr>
-<tr><td>2025년 매출 · 영업이익[1]</td><td>333.6조 원 · 43.6조 원[19]</td></tr>
-<tr><td>2026년 1~9월 영업이익</td><td>254.2조 원, 이 중 98%(249.4조 원)가 반도체 부문[2][3]</td></tr>
-<tr><td>세계 순위</td><td>D램 매출 1위[29], TV 매출 1위[33], 스마트폰 판매 대수 1위[32]</td></tr>
+<tr><td>주력 제품</td><td>메모리 칩: D램<a class="fnref" href="#fn-6">[6]</a>, 낸드<a class="fnref" href="#fn-7">[7]</a>, HBM<a class="fnref" href="#fn-8">[8]</a></td></tr>
+<tr><td>2025년 매출 · 영업이익<a class="fnref" href="#fn-1">[1]</a></td><td>333.6조 원 · 43.6조 원<a class="fnref" href="#fn-19">[19]</a></td></tr>
+<tr><td>2026년 1~9월 영업이익</td><td>254.2조 원, 이 중 98%(249.4조 원)가 반도체 부문<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>세계 순위</td><td>D램 매출 1위<a class="fnref" href="#fn-29">[29]</a>, TV 매출 1위<a class="fnref" href="#fn-33">[33]</a>, 스마트폰 판매 대수 1위<a class="fnref" href="#fn-32">[32]</a></td></tr>
 </tbody>
 </table></div>
 <h2>2. 어떻게 돈을 벌까</h2>
-<p>사업은 반도체, 완제품[9], 디스플레이, 하만 네 덩어리임. 2026년 3분기에는 반도체가 회사 매출의 4분의 3을, 영업이익의 99%를 냈음[10].</p>
+<p>사업은 반도체, 완제품<a class="fnref" href="#fn-9">[9]</a>, 디스플레이, 하만 네 덩어리임. 2026년 3분기에는 반도체가 회사 매출의 4분의 3을, 영업이익의 99%를 냈음<a class="fnref" href="#fn-10">[10]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>부문</th><th>무엇을 파나</th><th>2026년 3분기 매출</th><th>2026년 3분기 영업이익</th></tr>
 </thead>
 <tbody>
-<tr><td>반도체(DS)</td><td>메모리(D램·낸드·HBM), 다른 회사 칩을 대신 만들어주는 위탁생산[11], 엑시노스 같은 자체 설계 칩[12]</td><td>147.1조 원</td><td>106.5조 원</td></tr>
+<tr><td>반도체(DS)</td><td>메모리(D램·낸드·HBM), 다른 회사 칩을 대신 만들어주는 위탁생산<a class="fnref" href="#fn-11">[11]</a>, 엑시노스 같은 자체 설계 칩<a class="fnref" href="#fn-12">[12]</a></td><td>147.1조 원</td><td>106.5조 원</td></tr>
 <tr><td>완제품: 스마트폰·네트워크</td><td>갤럭시 스마트폰·태블릿, 통신 장비</td><td>37.7조 원</td><td>0.6조 원 적자</td></tr>
 <tr><td>완제품: TV·가전</td><td>TV, 냉장고, 세탁기</td><td>13.9조 원</td><td>0.2조 원 적자</td></tr>
-<tr><td>디스플레이[13]</td><td>스마트폰·노트북용 OLED 화면</td><td>8.0조 원</td><td>1.1조 원</td></tr>
-<tr><td>하만[14]</td><td>자동차 전장, 오디오</td><td>4.3조 원</td><td>0.6조 원</td></tr>
-<tr><td>회사 전체</td><td>부문끼리 사고판 금액을 뺀 합계[15]</td><td>195.3조 원</td><td>107.4조 원</td></tr>
+<tr><td>디스플레이<a class="fnref" href="#fn-13">[13]</a></td><td>스마트폰·노트북용 OLED 화면</td><td>8.0조 원</td><td>1.1조 원</td></tr>
+<tr><td>하만<a class="fnref" href="#fn-14">[14]</a></td><td>자동차 전장, 오디오</td><td>4.3조 원</td><td>0.6조 원</td></tr>
+<tr><td>회사 전체</td><td>부문끼리 사고판 금액을 뺀 합계<a class="fnref" href="#fn-15">[15]</a></td><td>195.3조 원</td><td>107.4조 원</td></tr>
 </tbody>
 </table></div>
 <ul>
-<li><strong>반도체 안에서도 메모리가 거의 전부임:</strong> 3분기 메모리 매출은 140.7조 원으로 반도체 부문 매출의 96%임[3].</li>
-<li><strong>메모리 값이 오르면 완제품은 손해를 봄:</strong> 스마트폰·TV에 들어가는 메모리 부품값이 오르면서, 완제품 부문은 2분기와 3분기에 각각 0.8조 원 적자를 냈음[16].</li>
-<li><strong>몇 년치를 미리 팔아둠:</strong> 큰 고객 10곳과 장기공급계약[17]을 맺었고, 10곳과 더 협상 중임. 2030년까지 메모리 생산능력의 60~70%를 장기 계약으로 채우는 게 목표임[18].</li>
+<li><strong>반도체 안에서도 메모리가 거의 전부임:</strong> 3분기 메모리 매출은 140.7조 원으로 반도체 부문 매출의 96%임<a class="fnref" href="#fn-3">[3]</a>.</li>
+<li><strong>메모리 값이 오르면 완제품은 손해를 봄:</strong> 스마트폰·TV에 들어가는 메모리 부품값이 오르면서, 완제품 부문은 2분기와 3분기에 각각 0.8조 원 적자를 냈음<a class="fnref" href="#fn-16">[16]</a>.</li>
+<li><strong>몇 년치를 미리 팔아둠:</strong> 큰 고객 10곳과 장기공급계약<a class="fnref" href="#fn-17">[17]</a>을 맺었고, 10곳과 더 협상 중임. 2030년까지 메모리 생산능력의 60~70%를 장기 계약으로 채우는 게 목표임<a class="fnref" href="#fn-18">[18]</a>.</li>
 </ul>
 <h2>3. 성적표 : 80점</h2><p class="crit"><a href="../criteria.html">채점 기준 보기 →</a><a class="cmpl" href="../compare.html?a=samsung">다른 회사와 비교 →</a></p>
 <figure class="chart"><svg viewBox="0 0 760 470" role="img" aria-label="삼성전자 능력치, 개인의견" font-size="12"><text data-claude-text-id="title" x="40" y="30" font-size="16" font-weight="600" fill="var(--cds-text-primary)">삼성전자 능력치</text><text data-claude-text-id="note" x="40" y="52" fill="var(--cds-text-secondary)">개인의견 · 항목마다 20점 만점 · 기준은 주석 46번</text><text x="720" y="44" text-anchor="end" font-size="30" font-weight="700" fill="var(--cds-chart-categorical-1)">80<tspan font-size="14" font-weight="400" fill="var(--cds-text-secondary)"> / 100</tspan></text><g data-claude-anchor="grid"><polygon points="380,242 404.24871130596426,256 404.24871130596426,284 380,298 355.75128869403574,284 355.75128869403574,256" fill="none" stroke="var(--cds-chart-grid)"></polygon><polygon points="380,214 428.4974226119286,242 428.4974226119286,298 380,326 331.5025773880714,298 331.5025773880714,242" fill="none" stroke="var(--cds-chart-grid)"></polygon><polygon points="380,186 452.74613391789285,228 452.74613391789285,312 380,354 307.25386608210715,312 307.25386608210715,228" fill="none" stroke="var(--cds-chart-grid)"></polygon><polygon points="380,158 476.99484522385717,214 476.99484522385717,326 380,382 283.00515477614283,326 283.0051547761429,214" fill="none" stroke="var(--cds-chart-grid)"></polygon><polygon points="380,130 501.24355652982143,200 501.24355652982143,340 380,410 258.75644347017857,340 258.7564434701786,200" fill="none" stroke="var(--cds-chart-grid)"></polygon><line x1="380" y1="270" x2="380" y2="130" stroke="var(--cds-chart-grid)"></line><line x1="380" y1="270" x2="501.24355652982143" y2="200" stroke="var(--cds-chart-grid)"></line><line x1="380" y1="270" x2="501.24355652982143" y2="340" stroke="var(--cds-chart-grid)"></line><line x1="380" y1="270" x2="380" y2="410" stroke="var(--cds-chart-grid)"></line><line x1="380" y1="270" x2="258.75644347017857" y2="340" stroke="var(--cds-chart-grid)"></line><line x1="380" y1="270" x2="258.7564434701786" y2="200" stroke="var(--cds-chart-grid)"></line></g><g data-claude-anchor="scores"><polygon points="380,214 501.24355652982143,200 452.74613391789285,312 380,410 283.00515477614283,326 258.7564434701786,200" fill="var(--cds-chart-categorical-1)" fill-opacity="0.25" stroke="var(--cds-chart-categorical-1)" stroke-width="2"></polygon><circle cx="380" cy="214" r="4" fill="var(--cds-chart-categorical-1)"><title>성장성 8점: 매출 연평균 3.3% (2022→2025년)</title></circle><circle cx="501.24355652982143" cy="200" r="4" fill="var(--cds-chart-categorical-1)"><title>성장 속도 20점: 최근 4분기 매출 +88.4%</title></circle><circle cx="452.74613391789285" cy="312" r="4" fill="var(--cds-chart-categorical-1)"><title>수익성 12점: 영업이익률 13.1% (2025년)</title></circle><circle cx="380" cy="410" r="4" fill="var(--cds-chart-categorical-1)"><title>재무 안정성 20점: 순현금 105.4조 원 (2025년 말)</title></circle><circle cx="283.00515477614283" cy="326" r="4" fill="var(--cds-chart-categorical-1)"><title>경쟁력 16점: D램 점유율 36~38%, 매출총이익률 39.4% (추정)</title></circle><circle cx="258.7564434701786" cy="200" r="4" fill="var(--cds-chart-categorical-1)"><title>리스크 20점: 적자 0년 · 큰 단일 고객 없음</title></circle></g><g data-claude-anchor="axis-labels"><g><text x="380" y="90" text-anchor="middle" font-size="13" font-weight="600" fill="var(--cds-text-primary)">성장성 8</text><text x="380" y="106" text-anchor="middle" font-size="11" fill="var(--cds-text-secondary)">매출 연평균 3.3% (2022→2025년)</text></g><g><text x="520.2961154130791" y="189" text-anchor="start" font-size="13" font-weight="600" fill="var(--cds-text-primary)">성장 속도 20</text><text x="520.2961154130791" y="205" text-anchor="start" font-size="11" fill="var(--cds-text-secondary)">최근 4분기 매출 +88.4%</text></g><g><text x="520.2961154130791" y="363" text-anchor="start" font-size="13" font-weight="600" fill="var(--cds-text-primary)">수익성 12</text><text x="520.2961154130791" y="379" text-anchor="start" font-size="11" fill="var(--cds-text-secondary)">영업이익률 13.1% (2025년)</text></g><g><text x="380" y="444" text-anchor="middle" font-size="13" font-weight="600" fill="var(--cds-text-primary)">재무 안정성 20</text><text x="380" y="460" text-anchor="middle" font-size="11" fill="var(--cds-text-secondary)">순현금 105.4조 원 (2025년 말)</text></g><g><text x="239.70388458692094" y="363" text-anchor="end" font-size="13" font-weight="600" fill="var(--cds-text-primary)">경쟁력 16</text><text x="239.70388458692094" y="379" text-anchor="end" font-size="11" fill="var(--cds-text-secondary)">D램 점유율 36~38%, 매출총이익률 39.4% (추정)</text></g><g><text x="239.70388458692094" y="189" text-anchor="end" font-size="13" font-weight="600" fill="var(--cds-text-primary)">리스크 20</text><text x="239.70388458692094" y="205" text-anchor="end" font-size="11" fill="var(--cds-text-secondary)">적자 0년 · 큰 단일 고객 없음</text></g></g></svg><figcaption>개인의견 · 2025년 연간 기준 (주석 46, 47번)</figcaption></figure>
-<p>점수: 2025년 연간 기준[46][47]. 성장 속도만 최근 4분기 기준[51]. 2026년 실적은 그 외 항목에 미반영.</p>
+<p>점수: 2025년 연간 기준<a class="fnref" href="#fn-46">[46]</a><a class="fnref" href="#fn-47">[47]</a>. 성장 속도만 최근 4분기 기준<a class="fnref" href="#fn-51">[51]</a>. 2026년 실적은 그 외 항목에 미반영.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>항목</th><th>점수</th><th>근거</th></tr>
@@ -79,40 +96,40 @@
 <tr><td>리스크</td><td>20</td><td>기사</td></tr>
 </tbody>
 </table></div>
-<p>매출과 영업이익은 메모리 값에 따라 크게 오르내렸음[19].</p>
+<p>매출과 영업이익은 메모리 값에 따라 크게 오르내렸음<a class="fnref" href="#fn-19">[19]</a>.</p>
 <figure class="chart"><svg viewBox="0 0 760 390" role="img" aria-label="영업이익은 2023년 6.6조 원에서 2026년 1~9월 254.2조 원으로 뛰었음" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="15" font-weight="600" fill="var(--cds-text-primary)">영업이익은 2023년 6.6조 원에서 2026년 1~9월 254.2조 원으로 뛰었음</text><text data-claude-text-id="unit" x="40" y="50" fill="var(--cds-text-secondary)">단위: 조 원 · 연결 기준 · 2026년은 1~9월 9개월 합계</text><g data-claude-anchor="legend"><rect x="40" y="63" width="10" height="10" fill="var(--cds-chart-muted)"></rect><text data-claude-text-id="legend-rev" x="56" y="72" fill="var(--cds-text-primary)">매출</text><rect x="110" y="63" width="10" height="10" fill="var(--cds-chart-categorical-1)"></rect><text data-claude-text-id="legend-op" x="126" y="72" fill="var(--cds-text-primary)">영업이익</text></g><g data-claude-anchor="revenue"><g><rect x="59.666666666666664" y="201.53815421494207" width="34" height="128.46184578505793" fill="var(--cds-chart-muted)"><title>2021년 매출 279.6조 원</title></rect><text x="76.66666666666666" y="195.53815421494207" text-anchor="middle" font-size="11" fill="var(--cds-text-secondary)">279.6</text></g><g><rect x="172.99999999999997" y="191.15461446264484" width="34" height="138.84538553735516" fill="var(--cds-chart-muted)"><title>2022년 매출 302.2조 원</title></rect><text x="189.99999999999997" y="185.15461446264484" text-anchor="middle" font-size="11" fill="var(--cds-text-secondary)">302.2</text></g><g><rect x="286.3333333333333" y="211.0487415101878" width="34" height="118.9512584898122" fill="var(--cds-chart-muted)"><title>2023년 매출 258.9조 원</title></rect><text x="303.3333333333333" y="205.0487415101878" text-anchor="middle" font-size="11" fill="var(--cds-text-secondary)">258.9</text></g><g><rect x="399.6666666666667" y="191.75189772273274" width="34" height="138.24810227726726" fill="var(--cds-chart-muted)"><title>2024년 매출 300.9조 원</title></rect><text x="416.6666666666667" y="185.75189772273274" text-anchor="middle" font-size="11" fill="var(--cds-text-secondary)">300.9</text></g><g><rect x="513" y="176.72792648821414" width="34" height="153.27207351178586" fill="var(--cds-chart-muted)"><title>2025년 매출 333.6조 원</title></rect><text x="530" y="170.72792648821414" text-anchor="middle" font-size="11" fill="var(--cds-text-secondary)">333.6</text></g><g><rect x="626.3333333333333" y="100" width="34" height="230" fill="var(--cds-chart-muted)"><title>2026년 1~9월 매출 500.6조 원</title></rect><text x="643.3333333333333" y="94" text-anchor="middle" font-size="11" fill="var(--cds-text-secondary)">500.6</text></g></g><g data-claude-anchor="operating-profit"><g><rect x="99.66666666666666" y="306.29244906112666" width="34" height="23.70755093887334" fill="var(--cds-chart-categorical-1)"><title>2021년 영업이익 51.6조 원</title></rect><text x="116.66666666666666" y="300.29244906112666" text-anchor="middle" font-size="11" font-weight="600" fill="var(--cds-text-primary)">51.6</text></g><g><rect x="212.99999999999997" y="310.05992808629645" width="34" height="19.940071913703548" fill="var(--cds-chart-categorical-1)"><title>2022년 영업이익 43.4조 원</title></rect><text x="229.99999999999997" y="304.05992808629645" text-anchor="middle" font-size="11" font-weight="600" fill="var(--cds-text-primary)">43.4</text></g><g><rect x="326.3333333333333" y="326.9676388333999" width="34" height="3.032361166600083" fill="var(--cds-chart-categorical-1)"><title>2023년 영업이익 6.6조 원</title></rect><text x="343.3333333333333" y="320.9676388333999" text-anchor="middle" font-size="11" font-weight="600" fill="var(--cds-text-primary)">6.6</text></g><g><rect x="439.6666666666667" y="314.97602876548143" width="34" height="15.02397123451857" fill="var(--cds-chart-categorical-1)"><title>2024년 영업이익 32.7조 원</title></rect><text x="456.6666666666667" y="308.97602876548143" text-anchor="middle" font-size="11" font-weight="600" fill="var(--cds-text-primary)">32.7</text></g><g><rect x="553" y="309.9680383539752" width="34" height="20.031961646024797" fill="var(--cds-chart-categorical-1)"><title>2025년 영업이익 43.6조 원</title></rect><text x="570" y="303.9680383539752" text-anchor="middle" font-size="11" font-weight="600" fill="var(--cds-text-primary)">43.6</text></g><g><rect x="666.3333333333333" y="213.20815021973632" width="34" height="116.79184978026368" fill="var(--cds-chart-categorical-1)"><title>2026년 1~9월 영업이익 254.2조 원</title></rect><text x="683.3333333333333" y="207.20815021973632" text-anchor="middle" font-size="11" font-weight="600" fill="var(--cds-text-primary)">254.2</text></g></g><g data-claude-anchor="x-axis"><line x1="40" x2="720" y1="330" y2="330" stroke="var(--cds-chart-axis)"></line><g><text x="96.66666666666666" y="350" text-anchor="middle" fill="var(--cds-text-primary)">2021년</text><text x="96.66666666666666" y="368" text-anchor="middle" font-size="11" fill="var(--cds-text-secondary)">순이익 39.9</text></g><g><text x="209.99999999999997" y="350" text-anchor="middle" fill="var(--cds-text-primary)">2022년</text><text x="209.99999999999997" y="368" text-anchor="middle" font-size="11" fill="var(--cds-text-secondary)">순이익 55.7</text></g><g><text x="323.3333333333333" y="350" text-anchor="middle" fill="var(--cds-text-primary)">2023년</text><text x="323.3333333333333" y="368" text-anchor="middle" font-size="11" fill="var(--cds-text-secondary)">순이익 15.5</text></g><g><text x="436.6666666666667" y="350" text-anchor="middle" fill="var(--cds-text-primary)">2024년</text><text x="436.6666666666667" y="368" text-anchor="middle" font-size="11" fill="var(--cds-text-secondary)">순이익 34.5</text></g><g><text x="550" y="350" text-anchor="middle" fill="var(--cds-text-primary)">2025년</text><text x="550" y="368" text-anchor="middle" font-size="11" fill="var(--cds-text-secondary)">순이익 45.2</text></g><g><text x="663.3333333333333" y="350" text-anchor="middle" fill="var(--cds-text-primary)">2026년 1~9월</text><text x="663.3333333333333" y="368" text-anchor="middle" font-size="11" fill="var(--cds-text-secondary)">순이익 194.0</text></g></g><line x1="606.6666666666666" x2="606.6666666666666" y1="85" y2="374" stroke="var(--cds-chart-reference)" stroke-dasharray="4 4"></line></svg><figcaption>삼성전자 투자자 자료실 연결 손익계산서, 2021년~2026년 3분기 · 조 원</figcaption></figure>
 <p>2026년은 9개월만 합친 값인데도, 영업이익이 2021~2025년 다섯 해를 모두 더한 것보다 큼.</p>
-<p>2026년 분기별 실적[19]</p>
+<p>2026년 분기별 실적<a class="fnref" href="#fn-19">[19]</a></p>
 <div class="tbl"><table>
 <thead>
-<tr><th>분기</th><th>매출</th><th>영업이익 (이익률)</th><th>순이익[20]</th></tr>
+<tr><th>분기</th><th>매출</th><th>영업이익 (이익률)</th><th>순이익<a class="fnref" href="#fn-20">[20]</a></th></tr>
 </thead>
 <tbody>
 <tr><td>3분기 (7~9월)</td><td>195.3조 원</td><td>107.4조 원 (55%)</td><td>75.1조 원</td></tr>
 <tr><td>2분기 (4~6월)</td><td>171.5조 원</td><td>89.5조 원 (52%)</td><td>71.6조 원</td></tr>
-<tr><td>1분기 (1~3월)</td><td>133.9조 원</td><td>57.2조 원 (43%)</td><td>47.2조 원[21]</td></tr>
+<tr><td>1분기 (1~3월)</td><td>133.9조 원</td><td>57.2조 원 (43%)</td><td>47.2조 원<a class="fnref" href="#fn-21">[21]</a></td></tr>
 </tbody>
 </table></div>
-<p>부문별 영업이익: 완제품은 해마다 12~17조 원, 큰 변동은 반도체[22].</p>
+<p>부문별 영업이익: 완제품은 해마다 12~17조 원, 큰 변동은 반도체<a class="fnref" href="#fn-22">[22]</a>.</p>
 <figure class="chart"><svg viewBox="0 0 760 450" role="img" aria-label="반도체는 2023년 14.9조 원 적자, 완제품은 해마다 12~17조 원 흑자였음" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="15" font-weight="600" fill="var(--cds-text-primary)">반도체는 2023년 14.9조 원 적자, 완제품은 해마다 12~17조 원 흑자였음</text><text data-claude-text-id="unit" x="40" y="50" fill="var(--cds-text-secondary)">단위: 조 원 · 부문별 연간 영업이익 · 디스플레이와 하만은 빼고 그렸음</text><g data-claude-anchor="legend"><g><rect x="40" y="63" width="10" height="10" fill="var(--cds-chart-categorical-1)"></rect><text x="56" y="72" fill="var(--cds-text-primary)">반도체(DS)</text></g><g><rect x="170" y="63" width="10" height="10" fill="var(--cds-chart-muted)"></rect><text x="186" y="72" fill="var(--cds-text-primary)">완제품(DX)</text></g></g><g data-claude-anchor="x-axis"><line x1="40" x2="720" y1="290" y2="290" stroke="var(--cds-chart-axis)"></line><text x="108" y="436" text-anchor="middle" fill="var(--cds-text-primary)">2021년</text><text x="244" y="436" text-anchor="middle" fill="var(--cds-text-primary)">2022년</text><text x="380" y="436" text-anchor="middle" fill="var(--cds-text-primary)">2023년</text><text x="516" y="436" text-anchor="middle" fill="var(--cds-text-primary)">2024년</text><text x="652" y="436" text-anchor="middle" fill="var(--cds-text-primary)">2025년</text></g><g data-claude-anchor="series-ds"><g><rect x="64" y="100.20000000000002" width="40" height="189.79999999999998" fill="var(--cds-chart-categorical-1)"><title>2021년 반도체(DS) 영업이익 29.2조 원</title></rect><text x="84" y="94.20000000000002" text-anchor="middle" font-size="11" font-weight="600" fill="var(--cds-text-primary)">29.2</text></g><g><rect x="200" y="135.29999999999998" width="40" height="154.70000000000002" fill="var(--cds-chart-categorical-1)"><title>2022년 반도체(DS) 영업이익 23.8조 원</title></rect><text x="220" y="129.29999999999998" text-anchor="middle" font-size="11" font-weight="600" fill="var(--cds-text-primary)">23.8</text></g><g><rect x="336" y="290" width="40" height="96.85000000000001" fill="var(--cds-chart-categorical-1)"><title>2023년 반도체(DS) 영업이익 -14.9조 원</title></rect><text x="356" y="401.85" text-anchor="middle" font-size="11" font-weight="600" fill="var(--cds-text-primary)">-14.9</text></g><g><rect x="472" y="191.85000000000002" width="40" height="98.14999999999999" fill="var(--cds-chart-categorical-1)"><title>2024년 반도체(DS) 영업이익 15.1조 원</title></rect><text x="492" y="185.85000000000002" text-anchor="middle" font-size="11" font-weight="600" fill="var(--cds-text-primary)">15.1</text></g><g><rect x="608" y="128.15" width="40" height="161.85" fill="var(--cds-chart-categorical-1)"><title>2025년 반도체(DS) 영업이익 24.9조 원</title></rect><text x="628" y="122.15" text-anchor="middle" font-size="11" font-weight="600" fill="var(--cds-text-primary)">24.9</text></g></g><g data-claude-anchor="series-dx"><g><rect x="112" y="176.9" width="40" height="113.1" fill="var(--cds-chart-muted)"><title>2021년 완제품(DX) 영업이익 17.4조 원</title></rect><text x="132" y="170.9" text-anchor="middle" font-size="11" font-weight="400" fill="var(--cds-text-secondary)">17.4</text></g><g><rect x="248" y="207.45" width="40" height="82.55" fill="var(--cds-chart-muted)"><title>2022년 완제품(DX) 영업이익 12.7조 원</title></rect><text x="268" y="201.45" text-anchor="middle" font-size="11" font-weight="400" fill="var(--cds-text-secondary)">12.7</text></g><g><rect x="384" y="196.39999999999998" width="40" height="93.60000000000001" fill="var(--cds-chart-muted)"><title>2023년 완제품(DX) 영업이익 14.4조 원</title></rect><text x="404" y="190.39999999999998" text-anchor="middle" font-size="11" font-weight="400" fill="var(--cds-text-secondary)">14.4</text></g><g><rect x="520" y="209.39999999999998" width="40" height="80.60000000000001" fill="var(--cds-chart-muted)"><title>2024년 완제품(DX) 영업이익 12.4조 원</title></rect><text x="540" y="203.39999999999998" text-anchor="middle" font-size="11" font-weight="400" fill="var(--cds-text-secondary)">12.4</text></g><g><rect x="656" y="206.14999999999998" width="40" height="83.85000000000001" fill="var(--cds-chart-muted)"><title>2025년 완제품(DX) 영업이익 12.9조 원</title></rect><text x="676" y="200.14999999999998" text-anchor="middle" font-size="11" font-weight="400" fill="var(--cds-text-secondary)">12.9</text></g></g></svg><figcaption>삼성전자 연간 재무제표 부문 정보 주석, 2021~2025년 · 조 원</figcaption></figure>
 <p>2023년에는 반도체가 적자였지만, 완제품과 디스플레이 이익 덕에 회사 전체로는 흑자를 지켰음.</p>
 <ul>
-<li><strong>2023년 반도체 적자:</strong> 메모리 매출이 1년 새 68.5조 원에서 44.1조 원으로 36% 줄면서, 반도체 부문이 영업손실 14.9조 원을 냈음. 그해 회사 전체 영업이익은 6.6조 원(이익률 2.5%)까지 내려갔음[22].</li>
-<li><strong>2026년 1~9월:</strong> 반도체 영업이익이 249.4조 원으로 2025년 한 해(24.9조 원)의 10배인 반면, 완제품은 1.3조 원에 그쳤음[3].</li>
-<li><strong>디스플레이와 하만:</strong> 2025년 영업이익은 디스플레이 4.1조 원, 하만 1.5조 원으로 해마다 비슷한 규모임[22].</li>
+<li><strong>2023년 반도체 적자:</strong> 메모리 매출이 1년 새 68.5조 원에서 44.1조 원으로 36% 줄면서, 반도체 부문이 영업손실 14.9조 원을 냈음. 그해 회사 전체 영업이익은 6.6조 원(이익률 2.5%)까지 내려갔음<a class="fnref" href="#fn-22">[22]</a>.</li>
+<li><strong>2026년 1~9월:</strong> 반도체 영업이익이 249.4조 원으로 2025년 한 해(24.9조 원)의 10배인 반면, 완제품은 1.3조 원에 그쳤음<a class="fnref" href="#fn-3">[3]</a>.</li>
+<li><strong>디스플레이와 하만:</strong> 2025년 영업이익은 디스플레이 4.1조 원, 하만 1.5조 원으로 해마다 비슷한 규모임<a class="fnref" href="#fn-22">[22]</a>.</li>
 </ul>
 <h2>4. 경쟁사 비교</h2>
-<p>사업별 비교 회사 1곳, 결산 기간 함께 표기[23].</p>
+<p>사업별 비교 회사 1곳, 결산 기간 함께 표기<a class="fnref" href="#fn-23">[23]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>사업</th><th>비교 회사</th><th>결산 기간</th><th>비교 회사 매출 · 영업이익 (이익률)</th><th>삼성전자 같은 사업</th></tr>
 </thead>
 <tbody>
-<tr><td>메모리</td><td>SK하이닉스[24]</td><td>2026년 7~9월</td><td>104.6조 원 · 83.3조 원 (80%)</td><td>반도체 부문 147.1조 원 · 106.5조 원 (72%)</td></tr>
-<tr><td>위탁생산</td><td>TSMC[25]</td><td>2026년 7~9월</td><td>1조 4,942억 대만달러 (59.8조 원) · 8,765억 대만달러 (35.1조 원, 59%)</td><td>매출 약 34.3억 달러 (4.5조 원, 조사기관 추정). 이익 비공개</td></tr>
-<tr><td>스마트폰</td><td>애플[26]</td><td>2026년 9월 26일까지 3개월</td><td>1,144.8억 달러 (151.3조 원) · 356.3억 달러 (47.1조 원, 31%). 이 중 아이폰 매출 575.8억 달러 (76.1조 원)</td><td>스마트폰·네트워크 37.7조 원 · 0.6조 원 적자</td></tr>
-<tr><td>TV·가전</td><td>LG전자[27]</td><td>2026년 7~9월</td><td>생활가전 7.0조 원 · 0.26조 원 (4%), TV 5.0조 원 · 0.15조 원 (3%)</td><td>TV·가전 13.9조 원 · 0.2조 원 적자</td></tr>
-<tr><td>디스플레이</td><td>LG디스플레이[28]</td><td>2026년 7~9월</td><td>6.3조 원 · 0.25조 원 (4%)</td><td>8.0조 원 · 1.1조 원 (14%)</td></tr>
+<tr><td>메모리</td><td>SK하이닉스<a class="fnref" href="#fn-24">[24]</a></td><td>2026년 7~9월</td><td>104.6조 원 · 83.3조 원 (80%)</td><td>반도체 부문 147.1조 원 · 106.5조 원 (72%)</td></tr>
+<tr><td>위탁생산</td><td>TSMC<a class="fnref" href="#fn-25">[25]</a></td><td>2026년 7~9월</td><td>1조 4,942억 대만달러 (59.8조 원) · 8,765억 대만달러 (35.1조 원, 59%)</td><td>매출 약 34.3억 달러 (4.5조 원, 조사기관 추정). 이익 비공개</td></tr>
+<tr><td>스마트폰</td><td>애플<a class="fnref" href="#fn-26">[26]</a></td><td>2026년 9월 26일까지 3개월</td><td>1,144.8억 달러 (151.3조 원) · 356.3억 달러 (47.1조 원, 31%). 이 중 아이폰 매출 575.8억 달러 (76.1조 원)</td><td>스마트폰·네트워크 37.7조 원 · 0.6조 원 적자</td></tr>
+<tr><td>TV·가전</td><td>LG전자<a class="fnref" href="#fn-27">[27]</a></td><td>2026년 7~9월</td><td>생활가전 7.0조 원 · 0.26조 원 (4%), TV 5.0조 원 · 0.15조 원 (3%)</td><td>TV·가전 13.9조 원 · 0.2조 원 적자</td></tr>
+<tr><td>디스플레이</td><td>LG디스플레이<a class="fnref" href="#fn-28">[28]</a></td><td>2026년 7~9월</td><td>6.3조 원 · 0.25조 원 (4%)</td><td>8.0조 원 · 1.1조 원 (14%)</td></tr>
 </tbody>
 </table></div>
 <div class="tbl"><table>
@@ -120,116 +137,116 @@
 <tr><th>시장</th><th>삼성전자 점유율 · 순위</th><th>1위 또는 맞수</th><th>기준</th></tr>
 </thead>
 <tbody>
-<tr><td>D램</td><td>38%, 1위</td><td>SK하이닉스 29%, 마이크론 21%, 창신메모리(CXMT) 9%</td><td>2026년 3분기 매출[29]</td></tr>
-<tr><td>HBM</td><td>약 33%, 2위</td><td>SK하이닉스 약 50%</td><td>2026년 2분기[30]</td></tr>
-<tr><td>위탁생산</td><td>5.4%, 2위</td><td>TSMC 74%, SMIC 5.1%</td><td>2026년 3분기 매출[31]</td></tr>
-<tr><td>스마트폰</td><td>판매 대수 22%로 1위, 매출 19%</td><td>애플 매출 50%</td><td>2026년 3분기. 삼성 폰 한 대 평균 367달러(약 48만 5천 원)[32]</td></tr>
-<tr><td>TV</td><td>29.1%, 20년 연속 1위</td><td>없음</td><td>2025년 매출[33]</td></tr>
+<tr><td>D램</td><td>38%, 1위</td><td>SK하이닉스 29%, 마이크론 21%, 창신메모리(CXMT) 9%</td><td>2026년 3분기 매출<a class="fnref" href="#fn-29">[29]</a></td></tr>
+<tr><td>HBM</td><td>약 33%, 2위</td><td>SK하이닉스 약 50%</td><td>2026년 2분기<a class="fnref" href="#fn-30">[30]</a></td></tr>
+<tr><td>위탁생산</td><td>5.4%, 2위</td><td>TSMC 74%, SMIC 5.1%</td><td>2026년 3분기 매출<a class="fnref" href="#fn-31">[31]</a></td></tr>
+<tr><td>스마트폰</td><td>판매 대수 22%로 1위, 매출 19%</td><td>애플 매출 50%</td><td>2026년 3분기. 삼성 폰 한 대 평균 367달러(약 48만 5천 원)<a class="fnref" href="#fn-32">[32]</a></td></tr>
+<tr><td>TV</td><td>29.1%, 20년 연속 1위</td><td>없음</td><td>2025년 매출<a class="fnref" href="#fn-33">[33]</a></td></tr>
 </tbody>
 </table></div>
 <p>하만: 비교 제외 (경쟁사가 여러 업종에 분산)</p>
 <h2>5. 핵심 경쟁력</h2>
-<p>경쟁사가 따라오기 어려운 강점(경제적 해자[34])</p>
+<p>경쟁사가 따라오기 어려운 강점(경제적 해자<a class="fnref" href="#fn-34">[34]</a>)</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>강점</th><th>숫자 근거</th></tr>
 </thead>
 <tbody>
-<tr><td>메모리 규모</td><td>D램 매출 점유율 38%로 1위[29]. 3분기 메모리 매출 140.7조 원[3]</td></tr>
-<tr><td>두둑한 현금</td><td>9월 말 현금자산 214.8조 원, 차입금 17.2조 원, 순현금[35] 197.6조 원[36]</td></tr>
-<tr><td>투자 체력</td><td>2026년 시설투자[37] 84.4조 원, 이 중 반도체 76.8조 원[10]. 3분기 연구개발비 14.4조 원[3]</td></tr>
-<tr><td>부품부터 완제품까지</td><td>메모리·OLED 화면·스마트폰·TV 모두 그룹 안에서 생산. 3분기 부문끼리 사고판 금액 16.2조 원[15]</td></tr>
-<tr><td>브랜드</td><td>스마트폰 판매 대수 1위(22%)[32], TV 매출 20년 연속 1위(29.1%)[33]</td></tr>
-<tr><td>약한 곳</td><td>위탁생산 점유율 5.4%로 TSMC(74%)의 14분의 1[31]. 스마트폰 매출 점유율 19%, 애플 50%[32]</td></tr>
+<tr><td>메모리 규모</td><td>D램 매출 점유율 38%로 1위<a class="fnref" href="#fn-29">[29]</a>. 3분기 메모리 매출 140.7조 원<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>두둑한 현금</td><td>9월 말 현금자산 214.8조 원, 차입금 17.2조 원, 순현금<a class="fnref" href="#fn-35">[35]</a> 197.6조 원<a class="fnref" href="#fn-36">[36]</a></td></tr>
+<tr><td>투자 체력</td><td>2026년 시설투자<a class="fnref" href="#fn-37">[37]</a> 84.4조 원, 이 중 반도체 76.8조 원<a class="fnref" href="#fn-10">[10]</a>. 3분기 연구개발비 14.4조 원<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>부품부터 완제품까지</td><td>메모리·OLED 화면·스마트폰·TV 모두 그룹 안에서 생산. 3분기 부문끼리 사고판 금액 16.2조 원<a class="fnref" href="#fn-15">[15]</a></td></tr>
+<tr><td>브랜드</td><td>스마트폰 판매 대수 1위(22%)<a class="fnref" href="#fn-32">[32]</a>, TV 매출 20년 연속 1위(29.1%)<a class="fnref" href="#fn-33">[33]</a></td></tr>
+<tr><td>약한 곳</td><td>위탁생산 점유율 5.4%로 TSMC(74%)의 14분의 1<a class="fnref" href="#fn-31">[31]</a>. 스마트폰 매출 점유율 19%, 애플 50%<a class="fnref" href="#fn-32">[32]</a></td></tr>
 </tbody>
 </table></div>
 <h2>6. Check point &amp; Risk</h2>
-<p>이익의 98%가 반도체에서 나와서[3], 메모리 값이 회사 전체 숫자를 좌우함.</p>
+<p>이익의 98%가 반도체에서 나와서<a class="fnref" href="#fn-3">[3]</a>, 메모리 값이 회사 전체 숫자를 좌우함.</p>
 <h3>6-1. Check point</h3>
 <div class="tbl"><table>
 <thead>
 <tr><th>시기</th><th>볼 것</th><th>숫자와 근거</th></tr>
 </thead>
 <tbody>
-<tr><td>2027년 1월</td><td>새 주주환원 정책</td><td>2026년 환원 목표 90~110조 원 중 35조 원 집행·확정, 3분기 배당 주당 4,601원(총 30조 원)[10]. 새 정책은 1월 발표 예정[39]</td></tr>
-<tr><td>2027년 1월 말</td><td>2026년 4분기 실적</td><td>3분기 영업이익 처음 100조 원 넘음. 회사 예고: 4분기 완제품 수익성 부담[18]</td></tr>
-<tr><td>2027년</td><td>HBM4 가격과 새 고객</td><td>3분기 HBM4 매출 전 분기의 3배 이상, HBM 매출의 약 60%. 회사 전망: 내년 물량 사실상 완판, 메모리 공급 부족 2028년까지[18]. KB증권 전망: 내년 HBM4 가격 인상 폭 150% 수준[39]. 아마존 협상 보도[40]. 둘 다 회사 발표 아님</td></tr>
-<tr><td>2030년까지</td><td>장기공급계약[17]</td><td>고객 10곳과 체결, 10곳과 협상 중. 메모리 생산능력의 60~70%를 장기 계약으로 채우는 게 목표[18]</td></tr>
-<tr><td>2026년 말부터</td><td>미국 테일러 공장과 테슬라</td><td>2025년 7월 테슬라 AI6 칩 위탁생산 165억 달러(21.8조 원) 계약. AI5도 2나노 공정으로 테일러 생산 예정, 연말 첫 가동 예정(보도)[41]</td></tr>
-<tr><td>12월</td><td>주가 급락</td><td>12월 4일 6.07% 하락(18만 8,800원)[40], 12월 11일 5.89% 하락(17만 5,900원, 코스피 5.36% 하락). 꼽힌 원인: 미국 반도체주 하락, 미국 중앙은행의 내년 금리 인상 예고, 데이터센터 업체의 미국 공사 중단과 앤트로픽의 자금 조달 어려움 보도[38]</td></tr>
+<tr><td>2027년 1월</td><td>새 주주환원 정책</td><td>2026년 환원 목표 90~110조 원 중 35조 원 집행·확정, 3분기 배당 주당 4,601원(총 30조 원)<a class="fnref" href="#fn-10">[10]</a>. 새 정책은 1월 발표 예정<a class="fnref" href="#fn-39">[39]</a></td></tr>
+<tr><td>2027년 1월 말</td><td>2026년 4분기 실적</td><td>3분기 영업이익 처음 100조 원 넘음. 회사 예고: 4분기 완제품 수익성 부담<a class="fnref" href="#fn-18">[18]</a></td></tr>
+<tr><td>2027년</td><td>HBM4 가격과 새 고객</td><td>3분기 HBM4 매출 전 분기의 3배 이상, HBM 매출의 약 60%. 회사 전망: 내년 물량 사실상 완판, 메모리 공급 부족 2028년까지<a class="fnref" href="#fn-18">[18]</a>. KB증권 전망: 내년 HBM4 가격 인상 폭 150% 수준<a class="fnref" href="#fn-39">[39]</a>. 아마존 협상 보도<a class="fnref" href="#fn-40">[40]</a>. 둘 다 회사 발표 아님</td></tr>
+<tr><td>2030년까지</td><td>장기공급계약<a class="fnref" href="#fn-17">[17]</a></td><td>고객 10곳과 체결, 10곳과 협상 중. 메모리 생산능력의 60~70%를 장기 계약으로 채우는 게 목표<a class="fnref" href="#fn-18">[18]</a></td></tr>
+<tr><td>2026년 말부터</td><td>미국 테일러 공장과 테슬라</td><td>2025년 7월 테슬라 AI6 칩 위탁생산 165억 달러(21.8조 원) 계약. AI5도 2나노 공정으로 테일러 생산 예정, 연말 첫 가동 예정(보도)<a class="fnref" href="#fn-41">[41]</a></td></tr>
+<tr><td>12월</td><td>주가 급락</td><td>12월 4일 6.07% 하락(18만 8,800원)<a class="fnref" href="#fn-40">[40]</a>, 12월 11일 5.89% 하락(17만 5,900원, 코스피 5.36% 하락). 꼽힌 원인: 미국 반도체주 하락, 미국 중앙은행의 내년 금리 인상 예고, 데이터센터 업체의 미국 공사 중단과 앤트로픽의 자금 조달 어려움 보도<a class="fnref" href="#fn-38">[38]</a></td></tr>
 </tbody>
 </table></div>
 <h3>6-2. Risk</h3>
-<p>영향 표시는 능력치 점수에 미반영[46].</p>
+<p>영향 표시는 능력치 점수에 미반영<a class="fnref" href="#fn-46">[46]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>리스크</th><th>영향</th><th>숫자 근거</th></tr>
 </thead>
 <tbody>
-<tr><td>메모리 가격 하락</td><td>큼</td><td>1~9월 영업이익의 98%가 반도체[3]. 트렌드포스의 D램 계약가격 오름폭 전망: 2026년 4분기 10~15%, 2027년 1분기 3~8%, 2027년 하반기 보합, 2028년 1분기부터 하락[43]. 2023년엔 메모리 매출이 36% 줄며 반도체 영업손실 14.9조 원[22]</td></tr>
-<tr><td>창신메모리(CXMT) 추격</td><td>큼</td><td>중국 D램 회사. 점유율 5%(2025년 3분기)에서 9%(2026년 3분기)로, 3분기 매출 1,187억 위안(23.6조 원)은 1년 새 613% 증가, 매출총이익률 89.5%[29]</td></tr>
-<tr><td>HBM 경쟁</td><td>큼</td><td>2분기 점유율 SK하이닉스 약 50%, 삼성전자 약 33%[30]. 회사 발표: 3분기 D램 점유율 수준 도달. 조사기관 수치는 없음[18]</td></tr>
-<tr><td>위탁생산 적자</td><td>보통</td><td>점유율 5.4%로 3위 SMIC(5.1%)와 0.3%포인트 차이[31]. 메모리 외 반도체 3분기 손실 약 1조 원(증권가 추정)[44]</td></tr>
-<tr><td>완제품 적자</td><td>보통</td><td>2분기와 3분기에 각각 0.8조 원 적자[10]. 3분기 세계 스마트폰 출하량 약 2억 5,600만 대로 1년 새 약 20% 감소, 원인: 메모리 값 상승[45]</td></tr>
-<tr><td>환율</td><td>보통</td><td>3분기 환율 영향으로 영업이익 전 분기 대비 약 10조 원 감소 (회사 발표)[10]</td></tr>
-<tr><td>노사 관계</td><td>보통</td><td>5월 성과급 쟁의 찬성 93.1%, 총파업 직전 정부 중재로 잠정 합의, 5월 27일 조합원 투표로 확정[42]</td></tr>
+<tr><td>메모리 가격 하락</td><td>큼</td><td>1~9월 영업이익의 98%가 반도체<a class="fnref" href="#fn-3">[3]</a>. 트렌드포스의 D램 계약가격 오름폭 전망: 2026년 4분기 10~15%, 2027년 1분기 3~8%, 2027년 하반기 보합, 2028년 1분기부터 하락<a class="fnref" href="#fn-43">[43]</a>. 2023년엔 메모리 매출이 36% 줄며 반도체 영업손실 14.9조 원<a class="fnref" href="#fn-22">[22]</a></td></tr>
+<tr><td>창신메모리(CXMT) 추격</td><td>큼</td><td>중국 D램 회사. 점유율 5%(2025년 3분기)에서 9%(2026년 3분기)로, 3분기 매출 1,187억 위안(23.6조 원)은 1년 새 613% 증가, 매출총이익률 89.5%<a class="fnref" href="#fn-29">[29]</a></td></tr>
+<tr><td>HBM 경쟁</td><td>큼</td><td>2분기 점유율 SK하이닉스 약 50%, 삼성전자 약 33%<a class="fnref" href="#fn-30">[30]</a>. 회사 발표: 3분기 D램 점유율 수준 도달. 조사기관 수치는 없음<a class="fnref" href="#fn-18">[18]</a></td></tr>
+<tr><td>위탁생산 적자</td><td>보통</td><td>점유율 5.4%로 3위 SMIC(5.1%)와 0.3%포인트 차이<a class="fnref" href="#fn-31">[31]</a>. 메모리 외 반도체 3분기 손실 약 1조 원(증권가 추정)<a class="fnref" href="#fn-44">[44]</a></td></tr>
+<tr><td>완제품 적자</td><td>보통</td><td>2분기와 3분기에 각각 0.8조 원 적자<a class="fnref" href="#fn-10">[10]</a>. 3분기 세계 스마트폰 출하량 약 2억 5,600만 대로 1년 새 약 20% 감소, 원인: 메모리 값 상승<a class="fnref" href="#fn-45">[45]</a></td></tr>
+<tr><td>환율</td><td>보통</td><td>3분기 환율 영향으로 영업이익 전 분기 대비 약 10조 원 감소 (회사 발표)<a class="fnref" href="#fn-10">[10]</a></td></tr>
+<tr><td>노사 관계</td><td>보통</td><td>5월 성과급 쟁의 찬성 93.1%, 총파업 직전 정부 중재로 잠정 합의, 5월 27일 조합원 투표로 확정<a class="fnref" href="#fn-42">[42]</a></td></tr>
 </tbody>
 </table></div>
-<h2>주석</h2>
+<section class="notes" id="notes"><h2>주석</h2>
 <ol>
-<li><strong>영업이익, 영업이익률:</strong> 본업으로 번 이익과, 매출 가운데 그 이익이 차지하는 비율임.</li>
-<li><strong>반도체 부문(DS):</strong> 메모리, 위탁생산(파운드리), 자체 설계 칩(시스템LSI)을 묶은 사업 부문임.</li>
-<li><strong>출처, 2026년 3분기 재무제표:</strong> 삼성전자 <a href="https://images.samsung.com/kdp/ir/financial-info/2026/2026_con_quarter03_all.pdf" rel="noopener" target="_blank">2026년 3분기 연결 재무제표</a> 부문 정보, 제품별 매출, 연구개발비 주석, 9월 30일 기준. 1~9월 영업이익 254.2조 원 중 반도체 249.4조 원, 3분기 메모리 매출 140.7조 원. 96%(반도체 부문 매출 중 메모리)와 98%(영업이익 중 반도체)는 직접 계산.</li>
-<li><strong>환율:</strong> 1달러 = 1,321.2원, 2026년 12월 10일 오후 3시 30분 서울 외환시장 기준(<a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">연합뉴스, 코리안센터 게재</a>). 1대만달러 = 40.03원, 같은 날 타이베이 마감 1달러 = 33.008대만달러(<a href="https://focustaiwan.tw/business/202612100014" rel="noopener" target="_blank">포커스타이완</a>)로 직접 환산. 1위안 = 198.6원, 12월 11일 기준(<a href="https://ko.tradingeconomics.com/krwcny:cur" rel="noopener" target="_blank">트레이딩이코노믹스</a>). 과거 연도에도 같은 환율 적용 (당시 실제 환율과 다름).</li>
-<li><strong>연결 재무제표:</strong> 삼성전자 본사와 삼성디스플레이, 하만 같은 자회사를 한 회사처럼 합친 숫자임. 출처: 회사 투자자 자료실 손익계산서·재무제표, 2026년 1분기는 회사 실적 발표(19번).</li>
-<li><strong>D램:</strong> 기기가 켜져 있는 동안 데이터를 잠깐 올려두는 메모리임. 전원이 꺼지면 내용이 사라짐.</li>
-<li><strong>낸드:</strong> 전원이 꺼져도 데이터가 남는 저장용 메모리임. SSD와 휴대폰 저장공간에 들어감.</li>
-<li><strong>HBM(고대역폭 메모리):</strong> D램을 여러 층으로 쌓아 AI 칩 바로 옆에 붙인 메모리임. 데이터를 한꺼번에 많이 주고받아 AI 서버에 꼭 필요함. HBM4, HBM4E는 세대 이름임.</li>
-<li><strong>완제품 부문(DX):</strong> 스마트폰·네트워크(MX), TV(VD), 생활가전(DA)을 묶은 부문임.</li>
-<li><strong>출처, 2026년 3분기 실적 발표:</strong> <a href="https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-2026%eb%85%84-3%eb%b6%84%ea%b8%b0-%ec%8b%a4%ec%a0%81-%eb%b0%9c%ed%91%9c" rel="noopener" target="_blank">삼성전자 뉴스룸</a>, 2026년 10월 29일. 부문 실적, 시설투자, 배당, 주주환원, 환율 영향. 스마트폰·네트워크, TV·가전 숫자는 <a href="https://www.ddaily.co.kr/page/view/2026102910251074061" rel="noopener" target="_blank">디지털데일리</a>(10월 29일).</li>
-<li><strong>위탁생산(파운드리):</strong> 다른 회사가 설계한 칩을 주문받아 대신 만들어주는 사업임.</li>
-<li><strong>시스템LSI:</strong> 갤럭시에 들어가는 엑시노스 칩, 카메라 이미지센서처럼 삼성이 직접 설계하는 칩 사업임.</li>
-<li><strong>디스플레이:</strong> 자회사 삼성디스플레이의 사업임. 갤럭시와 다른 회사 스마트폰, 노트북에 OLED 화면을 공급함.</li>
-<li><strong>하만:</strong> 삼성전자가 2017년에 인수한 미국 회사임. 자동차 계기판·인포테인먼트 같은 전장 부품과 오디오를 만듦.</li>
-<li><strong>부문끼리 사고판 금액:</strong> 예를 들어 반도체 부문이 갤럭시에 들어갈 메모리를 완제품 부문에 판 금액임. 회사 밖으로 판 게 아니라 전체 합계에서 뺌. 3분기 16.2조 원(3번 자료).</li>
-<li><strong>출처, 2026년 2분기 실적 발표:</strong> <a href="https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-2026%EB%85%84-2%EB%B6%84%EA%B8%B0-%EC%8B%A4%EC%A0%81-%EB%B0%9C%ED%91%9C" rel="noopener" target="_blank">삼성전자 뉴스룸</a>, 2026년 7월 30일. 회사 설명: 부품 원가 상승으로 스마트폰 이익 감소.</li>
-<li><strong>장기공급계약(LTA):</strong> 몇 년치 물량을 미리 약속해 파는 계약임.</li>
-<li><strong>출처, 3분기 실적 컨퍼런스콜:</strong> 회사가 증권사와 투자자 질문에 답한 내용을 정리한 <a href="https://news.mtn.co.kr/article/2026102911463093858" rel="noopener" target="_blank">MTN 기사</a>, 2026년 10월 29일.</li>
-<li><strong>출처, 연도별·분기별 실적:</strong> 회사 투자자 자료실 연결 손익계산서, <a href="https://images.samsung.com/kdp/ir/financial-info/2022/2022_con_quarter04_soi.pdf" rel="noopener" target="_blank">2021~2022년</a>, <a href="https://images.samsung.com/kdp/ir/financial-info/2023/2023_con_quarter04_soi.pdf" rel="noopener" target="_blank">2022~2023년</a>, <a href="https://images.samsung.com/kdp/ir/financial-info/2025/2025_con_quarter04_soi.pdf" rel="noopener" target="_blank">2024~2025년</a>, <a href="https://images.samsung.com/kdp/ir/financial-info/2026/2026_con_quarter02_soi.pdf" rel="noopener" target="_blank">2026년 2분기</a>, <a href="https://images.samsung.com/kdp/ir/financial-info/2026/2026_con_quarter03_soi.pdf" rel="noopener" target="_blank">2026년 3분기</a>. 2026년 1분기 매출·영업이익은 <a href="https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-2026%EB%85%84-1%EB%B6%84%EA%B8%B0-%EC%8B%A4%EC%A0%81-%EB%B0%9C%ED%91%9C" rel="noopener" target="_blank">1분기 실적 발표</a>(4월 30일). 이익률·배수는 직접 계산.</li>
-<li><strong>순이익:</strong> 이자, 세금, 투자 이익 같은 본업 밖 손익까지 모두 반영한 최종 이익임. 2022년과 2025년처럼 영업이익보다 클 때도 있음.</li>
-<li><strong>1분기 순이익 계산:</strong> 상반기 순이익 118.8조 원(2분기 자료) − 2분기 71.6조 원 = 47.2조 원.</li>
-<li><strong>출처, 부문별 연간 실적:</strong> 연간 재무제표 부문 정보 주석, <a href="https://images.samsung.com/kdp/ir/financial-info/2022/2022_con_quarter04_all.pdf" rel="noopener" target="_blank">2021~2022년</a>, <a href="https://images.samsung.com/kdp/ir/financial-info/2023/2023_con_quarter04_all.pdf" rel="noopener" target="_blank">2022~2023년</a>, <a href="https://images.samsung.com/kdp/ir/financial-info/2025/2025_con_quarter04_all.pdf" rel="noopener" target="_blank">2024~2025년</a>. 메모리 매출(2022년 68.5조 원, 2023년 44.1조 원)도 같은 자료.</li>
-<li><strong>결산 기간:</strong> 실적을 묶어 세는 기간임. 애플은 회계연도가 10월에 시작해서, 7~9월 무렵이 애플의 4분기임.</li>
-<li><strong>SK하이닉스:</strong> <a href="https://news.skhynix.co.kr/q3-2026-business-results/" rel="noopener" target="_blank">SK하이닉스 3분기 실적 발표</a>(10월 28일), 삼성전자 쪽은 위탁생산 포함 반도체 부문 전체 (메모리만의 이익 비공개).</li>
-<li><strong>TSMC:</strong> 대만의 위탁생산 1위 회사. <a href="https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000726/a3q26e_withguidancexfinal.htm" rel="noopener" target="_blank">3분기 실적 발표, 미국 증권거래위원회 제출</a>, 10월 15일. 삼성전자 위탁생산 매출 34.3억 달러는 <a href="https://www.trendforce.com/presscenter/news/20261210-13349.html" rel="noopener" target="_blank">트렌드포스 추정</a>(12월 10일).</li>
-<li><strong>애플:</strong> <a href="https://www.apple.com/gq/newsroom/2026/11/apple-reports-fourth-quarter-results/" rel="noopener" target="_blank">애플 4분기 실적 발표</a>(11월 2일). 아이폰 매출은 <a href="https://9to5mac.com/2026/11/02/apple-reports-q4-2026-earnings/" rel="noopener" target="_blank">9to5Mac</a>, 영업이익 356.31억 달러는 <a href="https://www.earningswhispers.com/article/AAPL/2611023950" rel="noopener" target="_blank">어닝스위스퍼스</a>에 정리된 회사 손익계산서 숫자. 애플 전체(맥, 서비스 포함) 숫자로 삼성 스마트폰 부문보다 범위가 넓음.</li>
-<li><strong>LG전자:</strong> <a href="https://www.lge.co.kr/story/newsroom/236225" rel="noopener" target="_blank">LG전자 3분기 실적 발표</a>(10월 28일). 생활가전(HS)·TV(MS) 사업본부 숫자.</li>
-<li><strong>LG디스플레이:</strong> <a href="https://www.ceoscoredaily.com/page/view/2026102213470167593" rel="noopener" target="_blank">CEO스코어데일리</a>(10월 22일) 정리, 회사 3분기 실적. TV·노트북·차량용 화면 비중이 커서 스마트폰 중심인 삼성디스플레이와 일부만 겹침.</li>
-<li><strong>출처, D램 점유율과 창신메모리:</strong> 매출 기준. <a href="https://counterpointresearch.com/ko/insights/dram-super-cycle-nears-dollar-200b" rel="noopener" target="_blank">카운터포인트리서치</a>(11월 5일)와 이를 인용한 <a href="https://inews24.com/view/2023205" rel="noopener" target="_blank">아이뉴스24</a>(11월 5일). 창신메모리 매출과 매출총이익률(매출에서 원가만 뺀 이익의 비율)은 창신메모리 3분기 보고서를 인용한 아이뉴스24 기사.</li>
-<li><strong>출처, HBM 점유율:</strong> <a href="https://counterpointresearch.com/en/insights/global-hbm-market-share-q2-2026" rel="noopener" target="_blank">카운터포인트리서치</a>, 2026년 9월 3일. 3분기 수치 없음.</li>
-<li><strong>출처, 위탁생산 점유율:</strong> <a href="https://www.trendforce.com/presscenter/news/20261210-13349.html" rel="noopener" target="_blank">트렌드포스</a>, 2026년 12월 10일. 세계 상위 10개 위탁생산 회사 매출 기준.</li>
-<li><strong>출처, 스마트폰 점유율:</strong> <a href="https://counterpointresearch.com/ko/insights/global-smartphone-revenue-defies-shipment-slump-rising-3-yoy" rel="noopener" target="_blank">카운터포인트리서치</a>, 2026년 11월 3일 잠정치. 원화 환산은 직접 계산.</li>
-<li><strong>출처, TV 점유율:</strong> 조사기관 옴디아 자료를 다룬 <a href="https://www.fnnews.com/news/202603081344103623" rel="noopener" target="_blank">파이낸셜뉴스</a>, 2026년 3월 8일. 2006~2025년 20년 연속 1위.</li>
-<li><strong>경제적 해자:</strong> 경쟁사가 쉽게 따라오지 못하게 막아주는 회사의 강점임. 성을 둘러싼 물길에 빗댄 말임.</li>
-<li><strong>순현금:</strong> 가진 현금에서 갚아야 할 빚을 뺀 금액임.</li>
-<li><strong>출처, 현금과 차입금:</strong> 3분기 보고서를 정리한 <a href="https://newstomato.com/ReadNews.aspx?no=1319616" rel="noopener" target="_blank">뉴스토마토</a>, 2026년 11월 8일. 현금자산 = 현금 + 단기금융상품 + 단기금융자산.</li>
-<li><strong>시설투자:</strong> 공장을 짓고 장비를 사는 데 쓰는 돈임.</li>
-<li><strong>출처, 12월 11일 증시:</strong> <a href="https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500184" rel="noopener" target="_blank">서울신문</a>, 2026년 12월 11일.</li>
-<li><strong>출처, HBM4 가격과 주주환원 일정:</strong> KB증권 분석을 다룬 <a href="https://www.mediapen.com/news/view/1141455" rel="noopener" target="_blank">미디어펜</a>, 2026년 12월 1일. 증권사 분석 (회사 발표 아님).</li>
-<li><strong>출처, 12월 4일 주가와 아마존 협상 보도:</strong> <a href="https://www.vlsi.kr/ko/daily-silicon-2026-12-05-ko/" rel="noopener" target="_blank">VLSI Korea</a>, 2026년 12월 5일. 아마존 협상은 SamMobile, 디지타임스 보도 인용, 계약 미확인.</li>
-<li><strong>출처, 테슬라 계약과 테일러 공장:</strong> <a href="https://techcrunch.com/2025/07/28/tesla-signs-16-5b-deal-with-samsung-to-make-ai-chips" rel="noopener" target="_blank">테크크런치</a>(2025년 7월 28일), <a href="https://www.asiatoday.co.kr/kn/view.php?key=20260713010004757" rel="noopener" target="_blank">아시아투데이</a>(2026년 7월 13일). 테일러 공장 가동 시점은 기사 전망.</li>
-<li><strong>출처, 성과급 협상:</strong> <a href="https://www.newsis.com/view/NISX20260520_0003638399" rel="noopener" target="_blank">뉴시스, 협상 일지</a>(5월 21일), <a href="https://www.newsis.com/view/NISX20260527_0003645433" rel="noopener" target="_blank">뉴시스, 투표 가결</a>(5월 27일).</li>
-<li><strong>출처, D램 가격 전망:</strong> 트렌드포스 11월 27일 발표를 다룬 <a href="https://eetimes.itmedia.co.jp/ee/spv/2612/01/news042.html" rel="noopener" target="_blank">EE Times Japan</a>, 2026년 12월 1일. 계약가격은 메모리 회사가 큰 고객과 정기적으로 정하는 도매 가격임.</li>
-<li><strong>출처, 메모리 외 반도체 손익 추정:</strong> <a href="https://www.newsway.co.kr/news/view?ud=2026102910223000731" rel="noopener" target="_blank">뉴스웨이</a>, 2026년 10월 29일. 증권가 추정 (회사 비공개).</li>
-<li><strong>출처, 스마트폰 시장 규모:</strong> 조사기관 옴디아 자료를 다룬 <a href="https://inews24.com/view/2015609" rel="noopener" target="_blank">아이뉴스24</a>, 2026년 10월 16일.</li>
-<li><strong>능력치 점수 기준:</strong> 다섯 장 카드 공통. 마지막으로 끝난 회계연도 기준, 항목당 20점. 성장성은 최근 3년 매출 연평균 증가율(30% 이상 20점, 20~30% 16점, 10~20% 12점, 0~10% 8점, 감소 4점). 수익성은 영업이익률(30% 이상 20점, 20~30% 16점, 10~20% 12점, 0~10% 8점, 적자 4점). 재무 안정성은 순차입금 ÷ EBITDA(순현금 20점, 1배 미만 16점, 1~2배 12점, 2~3배 8점, 3배 이상 4점, EBITDA 적자 4점), 영업활동 현금흐름 적자면 −4점(최저 4점). 경쟁력은 주력 사업 점유율(40% 이상 10점, 25~40% 8점, 15~25% 6점, 5~15% 4점, 그 아래 2점) + 매출총이익률(50% 이상 10점, 40~50% 8점, 30~40% 6점, 15~30% 4점, 그 아래 2점). 리스크는 최근 5년 영업적자 연도 수(0번 10점, 1번 8점, 2번 6점, 3번 4점, 4번 이상 2점) + 최대 고객 매출 비중과 최대 단일 제품 매출 비중 중 높은 쪽(20% 미만 10점, 20~35% 8점, 35~50% 6점, 50~70% 4점, 70% 이상 2점). 6-2 리스크 항목은 점수 미반영. 점수가 높을수록 안전. 순차입금 = 총차입금(리스부채 제외) − 현금·단기금융상품. EBITDA = 영업이익 + 감가상각비 + 무형자산상각비. 매출총이익률 = (매출 − 매출원가) ÷ 매출. 성장 속도는 최근 4분기 매출의 직전 4분기 대비 증가율(30% 이상 20점, 15~30% 16점, 5~15% 12점, 0~5% 8점, 감소 4점). 근거를 찾지 못한 입력은 가운데 점수(20점 항목 12점, 10점 하위 항목 6점), 근거 등급 추정. 총점 = 6개 항목 합(120점 만점) × 100 ÷ 120, 반올림. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산. 2026-12-22 채점 기준 변경 반영(제조·장비·에너지 묶음): 매출총이익률 39.4% → 8점(경쟁력 14→16); 쏠림은 최대 고객 비중만 봄: 5대 매출처 합계 약 15% 이하 → 10점(리스크 18→20), 제품·사업 비중은 점수에서 뺌. 합계 96점(120점 만점) × 100/120 → 80점.</li>
-<li><strong>삼성전자 점수 계산:</strong> 성장성 8점: 매출 2022년 302.2조 원, 2025년 333.6조 원, 연평균 3.3%[19]. 수익성 12점: 2025년 영업이익률 13.1%[19]. 재무 안정성 20점: 2025년 말 총차입금(리스 제외) 약 20.4조 원 − 현금·단기금융상품 125.8조 원 = 순현금 약 105.4조 원, 2025년 EBITDA 90.5조 원, 영업활동 현금흐름 85.3조 원 흑자[48]. 경쟁력 14점(추정): D램 매출 점유율 8점(2025년 4분기 36.0%[49], 2026년 3분기 38%[29], 2025년 연간 수치 없음) + 2025년 매출총이익률 39.4%(매출총이익 131.4조 원 ÷ 매출 333.6조 원) 6점[19]. 리스크 18점: 2021~2025년 영업적자 0번 10점[19] + 최대 단일 제품 메모리 매출 비중 31.2%(104.1조 원 ÷ 333.6조 원) 8점[22]. 최대 고객 비중은 5대 매출처 합계 약 15% 이하[50], 메모리 비중이 더 높아 메모리 적용. 이익률·연평균 증가율·순차입금·EBITDA·비중은 직접 계산.</li>
-<li><strong>출처, 2025년 재무상태표와 현금흐름표:</strong> <a href="https://images.samsung.com/kdp/ir/financial-info/2025/2025_con_quarter04_all.pdf" rel="noopener" target="_blank">2025년 연결 재무제표</a>, 2025년 12월 31일 기준. 부채총계 130조 6,218억 원, 자본총계 436조 3,203억 원, 영업활동 현금흐름 85조 3,151억 원. 현금및현금성자산 57조 8,564억 원, 단기금융상품 67조 9,650억 원, 단기차입금 17조 5,750억 원, 장기차입금 6조 4,795억 원(리스부채 3조 6,735억 원 포함), 감가상각비 43조 6,057억 원, 무형자산상각비 3조 3,209억 원.</li>
-<li><strong>출처, 2025년 4분기 D램 점유율:</strong> 트렌드포스 자료를 다룬 <a href="https://ceoscoredaily.com/page/view/2026022716314520754" rel="noopener" target="_blank">CEO스코어데일리</a>, 2026년 2월 27일. 2025년 4분기 삼성전자 36.0%, SK하이닉스 32.1%.</li>
-<li><strong>출처, 2025년 5대 매출처:</strong> <a href="https://www.trendforce.com/news/2026/03/12/news-google-makes-first-appearance-in-samsungs-top-five-clients-in-2025-amid-soaring-tpu-demand/" rel="noopener" target="_blank">트렌드포스</a>, 2026년 3월 12일, 삼성전자 2025년 사업보고서(2026년 3월 10일 제출) 인용. 알파벳·애플·도이치텔레콤·테크트로닉·슈프림 일렉트로닉스, 합계 매출의 약 15%.</li>
-<li><strong>성장 속도 계산:</strong> 최근 4분기(2025년 4분기~2026년 3분기) 매출 594.5조 원 = 2025년 4분기 93.8조 원(<a href="https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-2025%EB%85%84-4%EB%B6%84%EA%B8%B0-%EC%8B%A4%EC%A0%81-%EB%B0%9C%ED%91%9C" rel="noopener" target="_blank">삼성전자 뉴스룸</a>, 2026년 1월 29일) + 2026년 1~3분기 500.7조 원[19]. 직전 4분기(2024년 4분기~2025년 3분기) 315.6조 원 = 2024년 4분기 75.8조 원(<a href="https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-2024%EB%85%84-4%EB%B6%84%EA%B8%B0-%EC%8B%A4%EC%A0%81-%EB%B0%9C%ED%91%9C" rel="noopener" target="_blank">삼성전자 뉴스룸</a>, 2025년 1월 31일) + 2025년 1~3분기 239.8조 원(연간 333.6조 원 − 4분기 93.8조 원)[19]. 최근 4분기 증가율 88.4% → 20점. 직접 계산.</li>
+<li id="fn-1"><strong>영업이익, 영업이익률:</strong> 본업으로 번 이익과, 매출 가운데 그 이익이 차지하는 비율임.</li>
+<li id="fn-2"><strong>반도체 부문(DS):</strong> 메모리, 위탁생산(파운드리), 자체 설계 칩(시스템LSI)을 묶은 사업 부문임.</li>
+<li id="fn-3"><strong>출처, 2026년 3분기 재무제표:</strong> 삼성전자 <a href="https://images.samsung.com/kdp/ir/financial-info/2026/2026_con_quarter03_all.pdf" rel="noopener" target="_blank">2026년 3분기 연결 재무제표</a> 부문 정보, 제품별 매출, 연구개발비 주석, 9월 30일 기준. 1~9월 영업이익 254.2조 원 중 반도체 249.4조 원, 3분기 메모리 매출 140.7조 원. 96%(반도체 부문 매출 중 메모리)와 98%(영업이익 중 반도체)는 직접 계산.</li>
+<li id="fn-4"><strong>환율:</strong> 1달러 = 1,321.2원, 2026년 12월 10일 오후 3시 30분 서울 외환시장 기준(<a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">연합뉴스, 코리안센터 게재</a>). 1대만달러 = 40.03원, 같은 날 타이베이 마감 1달러 = 33.008대만달러(<a href="https://focustaiwan.tw/business/202612100014" rel="noopener" target="_blank">포커스타이완</a>)로 직접 환산. 1위안 = 198.6원, 12월 11일 기준(<a href="https://ko.tradingeconomics.com/krwcny:cur" rel="noopener" target="_blank">트레이딩이코노믹스</a>). 과거 연도에도 같은 환율 적용 (당시 실제 환율과 다름).</li>
+<li id="fn-5"><strong>연결 재무제표:</strong> 삼성전자 본사와 삼성디스플레이, 하만 같은 자회사를 한 회사처럼 합친 숫자임. 출처: 회사 투자자 자료실 손익계산서·재무제표, 2026년 1분기는 회사 실적 발표(19번).</li>
+<li id="fn-6"><strong>D램:</strong> 기기가 켜져 있는 동안 데이터를 잠깐 올려두는 메모리임. 전원이 꺼지면 내용이 사라짐.</li>
+<li id="fn-7"><strong>낸드:</strong> 전원이 꺼져도 데이터가 남는 저장용 메모리임. SSD와 휴대폰 저장공간에 들어감.</li>
+<li id="fn-8"><strong>HBM(고대역폭 메모리):</strong> D램을 여러 층으로 쌓아 AI 칩 바로 옆에 붙인 메모리임. 데이터를 한꺼번에 많이 주고받아 AI 서버에 꼭 필요함. HBM4, HBM4E는 세대 이름임.</li>
+<li id="fn-9"><strong>완제품 부문(DX):</strong> 스마트폰·네트워크(MX), TV(VD), 생활가전(DA)을 묶은 부문임.</li>
+<li id="fn-10"><strong>출처, 2026년 3분기 실적 발표:</strong> <a href="https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-2026%eb%85%84-3%eb%b6%84%ea%b8%b0-%ec%8b%a4%ec%a0%81-%eb%b0%9c%ed%91%9c" rel="noopener" target="_blank">삼성전자 뉴스룸</a>, 2026년 10월 29일. 부문 실적, 시설투자, 배당, 주주환원, 환율 영향. 스마트폰·네트워크, TV·가전 숫자는 <a href="https://www.ddaily.co.kr/page/view/2026102910251074061" rel="noopener" target="_blank">디지털데일리</a>(10월 29일).</li>
+<li id="fn-11"><strong>위탁생산(파운드리):</strong> 다른 회사가 설계한 칩을 주문받아 대신 만들어주는 사업임.</li>
+<li id="fn-12"><strong>시스템LSI:</strong> 갤럭시에 들어가는 엑시노스 칩, 카메라 이미지센서처럼 삼성이 직접 설계하는 칩 사업임.</li>
+<li id="fn-13"><strong>디스플레이:</strong> 자회사 삼성디스플레이의 사업임. 갤럭시와 다른 회사 스마트폰, 노트북에 OLED 화면을 공급함.</li>
+<li id="fn-14"><strong>하만:</strong> 삼성전자가 2017년에 인수한 미국 회사임. 자동차 계기판·인포테인먼트 같은 전장 부품과 오디오를 만듦.</li>
+<li id="fn-15"><strong>부문끼리 사고판 금액:</strong> 예를 들어 반도체 부문이 갤럭시에 들어갈 메모리를 완제품 부문에 판 금액임. 회사 밖으로 판 게 아니라 전체 합계에서 뺌. 3분기 16.2조 원(3번 자료).</li>
+<li id="fn-16"><strong>출처, 2026년 2분기 실적 발표:</strong> <a href="https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-2026%EB%85%84-2%EB%B6%84%EA%B8%B0-%EC%8B%A4%EC%A0%81-%EB%B0%9C%ED%91%9C" rel="noopener" target="_blank">삼성전자 뉴스룸</a>, 2026년 7월 30일. 회사 설명: 부품 원가 상승으로 스마트폰 이익 감소.</li>
+<li id="fn-17"><strong>장기공급계약(LTA):</strong> 몇 년치 물량을 미리 약속해 파는 계약임.</li>
+<li id="fn-18"><strong>출처, 3분기 실적 컨퍼런스콜:</strong> 회사가 증권사와 투자자 질문에 답한 내용을 정리한 <a href="https://news.mtn.co.kr/article/2026102911463093858" rel="noopener" target="_blank">MTN 기사</a>, 2026년 10월 29일.</li>
+<li id="fn-19"><strong>출처, 연도별·분기별 실적:</strong> 회사 투자자 자료실 연결 손익계산서, <a href="https://images.samsung.com/kdp/ir/financial-info/2022/2022_con_quarter04_soi.pdf" rel="noopener" target="_blank">2021~2022년</a>, <a href="https://images.samsung.com/kdp/ir/financial-info/2023/2023_con_quarter04_soi.pdf" rel="noopener" target="_blank">2022~2023년</a>, <a href="https://images.samsung.com/kdp/ir/financial-info/2025/2025_con_quarter04_soi.pdf" rel="noopener" target="_blank">2024~2025년</a>, <a href="https://images.samsung.com/kdp/ir/financial-info/2026/2026_con_quarter02_soi.pdf" rel="noopener" target="_blank">2026년 2분기</a>, <a href="https://images.samsung.com/kdp/ir/financial-info/2026/2026_con_quarter03_soi.pdf" rel="noopener" target="_blank">2026년 3분기</a>. 2026년 1분기 매출·영업이익은 <a href="https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-2026%EB%85%84-1%EB%B6%84%EA%B8%B0-%EC%8B%A4%EC%A0%81-%EB%B0%9C%ED%91%9C" rel="noopener" target="_blank">1분기 실적 발표</a>(4월 30일). 이익률·배수는 직접 계산.</li>
+<li id="fn-20"><strong>순이익:</strong> 이자, 세금, 투자 이익 같은 본업 밖 손익까지 모두 반영한 최종 이익임. 2022년과 2025년처럼 영업이익보다 클 때도 있음.</li>
+<li id="fn-21"><strong>1분기 순이익 계산:</strong> 상반기 순이익 118.8조 원(2분기 자료) − 2분기 71.6조 원 = 47.2조 원.</li>
+<li id="fn-22"><strong>출처, 부문별 연간 실적:</strong> 연간 재무제표 부문 정보 주석, <a href="https://images.samsung.com/kdp/ir/financial-info/2022/2022_con_quarter04_all.pdf" rel="noopener" target="_blank">2021~2022년</a>, <a href="https://images.samsung.com/kdp/ir/financial-info/2023/2023_con_quarter04_all.pdf" rel="noopener" target="_blank">2022~2023년</a>, <a href="https://images.samsung.com/kdp/ir/financial-info/2025/2025_con_quarter04_all.pdf" rel="noopener" target="_blank">2024~2025년</a>. 메모리 매출(2022년 68.5조 원, 2023년 44.1조 원)도 같은 자료.</li>
+<li id="fn-23"><strong>결산 기간:</strong> 실적을 묶어 세는 기간임. 애플은 회계연도가 10월에 시작해서, 7~9월 무렵이 애플의 4분기임.</li>
+<li id="fn-24"><strong>SK하이닉스:</strong> <a href="https://news.skhynix.co.kr/q3-2026-business-results/" rel="noopener" target="_blank">SK하이닉스 3분기 실적 발표</a>(10월 28일), 삼성전자 쪽은 위탁생산 포함 반도체 부문 전체 (메모리만의 이익 비공개).</li>
+<li id="fn-25"><strong>TSMC:</strong> 대만의 위탁생산 1위 회사. <a href="https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000726/a3q26e_withguidancexfinal.htm" rel="noopener" target="_blank">3분기 실적 발표, 미국 증권거래위원회 제출</a>, 10월 15일. 삼성전자 위탁생산 매출 34.3억 달러는 <a href="https://www.trendforce.com/presscenter/news/20261210-13349.html" rel="noopener" target="_blank">트렌드포스 추정</a>(12월 10일).</li>
+<li id="fn-26"><strong>애플:</strong> <a href="https://www.apple.com/gq/newsroom/2026/11/apple-reports-fourth-quarter-results/" rel="noopener" target="_blank">애플 4분기 실적 발표</a>(11월 2일). 아이폰 매출은 <a href="https://9to5mac.com/2026/11/02/apple-reports-q4-2026-earnings/" rel="noopener" target="_blank">9to5Mac</a>, 영업이익 356.31억 달러는 <a href="https://www.earningswhispers.com/article/AAPL/2611023950" rel="noopener" target="_blank">어닝스위스퍼스</a>에 정리된 회사 손익계산서 숫자. 애플 전체(맥, 서비스 포함) 숫자로 삼성 스마트폰 부문보다 범위가 넓음.</li>
+<li id="fn-27"><strong>LG전자:</strong> <a href="https://www.lge.co.kr/story/newsroom/236225" rel="noopener" target="_blank">LG전자 3분기 실적 발표</a>(10월 28일). 생활가전(HS)·TV(MS) 사업본부 숫자.</li>
+<li id="fn-28"><strong>LG디스플레이:</strong> <a href="https://www.ceoscoredaily.com/page/view/2026102213470167593" rel="noopener" target="_blank">CEO스코어데일리</a>(10월 22일) 정리, 회사 3분기 실적. TV·노트북·차량용 화면 비중이 커서 스마트폰 중심인 삼성디스플레이와 일부만 겹침.</li>
+<li id="fn-29"><strong>출처, D램 점유율과 창신메모리:</strong> 매출 기준. <a href="https://counterpointresearch.com/ko/insights/dram-super-cycle-nears-dollar-200b" rel="noopener" target="_blank">카운터포인트리서치</a>(11월 5일)와 이를 인용한 <a href="https://inews24.com/view/2023205" rel="noopener" target="_blank">아이뉴스24</a>(11월 5일). 창신메모리 매출과 매출총이익률(매출에서 원가만 뺀 이익의 비율)은 창신메모리 3분기 보고서를 인용한 아이뉴스24 기사.</li>
+<li id="fn-30"><strong>출처, HBM 점유율:</strong> <a href="https://counterpointresearch.com/en/insights/global-hbm-market-share-q2-2026" rel="noopener" target="_blank">카운터포인트리서치</a>, 2026년 9월 3일. 3분기 수치 없음.</li>
+<li id="fn-31"><strong>출처, 위탁생산 점유율:</strong> <a href="https://www.trendforce.com/presscenter/news/20261210-13349.html" rel="noopener" target="_blank">트렌드포스</a>, 2026년 12월 10일. 세계 상위 10개 위탁생산 회사 매출 기준.</li>
+<li id="fn-32"><strong>출처, 스마트폰 점유율:</strong> <a href="https://counterpointresearch.com/ko/insights/global-smartphone-revenue-defies-shipment-slump-rising-3-yoy" rel="noopener" target="_blank">카운터포인트리서치</a>, 2026년 11월 3일 잠정치. 원화 환산은 직접 계산.</li>
+<li id="fn-33"><strong>출처, TV 점유율:</strong> 조사기관 옴디아 자료를 다룬 <a href="https://www.fnnews.com/news/202603081344103623" rel="noopener" target="_blank">파이낸셜뉴스</a>, 2026년 3월 8일. 2006~2025년 20년 연속 1위.</li>
+<li id="fn-34"><strong>경제적 해자:</strong> 경쟁사가 쉽게 따라오지 못하게 막아주는 회사의 강점임. 성을 둘러싼 물길에 빗댄 말임.</li>
+<li id="fn-35"><strong>순현금:</strong> 가진 현금에서 갚아야 할 빚을 뺀 금액임.</li>
+<li id="fn-36"><strong>출처, 현금과 차입금:</strong> 3분기 보고서를 정리한 <a href="https://newstomato.com/ReadNews.aspx?no=1319616" rel="noopener" target="_blank">뉴스토마토</a>, 2026년 11월 8일. 현금자산 = 현금 + 단기금융상품 + 단기금융자산.</li>
+<li id="fn-37"><strong>시설투자:</strong> 공장을 짓고 장비를 사는 데 쓰는 돈임.</li>
+<li id="fn-38"><strong>출처, 12월 11일 증시:</strong> <a href="https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500184" rel="noopener" target="_blank">서울신문</a>, 2026년 12월 11일.</li>
+<li id="fn-39"><strong>출처, HBM4 가격과 주주환원 일정:</strong> KB증권 분석을 다룬 <a href="https://www.mediapen.com/news/view/1141455" rel="noopener" target="_blank">미디어펜</a>, 2026년 12월 1일. 증권사 분석 (회사 발표 아님).</li>
+<li id="fn-40"><strong>출처, 12월 4일 주가와 아마존 협상 보도:</strong> <a href="https://www.vlsi.kr/ko/daily-silicon-2026-12-05-ko/" rel="noopener" target="_blank">VLSI Korea</a>, 2026년 12월 5일. 아마존 협상은 SamMobile, 디지타임스 보도 인용, 계약 미확인.</li>
+<li id="fn-41"><strong>출처, 테슬라 계약과 테일러 공장:</strong> <a href="https://techcrunch.com/2025/07/28/tesla-signs-16-5b-deal-with-samsung-to-make-ai-chips" rel="noopener" target="_blank">테크크런치</a>(2025년 7월 28일), <a href="https://www.asiatoday.co.kr/kn/view.php?key=20260713010004757" rel="noopener" target="_blank">아시아투데이</a>(2026년 7월 13일). 테일러 공장 가동 시점은 기사 전망.</li>
+<li id="fn-42"><strong>출처, 성과급 협상:</strong> <a href="https://www.newsis.com/view/NISX20260520_0003638399" rel="noopener" target="_blank">뉴시스, 협상 일지</a>(5월 21일), <a href="https://www.newsis.com/view/NISX20260527_0003645433" rel="noopener" target="_blank">뉴시스, 투표 가결</a>(5월 27일).</li>
+<li id="fn-43"><strong>출처, D램 가격 전망:</strong> 트렌드포스 11월 27일 발표를 다룬 <a href="https://eetimes.itmedia.co.jp/ee/spv/2612/01/news042.html" rel="noopener" target="_blank">EE Times Japan</a>, 2026년 12월 1일. 계약가격은 메모리 회사가 큰 고객과 정기적으로 정하는 도매 가격임.</li>
+<li id="fn-44"><strong>출처, 메모리 외 반도체 손익 추정:</strong> <a href="https://www.newsway.co.kr/news/view?ud=2026102910223000731" rel="noopener" target="_blank">뉴스웨이</a>, 2026년 10월 29일. 증권가 추정 (회사 비공개).</li>
+<li id="fn-45"><strong>출처, 스마트폰 시장 규모:</strong> 조사기관 옴디아 자료를 다룬 <a href="https://inews24.com/view/2015609" rel="noopener" target="_blank">아이뉴스24</a>, 2026년 10월 16일.</li>
+<li id="fn-46"><strong>능력치 점수 기준:</strong> 다섯 장 카드 공통. 마지막으로 끝난 회계연도 기준, 항목당 20점. 성장성은 최근 3년 매출 연평균 증가율(30% 이상 20점, 20~30% 16점, 10~20% 12점, 0~10% 8점, 감소 4점). 수익성은 영업이익률(30% 이상 20점, 20~30% 16점, 10~20% 12점, 0~10% 8점, 적자 4점). 재무 안정성은 순차입금 ÷ EBITDA(순현금 20점, 1배 미만 16점, 1~2배 12점, 2~3배 8점, 3배 이상 4점, EBITDA 적자 4점), 영업활동 현금흐름 적자면 −4점(최저 4점). 경쟁력은 주력 사업 점유율(40% 이상 10점, 25~40% 8점, 15~25% 6점, 5~15% 4점, 그 아래 2점) + 매출총이익률(50% 이상 10점, 40~50% 8점, 30~40% 6점, 15~30% 4점, 그 아래 2점). 리스크는 최근 5년 영업적자 연도 수(0번 10점, 1번 8점, 2번 6점, 3번 4점, 4번 이상 2점) + 최대 고객 매출 비중과 최대 단일 제품 매출 비중 중 높은 쪽(20% 미만 10점, 20~35% 8점, 35~50% 6점, 50~70% 4점, 70% 이상 2점). 6-2 리스크 항목은 점수 미반영. 점수가 높을수록 안전. 순차입금 = 총차입금(리스부채 제외) − 현금·단기금융상품. EBITDA = 영업이익 + 감가상각비 + 무형자산상각비. 매출총이익률 = (매출 − 매출원가) ÷ 매출. 성장 속도는 최근 4분기 매출의 직전 4분기 대비 증가율(30% 이상 20점, 15~30% 16점, 5~15% 12점, 0~5% 8점, 감소 4점). 근거를 찾지 못한 입력은 가운데 점수(20점 항목 12점, 10점 하위 항목 6점), 근거 등급 추정. 총점 = 6개 항목 합(120점 만점) × 100 ÷ 120, 반올림. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산. 2026-12-22 채점 기준 변경 반영(제조·장비·에너지 묶음): 매출총이익률 39.4% → 8점(경쟁력 14→16); 쏠림은 최대 고객 비중만 봄: 5대 매출처 합계 약 15% 이하 → 10점(리스크 18→20), 제품·사업 비중은 점수에서 뺌. 합계 96점(120점 만점) × 100/120 → 80점.</li>
+<li id="fn-47"><strong>삼성전자 점수 계산:</strong> 성장성 8점: 매출 2022년 302.2조 원, 2025년 333.6조 원, 연평균 3.3%<a class="fnref" href="#fn-19">[19]</a>. 수익성 12점: 2025년 영업이익률 13.1%<a class="fnref" href="#fn-19">[19]</a>. 재무 안정성 20점: 2025년 말 총차입금(리스 제외) 약 20.4조 원 − 현금·단기금융상품 125.8조 원 = 순현금 약 105.4조 원, 2025년 EBITDA 90.5조 원, 영업활동 현금흐름 85.3조 원 흑자<a class="fnref" href="#fn-48">[48]</a>. 경쟁력 14점(추정): D램 매출 점유율 8점(2025년 4분기 36.0%<a class="fnref" href="#fn-49">[49]</a>, 2026년 3분기 38%<a class="fnref" href="#fn-29">[29]</a>, 2025년 연간 수치 없음) + 2025년 매출총이익률 39.4%(매출총이익 131.4조 원 ÷ 매출 333.6조 원) 6점<a class="fnref" href="#fn-19">[19]</a>. 리스크 18점: 2021~2025년 영업적자 0번 10점<a class="fnref" href="#fn-19">[19]</a> + 최대 단일 제품 메모리 매출 비중 31.2%(104.1조 원 ÷ 333.6조 원) 8점<a class="fnref" href="#fn-22">[22]</a>. 최대 고객 비중은 5대 매출처 합계 약 15% 이하<a class="fnref" href="#fn-50">[50]</a>, 메모리 비중이 더 높아 메모리 적용. 이익률·연평균 증가율·순차입금·EBITDA·비중은 직접 계산.</li>
+<li id="fn-48"><strong>출처, 2025년 재무상태표와 현금흐름표:</strong> <a href="https://images.samsung.com/kdp/ir/financial-info/2025/2025_con_quarter04_all.pdf" rel="noopener" target="_blank">2025년 연결 재무제표</a>, 2025년 12월 31일 기준. 부채총계 130조 6,218억 원, 자본총계 436조 3,203억 원, 영업활동 현금흐름 85조 3,151억 원. 현금및현금성자산 57조 8,564억 원, 단기금융상품 67조 9,650억 원, 단기차입금 17조 5,750억 원, 장기차입금 6조 4,795억 원(리스부채 3조 6,735억 원 포함), 감가상각비 43조 6,057억 원, 무형자산상각비 3조 3,209억 원.</li>
+<li id="fn-49"><strong>출처, 2025년 4분기 D램 점유율:</strong> 트렌드포스 자료를 다룬 <a href="https://ceoscoredaily.com/page/view/2026022716314520754" rel="noopener" target="_blank">CEO스코어데일리</a>, 2026년 2월 27일. 2025년 4분기 삼성전자 36.0%, SK하이닉스 32.1%.</li>
+<li id="fn-50"><strong>출처, 2025년 5대 매출처:</strong> <a href="https://www.trendforce.com/news/2026/03/12/news-google-makes-first-appearance-in-samsungs-top-five-clients-in-2025-amid-soaring-tpu-demand/" rel="noopener" target="_blank">트렌드포스</a>, 2026년 3월 12일, 삼성전자 2025년 사업보고서(2026년 3월 10일 제출) 인용. 알파벳·애플·도이치텔레콤·테크트로닉·슈프림 일렉트로닉스, 합계 매출의 약 15%.</li>
+<li id="fn-51"><strong>성장 속도 계산:</strong> 최근 4분기(2025년 4분기~2026년 3분기) 매출 594.5조 원 = 2025년 4분기 93.8조 원(<a href="https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-2025%EB%85%84-4%EB%B6%84%EA%B8%B0-%EC%8B%A4%EC%A0%81-%EB%B0%9C%ED%91%9C" rel="noopener" target="_blank">삼성전자 뉴스룸</a>, 2026년 1월 29일) + 2026년 1~3분기 500.7조 원<a class="fnref" href="#fn-19">[19]</a>. 직전 4분기(2024년 4분기~2025년 3분기) 315.6조 원 = 2024년 4분기 75.8조 원(<a href="https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-2024%EB%85%84-4%EB%B6%84%EA%B8%B0-%EC%8B%A4%EC%A0%81-%EB%B0%9C%ED%91%9C" rel="noopener" target="_blank">삼성전자 뉴스룸</a>, 2025년 1월 31일) + 2025년 1~3분기 239.8조 원(연간 333.6조 원 − 4분기 93.8조 원)<a class="fnref" href="#fn-19">[19]</a>. 최근 4분기 증가율 88.4% → 20점. 직접 계산.</li>
 </ol>
-<h2>찾지 못한 근거</h2>
+</section><h2>찾지 못한 근거</h2>
 <ul>
 <li><strong>2025년 연간 D램 </strong><strong>점유율</strong><strong>:</strong> 점유율 점수는 2025년 4분기 36.0%, 2026년 3분기 38% 기준 추정(47번).</li>
 <li><strong>최대 고객 매출 비중:</strong> 개별 비중 미공시. 5대 매출처 합계 약 15%(50번).</li>
@@ -247,10 +264,25 @@
 </ul>
 
 </article>
+<aside class="fnbox" aria-label="주석"><div class="fnin"></div></aside>
 </main>
 <footer class="site"><div class="wrap">
  <p class="notice"><strong>투자 권유 아님</strong> · 점수는 <a href="../criteria.html">정해 둔 기준</a>에 따른 개인 의견이고, 숫자는 틀리거나 지난 것일 수 있음. 투자 판단과 책임은 본인에게 있음.</p>
  <p class="small">갱신 2026년 12월 23일</p>
 </div></footer>
+<script id="cardnotes-js">
+(function(){
+var sec=document.getElementById('notes'),box=document.querySelector('.fnbox'),main=document.querySelector('main.card');if(!sec||!box||!main)return;
+var ph=document.createComment('notes'),inn=box.querySelector('.fnin'),mq=window.matchMedia('(min-width:1200px)');
+sec.parentNode.insertBefore(ph,sec);
+function place(){if(mq.matches){if(sec.parentNode!==inn){inn.appendChild(sec);main.classList.add('fnwide');}}else{if(sec.parentNode!==ph.parentNode){ph.parentNode.insertBefore(sec,ph.nextSibling);main.classList.remove('fnwide');}}}
+place();if(mq.addEventListener)mq.addEventListener('change',place);else mq.addListener(place);
+var t;document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.fnref');if(!a)return;var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;
+ ev.preventDefault();[].forEach.call(sec.querySelectorAll('li.hl'),function(x){x.classList.remove('hl');});li.classList.add('hl');
+ if(mq.matches){inn.scrollTo({top:li.offsetTop-inn.offsetTop-8,behavior:'smooth'});}else{li.scrollIntoView({behavior:'smooth',block:'center'});}
+ clearTimeout(t);t=setTimeout(function(){li.classList.remove('hl');},2400);});
+})();
+</script>
+<!--cardnotes-->
 </body>
 </html>

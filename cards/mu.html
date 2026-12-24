@@ -8,6 +8,23 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css?v=56c5eea8">
+<style id="cardnotes-css">
+.doc .fnref{color:inherit;text-decoration:none;font-variant-numeric:tabular-nums}
+.doc .fnref:hover{color:var(--acc);text-decoration:underline}
+.notes li.hl{background:var(--cell);box-shadow:inset 3px 0 0 var(--acc);transition:background .3s}
+.fnbox{display:none}
+@media(min-width:1200px){
+ main.card.fnwide{max-width:1240px;display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:40px;align-items:stretch}
+ main.card.fnwide>*{grid-column:1}
+ main.card.fnwide>.fnbox{display:block;grid-column:2;grid-row:1/span 20}
+ .fnbox .fnin{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px;margin-top:24px;font-size:13px;line-height:1.55}
+ .fnbox h2{font-size:15px;margin:0 0 6px;padding:0;border:0;font-weight:800}
+ .fnbox p{font-size:12px;color:var(--mut);margin:0 0 6px}
+ .fnbox ol,.fnbox ul{margin:0;padding-left:18px}
+ .fnbox li{margin:0 0 8px;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}
+ .fnbox a{color:var(--acc)}
+}
+</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -19,49 +36,49 @@
 <article class="doc">
 <h1>마이크론 기업분석</h1>
 <p>업데이트: 2026-12-18</p>
-<p>컴퓨터·스마트폰·AI 서버에 들어가는 메모리 반도체(D램·낸드)를 만드는 미국 회사임. 2026 회계연도 매출이 1년 새 3.6배가 됐고, 영업이익률은 74.6%임[2]. 2026년 9월 4일~12월 3일 매출은 1년 새 4.7배임[26].</p>
+<p>컴퓨터·스마트폰·AI 서버에 들어가는 메모리 반도체(D램·낸드)를 만드는 미국 회사임. 2026 회계연도 매출이 1년 새 3.6배가 됐고, 영업이익률은 74.6%임<a class="fnref" href="#fn-2">[2]</a>. 2026년 9월 4일~12월 3일 매출은 1년 새 4.7배임<a class="fnref" href="#fn-26">[26]</a>.</p>
 <ul>
 <li><strong>분류:</strong> 미국 · 나스닥 MU</li>
-<li><strong>결산 기간:</strong> 9월 초~다음 해 8월 말 (2026 회계연도 = 2025년 8월 29일~2026년 9월 3일, 53주)[2]</li>
-<li><strong>금액:</strong> 달러 (원화) · 1달러 = 1,321.2원 (12월 10일 기준)[1]</li>
-<li><strong>숫자 기준:</strong> SEC 실적 발표·연차보고서[2][3][26] · 최근 2026년 9월 4일~12월 3일(2027 회계연도 1분기, 12월 17일 발표), 다음 2027년 3월 (날짜 미정)</li>
+<li><strong>결산 기간:</strong> 9월 초~다음 해 8월 말 (2026 회계연도 = 2025년 8월 29일~2026년 9월 3일, 53주)<a class="fnref" href="#fn-2">[2]</a></li>
+<li><strong>금액:</strong> 달러 (원화) · 1달러 = 1,321.2원 (12월 10일 기준)<a class="fnref" href="#fn-1">[1]</a></li>
+<li><strong>숫자 기준:</strong> SEC 실적 발표·연차보고서<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-26">[26]</a> · 최근 2026년 9월 4일~12월 3일(2027 회계연도 1분기, 12월 17일 발표), 다음 2027년 3월 (날짜 미정)</li>
 <li><strong>읽는 법:</strong> [숫자] = 주석 번호</li>
 </ul>
 <h2>이번에 달라진 점</h2>
 <ul>
-<li>2026년 9월 4일~12월 3일(2027 회계연도 1분기) 매출 636.1억 달러 (84.05조 원), 1년 새 +366%, 직전 분기보다 +17%. 영업이익률 82.9%[26]</li>
+<li>2026년 9월 4일~12월 3일(2027 회계연도 1분기) 매출 636.1억 달러 (84.05조 원), 1년 새 +366%, 직전 분기보다 +17%. 영업이익률 82.9%<a class="fnref" href="#fn-26">[26]</a></li>
 <li>점수 88 → 88: 재무 안정성(순현금 382.6억 → 666.6억 달러)과 성장 속도(최근 4분기 매출 +256% → +333%) 모두 20점 그대로. 다른 축은 연간 마감 뒤 반영</li>
-<li>새 이슈: 고객 장기 공급 계약 예치금 136.6억 달러 (18.04조 원)를 한 분기에 받음. 2분기 회사 전망 매출 680억 달러 ±15억 달러 (89.84조 원)[26]</li>
+<li>새 이슈: 고객 장기 공급 계약 예치금 136.6억 달러 (18.04조 원)를 한 분기에 받음. 2분기 회사 전망 매출 680억 달러 ±15억 달러 (89.84조 원)<a class="fnref" href="#fn-26">[26]</a></li>
 <li>채점 기준 변경(2026-12-22): 88점 → 95점. 쏠림을 최대 고객 비중만으로 봄(큰 단일 고객 없음 → 10점)</li>
 </ul>
 <h2>1. 마이크론은,</h2>
-<p>D램[8]과 낸드[9] 메모리 반도체를 설계·생산해 데이터센터·클라우드 회사, PC·스마트폰 회사, 자동차 회사에 판매함. AI 서버용 고대역폭 메모리 HBM[10]도 만듦[3].</p>
+<p>D램<a class="fnref" href="#fn-8">[8]</a>과 낸드<a class="fnref" href="#fn-9">[9]</a> 메모리 반도체를 설계·생산해 데이터센터·클라우드 회사, PC·스마트폰 회사, 자동차 회사에 판매함. AI 서버용 고대역폭 메모리 HBM<a class="fnref" href="#fn-10">[10]</a>도 만듦<a class="fnref" href="#fn-3">[3]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>2026 회계연도</th><th>숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>매출</td><td>1,331.9억 달러 (약 175.97조 원), 1년 새 +256%[2]</td></tr>
-<tr><td>영업이익[12]</td><td>993.4억 달러 (약 131.25조 원)[2]</td></tr>
-<tr><td>순이익</td><td>849.7억 달러 (약 112.26조 원)[2]</td></tr>
-<tr><td>D램 매출</td><td>1,006.8억 달러 (약 133.02조 원), 매출의 75.6%[3]</td></tr>
-<tr><td>직원</td><td>약 61,000명 (2026년 9월 3일)[3]</td></tr>
+<tr><td>매출</td><td>1,331.9억 달러 (약 175.97조 원), 1년 새 +256%<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>영업이익<a class="fnref" href="#fn-12">[12]</a></td><td>993.4억 달러 (약 131.25조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>순이익</td><td>849.7억 달러 (약 112.26조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>D램 매출</td><td>1,006.8억 달러 (약 133.02조 원), 매출의 75.6%<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>직원</td><td>약 61,000명 (2026년 9월 3일)<a class="fnref" href="#fn-3">[3]</a></td></tr>
 </tbody>
 </table></div>
 <h2>2. 어떻게 돈을 벌까</h2>
-<p>매출의 75.6%가 D램임. 상위 고객 10곳이 매출의 약 절반임[3].</p>
+<p>매출의 75.6%가 D램임. 상위 고객 10곳이 매출의 약 절반임<a class="fnref" href="#fn-3">[3]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>제품</th><th>무엇에 쓰나</th><th>2026 회계연도 매출</th><th>비중</th></tr>
 </thead>
 <tbody>
-<tr><td>D램[8]</td><td>서버·PC·스마트폰의 작업용 메모리, HBM[10] 포함</td><td>1,006.8억 달러 (133.02조 원)</td><td>75.6%</td></tr>
-<tr><td>낸드[9]</td><td>SSD 등 저장용 메모리</td><td>317.9억 달러 (42.00조 원)</td><td>23.9%</td></tr>
+<tr><td>D램<a class="fnref" href="#fn-8">[8]</a></td><td>서버·PC·스마트폰의 작업용 메모리, HBM<a class="fnref" href="#fn-10">[10]</a> 포함</td><td>1,006.8억 달러 (133.02조 원)</td><td>75.6%</td></tr>
+<tr><td>낸드<a class="fnref" href="#fn-9">[9]</a></td><td>SSD 등 저장용 메모리</td><td>317.9억 달러 (42.00조 원)</td><td>23.9%</td></tr>
 <tr><td>기타</td><td></td><td>7.2억 달러 (9,486억 원)</td><td>0.5%</td></tr>
 <tr><td>회사 전체</td><td></td><td>1,331.9억 달러 (175.97조 원)</td><td>100%</td></tr>
 </tbody>
 </table></div>
-<p>사업부는 파는 시장별로 나뉨[3][2].</p>
+<p>사업부는 파는 시장별로 나뉨<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-2">[2]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>사업부</th><th>누구에게</th><th>2026 회계연도 매출</th><th>비중</th><th>4분기 영업이익률</th></tr>
@@ -88,12 +105,12 @@
 <tr><td>성장 속도</td><td>20</td><td>공시</td></tr>
 </tbody>
 </table></div>
-<p>2027 회계연도 1분기(2026년 9월 4일~12월 3일) 매출 636.1억 달러 (84.05조 원), 1년 전보다 +366% · 재무 안정성·성장 속도는 최근 4분기로 반영, 나머지 축은 연간 마감 뒤 반영[26]</p>
+<p>2027 회계연도 1분기(2026년 9월 4일~12월 3일) 매출 636.1억 달러 (84.05조 원), 1년 전보다 +366% · 재무 안정성·성장 속도는 최근 4분기로 반영, 나머지 축은 연간 마감 뒤 반영<a class="fnref" href="#fn-26">[26]</a></p>
 <figure class="chart"><svg viewBox="0 0 760 655" role="img" aria-label="매출은 2023 회계연도 155억 달러에서 2026 회계연도 1,332억 달러로 8.6배, 영업이익률은 -37.0%에서 74.6%로 올라왔음" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">매출은 3년 새 8.6배, 영업이익률은 -37.0%에서 74.6%로 올라왔음</text><text data-claude-text-id="sub" x="40" y="50" fill="var(--cds-text-secondary)">회계연도: 9월 초~다음 해 8월 말 · 2026 회계연도는 53주</text><text data-claude-text-id="p1" x="40" y="84" font-size="13" fill="var(--cds-text-primary)">매출 (억 달러)</text><line x1="80" x2="740" y1="230" y2="230" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="revenue"><g><rect x="114" y="202.2875934768898" width="64" height="27.712406523110186" fill="var(--cds-chart-muted)"><title>2022 회계연도 매출 307.6억 달러</title></rect><text x="146" y="196.2875934768898" text-anchor="middle" fill="var(--cds-text-primary)">307.6</text><text x="146" y="248" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="246" y="215.99873862510137" width="64" height="14.001261374898638" fill="var(--cds-chart-muted)"><title>2023 회계연도 매출 155.4억 달러</title></rect><text x="278" y="209.99873862510137" text-anchor="middle" fill="var(--cds-text-primary)">155.4</text><text x="278" y="248" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="378" y="207.37543922875935" width="64" height="22.62456077124065" fill="var(--cds-chart-muted)"><title>2024 회계연도 매출 251.1억 달러</title></rect><text x="410" y="201.37543922875935" text-anchor="middle" fill="var(--cds-text-primary)">251.1</text><text x="410" y="248" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="510" y="196.32309217046583" width="64" height="33.67690782953419" fill="var(--cds-chart-muted)"><title>2025 회계연도 매출 373.8억 달러</title></rect><text x="542" y="190.32309217046583" text-anchor="middle" fill="var(--cds-text-primary)">373.8</text><text x="542" y="248" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g><g><rect x="642" y="110" width="64" height="120" fill="var(--cds-chart-categorical-1)"><title>2026 회계연도 매출 1331.9억 달러</title></rect><text x="674" y="104" text-anchor="middle" fill="var(--cds-text-primary)">1331.9</text><text x="674" y="248" text-anchor="middle" fill="var(--cds-text-secondary)">2026</text></g></g><text data-claude-text-id="p2" x="40" y="272" font-size="13" fill="var(--cds-text-primary)">영업이익률 (%)</text><line x1="80" x2="740" y1="380" y2="380" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="op-margin"><g><rect x="114" y="345.3026854802003" width="64" height="34.697314519799725" fill="var(--cds-chart-muted)"><title>2022 회계연도 영업이익률 31.5%</title></rect><text x="146" y="339.3026854802003" text-anchor="middle" fill="var(--cds-text-primary)">31.5%</text></g><g><rect x="246" y="380" width="64" height="40.666023166023166" fill="var(--cds-chart-muted)"><title>2023 회계연도 영업이익률 -37.0%</title></rect><text x="278" y="435.66602316602314" text-anchor="middle" fill="var(--cds-text-primary)">-37.0%</text></g><g><rect x="378" y="374.28776233523155" width="64" height="5.712237664768428" fill="var(--cds-chart-muted)"><title>2024 회계연도 영업이익률 5.2%</title></rect><text x="410" y="368.28776233523155" text-anchor="middle" fill="var(--cds-text-primary)">5.2%</text></g><g><rect x="510" y="351.24779281930546" width="64" height="28.752207180694533" fill="var(--cds-chart-muted)"><title>2025 회계연도 영업이익률 26.1%</title></rect><text x="542" y="345.24779281930546" text-anchor="middle" fill="var(--cds-text-primary)">26.1%</text></g><g><rect x="642" y="297.9550710274199" width="64" height="82.0449289725801" fill="var(--cds-chart-categorical-1)"><title>2026 회계연도 영업이익률 74.6%</title></rect><text x="674" y="291.9550710274199" text-anchor="middle" fill="var(--cds-text-primary)">74.6%</text></g></g><text data-claude-text-id="p3" x="40" y="470" font-size="13" fill="var(--cds-text-primary)">순이익 (억 달러)</text><line x1="80" x2="740" y1="590" y2="590" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="net-income"><g><rect x="114" y="579.5756" width="64" height="10.4244" fill="var(--cds-chart-muted)"><title>2022 회계연도 순이익 86.9억 달러</title></rect><text x="146" y="573.5756" text-anchor="middle" fill="var(--cds-text-primary)">86.9</text><text x="146" y="640" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="246" y="590" width="64" height="6.999599999999999" fill="var(--cds-chart-muted)"><title>2023 회계연도 순이익 -58.3억 달러</title></rect><text x="278" y="611.9996" text-anchor="middle" fill="var(--cds-text-primary)">-58.3</text><text x="278" y="640" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="378" y="589.0664" width="64" height="0.9336" fill="var(--cds-chart-muted)"><title>2024 회계연도 순이익 7.8억 달러</title></rect><text x="410" y="583.0664" text-anchor="middle" fill="var(--cds-text-primary)">7.8</text><text x="410" y="640" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="510" y="579.7532" width="64" height="10.2468" fill="var(--cds-chart-muted)"><title>2025 회계연도 순이익 85.4억 달러</title></rect><text x="542" y="573.7532" text-anchor="middle" fill="var(--cds-text-primary)">85.4</text><text x="542" y="640" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g><g><rect x="642" y="488.0372" width="64" height="101.9628" fill="var(--cds-chart-categorical-1)"><title>2026 회계연도 순이익 849.7억 달러</title></rect><text x="674" y="482.0372" text-anchor="middle" fill="var(--cds-text-primary)">849.7</text><text x="674" y="640" text-anchor="middle" fill="var(--cds-text-secondary)">2026</text></g></g></svg><figcaption>SEC 제출 실적 발표 · 2022~2026 회계연도(9월 초~다음 해 8월 말) · 억 달러, % · 영업이익률 = 영업이익 ÷ 매출</figcaption></figure>
-<p>최근 5개 분기[2][6][26] · 연도별 숫자 출처[2][4][5]</p>
+<p>최근 5개 분기<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-6">[6]</a><a class="fnref" href="#fn-26">[26]</a> · 연도별 숫자 출처<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-5">[5]</a></p>
 <div class="tbl"><table>
 <thead>
-<tr><th>분기</th><th>매출</th><th>매출총이익률[11]</th><th>영업이익률</th><th>순이익</th></tr>
+<tr><th>분기</th><th>매출</th><th>매출총이익률<a class="fnref" href="#fn-11">[11]</a></th><th>영업이익률</th><th>순이익</th></tr>
 </thead>
 <tbody>
 <tr><td>2027 회계연도 1분기 (2026년 9월 4일~12월 3일)</td><td>636.1억 달러 (84.05조 원)</td><td>86.7%</td><td>82.9%</td><td>472.1억 달러 (62.38조 원)</td></tr>
@@ -110,8 +127,8 @@
 <tr><th>사업</th><th>비교 회사</th><th>결산 기간</th><th>비교 회사 매출 · 영업이익률</th><th>마이크론 같은 시기</th></tr>
 </thead>
 <tbody>
-<tr><td>D램</td><td>SK하이닉스[18]</td><td>2026년 7~9월 (SK하이닉스 3분기)</td><td>104.6조 원 · 80%</td><td>회사 전체 542.3억 달러 (71.65조 원) · 80.7%, 2026년 5월 29일~9월 3일 (회계연도 4분기)[2]</td></tr>
-<tr><td>낸드</td><td>샌디스크[19]</td><td>2026년 7월 4일~10월 2일 (샌디스크 2027 회계연도 1분기)</td><td>110.3억 달러 (14.57조 원) · 79.6%</td><td>낸드 매출 141억 달러 (18.63조 원), 낸드만의 이익률 미공개[7]</td></tr>
+<tr><td>D램</td><td>SK하이닉스<a class="fnref" href="#fn-18">[18]</a></td><td>2026년 7~9월 (SK하이닉스 3분기)</td><td>104.6조 원 · 80%</td><td>회사 전체 542.3억 달러 (71.65조 원) · 80.7%, 2026년 5월 29일~9월 3일 (회계연도 4분기)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>낸드</td><td>샌디스크<a class="fnref" href="#fn-19">[19]</a></td><td>2026년 7월 4일~10월 2일 (샌디스크 2027 회계연도 1분기)</td><td>110.3억 달러 (14.57조 원) · 79.6%</td><td>낸드 매출 141억 달러 (18.63조 원), 낸드만의 이익률 미공개<a class="fnref" href="#fn-7">[7]</a></td></tr>
 </tbody>
 </table></div>
 <div class="tbl"><table>
@@ -119,8 +136,8 @@
 <tr><th>참고</th><th>내용</th></tr>
 </thead>
 <tbody>
-<tr><td>2026년 3분기 D램 매출 점유율</td><td>삼성전자 37.8%, SK하이닉스 28.7%, 마이크론 20.6%[16]. 창신메모리(CXMT) 9%[17]</td></tr>
-<tr><td>2026년 3분기 D램 매출</td><td>마이크론 397.5억 달러 (52.52조 원), 직전 분기보다 +10.4%. 삼성전자 +19.4%, SK하이닉스 +43.4%[16]</td></tr>
+<tr><td>2026년 3분기 D램 매출 점유율</td><td>삼성전자 37.8%, SK하이닉스 28.7%, 마이크론 20.6%<a class="fnref" href="#fn-16">[16]</a>. 창신메모리(CXMT) 9%<a class="fnref" href="#fn-17">[17]</a></td></tr>
+<tr><td>2026년 3분기 D램 매출</td><td>마이크론 397.5억 달러 (52.52조 원), 직전 분기보다 +10.4%. 삼성전자 +19.4%, SK하이닉스 +43.4%<a class="fnref" href="#fn-16">[16]</a></td></tr>
 </tbody>
 </table></div>
 <h2>5. 핵심 경쟁력</h2>
@@ -130,12 +147,12 @@
 <tr><th>구분</th><th>내용</th><th>숫자 근거</th></tr>
 </thead>
 <tbody>
-<tr><td>강점</td><td>이익률</td><td>2026 회계연도 매출총이익률 80.7%, 영업이익률 74.6%[2]</td></tr>
-<tr><td>강점</td><td>장기 공급 계약[15]</td><td>26건, 2030년까지 매출의 35% 넘게 해당. 고객 예치금 등 320억 달러 (42.28조 원), 남은 계약 잔액 약 1,500억 달러 (198.18조 원)[7]</td></tr>
-<tr><td>강점</td><td>현금</td><td>현금·투자자산 1,191.5억 달러 (157.42조 원, 2026년 12월 3일)[26]</td></tr>
-<tr><td>강점</td><td>HBM4</td><td>HBM4 36GB 12단 양산 시작(2026 회계연도), 엔비디아와 맞춤형 HBM4E 개발[3][7]</td></tr>
-<tr><td>약점</td><td>D램 점유율</td><td>2026년 3분기 20.6%로 3위. 분기 매출 증가율 +10.4%, 삼성전자 +19.4%·SK하이닉스 +43.4%[16]</td></tr>
-<tr><td>약점</td><td>D램 쏠림</td><td>매출의 75.6%가 D램[3]</td></tr>
+<tr><td>강점</td><td>이익률</td><td>2026 회계연도 매출총이익률 80.7%, 영업이익률 74.6%<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>강점</td><td>장기 공급 계약<a class="fnref" href="#fn-15">[15]</a></td><td>26건, 2030년까지 매출의 35% 넘게 해당. 고객 예치금 등 320억 달러 (42.28조 원), 남은 계약 잔액 약 1,500억 달러 (198.18조 원)<a class="fnref" href="#fn-7">[7]</a></td></tr>
+<tr><td>강점</td><td>현금</td><td>현금·투자자산 1,191.5억 달러 (157.42조 원, 2026년 12월 3일)<a class="fnref" href="#fn-26">[26]</a></td></tr>
+<tr><td>강점</td><td>HBM4</td><td>HBM4 36GB 12단 양산 시작(2026 회계연도), 엔비디아와 맞춤형 HBM4E 개발<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-7">[7]</a></td></tr>
+<tr><td>약점</td><td>D램 점유율</td><td>2026년 3분기 20.6%로 3위. 분기 매출 증가율 +10.4%, 삼성전자 +19.4%·SK하이닉스 +43.4%<a class="fnref" href="#fn-16">[16]</a></td></tr>
+<tr><td>약점</td><td>D램 쏠림</td><td>매출의 75.6%가 D램<a class="fnref" href="#fn-3">[3]</a></td></tr>
 </tbody>
 </table></div>
 <h2>6. Check point &amp; Risk</h2>
@@ -146,11 +163,11 @@
 <tr><th>언제</th><th>무엇</th><th>지금 숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>2027년 3월 (날짜 미정)</td><td>2027 회계연도 2분기(2026년 12월 4일~2027년 3월 초) 실적[26]</td><td>회사 전망 매출 680억 달러 ±15억 달러 (89.84조 원), 매출총이익률 약 87%[26]. 1년 전 같은 분기 238.6억 달러 (31.52조 원)[6]</td></tr>
-<tr><td>2026년 12월 9일부터</td><td>자사주 매입[21]</td><td>한도 350억 달러 (46.24조 원)</td></tr>
-<tr><td>2027년 1월 12일</td><td>미국 D램 담합 소송 첫 절차 협의[23]</td><td>원고 주장 1년 새 D램 값 최대 500% 상승</td></tr>
-<tr><td>2027 회계연도 상반기 (2026년 9월~2027년 2월)</td><td>설비투자[14]</td><td>1분기 실제 132.1억 달러 (17.45조 원)[26], 상반기 전망 약 250억 달러 (33.03조 원), 하반기 더 늘 예정[7]</td></tr>
-<tr><td>2027년 중반</td><td>새 공장 생산 시작</td><td>아이다호 1공장 웨이퍼 생산 2027년 중반, 싱가포르 HBM 패키징 2027년 초, 일본 D램 공장 2028년 말, 뉴욕 2030년[7]</td></tr>
+<tr><td>2027년 3월 (날짜 미정)</td><td>2027 회계연도 2분기(2026년 12월 4일~2027년 3월 초) 실적<a class="fnref" href="#fn-26">[26]</a></td><td>회사 전망 매출 680억 달러 ±15억 달러 (89.84조 원), 매출총이익률 약 87%<a class="fnref" href="#fn-26">[26]</a>. 1년 전 같은 분기 238.6억 달러 (31.52조 원)<a class="fnref" href="#fn-6">[6]</a></td></tr>
+<tr><td>2026년 12월 9일부터</td><td>자사주 매입<a class="fnref" href="#fn-21">[21]</a></td><td>한도 350억 달러 (46.24조 원)</td></tr>
+<tr><td>2027년 1월 12일</td><td>미국 D램 담합 소송 첫 절차 협의<a class="fnref" href="#fn-23">[23]</a></td><td>원고 주장 1년 새 D램 값 최대 500% 상승</td></tr>
+<tr><td>2027 회계연도 상반기 (2026년 9월~2027년 2월)</td><td>설비투자<a class="fnref" href="#fn-14">[14]</a></td><td>1분기 실제 132.1억 달러 (17.45조 원)<a class="fnref" href="#fn-26">[26]</a>, 상반기 전망 약 250억 달러 (33.03조 원), 하반기 더 늘 예정<a class="fnref" href="#fn-7">[7]</a></td></tr>
+<tr><td>2027년 중반</td><td>새 공장 생산 시작</td><td>아이다호 1공장 웨이퍼 생산 2027년 중반, 싱가포르 HBM 패키징 2027년 초, 일본 D램 공장 2028년 말, 뉴욕 2030년<a class="fnref" href="#fn-7">[7]</a></td></tr>
 </tbody>
 </table></div>
 <p>최근 있었던 일</p>
@@ -159,10 +176,10 @@
 <tr><th>날짜</th><th>일</th><th>숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>2026-12-17</td><td>2027 회계연도 1분기 실적 발표[26]</td><td>매출 636.1억 달러 (84.05조 원), 1년 새 +366%. 순이익 472.1억 달러 (62.38조 원)</td></tr>
-<tr><td>2026-12-11</td><td>주가[20]</td><td>756.75달러 (약 100만 원). 1년 범위 221.69~1,255.00달러 (약 29.3만~165.8만 원)</td></tr>
-<tr><td>2026-12-01</td><td>최고경영자 UBS 콘퍼런스 발언[21]</td><td>26건 외에 2031년 넘는 공급 계약 추가. 계약 하한 가격의 이익률도 과거 최고 이익률보다 높다고 발언. 당일 주가 약 +6%</td></tr>
-<tr><td>2026-09-30</td><td>2026 회계연도 실적 발표[2]</td><td>4분기 매출 542.3억 달러 (71.65조 원), 1년 새 +379%</td></tr>
+<tr><td>2026-12-17</td><td>2027 회계연도 1분기 실적 발표<a class="fnref" href="#fn-26">[26]</a></td><td>매출 636.1억 달러 (84.05조 원), 1년 새 +366%. 순이익 472.1억 달러 (62.38조 원)</td></tr>
+<tr><td>2026-12-11</td><td>주가<a class="fnref" href="#fn-20">[20]</a></td><td>756.75달러 (약 100만 원). 1년 범위 221.69~1,255.00달러 (약 29.3만~165.8만 원)</td></tr>
+<tr><td>2026-12-01</td><td>최고경영자 UBS 콘퍼런스 발언<a class="fnref" href="#fn-21">[21]</a></td><td>26건 외에 2031년 넘는 공급 계약 추가. 계약 하한 가격의 이익률도 과거 최고 이익률보다 높다고 발언. 당일 주가 약 +6%</td></tr>
+<tr><td>2026-09-30</td><td>2026 회계연도 실적 발표<a class="fnref" href="#fn-2">[2]</a></td><td>4분기 매출 542.3억 달러 (71.65조 원), 1년 새 +379%</td></tr>
 </tbody>
 </table></div>
 <h3>6-2. Risk</h3>
@@ -172,65 +189,80 @@
 <tr><th>리스크</th><th>영향</th><th>숫자 근거</th></tr>
 </thead>
 <tbody>
-<tr><td>메모리 가격 정점</td><td>큼</td><td>D램 계약가격 오름폭 전망: 2026년 4분기 10~15%, 2027년 1분기 3~8%, 2027년 하반기 보합, 2028년 1분기부터 하락[22]. 값이 떨어진 2023 회계연도엔 매출 -49%, 영업손실 57.5억 달러 (7.59조 원)[5]</td></tr>
-<tr><td>D램 쏠림</td><td>큼</td><td>매출의 75.6%가 D램[3]</td></tr>
-<tr><td>설비투자 증가</td><td>큼</td><td>2026 회계연도 설비투자 307.1억 달러 (40.58조 원), 2027 회계연도는 상반기만 약 250억 달러 (33.03조 원)[2][7]. 새 공장 생산은 2027~2030년[7]</td></tr>
-<tr><td>창신메모리(CXMT) 추격</td><td>중간</td><td>D램 점유율 2026년 2분기 10% → 3분기 9%[17]. 자금·HBM 현황은 SK하이닉스 카드 6-2[18]</td></tr>
-<tr><td>미국 담합 소송</td><td>중간</td><td>2026년 6월 삼성전자·SK하이닉스·마이크론 상대 D램 가격 담합 집단소송. 11월 기각 신청 받아들여지지 않아 재판 진행, 손해배상 청구액 미확인[23]</td></tr>
-<tr><td>미국 밖 매출</td><td>중간</td><td>2026 회계연도 매출의 약 70%가 미국 밖 고객 사업장으로 출하, 약 3분의 1이 미국 밖에 본사를 둔 고객[3]</td></tr>
-<tr><td>주가 변동</td><td>중간</td><td>1년 범위 고점이 저점의 약 5.7배[20]</td></tr>
+<tr><td>메모리 가격 정점</td><td>큼</td><td>D램 계약가격 오름폭 전망: 2026년 4분기 10~15%, 2027년 1분기 3~8%, 2027년 하반기 보합, 2028년 1분기부터 하락<a class="fnref" href="#fn-22">[22]</a>. 값이 떨어진 2023 회계연도엔 매출 -49%, 영업손실 57.5억 달러 (7.59조 원)<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>D램 쏠림</td><td>큼</td><td>매출의 75.6%가 D램<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>설비투자 증가</td><td>큼</td><td>2026 회계연도 설비투자 307.1억 달러 (40.58조 원), 2027 회계연도는 상반기만 약 250억 달러 (33.03조 원)<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-7">[7]</a>. 새 공장 생산은 2027~2030년<a class="fnref" href="#fn-7">[7]</a></td></tr>
+<tr><td>창신메모리(CXMT) 추격</td><td>중간</td><td>D램 점유율 2026년 2분기 10% → 3분기 9%<a class="fnref" href="#fn-17">[17]</a>. 자금·HBM 현황은 SK하이닉스 카드 6-2<a class="fnref" href="#fn-18">[18]</a></td></tr>
+<tr><td>미국 담합 소송</td><td>중간</td><td>2026년 6월 삼성전자·SK하이닉스·마이크론 상대 D램 가격 담합 집단소송. 11월 기각 신청 받아들여지지 않아 재판 진행, 손해배상 청구액 미확인<a class="fnref" href="#fn-23">[23]</a></td></tr>
+<tr><td>미국 밖 매출</td><td>중간</td><td>2026 회계연도 매출의 약 70%가 미국 밖 고객 사업장으로 출하, 약 3분의 1이 미국 밖에 본사를 둔 고객<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>주가 변동</td><td>중간</td><td>1년 범위 고점이 저점의 약 5.7배<a class="fnref" href="#fn-20">[20]</a></td></tr>
 </tbody>
 </table></div>
-<h2>주석</h2>
+<section class="notes" id="notes"><h2>주석</h2>
 <ol>
-<li><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>). 전 기간 같은 환율, 다른 카드와 같은 기준.</li>
-<li><strong>출처, 2026 회계연도 실적 발표:</strong> 2026년 9월 30일 SEC 제출(8-K 첨부). 2026·2025 회계연도와 4분기 손익, 매출총이익, 영업현금흐름, 설비투자, 현금·투자자산, 부채·자본, 사업부별 4분기 매출·영업이익률, 2027 회계연도 1분기 전망. <a href="https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 2026 회계연도 연차보고서(10-K):</strong> 회계연도 마감 2026년 9월 3일(53주). D램·낸드 매출, 사업부별 연간 매출, 상위 10개 고객 약 절반, 미국 밖 출하 약 70%, 직원 약 61,000명, HBM4 양산. <a href="https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000023/mu-20260903.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 2024 회계연도 실적 발표:</strong> 2024년 9월 25일 SEC 제출. 매출 251.1억 달러, 영업이익 13.0억 달러, 순이익 7.8억 달러. <a href="https://www.sec.gov/Archives/edgar/data/723125/000072312524000023/a2024q4ex991-pressrelease.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 2023 회계연도 실적 발표:</strong> 2023년 9월 27일 SEC 제출. 2023·2022 회계연도 매출, 매출총이익, 영업손익, 순손익. <a href="https://www.sec.gov/Archives/edgar/data/723125/000072312523000051/a2023q4ex991-pressrelease.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 2026 회계연도 2분기 실적 발표:</strong> 2026년 3월 18일 SEC 제출. 1·2분기 매출·이익. <a href="https://www.sec.gov/Archives/edgar/data/723125/000072312526000004/a2026q2ex991-pressrelease.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 2026 회계연도 4분기 발표 자료(Prepared Remarks):</strong> 2026년 9월 30일. 4분기 D램 398억 달러(매출의 73%)·낸드 141억 달러(26%), HBM, 장기 공급 계약, 새 공장 일정, 2027 회계연도 상반기 설비투자. <a href="https://s25.q4cdn.com/621799436/files/doc_financials/2026/q4/Q4-FY26-Prepared-Remarks.pdf" rel="noopener" target="_blank">원문</a></li>
-<li><strong>D램:</strong> 전원이 켜져 있는 동안 데이터를 잠시 담아 두는 작업용 메모리임. 서버·PC·스마트폰에 들어감.</li>
-<li><strong>낸드:</strong> 전원이 꺼져도 데이터가 남는 저장용 메모리임. SSD·스마트폰 저장공간에 쓰임.</li>
-<li><strong>HBM(고대역폭 메모리):</strong> D램을 여러 층 쌓아 한 번에 많은 데이터를 주고받게 만든 메모리임. AI 가속기 옆에 붙여 씀. 마이크론 매출에서는 D램에 포함.</li>
-<li><strong>매출총이익률:</strong> 매출에서 제품 원가를 빼고 남은 돈의 비율임.</li>
-<li><strong>영업이익·영업이익률:</strong> 매출총이익에서 연구개발비·판매관리비 같은 영업비용을 뺀 돈이 영업이익, 이를 매출로 나눈 값이 영업이익률임.</li>
-<li><strong>부채비율:</strong> 부채총계 ÷ 자본총계. 2026년 9월 3일 부채 575.1억 달러(약 75.98조 원), 자본 1,383.8억 달러(약 182.83조 원)[2].</li>
-<li><strong>영업현금흐름·설비투자:</strong> 영업현금흐름은 영업으로 실제 들어온 현금, 설비투자는 공장·장비에 쓴 돈임. 2026 회계연도 영업현금흐름 896.8억 달러(약 118.48조 원), 설비투자 총액 307.1억 달러(약 40.58조 원)[2].</li>
-<li><strong>장기 공급 계약(SCA):</strong> 고객이 몇 년 치 물량을 미리 약속하고 예치금을 내는 계약임. 26건, 2030년까지 매출의 35% 넘게 차지[7].</li>
-<li><strong>출처, 2026년 3분기 D램 점유율·매출:</strong> 트렌드포스 발표를 인용한 에버틱, 2026년 12월 1일. 삼성전자 37.8%, SK하이닉스 28.7%, 마이크론 20.6%. <a href="https://evertiq.com/news/2026-12-01-dram-revenue-jumps-245-as-cloud-giants-keep-ordering" rel="noopener" target="_blank">기사</a></li>
-<li><strong>출처, 창신메모리 점유율:</strong> 카운터포인트리서치, 2026년 11월 5일. 2분기 10% → 3분기 9%. <a href="https://www.counterpointresearch.com/en/insights/dram-super-cycle-nears-dollar-200b" rel="noopener" target="_blank">기사</a></li>
-<li><strong>SK하이닉스:</strong> 한국의 D램·낸드 회사임. 숫자는 이 채널의 <a href="skhynix.html">SK하이닉스 기업분석</a>과 같음(3분기 매출 104.6조 원, 영업이익률 80%).</li>
-<li><strong>샌디스크:</strong> 미국의 낸드·SSD 회사임(2025년 웨스턴디지털에서 분리). 2027 회계연도 1분기(2026년 10월 2일 마감) 매출 110.3억 달러, 영업이익 87.8억 달러(약 11.60조 원), 매출총이익률 85.0%. 실적 발표 2026년 10월 29일. <a href="https://markets.chroniclejournal.com/chroniclejournal/article/bizwire-2026-10-29-sandisk-reports-fiscal-first-quarter-2027-financial-results" rel="noopener" target="_blank">기사</a></li>
-<li><strong>출처, 실적 발표일·주가:</strong> 12월 17일 장 마감 후 발표는 모틀리풀, 2026년 12월 4일(<a href="https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch" rel="noopener" target="_blank">기사</a>). 주가와 1년 범위는 모틀리풀 기사 페이지의 시세 박스(2026년 12월 11일 오후 4시, 미국 동부) (<a href="https://fool.com/investing/2026/12/03/why-micron-stock-is-up-today" rel="noopener" target="_blank">기사</a>).</li>
-<li><strong>출처, UBS 콘퍼런스·자사주 매입:</strong> 스톡트윗츠, 2026년 12월 1일. 26건 외 2031년 넘는 계약 추가, 하한 가격 발언, 12월 9일부터 350억 달러 한도 자사주 매입 가능, 당일 주가 731.58달러(약 96.7만 원). <a href="https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-micron-deals-2031-minimum-prices-beat-margin-highs/cN5TPWKR9Yh" rel="noopener" target="_blank">기사</a></li>
-<li><strong>D램 가격 전망:</strong> 트렌드포스 2026년 11월 27일 발표, <a href="https://eetimes.itmedia.co.jp/ee/spv/2612/01/news042.html" rel="noopener" target="_blank">EE Times Japan</a>, 2026년 12월 1일. 2026년 4분기 +10~15%, 2027년 1분기 +3~8%, 2027년 하반기 보합, 2028년 1분기부터 하락. SK하이닉스 카드와 같은 출처.</li>
-<li><strong>D램 담합 소송:</strong> <a href="https://www.trendforce.com/news/2026/11/16/news-u-s-judge-rejects-samsung-sk-hynix-microns-dram-price-fixing-dismissal-bid-citing-plausible-" rel="noopener" target="_blank">트렌드포스</a>, 2026년 11월 16일. 피고 삼성전자·SK하이닉스·마이크론, 가격 최대 500% 인상 주장, 첫 절차 협의 2027년 1월 12일.</li>
-<li><strong>능력치 점수 기준(개인의견</strong><strong>, 2026년 12월 13일 개정</strong><strong>):</strong> 모든 카드 공통, 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금(총차입금, 리스부채 제외 − 현금·단기금융상품) ÷ EBITDA(영업이익 + 감가상각비), 순현금 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, EBITDA가 마이너스면 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출 증가율(직전 4분기 대비) 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 근거를 못 찾은 입력은 가운데 점수(20점 축 12, 10점 하위 항목 6), 근거 등급 '추정'. 총점 = 6칸 합(120점) × 100/120, 반올림. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
-<li><strong>이 카드의 축별 숫자(2026 회계연도):</strong> 성장성 20점: 매출 155.4억 달러(약 20.53조 원, 2023 회계연도) → 1,331.9억 달러(약 175.97조 원), 연평균 +104.6%[5][2]. 2023 회계연도가 최근 5년 중 가장 낮은 해. 수익성 20점: 영업이익 993.4억 달러(약 131.25조 원) ÷ 매출 = 74.6%[2]. 재무 안정성 20점: 순현금. 총차입금 51.8억 달러(약 6.84조 원, 유동 4.9억 + 비유동 46.9억 달러) − 현금 383.6억 달러와 단기 투자자산 50.7억 달러(합계 약 57.39조 원) = 순차입금 −382.6억 달러(약 −50.54조 원). EBITDA 1,088.4억 달러(약 143.80조 원, 영업이익 993.4억 + 감가상각비 95.0억 달러). 영업현금흐름 +896.8억 달러(약 118.48조 원), 감점 없음. 모두 2026년 9월 3일 기준[2]. 경쟁력 16점: D램 점유율 20.6%(2026년 3분기) 6점[16] + 매출총이익률 80.7% 10점(매출총이익 1,075.0억 달러(약 142.03조 원) ÷ 매출)[2]. 리스크 10점: 영업적자 1번 8점(영업이익 2022 회계연도 97.0억, 2023 −57.5억, 2024 13.0억, 2025 97.7억, 2026 993.4억 달러[5][4][2]) + 쏠림 정도 2점: D램 75.6%(1,006.8억 달러 ÷ 매출[3]) 적용, 상위 10개 고객 합계가 약 절반이라 단일 고객은 이보다 낮음. 성장 속도 20점: 최근 4분기 = 2026 회계연도(2025년 8월 29일~2026년 9월 3일) 매출 1,331.9억 달러, 직전 4분기 = 2025 회계연도 373.8억 달러(약 49.38조 원), 증가율 +256.3%[2]. 2026 회계연도는 53주, 2025 회계연도는 52주. 2026년 12월 18일 갱신(2027 회계연도 1분기 반영): 재무 안정성 20점 유지, 총차입금 47.4억 달러(약 6.27조 원) − 현금 624.9억 달러와 단기 투자자산 89.1억 달러(합계 약 94.34조 원) = 순차입금 −666.6억 달러(약 −88.07조 원), 2026년 12월 3일 기준, 1분기 영업현금흐름 +482.5억 달러(약 63.75조 원)[26]. 성장 속도 20점 유지, 최근 4분기(2025년 11월 28일~2026년 12월 3일) 매출 1,831.6억 달러(약 241.99조 원) ÷ 직전 4분기 423.1억 달러(약 55.90조 원, 2025 회계연도 373.8억 − 2025 회계연도 1분기 87.1억 + 2026 회계연도 1분기 136.4억 달러) = +332.9%[2][6][26][27]. 나머지 네 축은 2027 회계연도 마감 뒤 반영. 2026-12-22 채점 기준 변경 반영(고마진 묶음): 쏠림은 최대 고객 비중만 봄: 10% 넘는 단일 고객 없음(기사), 상위 10곳 합계 약 절반 → 10점(리스크 10→18), 제품·사업 비중은 점수에서 뺌. 합계 114점(120점 만점) × 100/120 → 95점.</li>
-<li><strong>출처, 2027 회계연도 1분기 실적 발표:</strong> 2026년 12월 17일 SEC 제출(8-K 첨부). 분기 마감 2026년 12월 3일. 1분기 손익, 사업부별 매출, 영업현금흐름, 설비투자, 현금·투자자산, 차입금, 고객 예치금, 2분기 전망. <a href="https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 2026 회계연도 1분기 실적 발표:</strong> 2025년 12월 17일 발표. 1년 전 같은 분기(2025 회계연도 1분기, 2024년 11월 28일 마감) 매출 87.1억 달러(약 11.51조 원). <a href="https://www.nasdaq.com/press-release/micron-technology-inc-reports-results-first-quarter-fiscal-2026-2025-12-17" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-1"><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>). 전 기간 같은 환율, 다른 카드와 같은 기준.</li>
+<li id="fn-2"><strong>출처, 2026 회계연도 실적 발표:</strong> 2026년 9월 30일 SEC 제출(8-K 첨부). 2026·2025 회계연도와 4분기 손익, 매출총이익, 영업현금흐름, 설비투자, 현금·투자자산, 부채·자본, 사업부별 4분기 매출·영업이익률, 2027 회계연도 1분기 전망. <a href="https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-3"><strong>출처, 2026 회계연도 연차보고서(10-K):</strong> 회계연도 마감 2026년 9월 3일(53주). D램·낸드 매출, 사업부별 연간 매출, 상위 10개 고객 약 절반, 미국 밖 출하 약 70%, 직원 약 61,000명, HBM4 양산. <a href="https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000023/mu-20260903.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-4"><strong>출처, 2024 회계연도 실적 발표:</strong> 2024년 9월 25일 SEC 제출. 매출 251.1억 달러, 영업이익 13.0억 달러, 순이익 7.8억 달러. <a href="https://www.sec.gov/Archives/edgar/data/723125/000072312524000023/a2024q4ex991-pressrelease.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-5"><strong>출처, 2023 회계연도 실적 발표:</strong> 2023년 9월 27일 SEC 제출. 2023·2022 회계연도 매출, 매출총이익, 영업손익, 순손익. <a href="https://www.sec.gov/Archives/edgar/data/723125/000072312523000051/a2023q4ex991-pressrelease.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-6"><strong>출처, 2026 회계연도 2분기 실적 발표:</strong> 2026년 3월 18일 SEC 제출. 1·2분기 매출·이익. <a href="https://www.sec.gov/Archives/edgar/data/723125/000072312526000004/a2026q2ex991-pressrelease.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-7"><strong>출처, 2026 회계연도 4분기 발표 자료(Prepared Remarks):</strong> 2026년 9월 30일. 4분기 D램 398억 달러(매출의 73%)·낸드 141억 달러(26%), HBM, 장기 공급 계약, 새 공장 일정, 2027 회계연도 상반기 설비투자. <a href="https://s25.q4cdn.com/621799436/files/doc_financials/2026/q4/Q4-FY26-Prepared-Remarks.pdf" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-8"><strong>D램:</strong> 전원이 켜져 있는 동안 데이터를 잠시 담아 두는 작업용 메모리임. 서버·PC·스마트폰에 들어감.</li>
+<li id="fn-9"><strong>낸드:</strong> 전원이 꺼져도 데이터가 남는 저장용 메모리임. SSD·스마트폰 저장공간에 쓰임.</li>
+<li id="fn-10"><strong>HBM(고대역폭 메모리):</strong> D램을 여러 층 쌓아 한 번에 많은 데이터를 주고받게 만든 메모리임. AI 가속기 옆에 붙여 씀. 마이크론 매출에서는 D램에 포함.</li>
+<li id="fn-11"><strong>매출총이익률:</strong> 매출에서 제품 원가를 빼고 남은 돈의 비율임.</li>
+<li id="fn-12"><strong>영업이익·영업이익률:</strong> 매출총이익에서 연구개발비·판매관리비 같은 영업비용을 뺀 돈이 영업이익, 이를 매출로 나눈 값이 영업이익률임.</li>
+<li id="fn-13"><strong>부채비율:</strong> 부채총계 ÷ 자본총계. 2026년 9월 3일 부채 575.1억 달러(약 75.98조 원), 자본 1,383.8억 달러(약 182.83조 원)<a class="fnref" href="#fn-2">[2]</a>.</li>
+<li id="fn-14"><strong>영업현금흐름·설비투자:</strong> 영업현금흐름은 영업으로 실제 들어온 현금, 설비투자는 공장·장비에 쓴 돈임. 2026 회계연도 영업현금흐름 896.8억 달러(약 118.48조 원), 설비투자 총액 307.1억 달러(약 40.58조 원)<a class="fnref" href="#fn-2">[2]</a>.</li>
+<li id="fn-15"><strong>장기 공급 계약(SCA):</strong> 고객이 몇 년 치 물량을 미리 약속하고 예치금을 내는 계약임. 26건, 2030년까지 매출의 35% 넘게 차지<a class="fnref" href="#fn-7">[7]</a>.</li>
+<li id="fn-16"><strong>출처, 2026년 3분기 D램 점유율·매출:</strong> 트렌드포스 발표를 인용한 에버틱, 2026년 12월 1일. 삼성전자 37.8%, SK하이닉스 28.7%, 마이크론 20.6%. <a href="https://evertiq.com/news/2026-12-01-dram-revenue-jumps-245-as-cloud-giants-keep-ordering" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-17"><strong>출처, 창신메모리 점유율:</strong> 카운터포인트리서치, 2026년 11월 5일. 2분기 10% → 3분기 9%. <a href="https://www.counterpointresearch.com/en/insights/dram-super-cycle-nears-dollar-200b" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-18"><strong>SK하이닉스:</strong> 한국의 D램·낸드 회사임. 숫자는 이 채널의 <a href="skhynix.html">SK하이닉스 기업분석</a>과 같음(3분기 매출 104.6조 원, 영업이익률 80%).</li>
+<li id="fn-19"><strong>샌디스크:</strong> 미국의 낸드·SSD 회사임(2025년 웨스턴디지털에서 분리). 2027 회계연도 1분기(2026년 10월 2일 마감) 매출 110.3억 달러, 영업이익 87.8억 달러(약 11.60조 원), 매출총이익률 85.0%. 실적 발표 2026년 10월 29일. <a href="https://markets.chroniclejournal.com/chroniclejournal/article/bizwire-2026-10-29-sandisk-reports-fiscal-first-quarter-2027-financial-results" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-20"><strong>출처, 실적 발표일·주가:</strong> 12월 17일 장 마감 후 발표는 모틀리풀, 2026년 12월 4일(<a href="https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch" rel="noopener" target="_blank">기사</a>). 주가와 1년 범위는 모틀리풀 기사 페이지의 시세 박스(2026년 12월 11일 오후 4시, 미국 동부) (<a href="https://fool.com/investing/2026/12/03/why-micron-stock-is-up-today" rel="noopener" target="_blank">기사</a>).</li>
+<li id="fn-21"><strong>출처, UBS 콘퍼런스·자사주 매입:</strong> 스톡트윗츠, 2026년 12월 1일. 26건 외 2031년 넘는 계약 추가, 하한 가격 발언, 12월 9일부터 350억 달러 한도 자사주 매입 가능, 당일 주가 731.58달러(약 96.7만 원). <a href="https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-micron-deals-2031-minimum-prices-beat-margin-highs/cN5TPWKR9Yh" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-22"><strong>D램 가격 전망:</strong> 트렌드포스 2026년 11월 27일 발표, <a href="https://eetimes.itmedia.co.jp/ee/spv/2612/01/news042.html" rel="noopener" target="_blank">EE Times Japan</a>, 2026년 12월 1일. 2026년 4분기 +10~15%, 2027년 1분기 +3~8%, 2027년 하반기 보합, 2028년 1분기부터 하락. SK하이닉스 카드와 같은 출처.</li>
+<li id="fn-23"><strong>D램 담합 소송:</strong> <a href="https://www.trendforce.com/news/2026/11/16/news-u-s-judge-rejects-samsung-sk-hynix-microns-dram-price-fixing-dismissal-bid-citing-plausible-" rel="noopener" target="_blank">트렌드포스</a>, 2026년 11월 16일. 피고 삼성전자·SK하이닉스·마이크론, 가격 최대 500% 인상 주장, 첫 절차 협의 2027년 1월 12일.</li>
+<li id="fn-24"><strong>능력치 점수 기준(개인의견</strong><strong>, 2026년 12월 13일 개정</strong><strong>):</strong> 모든 카드 공통, 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금(총차입금, 리스부채 제외 − 현금·단기금융상품) ÷ EBITDA(영업이익 + 감가상각비), 순현금 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, EBITDA가 마이너스면 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출 증가율(직전 4분기 대비) 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 근거를 못 찾은 입력은 가운데 점수(20점 축 12, 10점 하위 항목 6), 근거 등급 '추정'. 총점 = 6칸 합(120점) × 100/120, 반올림. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
+<li id="fn-25"><strong>이 카드의 축별 숫자(2026 회계연도):</strong> 성장성 20점: 매출 155.4억 달러(약 20.53조 원, 2023 회계연도) → 1,331.9억 달러(약 175.97조 원), 연평균 +104.6%<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-2">[2]</a>. 2023 회계연도가 최근 5년 중 가장 낮은 해. 수익성 20점: 영업이익 993.4억 달러(약 131.25조 원) ÷ 매출 = 74.6%<a class="fnref" href="#fn-2">[2]</a>. 재무 안정성 20점: 순현금. 총차입금 51.8억 달러(약 6.84조 원, 유동 4.9억 + 비유동 46.9억 달러) − 현금 383.6억 달러와 단기 투자자산 50.7억 달러(합계 약 57.39조 원) = 순차입금 −382.6억 달러(약 −50.54조 원). EBITDA 1,088.4억 달러(약 143.80조 원, 영업이익 993.4억 + 감가상각비 95.0억 달러). 영업현금흐름 +896.8억 달러(약 118.48조 원), 감점 없음. 모두 2026년 9월 3일 기준<a class="fnref" href="#fn-2">[2]</a>. 경쟁력 16점: D램 점유율 20.6%(2026년 3분기) 6점<a class="fnref" href="#fn-16">[16]</a> + 매출총이익률 80.7% 10점(매출총이익 1,075.0억 달러(약 142.03조 원) ÷ 매출)<a class="fnref" href="#fn-2">[2]</a>. 리스크 10점: 영업적자 1번 8점(영업이익 2022 회계연도 97.0억, 2023 −57.5억, 2024 13.0억, 2025 97.7억, 2026 993.4억 달러<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-2">[2]</a>) + 쏠림 정도 2점: D램 75.6%(1,006.8억 달러 ÷ 매출<a class="fnref" href="#fn-3">[3]</a>) 적용, 상위 10개 고객 합계가 약 절반이라 단일 고객은 이보다 낮음. 성장 속도 20점: 최근 4분기 = 2026 회계연도(2025년 8월 29일~2026년 9월 3일) 매출 1,331.9억 달러, 직전 4분기 = 2025 회계연도 373.8억 달러(약 49.38조 원), 증가율 +256.3%<a class="fnref" href="#fn-2">[2]</a>. 2026 회계연도는 53주, 2025 회계연도는 52주. 2026년 12월 18일 갱신(2027 회계연도 1분기 반영): 재무 안정성 20점 유지, 총차입금 47.4억 달러(약 6.27조 원) − 현금 624.9억 달러와 단기 투자자산 89.1억 달러(합계 약 94.34조 원) = 순차입금 −666.6억 달러(약 −88.07조 원), 2026년 12월 3일 기준, 1분기 영업현금흐름 +482.5억 달러(약 63.75조 원)<a class="fnref" href="#fn-26">[26]</a>. 성장 속도 20점 유지, 최근 4분기(2025년 11월 28일~2026년 12월 3일) 매출 1,831.6억 달러(약 241.99조 원) ÷ 직전 4분기 423.1억 달러(약 55.90조 원, 2025 회계연도 373.8억 − 2025 회계연도 1분기 87.1억 + 2026 회계연도 1분기 136.4억 달러) = +332.9%<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-6">[6]</a><a class="fnref" href="#fn-26">[26]</a><a class="fnref" href="#fn-27">[27]</a>. 나머지 네 축은 2027 회계연도 마감 뒤 반영. 2026-12-22 채점 기준 변경 반영(고마진 묶음): 쏠림은 최대 고객 비중만 봄: 10% 넘는 단일 고객 없음(기사), 상위 10곳 합계 약 절반 → 10점(리스크 10→18), 제품·사업 비중은 점수에서 뺌. 합계 114점(120점 만점) × 100/120 → 95점.</li>
+<li id="fn-26"><strong>출처, 2027 회계연도 1분기 실적 발표:</strong> 2026년 12월 17일 SEC 제출(8-K 첨부). 분기 마감 2026년 12월 3일. 1분기 손익, 사업부별 매출, 영업현금흐름, 설비투자, 현금·투자자산, 차입금, 고객 예치금, 2분기 전망. <a href="https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-27"><strong>출처, 2026 회계연도 1분기 실적 발표:</strong> 2025년 12월 17일 발표. 1년 전 같은 분기(2025 회계연도 1분기, 2024년 11월 28일 마감) 매출 87.1억 달러(약 11.51조 원). <a href="https://www.nasdaq.com/press-release/micron-technology-inc-reports-results-first-quarter-fiscal-2026-2025-12-17" rel="noopener" target="_blank">원문</a></li>
 </ol>
-<h2>찾지 못한 근거</h2>
+</section><h2>찾지 못한 근거</h2>
 <ul>
-<li><strong>최대 고객 비중:</strong> 연차보고서는 상위 10개 고객 합계가 약 절반이라고만 밝힘. 단일 고객 비중은 미공개. D램 75.6%가 더 높아 리스크 점수에는 영향 없음[3].</li>
-<li><strong>HBM 매출·점유율:</strong> 마이크론은 HBM 매출을 따로 공개하지 않음. D램 매출에 포함[7].</li>
-<li><strong>경쟁력 점유율:</strong> 2026년 3분기 한 분기의 기사 숫자임. 회계연도 전체 평균은 계산하지 않음[16].</li>
-<li><strong>사업부별 연간 영업이익:</strong> 사업부별로는 연간 매출과 4분기 영업이익률만 확인[2][3].</li>
+<li><strong>최대 고객 비중:</strong> 연차보고서는 상위 10개 고객 합계가 약 절반이라고만 밝힘. 단일 고객 비중은 미공개. D램 75.6%가 더 높아 리스크 점수에는 영향 없음<a class="fnref" href="#fn-3">[3]</a>.</li>
+<li><strong>HBM 매출·점유율:</strong> 마이크론은 HBM 매출을 따로 공개하지 않음. D램 매출에 포함<a class="fnref" href="#fn-7">[7]</a>.</li>
+<li><strong>경쟁력 점유율:</strong> 2026년 3분기 한 분기의 기사 숫자임. 회계연도 전체 평균은 계산하지 않음<a class="fnref" href="#fn-16">[16]</a>.</li>
+<li><strong>사업부별 연간 영업이익:</strong> 사업부별로는 연간 매출과 4분기 영업이익률만 확인<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a>.</li>
 <li><strong>낸드만의 이익률:</strong> 미공개.</li>
-<li><strong>12월 11일 주가:</strong> 기사 페이지 시세 박스의 숫자임. 거래소 종가와 대조하지 않음[20].</li>
-<li><strong>연차보고서 재무제표 표:</strong> 손익·현금흐름 숫자는 실적 발표 표를 썼음. 10-K 본문 표와 한 줄씩 대조하지 않음[2][3].</li>
-<li><strong>SK하이닉스 3분기 숫자:</strong> SK하이닉스 카드의 숫자를 다시 썼음. 이 카드에서 새로 확인하지 않음[18].</li>
-<li><strong>2027 회계연도 1분기 제품별 매출:</strong> 실적 발표 표에는 사업부별 매출만 있어 1분기 D램·낸드 매출은 확인하지 않음. D램 75.6%는 2026 회계연도 기준[3][26].</li>
-<li><strong>성장 속도 기간 차이:</strong> 2026 회계연도는 53주, 2025 회계연도는 52주라 증가율이 약간 커 보임[3].</li>
-<li><strong>차입금 안의 리스부채:</strong> 실적 발표 재무상태표에 리스부채가 따로 나오지 않아 차입금 51.8억 달러에서 빼지 못했음. 현금이 차입금보다 훨씬 많아 순현금 판정(20점)은 바뀌지 않음[2].</li>
+<li><strong>12월 11일 주가:</strong> 기사 페이지 시세 박스의 숫자임. 거래소 종가와 대조하지 않음<a class="fnref" href="#fn-20">[20]</a>.</li>
+<li><strong>연차보고서 재무제표 표:</strong> 손익·현금흐름 숫자는 실적 발표 표를 썼음. 10-K 본문 표와 한 줄씩 대조하지 않음<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a>.</li>
+<li><strong>SK하이닉스 3분기 숫자:</strong> SK하이닉스 카드의 숫자를 다시 썼음. 이 카드에서 새로 확인하지 않음<a class="fnref" href="#fn-18">[18]</a>.</li>
+<li><strong>2027 회계연도 1분기 제품별 매출:</strong> 실적 발표 표에는 사업부별 매출만 있어 1분기 D램·낸드 매출은 확인하지 않음. D램 75.6%는 2026 회계연도 기준<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-26">[26]</a>.</li>
+<li><strong>성장 속도 기간 차이:</strong> 2026 회계연도는 53주, 2025 회계연도는 52주라 증가율이 약간 커 보임<a class="fnref" href="#fn-3">[3]</a>.</li>
+<li><strong>차입금 안의 리스부채:</strong> 실적 발표 재무상태표에 리스부채가 따로 나오지 않아 차입금 51.8억 달러에서 빼지 못했음. 현금이 차입금보다 훨씬 많아 순현금 판정(20점)은 바뀌지 않음<a class="fnref" href="#fn-2">[2]</a>.</li>
 </ul>
 
 </article>
+<aside class="fnbox" aria-label="주석"><div class="fnin"></div></aside>
 </main>
 <footer class="site"><div class="wrap">
  <p class="notice"><strong>투자 권유 아님</strong> · 점수는 <a href="../criteria.html">정해 둔 기준</a>에 따른 개인 의견이고, 숫자는 틀리거나 지난 것일 수 있음. 투자 판단과 책임은 본인에게 있음.</p>
  <p class="small">갱신 2026년 12월 23일</p>
 </div></footer>
+<script id="cardnotes-js">
+(function(){
+var sec=document.getElementById('notes'),box=document.querySelector('.fnbox'),main=document.querySelector('main.card');if(!sec||!box||!main)return;
+var ph=document.createComment('notes'),inn=box.querySelector('.fnin'),mq=window.matchMedia('(min-width:1200px)');
+sec.parentNode.insertBefore(ph,sec);
+function place(){if(mq.matches){if(sec.parentNode!==inn){inn.appendChild(sec);main.classList.add('fnwide');}}else{if(sec.parentNode!==ph.parentNode){ph.parentNode.insertBefore(sec,ph.nextSibling);main.classList.remove('fnwide');}}}
+place();if(mq.addEventListener)mq.addEventListener('change',place);else mq.addListener(place);
+var t;document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.fnref');if(!a)return;var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;
+ ev.preventDefault();[].forEach.call(sec.querySelectorAll('li.hl'),function(x){x.classList.remove('hl');});li.classList.add('hl');
+ if(mq.matches){inn.scrollTo({top:li.offsetTop-inn.offsetTop-8,behavior:'smooth'});}else{li.scrollIntoView({behavior:'smooth',block:'center'});}
+ clearTimeout(t);t=setTimeout(function(){li.classList.remove('hl');},2400);});
+})();
+</script>
+<!--cardnotes-->
 </body>
 </html>

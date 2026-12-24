@@ -8,6 +8,23 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css?v=56c5eea8">
+<style id="cardnotes-css">
+.doc .fnref{color:inherit;text-decoration:none;font-variant-numeric:tabular-nums}
+.doc .fnref:hover{color:var(--acc);text-decoration:underline}
+.notes li.hl{background:var(--cell);box-shadow:inset 3px 0 0 var(--acc);transition:background .3s}
+.fnbox{display:none}
+@media(min-width:1200px){
+ main.card.fnwide{max-width:1240px;display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:40px;align-items:stretch}
+ main.card.fnwide>*{grid-column:1}
+ main.card.fnwide>.fnbox{display:block;grid-column:2;grid-row:1/span 20}
+ .fnbox .fnin{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px;margin-top:24px;font-size:13px;line-height:1.55}
+ .fnbox h2{font-size:15px;margin:0 0 6px;padding:0;border:0;font-weight:800}
+ .fnbox p{font-size:12px;color:var(--mut);margin:0 0 6px}
+ .fnbox ol,.fnbox ul{margin:0;padding-left:18px}
+ .fnbox li{margin:0 0 8px;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}
+ .fnbox a{color:var(--acc)}
+}
+</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -19,12 +36,12 @@
 <article class="doc">
 <h1>애플 기업분석</h1>
 <p>업데이트: 2026-12-13</p>
-<p>아이폰을 중심으로 기기와 앱스토어·아이클라우드 같은 서비스를 파는 미국 회사임. 2026 회계연도(2025년 10월~2026년 9월) 매출이 1년 새 15.1% 늘었고, 영업이익률은 33.0%임[2].</p>
+<p>아이폰을 중심으로 기기와 앱스토어·아이클라우드 같은 서비스를 파는 미국 회사임. 2026 회계연도(2025년 10월~2026년 9월) 매출이 1년 새 15.1% 늘었고, 영업이익률은 33.0%임<a class="fnref" href="#fn-2">[2]</a>.</p>
 <ul>
 <li><strong>분류:</strong> 미국 · 나스닥 AAPL</li>
-<li><strong>결산 기간:</strong> 10월~이듬해 9월 (2026 회계연도 = 2025년 10월~2026년 9월)[17]</li>
-<li><strong>금액:</strong> 달러 (원화) · 1달러 = 1,321.2원 (12월 10일 기준)[1]</li>
-<li><strong>숫자 기준:</strong> SEC 연차보고서·실적 발표문[2][3] · 최근 2026년 7~9월, 다음 2027년 1월 말</li>
+<li><strong>결산 기간:</strong> 10월~이듬해 9월 (2026 회계연도 = 2025년 10월~2026년 9월)<a class="fnref" href="#fn-17">[17]</a></li>
+<li><strong>금액:</strong> 달러 (원화) · 1달러 = 1,321.2원 (12월 10일 기준)<a class="fnref" href="#fn-1">[1]</a></li>
+<li><strong>숫자 기준:</strong> SEC 연차보고서·실적 발표문<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a> · 최근 2026년 7~9월, 다음 2027년 1월 말</li>
 <li><strong>읽는 법:</strong> [숫자] = 주석 번호</li>
 </ul>
 <h2>이번에 달라진 점</h2>
@@ -32,31 +49,31 @@
 <li>채점 기준 변경(2026-12-22): 73점 → 80점. 쏠림을 최대 고객 비중만으로 봄(큰 단일 고객 없음 → 10점). 제조·장비·에너지 묶음 구간 적용(매출총이익률 48.8% → 10점)</li>
 </ul>
 <h2>1. 애플은,</h2>
-<p>아이폰·맥·아이패드·애플워치 같은 기기를 만들어 팔고, 그 기기 위에서 앱스토어·아이클라우드·애플뮤직·광고·결제 같은 서비스[15]를 판매함. 2026년 9월 1일 존 터너스가 CEO가 됐고, 팀 쿡은 이사회 의장이 됐음[6].</p>
+<p>아이폰·맥·아이패드·애플워치 같은 기기를 만들어 팔고, 그 기기 위에서 앱스토어·아이클라우드·애플뮤직·광고·결제 같은 서비스<a class="fnref" href="#fn-15">[15]</a>를 판매함. 2026년 9월 1일 존 터너스가 CEO가 됐고, 팀 쿡은 이사회 의장이 됐음<a class="fnref" href="#fn-6">[6]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>2026 회계연도</th><th>숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>매출</td><td>4,788.3억 달러 (약 632.64조 원), 1년 새 +15.1%[2]</td></tr>
-<tr><td>영업이익[19]</td><td>1,580.6억 달러 (약 208.83조 원)[2]</td></tr>
-<tr><td>순이익</td><td>1,321.8억 달러 (약 174.63조 원)[2]</td></tr>
-<tr><td>사용 중인 기기[22]</td><td>25억 대 이상 (2026년 9월 분기 발표)[4]</td></tr>
-<tr><td>중화권 매출</td><td>823.8억 달러 (약 108.84조 원), 1년 새 +28.0%[2]</td></tr>
-<tr><td>시가총액</td><td>5.15조 달러 (약 6,804조 원, 2026년 12월 8일 종가 기준)[12]</td></tr>
+<tr><td>매출</td><td>4,788.3억 달러 (약 632.64조 원), 1년 새 +15.1%<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>영업이익<a class="fnref" href="#fn-19">[19]</a></td><td>1,580.6억 달러 (약 208.83조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>순이익</td><td>1,321.8억 달러 (약 174.63조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>사용 중인 기기<a class="fnref" href="#fn-22">[22]</a></td><td>25억 대 이상 (2026년 9월 분기 발표)<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>중화권 매출</td><td>823.8억 달러 (약 108.84조 원), 1년 새 +28.0%<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>시가총액</td><td>5.15조 달러 (약 6,804조 원, 2026년 12월 8일 종가 기준)<a class="fnref" href="#fn-12">[12]</a></td></tr>
 </tbody>
 </table></div>
 <h2>2. 어떻게 돈을 벌까</h2>
-<p>매출의 53%가 아이폰임. 매출총이익률[18]은 서비스 76.2%, 기기 39.3%임[2].</p>
+<p>매출의 53%가 아이폰임. 매출총이익률<a class="fnref" href="#fn-18">[18]</a>은 서비스 76.2%, 기기 39.3%임<a class="fnref" href="#fn-2">[2]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>사업</th><th>무엇을 파나</th><th>2026 회계연도 매출</th><th>비중</th><th>1년 새</th></tr>
 </thead>
 <tbody>
 <tr><td>아이폰</td><td>스마트폰</td><td>2,541.0억 달러 (335.71조 원)</td><td>53.1%</td><td>+21.2%</td></tr>
-<tr><td>서비스[15]</td><td>앱스토어·아이클라우드·애플뮤직·광고·결제 등</td><td>1,233.0억 달러 (162.91조 원)</td><td>25.8%</td><td>+13.0%</td></tr>
+<tr><td>서비스<a class="fnref" href="#fn-15">[15]</a></td><td>앱스토어·아이클라우드·애플뮤직·광고·결제 등</td><td>1,233.0억 달러 (162.91조 원)</td><td>25.8%</td><td>+13.0%</td></tr>
 <tr><td>맥</td><td>노트북·데스크톱</td><td>379.3억 달러 (50.11조 원)</td><td>7.9%</td><td>+12.5%</td></tr>
-<tr><td>웨어러블·홈·액세서리[16]</td><td>애플워치·에어팟 등</td><td>355.8억 달러 (47.00조 원)</td><td>7.4%</td><td>-0.3%</td></tr>
+<tr><td>웨어러블·홈·액세서리<a class="fnref" href="#fn-16">[16]</a></td><td>애플워치·에어팟 등</td><td>355.8억 달러 (47.00조 원)</td><td>7.4%</td><td>-0.3%</td></tr>
 <tr><td>아이패드</td><td>태블릿</td><td>279.3억 달러 (36.90조 원)</td><td>5.8%</td><td>-0.3%</td></tr>
 <tr><td>회사 전체</td><td></td><td>4,788.3억 달러 (632.64조 원)</td><td>100%</td><td>+15.1%</td></tr>
 </tbody>
@@ -66,9 +83,9 @@
 <tr><th>항목</th><th>숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>매출총이익률</td><td>기기(제품) 39.3%, 서비스 76.2%, 회사 전체 48.8% (2026 회계연도)[2]</td></tr>
-<tr><td>지역별 매출 비중</td><td>미주 41.4%, 유럽 26.6%, 중화권 17.2%, 기타 아시아·태평양 8.3%, 일본 6.5% (2026 회계연도)[2]</td></tr>
-<tr><td>2026년 7~9월 사업별 매출</td><td>아이폰 575.8억 달러 (76.08조 원, +17.5%), 서비스 315.7억 달러 (41.71조 원, +9.8%), 맥 107.9억 달러 (14.26조 원, +23.7%), 웨어러블 83.0억 달러 (10.97조 원, -7.9%), 아이패드 62.3억 달러 (8.23조 원, -10.4%)[2]</td></tr>
+<tr><td>매출총이익률</td><td>기기(제품) 39.3%, 서비스 76.2%, 회사 전체 48.8% (2026 회계연도)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>지역별 매출 비중</td><td>미주 41.4%, 유럽 26.6%, 중화권 17.2%, 기타 아시아·태평양 8.3%, 일본 6.5% (2026 회계연도)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>2026년 7~9월 사업별 매출</td><td>아이폰 575.8억 달러 (76.08조 원, +17.5%), 서비스 315.7억 달러 (41.71조 원, +9.8%), 맥 107.9억 달러 (14.26조 원, +23.7%), 웨어러블 83.0억 달러 (10.97조 원, -7.9%), 아이패드 62.3억 달러 (8.23조 원, -10.4%)<a class="fnref" href="#fn-2">[2]</a></td></tr>
 </tbody>
 </table></div>
 <h2>3. 성적표 : 80점</h2><p class="crit"><a href="../criteria.html">채점 기준 보기 →</a><a class="cmpl" href="../compare.html?a=aapl">다른 회사와 비교 →</a></p>
@@ -86,9 +103,9 @@
 <tr><td>성장 속도</td><td>16</td><td>공시</td></tr>
 </tbody>
 </table></div>
-<p>2026년 9월 말 순차입금 233.9억 달러 (30.90조 원) = 차입금 801.1억 달러 (105.84조 원) − 현금·단기 유가증권 567.2억 달러 (74.94조 원). 1년 EBITDA 1,714.9억 달러 (226.57조 원)의 0.14배임. 장기 유가증권 802.1억 달러 (105.98조 원)까지 더하면 현금이 더 많음 · 1년간 자사주 매입 863.9억 달러 (114.14조 원)[2][20][21]</p>
+<p>2026년 9월 말 순차입금 233.9억 달러 (30.90조 원) = 차입금 801.1억 달러 (105.84조 원) − 현금·단기 유가증권 567.2억 달러 (74.94조 원). 1년 EBITDA 1,714.9억 달러 (226.57조 원)의 0.14배임. 장기 유가증권 802.1억 달러 (105.98조 원)까지 더하면 현금이 더 많음 · 1년간 자사주 매입 863.9억 달러 (114.14조 원)<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-20">[20]</a><a class="fnref" href="#fn-21">[21]</a></p>
 <figure class="chart"><svg viewBox="0 0 760 575" role="img" aria-label="매출은 3년 새 +24.9%, 영업이익률은 5년 모두 30% 안팎임" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">매출은 3년 새 +24.9%, 영업이익률은 5년 모두 30% 안팎임</text><text data-claude-text-id="sub" x="40" y="50" fill="var(--cds-text-secondary)">회계연도: 10월~이듬해 9월 (2026 = 2025년 10월~2026년 9월)</text><text data-claude-text-id="p1" x="40" y="84" font-size="13" fill="var(--cds-text-primary)">매출 (억 달러)</text><line x1="80" x2="740" y1="220" y2="220" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="revenue"><g><rect x="114" y="127.7660817736418" width="64" height="92.2339182263582" fill="var(--cds-chart-muted)"><title>2022 회계연도 매출 3943.3억 달러</title></rect><text x="146" y="121.7660817736418" text-anchor="middle" fill="var(--cds-text-primary)">3943.3</text><text x="146" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="246" y="130.34905624913853" width="64" height="89.65094375086146" fill="var(--cds-chart-muted)"><title>2023 회계연도 매출 3832.8억 달러</title></rect><text x="278" y="124.34905624913853" text-anchor="middle" fill="var(--cds-text-primary)">3832.8</text><text x="278" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="378" y="128.5363194760606" width="64" height="91.4636805239394" fill="var(--cds-chart-muted)"><title>2024 회계연도 매출 3910.3억 달러</title></rect><text x="410" y="122.53631947606061" text-anchor="middle" fill="var(--cds-text-primary)">3910.3</text><text x="410" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="510" y="122.65930990698239" width="64" height="97.34069009301761" fill="var(--cds-chart-muted)"><title>2025 회계연도 매출 4161.6억 달러</title></rect><text x="542" y="116.65930990698239" text-anchor="middle" fill="var(--cds-text-primary)">4161.6</text><text x="542" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g><g><rect x="642" y="108" width="64" height="112" fill="var(--cds-chart-categorical-1)"><title>2026 회계연도 매출 4788.3억 달러</title></rect><text x="674" y="102" text-anchor="middle" fill="var(--cds-text-primary)">4788.3</text><text x="674" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2026</text></g></g><text data-claude-text-id="p2" x="40" y="252" font-size="13" fill="var(--cds-text-primary)">영업이익률 (%)</text><line x1="80" x2="740" y1="362" y2="362" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="op-margin"><g><rect x="114" y="283.24926457162564" width="64" height="78.75073542837433" fill="var(--cds-chart-muted)"><title>2022 회계연도 영업이익률 30.3%</title></rect><text x="146" y="277.24926457162564" text-anchor="middle" fill="var(--cds-text-primary)">30.3%</text></g><g><rect x="246" y="284.46432811093575" width="64" height="77.53567188906428" fill="var(--cds-chart-muted)"><title>2023 회계연도 영업이익률 29.8%</title></rect><text x="278" y="278.46432811093575" text-anchor="middle" fill="var(--cds-text-primary)">29.8%</text></g><g><rect x="378" y="280.0734205378035" width="64" height="81.92657946219649" fill="var(--cds-chart-muted)"><title>2024 회계연도 영업이익률 31.5%</title></rect><text x="410" y="274.0734205378035" text-anchor="middle" fill="var(--cds-text-primary)">31.5%</text></g><g><rect x="510" y="278.8759206172611" width="64" height="83.1240793827389" fill="var(--cds-chart-muted)"><title>2025 회계연도 영업이익률 32.0%</title></rect><text x="542" y="272.8759206172611" text-anchor="middle" fill="var(--cds-text-primary)">32.0%</text></g><g><rect x="642" y="276.1740561447182" width="64" height="85.82594385528179" fill="var(--cds-chart-categorical-1)"><title>2026 회계연도 영업이익률 33.0%</title></rect><text x="674" y="270.1740561447182" text-anchor="middle" fill="var(--cds-text-primary)">33.0%</text></g></g><text data-claude-text-id="p3" x="40" y="394" font-size="13" fill="var(--cds-text-primary)">순이익 (억 달러)</text><line x1="80" x2="740" y1="540" y2="540" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="net-income"><g><rect x="114" y="455.43078494420274" width="64" height="84.56921505579724" fill="var(--cds-chart-muted)"><title>2022 회계연도 순이익 998.0억 달러</title></rect><text x="146" y="449.43078494420274" text-anchor="middle" fill="var(--cds-text-primary)">998.0</text><text x="146" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="246" y="457.81017590315867" width="64" height="82.18982409684132" fill="var(--cds-chart-muted)"><title>2023 회계연도 순이익 970.0억 달러</title></rect><text x="278" y="451.81017590315867" text-anchor="middle" fill="var(--cds-text-primary)">970.0</text><text x="278" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="378" y="460.5717268772461" width="64" height="79.42827312275394" fill="var(--cds-chart-muted)"><title>2024 회계연도 순이익 937.4억 달러</title></rect><text x="410" y="454.5717268772461" text-anchor="middle" fill="var(--cds-text-primary)">937.4</text><text x="410" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="510" y="445.0870436920749" width="64" height="94.9129563079251" fill="var(--cds-chart-muted)"><title>2025 회계연도 순이익 1120.1억 달러</title></rect><text x="542" y="439.0870436920749" text-anchor="middle" fill="var(--cds-text-primary)">1120.1</text><text x="542" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g><g><rect x="642" y="428" width="64" height="112" fill="var(--cds-chart-categorical-1)"><title>2026 회계연도 순이익 1321.8억 달러</title></rect><text x="674" y="422" text-anchor="middle" fill="var(--cds-text-primary)">1321.8</text><text x="674" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2026</text></g></g></svg><figcaption>SEC 연차보고서 · 2022~2026 회계연도(10월~이듬해 9월) · 억 달러, % · 영업이익률 = 영업이익 ÷ 매출</figcaption></figure>
-<p>2026 회계연도 분기별[2][3] · 다음 분기(2026년 10~12월) 2027년 1월 말 발표</p>
+<p>2026 회계연도 분기별<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a> · 다음 분기(2026년 10~12월) 2027년 1월 말 발표</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>분기</th><th>매출</th><th>매출총이익률</th><th>영업이익률</th><th>순이익</th></tr>
@@ -107,10 +124,10 @@
 <tr><th>사업</th><th>비교 회사</th><th>결산 기간</th><th>비교 회사 매출 (1년 새)</th><th>애플 같은 기간 (1년 새)</th></tr>
 </thead>
 <tbody>
-<tr><td>아이폰·아이패드</td><td>삼성전자 MX·네트워크[8]</td><td>2026년 7~9월 (삼성 3분기)</td><td>37.7조 원, 영업손실 0.6조 원</td><td>아이폰 575.8억 달러 (76.08조 원, +17.5%), 아이패드 62.3억 달러 (8.23조 원, -10.4%)[2]</td></tr>
-<tr><td>맥</td><td>레노버 PC·기기 사업(IDG)[9]</td><td>2026년 7~9월 (레노버 2026/27 회계연도 2분기)</td><td>174억 달러 (22.99조 원, +15%), 영업이익률 7.1%</td><td>107.9억 달러 (14.26조 원, +23.7%)[2]</td></tr>
-<tr><td>웨어러블·홈·액세서리</td><td>가민 피트니스[10]</td><td>2026년 7~9월 (가민 3분기)</td><td>6.94억 달러 (9,173억 원, +16%), 매출총이익률 62.6%</td><td>83.0억 달러 (10.97조 원, -7.9%)[2]</td></tr>
-<tr><td>서비스</td><td>알파벳 구글 서비스[11]</td><td>2026년 7~9월 (알파벳 3분기)</td><td>963.0억 달러 (127.23조 원, +11%), 영업이익률 40.7%</td><td>315.7억 달러 (41.71조 원, +9.8%), 매출총이익률 76.0%[2]</td></tr>
+<tr><td>아이폰·아이패드</td><td>삼성전자 MX·네트워크<a class="fnref" href="#fn-8">[8]</a></td><td>2026년 7~9월 (삼성 3분기)</td><td>37.7조 원, 영업손실 0.6조 원</td><td>아이폰 575.8억 달러 (76.08조 원, +17.5%), 아이패드 62.3억 달러 (8.23조 원, -10.4%)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>맥</td><td>레노버 PC·기기 사업(IDG)<a class="fnref" href="#fn-9">[9]</a></td><td>2026년 7~9월 (레노버 2026/27 회계연도 2분기)</td><td>174억 달러 (22.99조 원, +15%), 영업이익률 7.1%</td><td>107.9억 달러 (14.26조 원, +23.7%)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>웨어러블·홈·액세서리</td><td>가민 피트니스<a class="fnref" href="#fn-10">[10]</a></td><td>2026년 7~9월 (가민 3분기)</td><td>6.94억 달러 (9,173억 원, +16%), 매출총이익률 62.6%</td><td>83.0억 달러 (10.97조 원, -7.9%)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>서비스</td><td>알파벳 구글 서비스<a class="fnref" href="#fn-11">[11]</a></td><td>2026년 7~9월 (알파벳 3분기)</td><td>963.0억 달러 (127.23조 원, +11%), 영업이익률 40.7%</td><td>315.7억 달러 (41.71조 원, +9.8%), 매출총이익률 76.0%<a class="fnref" href="#fn-2">[2]</a></td></tr>
 </tbody>
 </table></div>
 <div class="tbl"><table>
@@ -118,8 +135,8 @@
 <tr><th>참고</th><th>내용</th></tr>
 </thead>
 <tbody>
-<tr><td>2025년 세계 스마트폰 출하 점유율</td><td>애플 19.7% (2억 4,780만 대, 1위), 삼성 19.1%, 샤오미 13.1%[7]</td></tr>
-<tr><td>2026년 7~9월 세계 PC 점유율</td><td>레노버 23.8% (레노버 발표)[9]</td></tr>
+<tr><td>2025년 세계 스마트폰 출하 점유율</td><td>애플 19.7% (2억 4,780만 대, 1위), 삼성 19.1%, 샤오미 13.1%<a class="fnref" href="#fn-7">[7]</a></td></tr>
+<tr><td>2026년 7~9월 세계 PC 점유율</td><td>레노버 23.8% (레노버 발표)<a class="fnref" href="#fn-9">[9]</a></td></tr>
 <tr><td>비교 기준</td><td>애플은 사업별 이익을 공개하지 않아 매출과 증가율로 비교</td></tr>
 </tbody>
 </table></div>
@@ -130,13 +147,13 @@
 <tr><th>구분</th><th>내용</th><th>숫자 근거</th></tr>
 </thead>
 <tbody>
-<tr><td>강점</td><td>서비스</td><td>2026 회계연도 매출 1,233.0억 달러 (162.91조 원), 1년 새 +13.0%, 매출총이익률 76.2%[2]</td></tr>
-<tr><td>강점</td><td>사용 중인 기기</td><td>25억 대 이상, 모든 주요 기기·지역에서 최고치 (2026년 9월 분기 발표)[4][22]</td></tr>
-<tr><td>강점</td><td>현금 창출</td><td>영업현금흐름 1,451.0억 달러 (191.70조 원), 자사주 매입 863.9억 달러 (114.14조 원), 배당 157.2억 달러 (20.77조 원)[2][21]</td></tr>
-<tr><td>강점</td><td>중화권 매출</td><td>823.8억 달러 (108.84조 원), 1년 새 +28.0%. 7~9월 +21%, 분기 최고[2][4]</td></tr>
-<tr><td>약점</td><td>아이폰 쏠림</td><td>매출의 53.1%, 2,541.0억 달러 (335.71조 원)[2]</td></tr>
-<tr><td>약점</td><td>기기 이익률</td><td>제품 매출총이익률 40.1% (2025년 7~9월) → 37.2% (2026년 7~9월)[5]</td></tr>
-<tr><td>약점</td><td>아이패드·웨어러블 정체</td><td>2026 회계연도 각각 -0.3%[2]</td></tr>
+<tr><td>강점</td><td>서비스</td><td>2026 회계연도 매출 1,233.0억 달러 (162.91조 원), 1년 새 +13.0%, 매출총이익률 76.2%<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>강점</td><td>사용 중인 기기</td><td>25억 대 이상, 모든 주요 기기·지역에서 최고치 (2026년 9월 분기 발표)<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-22">[22]</a></td></tr>
+<tr><td>강점</td><td>현금 창출</td><td>영업현금흐름 1,451.0억 달러 (191.70조 원), 자사주 매입 863.9억 달러 (114.14조 원), 배당 157.2억 달러 (20.77조 원)<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-21">[21]</a></td></tr>
+<tr><td>강점</td><td>중화권 매출</td><td>823.8억 달러 (108.84조 원), 1년 새 +28.0%. 7~9월 +21%, 분기 최고<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>약점</td><td>아이폰 쏠림</td><td>매출의 53.1%, 2,541.0억 달러 (335.71조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>약점</td><td>기기 이익률</td><td>제품 매출총이익률 40.1% (2025년 7~9월) → 37.2% (2026년 7~9월)<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>약점</td><td>아이패드·웨어러블 정체</td><td>2026 회계연도 각각 -0.3%<a class="fnref" href="#fn-2">[2]</a></td></tr>
 </tbody>
 </table></div>
 <h2>6. Check point &amp; Risk</h2>
@@ -147,11 +164,11 @@
 <tr><th>언제</th><th>무엇</th><th>지금 숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>2027년 1월 말 (지난해 분기보고서 제출 1월 30일)</td><td>2026년 10~12월 실적[4]</td><td>회사 전망: 매출 +7~10%, 매출총이익률 45~46%, 서비스 +8~9%</td></tr>
-<tr><td>매 분기</td><td>메모리 원가</td><td>회사 표현 "전례 없는 가격", 10~12월 더 오를 것으로 봄. 7~9월 관세 환급 효과(약 1%p) 빼면 매출총이익률 전 분기보다 약 1%p 하락[4][5]</td></tr>
-<tr><td>매 분기</td><td>폴더블 아이폰(아이폰 듀오) 공급</td><td>2026년 9월 출시, 공급 부족 지속, 해소 시점 미발표[4]</td></tr>
-<tr><td>매 분기</td><td>시리 AI</td><td>2026년 9월 미국 영어 베타, 10월 한국어 등 5개 언어 추가. 정식 출시일 미발표. 기기 매출 일부를 사용 기간에 나눠 인식[4][5]</td></tr>
-<tr><td>2027년 이후</td><td>EU 벌금 취소 소송 판결</td><td>18.4억 유로 (약 20억 달러, 약 2.64조 원). 판결은 수개월 뒤[13]</td></tr>
+<tr><td>2027년 1월 말 (지난해 분기보고서 제출 1월 30일)</td><td>2026년 10~12월 실적<a class="fnref" href="#fn-4">[4]</a></td><td>회사 전망: 매출 +7~10%, 매출총이익률 45~46%, 서비스 +8~9%</td></tr>
+<tr><td>매 분기</td><td>메모리 원가</td><td>회사 표현 "전례 없는 가격", 10~12월 더 오를 것으로 봄. 7~9월 관세 환급 효과(약 1%p) 빼면 매출총이익률 전 분기보다 약 1%p 하락<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>매 분기</td><td>폴더블 아이폰(아이폰 듀오) 공급</td><td>2026년 9월 출시, 공급 부족 지속, 해소 시점 미발표<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>매 분기</td><td>시리 AI</td><td>2026년 9월 미국 영어 베타, 10월 한국어 등 5개 언어 추가. 정식 출시일 미발표. 기기 매출 일부를 사용 기간에 나눠 인식<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>2027년 이후</td><td>EU 벌금 취소 소송 판결</td><td>18.4억 유로 (약 20억 달러, 약 2.64조 원). 판결은 수개월 뒤<a class="fnref" href="#fn-13">[13]</a></td></tr>
 </tbody>
 </table></div>
 <p>최근 있었던 일</p>
@@ -160,12 +177,12 @@
 <tr><th>날짜</th><th>일</th><th>숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>2026-12-09</td><td>EU 벌금 취소 소송 심리[13]</td><td>2024년 3월 음악 스트리밍 앱 관련 부과 18.4억 유로</td></tr>
-<tr><td>2026-12-08</td><td>주가[12]</td><td>354.05달러 (약 46.8만 원), +1.3%. 1년 범위 243.42~360.83달러 (약 32.2만~47.7만 원)</td></tr>
-<tr><td>2026-11-02</td><td>2026 회계연도 4분기 실적[4]</td><td>매출 1,144.8억 달러 (151.25조 원), +11.7%. 분기 자사주 매입 240억 달러 (31.71조 원)</td></tr>
-<tr><td>2026-09-01</td><td>존 터너스 CEO 취임[6]</td><td>4월 20일 발표. 팀 쿡은 이사회 의장</td></tr>
-<tr><td>2026-09</td><td>아이폰 듀오(폴더블)·아이폰 18 프로 출시[4]</td><td>듀오 공급 부족</td></tr>
-<tr><td>2026-02-03</td><td>미국 법무부, 구글 검색 판결 맞항소[14]</td><td>2025년 9월 1심: 구글이 애플에 기본 검색 대가 계속 지급 가능, 독점 계약은 금지</td></tr>
+<tr><td>2026-12-09</td><td>EU 벌금 취소 소송 심리<a class="fnref" href="#fn-13">[13]</a></td><td>2024년 3월 음악 스트리밍 앱 관련 부과 18.4억 유로</td></tr>
+<tr><td>2026-12-08</td><td>주가<a class="fnref" href="#fn-12">[12]</a></td><td>354.05달러 (약 46.8만 원), +1.3%. 1년 범위 243.42~360.83달러 (약 32.2만~47.7만 원)</td></tr>
+<tr><td>2026-11-02</td><td>2026 회계연도 4분기 실적<a class="fnref" href="#fn-4">[4]</a></td><td>매출 1,144.8억 달러 (151.25조 원), +11.7%. 분기 자사주 매입 240억 달러 (31.71조 원)</td></tr>
+<tr><td>2026-09-01</td><td>존 터너스 CEO 취임<a class="fnref" href="#fn-6">[6]</a></td><td>4월 20일 발표. 팀 쿡은 이사회 의장</td></tr>
+<tr><td>2026-09</td><td>아이폰 듀오(폴더블)·아이폰 18 프로 출시<a class="fnref" href="#fn-4">[4]</a></td><td>듀오 공급 부족</td></tr>
+<tr><td>2026-02-03</td><td>미국 법무부, 구글 검색 판결 맞항소<a class="fnref" href="#fn-14">[14]</a></td><td>2025년 9월 1심: 구글이 애플에 기본 검색 대가 계속 지급 가능, 독점 계약은 금지</td></tr>
 </tbody>
 </table></div>
 <h3>6-2. Risk</h3>
@@ -175,42 +192,42 @@
 <tr><th>리스크</th><th>영향</th><th>숫자 근거</th></tr>
 </thead>
 <tbody>
-<tr><td>메모리 원가 상승</td><td>큼</td><td>10~12월 매출총이익률 전망 45~46%, 7~9월 47.9%. 제품 매출총이익률 40.1% → 37.2%[4][5]</td></tr>
-<tr><td>아이폰 쏠림</td><td>큼</td><td>매출의 53.1%[2]</td></tr>
-<tr><td>규제·소송</td><td>중간</td><td>EU 벌금 18.4억 유로 소송 중[13]. 구글 검색 계약 판결 항소 중[14]</td></tr>
-<tr><td>중화권 비중</td><td>중간</td><td>매출의 17.2%, 823.8억 달러 (108.84조 원)[2]</td></tr>
-<tr><td>AI 경쟁</td><td>중간</td><td>시리 AI 정식 출시일 미발표, 클라우드 비용 증가 언급[4][5]</td></tr>
-<tr><td>주가 변동</td><td>중간</td><td>1년 범위 고점이 저점의 약 1.5배[12]</td></tr>
+<tr><td>메모리 원가 상승</td><td>큼</td><td>10~12월 매출총이익률 전망 45~46%, 7~9월 47.9%. 제품 매출총이익률 40.1% → 37.2%<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>아이폰 쏠림</td><td>큼</td><td>매출의 53.1%<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>규제·소송</td><td>중간</td><td>EU 벌금 18.4억 유로 소송 중<a class="fnref" href="#fn-13">[13]</a>. 구글 검색 계약 판결 항소 중<a class="fnref" href="#fn-14">[14]</a></td></tr>
+<tr><td>중화권 비중</td><td>중간</td><td>매출의 17.2%, 823.8억 달러 (108.84조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>AI 경쟁</td><td>중간</td><td>시리 AI 정식 출시일 미발표, 클라우드 비용 증가 언급<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>주가 변동</td><td>중간</td><td>1년 범위 고점이 저점의 약 1.5배<a class="fnref" href="#fn-12">[12]</a></td></tr>
 </tbody>
 </table></div>
-<h2>주석</h2>
+<section class="notes" id="notes"><h2>주석</h2>
 <ol>
-<li><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>). 전 기간 같은 환율, 다른 카드와 같은 기준. 유로 금액은 기사에 나온 달러 환산액을 원화로 바꿈.</li>
-<li><strong>출처, 2026 회계연도 4분기 실적 발표문:</strong> SEC 8-K 첨부, 2026년 11월 2일 발표. 분기·연간 손익, 제품·서비스별 매출총이익, 사업별·지역별 매출, 재무상태표, 현금흐름. <a href="https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000024/a8-kex991q4202609262026.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 연도별·분기별 숫자:</strong> SEC 재무 데이터(XBRL). 2022~2026 회계연도 연차보고서(10-K, 2026년 11월 3일 제출분 포함)와 분기보고서(10-Q). <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json" rel="noopener" target="_blank">매출</a>, <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/OperatingIncomeLoss.json" rel="noopener" target="_blank">영업이익</a>, <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/NetIncomeLoss.json" rel="noopener" target="_blank">순이익</a>, <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/GrossProfit.json" rel="noopener" target="_blank">매출총이익</a>, <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/NetCashProvidedByUsedInOperatingActivities.json" rel="noopener" target="_blank">영업현금흐름</a>, <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/Liabilities.json" rel="noopener" target="_blank">부채</a>, <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/StockholdersEquity.json" rel="noopener" target="_blank">자본</a></li>
-<li><strong>출처, 4분기 실적 발표와 컨퍼런스콜:</strong> 발표일 2026년 11월 2일(9to5맥 <a href="https://9to5mac.com/2026/11/02/apple-reports-q4-2026-earnings/" rel="noopener" target="_blank">기사</a>). 활성 기기 25억 대 이상, 10~12월 전망(매출 +7~10%, 매출총이익률 45~46%, 서비스 +8~9%), 중화권 7~9월 +21%, 관세 환급 효과 약 1%p, 메모리 원가, 시리 AI 언어 일정, 아이폰 듀오 공급 부족, 분기 자사주 매입 240억 달러: 식스컬러스 컨퍼런스콜 <a href="https://sixcolors.com/post/2026/11/hello-everyone-its-john-apples-q4-2026-earnings-call-transcript/" rel="noopener" target="_blank">녹취</a>.</li>
-<li><strong>출처, 메모리 원가와 이익률:</strong> 9to5맥, 2026년 11월 2일. 제품 매출총이익률 40.1% → 37.2%, 시리 AI 클라우드 비용과 매출 나눠 인식. <a href="https://9to5mac.com/2026/11/02/apple-says-memory-costs-and-siri-ai-will-weigh-on-holiday-quarter-profit-margins/" rel="noopener" target="_blank">기사</a></li>
-<li><strong>출처, CEO 교체:</strong> 애플 발표, 2026년 4월 20일. 존 터너스(하드웨어 엔지니어링 수석부사장) 9월 1일 CEO 취임, 팀 쿡 이사회 의장. <a href="https://apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 스마트폰 점유율:</strong> IDC 잠정 집계, 2026년 1월 13일. 2025년 출하 애플 2억 4,780만 대(19.7%), 삼성 2억 4,120만 대(19.1%), 샤오미 1억 6,530만 대(13.1%), 전체 12억 6,030만 대. <a href="https://www.idc.com/resource-center/press-releases/q425mobilephonetop5/" rel="noopener" target="_blank">원문</a></li>
-<li><strong>삼성전자 MX·네트워크:</strong> 스마트폰·태블릿·통신장비 사업. 2026년 3분기 매출 37.7조 원, 영업손실 0.6조 원. 삼성전자 발표, 2026년 10월 29일. <a href="https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results" rel="noopener" target="_blank">원문</a></li>
-<li><strong>레노버 IDG:</strong> 레노버의 PC·스마트폰 등 기기 사업. 2026/27 회계연도 2분기 매출 174억 달러 +15%, 영업이익률 7.1%, 세계 PC 점유율 23.8%. 레노버 발표, 2026년 11월 19일. <a href="https://www.techpowerup.com/355021/lenovo-delivers-record-q2-performance-confident-in-long-term-hybrid-ai-opportunities" rel="noopener" target="_blank">기사</a></li>
-<li><strong>가민 피트니스:</strong> 가민의 운동용 스마트워치 등 사업. 2026년 3분기(9월 26일까지 13주) 매출 6억 9,433만 달러, +16%, 매출총이익률 62.6%. 가민 실적 발표문(SEC 8-K 첨부), 2026년 10월 28일. <a href="https://www.sec.gov/Archives/edgar/data/0001121788/000119312526435066/grmn-ex99_1.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>알파벳 구글 서비스:</strong> 검색·유튜브·구독·기기 사업(클라우드 제외). 2026년 3분기 매출 963.0억 달러 +11%, 영업이익 391.6억 달러(51.74조 원). 영업이익률 40.7%는 작성자 계산. 버딕트, 2026년 10월 29일. <a href="https://www.verdict.co.uk/alphabet-reports-25-revenue-growth-q3-2026/" rel="noopener" target="_blank">기사</a></li>
-<li><strong>출처, 주가:</strong> 2026년 12월 8일 뉴욕 종가 354.05달러, 1년 범위, 시가총액 5.15조 달러. 헤이고트레이드. <a href="https://www.heygotrade.com/id/news/saham-apple-aapl-naik-9-desember-2026/" rel="noopener" target="_blank">기사</a></li>
-<li><strong>출처, EU 벌금 소송:</strong> 유럽위원회가 2024년 3월 앱스토어 안내 제한(음악 스트리밍 앱이 더 싼 결제 방법을 알리지 못하게 한 규칙)으로 18.4억 유로 부과. 2026년 12월 9일 EU 일반법원 심리. 맥데일리뉴스, 2026년 12월 9일. <a href="https://macdailynews.com/2026/12/09/apple-challenges-2-billion-eu-antitrust-fine-before-general-court-over-spotify-rules/" rel="noopener" target="_blank">기사</a></li>
-<li><strong>출처, 구글 검색 판결 항소:</strong> 9to5맥, 2026년 2월 3일. 미국 법무부와 주정부들이 2025년 12월 5일 최종 판결에 맞항소. <a href="https://9to5mac.com/2026/02/03/apple-search-deal-with-google-could-face-renewed-scrutiny-as-doj-appeals-antitrust-ruling/" rel="noopener" target="_blank">기사</a></li>
-<li><strong>서비스:</strong> 앱스토어, 아이클라우드 같은 클라우드, 애플뮤직·애플TV 같은 콘텐츠, 광고, 애플페이 같은 결제, 애플케어 등 기기 위에서 파는 것.</li>
-<li><strong>웨어러블·홈·액세서리:</strong> 애플워치, 에어팟, 애플TV 기기, 홈팟, 액세서리 등.</li>
-<li><strong>회계연도:</strong> 애플은 9월 마지막 토요일에 1년을 마감함. 2026 회계연도 = 2025년 9월 28일~2026년 9월 26일.</li>
-<li><strong>매출총이익률:</strong> 매출에서 제품 원가를 빼고 남은 돈의 비율임.</li>
-<li><strong>영업이익·영업이익률:</strong> 매출총이익에서 연구개발비·판매관리비 같은 영업비용을 뺀 돈이 영업이익, 이를 매출로 나눈 값이 영업이익률임.</li>
-<li><strong>순차입금·EBITDA·부채비율:</strong> 순차입금 = 차입금(리스부채 제외) − 현금·단기 유가증권. 2026년 9월 말 차입금은 기업어음 20.0억 달러(2.64조 원) + 1년 안에 갚을 장기차입금 99.1억 달러(13.09조 원) + 장기차입금 682.1억 달러(90.12조 원) = 801.1억 달러, 현금 363.1억 달러(47.97조 원) + 단기 유가증권 204.2억 달러(26.97조 원) = 567.2억 달러. EBITDA(감가상각 전 영업이익) = 2026 회계연도 영업이익 1,580.6억 달러 + 감가상각비 134.2억 달러(17.73조 원) = 1,714.9억 달러. 부채비율 = 부채총계 ÷ 자본총계 = 2,924.6억 달러(약 386.39조 원) ÷ 1,120.9억 달러(약 148.10조 원) = 260.9%. 애플은 자사주를 많이 사서 자본이 작아 부채비율이 높게 나옴[2].</li>
-<li><strong>영업현금흐름·자사주 매입:</strong> 영업현금흐름은 영업으로 실제 들어온 현금, 자사주 매입은 회사가 자기 주식을 사들이는 것. 2026 회계연도 설비투자 90.4억 달러(11.94조 원)[2].</li>
-<li><strong>사용 중인 기기(활성 기기):</strong> 지금 쓰이고 있는 애플 기기 수. 회사가 정확한 숫자 대신 '25억 대 이상'으로 발표.</li>
-<li><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통, 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금 ÷ EBITDA, 순현금(순차입금 0 이하) 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, EBITDA가 마이너스면 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출 증가율(직전 4분기 대비) 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 근거를 못 찾은 입력은 그 칸의 가운데 점수(20점 칸 12, 10점 칸 6)로 매기고 근거는 '추정'. 총점 = 6칸 합(120점) × 100/120, 반올림. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
-<li><strong>이 카드의 축별 숫자(2026 회계연도):</strong> 성장성 8점: 매출 3,832.8억 달러(약 506.40조 원, 2023 회계연도) → 4,788.3억 달러(약 632.64조 원), 연평균 +7.7%[3]. 수익성 20점: 영업이익 1,580.6억 달러(약 208.83조 원) ÷ 매출 = 33.0%[2]. 재무 안정성 16점: 순차입금 233.9억 달러(약 30.90조 원) ÷ EBITDA 1,714.9억 달러(약 226.57조 원) = 0.14배[20], 영업현금흐름 +1,451.0억 달러(약 191.70조 원), 감점 없음[2]. 경쟁력 14점: 2025년 세계 스마트폰 점유율 19.7% 6점[7] + 매출총이익률 48.8% 8점(매출총이익 2,336.0억 달러(약 308.63조 원) ÷ 매출)[2]. 리스크 14점: 영업적자 0번 10점(영업이익 2022 회계연도 1,194.4억, 2023년 1,143.0억, 2024년 1,232.2억, 2025년 1,330.5억, 2026년 1,580.6억 달러[3]) + 쏠림 정도 4점: 최대 사업 아이폰 53.1%(2,541.0억 달러(약 335.71조 원) ÷ 매출[2]) 적용, 최대 고객 비중은 찾지 못해 가운데 점수(6점)로 잡아도 높은 쪽인 아이폰 비중(4점)이 적용됨. 성장 속도 16점: 최근 4분기(2025년 10월~2026년 9월)가 2026 회계연도와 같음. 매출 4,161.6억 → 4,788.3억 달러, +15.1%[3]. 2026-12-22 채점 기준 변경 반영(제조·장비·에너지 묶음): 매출총이익률 48.8% → 10점(경쟁력 14→16); 쏠림은 최대 고객 비중만 봄: 개인 소비자 대상, 10% 넘는 고객 공시 없음(추정) → 10점(리스크 14→20), 제품·사업 비중은 점수에서 뺌. 합계 96점(120점 만점) × 100/120 → 80점.</li>
+<li id="fn-1"><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>). 전 기간 같은 환율, 다른 카드와 같은 기준. 유로 금액은 기사에 나온 달러 환산액을 원화로 바꿈.</li>
+<li id="fn-2"><strong>출처, 2026 회계연도 4분기 실적 발표문:</strong> SEC 8-K 첨부, 2026년 11월 2일 발표. 분기·연간 손익, 제품·서비스별 매출총이익, 사업별·지역별 매출, 재무상태표, 현금흐름. <a href="https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000024/a8-kex991q4202609262026.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-3"><strong>출처, 연도별·분기별 숫자:</strong> SEC 재무 데이터(XBRL). 2022~2026 회계연도 연차보고서(10-K, 2026년 11월 3일 제출분 포함)와 분기보고서(10-Q). <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json" rel="noopener" target="_blank">매출</a>, <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/OperatingIncomeLoss.json" rel="noopener" target="_blank">영업이익</a>, <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/NetIncomeLoss.json" rel="noopener" target="_blank">순이익</a>, <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/GrossProfit.json" rel="noopener" target="_blank">매출총이익</a>, <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/NetCashProvidedByUsedInOperatingActivities.json" rel="noopener" target="_blank">영업현금흐름</a>, <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/Liabilities.json" rel="noopener" target="_blank">부채</a>, <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/StockholdersEquity.json" rel="noopener" target="_blank">자본</a></li>
+<li id="fn-4"><strong>출처, 4분기 실적 발표와 컨퍼런스콜:</strong> 발표일 2026년 11월 2일(9to5맥 <a href="https://9to5mac.com/2026/11/02/apple-reports-q4-2026-earnings/" rel="noopener" target="_blank">기사</a>). 활성 기기 25억 대 이상, 10~12월 전망(매출 +7~10%, 매출총이익률 45~46%, 서비스 +8~9%), 중화권 7~9월 +21%, 관세 환급 효과 약 1%p, 메모리 원가, 시리 AI 언어 일정, 아이폰 듀오 공급 부족, 분기 자사주 매입 240억 달러: 식스컬러스 컨퍼런스콜 <a href="https://sixcolors.com/post/2026/11/hello-everyone-its-john-apples-q4-2026-earnings-call-transcript/" rel="noopener" target="_blank">녹취</a>.</li>
+<li id="fn-5"><strong>출처, 메모리 원가와 이익률:</strong> 9to5맥, 2026년 11월 2일. 제품 매출총이익률 40.1% → 37.2%, 시리 AI 클라우드 비용과 매출 나눠 인식. <a href="https://9to5mac.com/2026/11/02/apple-says-memory-costs-and-siri-ai-will-weigh-on-holiday-quarter-profit-margins/" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-6"><strong>출처, CEO 교체:</strong> 애플 발표, 2026년 4월 20일. 존 터너스(하드웨어 엔지니어링 수석부사장) 9월 1일 CEO 취임, 팀 쿡 이사회 의장. <a href="https://apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-7"><strong>출처, 스마트폰 점유율:</strong> IDC 잠정 집계, 2026년 1월 13일. 2025년 출하 애플 2억 4,780만 대(19.7%), 삼성 2억 4,120만 대(19.1%), 샤오미 1억 6,530만 대(13.1%), 전체 12억 6,030만 대. <a href="https://www.idc.com/resource-center/press-releases/q425mobilephonetop5/" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-8"><strong>삼성전자 MX·네트워크:</strong> 스마트폰·태블릿·통신장비 사업. 2026년 3분기 매출 37.7조 원, 영업손실 0.6조 원. 삼성전자 발표, 2026년 10월 29일. <a href="https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-9"><strong>레노버 IDG:</strong> 레노버의 PC·스마트폰 등 기기 사업. 2026/27 회계연도 2분기 매출 174억 달러 +15%, 영업이익률 7.1%, 세계 PC 점유율 23.8%. 레노버 발표, 2026년 11월 19일. <a href="https://www.techpowerup.com/355021/lenovo-delivers-record-q2-performance-confident-in-long-term-hybrid-ai-opportunities" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-10"><strong>가민 피트니스:</strong> 가민의 운동용 스마트워치 등 사업. 2026년 3분기(9월 26일까지 13주) 매출 6억 9,433만 달러, +16%, 매출총이익률 62.6%. 가민 실적 발표문(SEC 8-K 첨부), 2026년 10월 28일. <a href="https://www.sec.gov/Archives/edgar/data/0001121788/000119312526435066/grmn-ex99_1.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-11"><strong>알파벳 구글 서비스:</strong> 검색·유튜브·구독·기기 사업(클라우드 제외). 2026년 3분기 매출 963.0억 달러 +11%, 영업이익 391.6억 달러(51.74조 원). 영업이익률 40.7%는 작성자 계산. 버딕트, 2026년 10월 29일. <a href="https://www.verdict.co.uk/alphabet-reports-25-revenue-growth-q3-2026/" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-12"><strong>출처, 주가:</strong> 2026년 12월 8일 뉴욕 종가 354.05달러, 1년 범위, 시가총액 5.15조 달러. 헤이고트레이드. <a href="https://www.heygotrade.com/id/news/saham-apple-aapl-naik-9-desember-2026/" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-13"><strong>출처, EU 벌금 소송:</strong> 유럽위원회가 2024년 3월 앱스토어 안내 제한(음악 스트리밍 앱이 더 싼 결제 방법을 알리지 못하게 한 규칙)으로 18.4억 유로 부과. 2026년 12월 9일 EU 일반법원 심리. 맥데일리뉴스, 2026년 12월 9일. <a href="https://macdailynews.com/2026/12/09/apple-challenges-2-billion-eu-antitrust-fine-before-general-court-over-spotify-rules/" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-14"><strong>출처, 구글 검색 판결 항소:</strong> 9to5맥, 2026년 2월 3일. 미국 법무부와 주정부들이 2025년 12월 5일 최종 판결에 맞항소. <a href="https://9to5mac.com/2026/02/03/apple-search-deal-with-google-could-face-renewed-scrutiny-as-doj-appeals-antitrust-ruling/" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-15"><strong>서비스:</strong> 앱스토어, 아이클라우드 같은 클라우드, 애플뮤직·애플TV 같은 콘텐츠, 광고, 애플페이 같은 결제, 애플케어 등 기기 위에서 파는 것.</li>
+<li id="fn-16"><strong>웨어러블·홈·액세서리:</strong> 애플워치, 에어팟, 애플TV 기기, 홈팟, 액세서리 등.</li>
+<li id="fn-17"><strong>회계연도:</strong> 애플은 9월 마지막 토요일에 1년을 마감함. 2026 회계연도 = 2025년 9월 28일~2026년 9월 26일.</li>
+<li id="fn-18"><strong>매출총이익률:</strong> 매출에서 제품 원가를 빼고 남은 돈의 비율임.</li>
+<li id="fn-19"><strong>영업이익·영업이익률:</strong> 매출총이익에서 연구개발비·판매관리비 같은 영업비용을 뺀 돈이 영업이익, 이를 매출로 나눈 값이 영업이익률임.</li>
+<li id="fn-20"><strong>순차입금·EBITDA·부채비율:</strong> 순차입금 = 차입금(리스부채 제외) − 현금·단기 유가증권. 2026년 9월 말 차입금은 기업어음 20.0억 달러(2.64조 원) + 1년 안에 갚을 장기차입금 99.1억 달러(13.09조 원) + 장기차입금 682.1억 달러(90.12조 원) = 801.1억 달러, 현금 363.1억 달러(47.97조 원) + 단기 유가증권 204.2억 달러(26.97조 원) = 567.2억 달러. EBITDA(감가상각 전 영업이익) = 2026 회계연도 영업이익 1,580.6억 달러 + 감가상각비 134.2억 달러(17.73조 원) = 1,714.9억 달러. 부채비율 = 부채총계 ÷ 자본총계 = 2,924.6억 달러(약 386.39조 원) ÷ 1,120.9억 달러(약 148.10조 원) = 260.9%. 애플은 자사주를 많이 사서 자본이 작아 부채비율이 높게 나옴<a class="fnref" href="#fn-2">[2]</a>.</li>
+<li id="fn-21"><strong>영업현금흐름·자사주 매입:</strong> 영업현금흐름은 영업으로 실제 들어온 현금, 자사주 매입은 회사가 자기 주식을 사들이는 것. 2026 회계연도 설비투자 90.4억 달러(11.94조 원)<a class="fnref" href="#fn-2">[2]</a>.</li>
+<li id="fn-22"><strong>사용 중인 기기(활성 기기):</strong> 지금 쓰이고 있는 애플 기기 수. 회사가 정확한 숫자 대신 '25억 대 이상'으로 발표.</li>
+<li id="fn-23"><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통, 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금 ÷ EBITDA, 순현금(순차입금 0 이하) 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, EBITDA가 마이너스면 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출 증가율(직전 4분기 대비) 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 근거를 못 찾은 입력은 그 칸의 가운데 점수(20점 칸 12, 10점 칸 6)로 매기고 근거는 '추정'. 총점 = 6칸 합(120점) × 100/120, 반올림. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
+<li id="fn-24"><strong>이 카드의 축별 숫자(2026 회계연도):</strong> 성장성 8점: 매출 3,832.8억 달러(약 506.40조 원, 2023 회계연도) → 4,788.3억 달러(약 632.64조 원), 연평균 +7.7%<a class="fnref" href="#fn-3">[3]</a>. 수익성 20점: 영업이익 1,580.6억 달러(약 208.83조 원) ÷ 매출 = 33.0%<a class="fnref" href="#fn-2">[2]</a>. 재무 안정성 16점: 순차입금 233.9억 달러(약 30.90조 원) ÷ EBITDA 1,714.9억 달러(약 226.57조 원) = 0.14배<a class="fnref" href="#fn-20">[20]</a>, 영업현금흐름 +1,451.0억 달러(약 191.70조 원), 감점 없음<a class="fnref" href="#fn-2">[2]</a>. 경쟁력 14점: 2025년 세계 스마트폰 점유율 19.7% 6점<a class="fnref" href="#fn-7">[7]</a> + 매출총이익률 48.8% 8점(매출총이익 2,336.0억 달러(약 308.63조 원) ÷ 매출)<a class="fnref" href="#fn-2">[2]</a>. 리스크 14점: 영업적자 0번 10점(영업이익 2022 회계연도 1,194.4억, 2023년 1,143.0억, 2024년 1,232.2억, 2025년 1,330.5억, 2026년 1,580.6억 달러<a class="fnref" href="#fn-3">[3]</a>) + 쏠림 정도 4점: 최대 사업 아이폰 53.1%(2,541.0억 달러(약 335.71조 원) ÷ 매출<a class="fnref" href="#fn-2">[2]</a>) 적용, 최대 고객 비중은 찾지 못해 가운데 점수(6점)로 잡아도 높은 쪽인 아이폰 비중(4점)이 적용됨. 성장 속도 16점: 최근 4분기(2025년 10월~2026년 9월)가 2026 회계연도와 같음. 매출 4,161.6억 → 4,788.3억 달러, +15.1%<a class="fnref" href="#fn-3">[3]</a>. 2026-12-22 채점 기준 변경 반영(제조·장비·에너지 묶음): 매출총이익률 48.8% → 10점(경쟁력 14→16); 쏠림은 최대 고객 비중만 봄: 개인 소비자 대상, 10% 넘는 고객 공시 없음(추정) → 10점(리스크 14→20), 제품·사업 비중은 점수에서 뺌. 합계 96점(120점 만점) × 100/120 → 80점.</li>
 </ol>
-<h2>찾지 못한 근거</h2>
+</section><h2>찾지 못한 근거</h2>
 <ul>
 <li><strong>최대 고객 비중:</strong> 공시에서 확인하지 못했음. 못 찾은 입력은 가운데 점수(6점)로 잡지만, 아이폰 매출 비중 53.1%(4점)가 더 높아서 쏠림 점수는 4점임.</li>
 <li><strong>사업별 이익:</strong> 애플은 제품과 서비스 두 덩어리의 매출총이익만 공개함. 아이폰·맥·아이패드 각각의 이익은 알 수 없음.</li>
@@ -223,10 +240,25 @@
 </ul>
 
 </article>
+<aside class="fnbox" aria-label="주석"><div class="fnin"></div></aside>
 </main>
 <footer class="site"><div class="wrap">
  <p class="notice"><strong>투자 권유 아님</strong> · 점수는 <a href="../criteria.html">정해 둔 기준</a>에 따른 개인 의견이고, 숫자는 틀리거나 지난 것일 수 있음. 투자 판단과 책임은 본인에게 있음.</p>
  <p class="small">갱신 2026년 12월 23일</p>
 </div></footer>
+<script id="cardnotes-js">
+(function(){
+var sec=document.getElementById('notes'),box=document.querySelector('.fnbox'),main=document.querySelector('main.card');if(!sec||!box||!main)return;
+var ph=document.createComment('notes'),inn=box.querySelector('.fnin'),mq=window.matchMedia('(min-width:1200px)');
+sec.parentNode.insertBefore(ph,sec);
+function place(){if(mq.matches){if(sec.parentNode!==inn){inn.appendChild(sec);main.classList.add('fnwide');}}else{if(sec.parentNode!==ph.parentNode){ph.parentNode.insertBefore(sec,ph.nextSibling);main.classList.remove('fnwide');}}}
+place();if(mq.addEventListener)mq.addEventListener('change',place);else mq.addListener(place);
+var t;document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.fnref');if(!a)return;var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;
+ ev.preventDefault();[].forEach.call(sec.querySelectorAll('li.hl'),function(x){x.classList.remove('hl');});li.classList.add('hl');
+ if(mq.matches){inn.scrollTo({top:li.offsetTop-inn.offsetTop-8,behavior:'smooth'});}else{li.scrollIntoView({behavior:'smooth',block:'center'});}
+ clearTimeout(t);t=setTimeout(function(){li.classList.remove('hl');},2400);});
+})();
+</script>
+<!--cardnotes-->
 </body>
 </html>

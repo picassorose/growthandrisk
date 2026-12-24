@@ -8,6 +8,23 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css?v=56c5eea8">
+<style id="cardnotes-css">
+.doc .fnref{color:inherit;text-decoration:none;font-variant-numeric:tabular-nums}
+.doc .fnref:hover{color:var(--acc);text-decoration:underline}
+.notes li.hl{background:var(--cell);box-shadow:inset 3px 0 0 var(--acc);transition:background .3s}
+.fnbox{display:none}
+@media(min-width:1200px){
+ main.card.fnwide{max-width:1240px;display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:40px;align-items:stretch}
+ main.card.fnwide>*{grid-column:1}
+ main.card.fnwide>.fnbox{display:block;grid-column:2;grid-row:1/span 20}
+ .fnbox .fnin{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px;margin-top:24px;font-size:13px;line-height:1.55}
+ .fnbox h2{font-size:15px;margin:0 0 6px;padding:0;border:0;font-weight:800}
+ .fnbox p{font-size:12px;color:var(--mut);margin:0 0 6px}
+ .fnbox ol,.fnbox ul{margin:0;padding-left:18px}
+ .fnbox li{margin:0 0 8px;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}
+ .fnbox a{color:var(--acc)}
+}
+</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -19,12 +36,12 @@
 <article class="doc">
 <h1>삼성전기 기업분석</h1>
 <p>업데이트: 2026-12-13</p>
-<p>MLCC·반도체 기판·카메라모듈을 만드는 부품 회사임. 2026년 3분기(7~9월) 매출 3.76조 원, 영업이익 6,910억 원으로 둘 다 분기 최대였음[5].</p>
+<p>MLCC·반도체 기판·카메라모듈을 만드는 부품 회사임. 2026년 3분기(7~9월) 매출 3.76조 원, 영업이익 6,910억 원으로 둘 다 분기 최대였음<a class="fnref" href="#fn-5">[5]</a>.</p>
 <ul>
 <li><strong>분류:</strong> 국내 · 코스피 009150</li>
 <li><strong>결산 기간:</strong> 1~12월</li>
-<li><strong>금액:</strong> 원 · 엔화는 원화 병기, 100엔 = 820.83원 (12월 10일 기준)[1]</li>
-<li><strong>숫자 기준:</strong> 연결 재무제표 · 2025 사업보고서[2], 분기 실적 자료[5][6][7] · 최근 2026년 7~9월(3분기), 다음 2027년 1월 말 예상</li>
+<li><strong>금액:</strong> 원 · 엔화는 원화 병기, 100엔 = 820.83원 (12월 10일 기준)<a class="fnref" href="#fn-1">[1]</a></li>
+<li><strong>숫자 기준:</strong> 연결 재무제표 · 2025 사업보고서<a class="fnref" href="#fn-2">[2]</a>, 분기 실적 자료<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-6">[6]</a><a class="fnref" href="#fn-7">[7]</a> · 최근 2026년 7~9월(3분기), 다음 2027년 1월 말 예상</li>
 <li><strong>읽는 법:</strong> [숫자] = 주석 번호</li>
 </ul>
 <h2>이번에 달라진 점</h2>
@@ -32,30 +49,30 @@
 <li>채점 기준 변경(2026-12-22): 65점 → 68점. 쏠림을 최대 고객 비중만으로 봄(최대 고객 27% → 8점). 제조·장비·에너지 묶음 구간 적용(매출총이익률 20.1% → 6점)</li>
 </ul>
 <h2>1. 삼성전기는,</h2>
-<p>전자 제품 속 전기를 고르게 공급하는 작은 부품 MLCC[8], AI 칩을 올리는 반도체 기판(FC-BGA[9]), 스마트폰·자동차용 카메라모듈[10]을 만듦. 삼성전자 계열사이고, 삼성전자 계열 매출 비중은 27%임[2].</p>
+<p>전자 제품 속 전기를 고르게 공급하는 작은 부품 MLCC<a class="fnref" href="#fn-8">[8]</a>, AI 칩을 올리는 반도체 기판(FC-BGA<a class="fnref" href="#fn-9">[9]</a>), 스마트폰·자동차용 카메라모듈<a class="fnref" href="#fn-10">[10]</a>을 만듦. 삼성전자 계열사이고, 삼성전자 계열 매출 비중은 27%임<a class="fnref" href="#fn-2">[2]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>2025년</th><th>숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>매출</td><td>11.31조 원, 1년 새 +9.9%[2]</td></tr>
-<tr><td>영업이익[12]</td><td>9,133억 원[2]</td></tr>
-<tr><td>순이익</td><td>7,310억 원[2]</td></tr>
-<tr><td>연구개발비</td><td>7,870억 원, 매출의 7.0%[2]</td></tr>
-<tr><td>최대 고객</td><td>삼성전자와 그 계열사, 매출의 약 27%[2][17]</td></tr>
-<tr><td>주가</td><td>96.5만 원 (2026년 12월 4일 종가)[20]</td></tr>
+<tr><td>매출</td><td>11.31조 원, 1년 새 +9.9%<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>영업이익<a class="fnref" href="#fn-12">[12]</a></td><td>9,133억 원<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>순이익</td><td>7,310억 원<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>연구개발비</td><td>7,870억 원, 매출의 7.0%<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>최대 고객</td><td>삼성전자와 그 계열사, 매출의 약 27%<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-17">[17]</a></td></tr>
+<tr><td>주가</td><td>96.5만 원 (2026년 12월 4일 종가)<a class="fnref" href="#fn-20">[20]</a></td></tr>
 </tbody>
 </table></div>
 <h2>2. 어떻게 돈을 벌까</h2>
-<p>2025년 매출의 46%가 MLCC 중심의 컴포넌트임. 이익도 컴포넌트가 3분의 2를 벌었음[2].</p>
+<p>2025년 매출의 46%가 MLCC 중심의 컴포넌트임. 이익도 컴포넌트가 3분의 2를 벌었음<a class="fnref" href="#fn-2">[2]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>사업</th><th>무엇을 파나</th><th>2025년 매출</th><th>비중</th><th>영업이익 (영업이익률)</th></tr>
 </thead>
 <tbody>
-<tr><td>컴포넌트</td><td>MLCC[8] (IT·AI 서버·자동차용)</td><td>5.20조 원</td><td>45.9%</td><td>6,094억 원 (11.7%)</td></tr>
-<tr><td>광학솔루션</td><td>스마트폰·자동차용 카메라모듈[10]</td><td>3.81조 원</td><td>33.7%</td><td>1,687억 원 (4.4%)</td></tr>
-<tr><td>패키지솔루션</td><td>반도체 기판 FC-BGA[9]·BGA</td><td>2.30조 원</td><td>20.3%</td><td>1,352억 원 (5.9%)</td></tr>
+<tr><td>컴포넌트</td><td>MLCC<a class="fnref" href="#fn-8">[8]</a> (IT·AI 서버·자동차용)</td><td>5.20조 원</td><td>45.9%</td><td>6,094억 원 (11.7%)</td></tr>
+<tr><td>광학솔루션</td><td>스마트폰·자동차용 카메라모듈<a class="fnref" href="#fn-10">[10]</a></td><td>3.81조 원</td><td>33.7%</td><td>1,687억 원 (4.4%)</td></tr>
+<tr><td>패키지솔루션</td><td>반도체 기판 FC-BGA<a class="fnref" href="#fn-9">[9]</a>·BGA</td><td>2.30조 원</td><td>20.3%</td><td>1,352억 원 (5.9%)</td></tr>
 <tr><td>회사 전체</td><td></td><td>11.31조 원</td><td>100%</td><td>9,133억 원 (8.1%)</td></tr>
 </tbody>
 </table></div>
@@ -64,11 +81,11 @@
 <tr><th>항목</th><th>숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>2026년 3분기 매출 비중</td><td>컴포넌트 50%, 패키지솔루션 25%, 광학솔루션 25%[5]</td></tr>
-<tr><td>1년 증가율 (2026년 3분기)</td><td>컴포넌트 +36%, 패키지솔루션 +58%, 광학솔루션 +3%[5]</td></tr>
-<tr><td>매출총이익률[11]</td><td>2025년 20.1%[2] → 2026년 3분기 28.4%[5]</td></tr>
-<tr><td>MLCC 판매 가격</td><td>2026년 1~9월 평균 1년 새 +21.4%[18]</td></tr>
-<tr><td>컴포넌트 2026년 1~9월</td><td>매출 4.94조 원 (+27.4%), 영업이익 8,677억 원 (+84.3%)[18]</td></tr>
+<tr><td>2026년 3분기 매출 비중</td><td>컴포넌트 50%, 패키지솔루션 25%, 광학솔루션 25%<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>1년 증가율 (2026년 3분기)</td><td>컴포넌트 +36%, 패키지솔루션 +58%, 광학솔루션 +3%<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>매출총이익률<a class="fnref" href="#fn-11">[11]</a></td><td>2025년 20.1%<a class="fnref" href="#fn-2">[2]</a> → 2026년 3분기 28.4%<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>MLCC 판매 가격</td><td>2026년 1~9월 평균 1년 새 +21.4%<a class="fnref" href="#fn-18">[18]</a></td></tr>
+<tr><td>컴포넌트 2026년 1~9월</td><td>매출 4.94조 원 (+27.4%), 영업이익 8,677억 원 (+84.3%)<a class="fnref" href="#fn-18">[18]</a></td></tr>
 </tbody>
 </table></div>
 <h2>3. 성적표 : 68점</h2><p class="crit"><a href="../criteria.html">채점 기준 보기 →</a><a class="cmpl" href="../compare.html?a=semco">다른 회사와 비교 →</a></p>
@@ -86,9 +103,9 @@
 <tr><td>성장 속도</td><td>16</td><td>공시</td></tr>
 </tbody>
 </table></div>
-<figure class="chart"><svg viewBox="0 0 760 575" role="img" aria-label="매출은 2년 연속 늘었지만 영업이익률은 2021년 15.4%에서 2025년 8.1%로" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">매출은 2년 연속 늘었지만 영업이익률은 15.4% → 8.1%</text><text data-claude-text-id="sub" x="40" y="50" fill="var(--cds-text-secondary)">연결 · 1~12월 · 2021년은 재작성 전 공시 숫자</text><text data-claude-text-id="p1" x="40" y="84" font-size="13" fill="var(--cds-text-primary)">매출 (조 원)</text><line x1="80" x2="740" y1="220" y2="220" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="revenue"><g><rect x="114" y="124.22908657033011" width="64" height="95.77091342966989" fill="var(--cds-chart-muted)"><title>2021년 매출 9.68조 원</title></rect><text x="146" y="118.22908657033011" text-anchor="middle" fill="var(--cds-text-primary)">9.68</text><text x="146" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="126.8859251403067" width="64" height="93.1140748596933" fill="var(--cds-chart-muted)"><title>2022년 매출 9.41조 원</title></rect><text x="278" y="120.8859251403067" text-anchor="middle" fill="var(--cds-text-primary)">9.41</text><text x="278" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="131.97588934553008" width="64" height="88.02411065446992" fill="var(--cds-chart-muted)"><title>2023년 매출 8.89조 원</title></rect><text x="410" y="125.97588934553008" text-anchor="middle" fill="var(--cds-text-primary)">8.89</text><text x="410" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="118.10073799107342" width="64" height="101.89926200892658" fill="var(--cds-chart-muted)"><title>2024년 매출 10.29조 원</title></rect><text x="542" y="112.10073799107342" text-anchor="middle" fill="var(--cds-text-primary)">10.29</text><text x="542" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="108" width="64" height="112" fill="var(--cds-chart-categorical-1)"><title>2025년 매출 11.31조 원</title></rect><text x="674" y="102" text-anchor="middle" fill="var(--cds-text-primary)">11.31</text><text x="674" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g><text data-claude-text-id="p2" x="40" y="256" font-size="13" fill="var(--cds-text-primary)">영업이익률 (%)</text><line x1="80" x2="740" y1="362" y2="362" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="op-margin"><g><rect x="114" y="282.0839276485788" width="64" height="79.91607235142119" fill="var(--cds-chart-muted)"><title>2021년 영업이익률 15.4%</title></rect><text x="146" y="276.0839276485788" text-anchor="middle" fill="var(--cds-text-primary)">15.4%</text></g><g><rect x="246" y="295.3429719558608" width="64" height="66.65702804413922" fill="var(--cds-chart-muted)"><title>2022년 영업이익률 12.8%</title></rect><text x="278" y="289.3429719558608" text-anchor="middle" fill="var(--cds-text-primary)">12.8%</text></g><g><rect x="378" y="323.3760064774414" width="64" height="38.623993522558585" fill="var(--cds-chart-muted)"><title>2023년 영업이익률 7.4%</title></rect><text x="410" y="317.3760064774414" text-anchor="middle" fill="var(--cds-text-primary)">7.4%</text></g><g><rect x="510" y="324.8719363518909" width="64" height="37.12806364810911" fill="var(--cds-chart-muted)"><title>2024년 영업이익률 7.1%</title></rect><text x="542" y="318.8719363518909" text-anchor="middle" fill="var(--cds-text-primary)">7.1%</text></g><g><rect x="642" y="320.0258959741924" width="64" height="41.9741040258076" fill="var(--cds-chart-categorical-1)"><title>2025년 영업이익률 8.1%</title></rect><text x="674" y="314.0258959741924" text-anchor="middle" fill="var(--cds-text-primary)">8.1%</text></g></g><text data-claude-text-id="p3" x="40" y="394" font-size="13" fill="var(--cds-text-primary)">순이익 (억 원)</text><line x1="80" x2="740" y1="540" y2="540" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="net-income"><g><rect x="114" y="443.2541519879215" width="64" height="96.74584801207851" fill="var(--cds-chart-muted)"><title>2021년 순이익 9,154억 원</title></rect><text x="146" y="437.2541519879215" text-anchor="middle" fill="var(--cds-text-primary)">9,154</text><text x="146" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="435" width="64" height="105" fill="var(--cds-chart-muted)"><title>2022년 순이익 9,935억 원</title></rect><text x="278" y="429" text-anchor="middle" fill="var(--cds-text-primary)">9,935</text><text x="278" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="492.3880221439356" width="64" height="47.61197785606442" fill="var(--cds-chart-muted)"><title>2023년 순이익 4,505억 원</title></rect><text x="410" y="486.3880221439356" text-anchor="middle" fill="var(--cds-text-primary)">4,505</text><text x="410" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="465.6809260191243" width="64" height="74.3190739808757" fill="var(--cds-chart-muted)"><title>2024년 순이익 7,032억 원</title></rect><text x="542" y="459.6809260191243" text-anchor="middle" fill="var(--cds-text-primary)">7,032</text><text x="542" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="462.74282838449926" width="64" height="77.25717161550075" fill="var(--cds-chart-categorical-1)"><title>2025년 순이익 7,310억 원</title></rect><text x="674" y="456.74282838449926" text-anchor="middle" fill="var(--cds-text-primary)">7,310</text><text x="674" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g></svg><figcaption>사업보고서[2][3][4] · 2021~2025년 연결 · 조 원, %, 억 원 · 영업이익률 = 영업이익 ÷ 매출</figcaption></figure>
-<p>2022·2023년은 통신모듈 사업 중단으로 다시 계산한 숫자임[3]. 2023년 영업이익 6,605억 원이 5년 중 가장 적었음.</p>
-<p>2026년 분기별[5][6] · 1~9월 영업이익 합계 1.41조 원으로 2025년 한 해(9,133억 원)보다 많음.</p>
+<figure class="chart"><svg viewBox="0 0 760 575" role="img" aria-label="매출은 2년 연속 늘었지만 영업이익률은 2021년 15.4%에서 2025년 8.1%로" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">매출은 2년 연속 늘었지만 영업이익률은 15.4% → 8.1%</text><text data-claude-text-id="sub" x="40" y="50" fill="var(--cds-text-secondary)">연결 · 1~12월 · 2021년은 재작성 전 공시 숫자</text><text data-claude-text-id="p1" x="40" y="84" font-size="13" fill="var(--cds-text-primary)">매출 (조 원)</text><line x1="80" x2="740" y1="220" y2="220" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="revenue"><g><rect x="114" y="124.22908657033011" width="64" height="95.77091342966989" fill="var(--cds-chart-muted)"><title>2021년 매출 9.68조 원</title></rect><text x="146" y="118.22908657033011" text-anchor="middle" fill="var(--cds-text-primary)">9.68</text><text x="146" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="126.8859251403067" width="64" height="93.1140748596933" fill="var(--cds-chart-muted)"><title>2022년 매출 9.41조 원</title></rect><text x="278" y="120.8859251403067" text-anchor="middle" fill="var(--cds-text-primary)">9.41</text><text x="278" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="131.97588934553008" width="64" height="88.02411065446992" fill="var(--cds-chart-muted)"><title>2023년 매출 8.89조 원</title></rect><text x="410" y="125.97588934553008" text-anchor="middle" fill="var(--cds-text-primary)">8.89</text><text x="410" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="118.10073799107342" width="64" height="101.89926200892658" fill="var(--cds-chart-muted)"><title>2024년 매출 10.29조 원</title></rect><text x="542" y="112.10073799107342" text-anchor="middle" fill="var(--cds-text-primary)">10.29</text><text x="542" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="108" width="64" height="112" fill="var(--cds-chart-categorical-1)"><title>2025년 매출 11.31조 원</title></rect><text x="674" y="102" text-anchor="middle" fill="var(--cds-text-primary)">11.31</text><text x="674" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g><text data-claude-text-id="p2" x="40" y="256" font-size="13" fill="var(--cds-text-primary)">영업이익률 (%)</text><line x1="80" x2="740" y1="362" y2="362" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="op-margin"><g><rect x="114" y="282.0839276485788" width="64" height="79.91607235142119" fill="var(--cds-chart-muted)"><title>2021년 영업이익률 15.4%</title></rect><text x="146" y="276.0839276485788" text-anchor="middle" fill="var(--cds-text-primary)">15.4%</text></g><g><rect x="246" y="295.3429719558608" width="64" height="66.65702804413922" fill="var(--cds-chart-muted)"><title>2022년 영업이익률 12.8%</title></rect><text x="278" y="289.3429719558608" text-anchor="middle" fill="var(--cds-text-primary)">12.8%</text></g><g><rect x="378" y="323.3760064774414" width="64" height="38.623993522558585" fill="var(--cds-chart-muted)"><title>2023년 영업이익률 7.4%</title></rect><text x="410" y="317.3760064774414" text-anchor="middle" fill="var(--cds-text-primary)">7.4%</text></g><g><rect x="510" y="324.8719363518909" width="64" height="37.12806364810911" fill="var(--cds-chart-muted)"><title>2024년 영업이익률 7.1%</title></rect><text x="542" y="318.8719363518909" text-anchor="middle" fill="var(--cds-text-primary)">7.1%</text></g><g><rect x="642" y="320.0258959741924" width="64" height="41.9741040258076" fill="var(--cds-chart-categorical-1)"><title>2025년 영업이익률 8.1%</title></rect><text x="674" y="314.0258959741924" text-anchor="middle" fill="var(--cds-text-primary)">8.1%</text></g></g><text data-claude-text-id="p3" x="40" y="394" font-size="13" fill="var(--cds-text-primary)">순이익 (억 원)</text><line x1="80" x2="740" y1="540" y2="540" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="net-income"><g><rect x="114" y="443.2541519879215" width="64" height="96.74584801207851" fill="var(--cds-chart-muted)"><title>2021년 순이익 9,154억 원</title></rect><text x="146" y="437.2541519879215" text-anchor="middle" fill="var(--cds-text-primary)">9,154</text><text x="146" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="435" width="64" height="105" fill="var(--cds-chart-muted)"><title>2022년 순이익 9,935억 원</title></rect><text x="278" y="429" text-anchor="middle" fill="var(--cds-text-primary)">9,935</text><text x="278" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="492.3880221439356" width="64" height="47.61197785606442" fill="var(--cds-chart-muted)"><title>2023년 순이익 4,505억 원</title></rect><text x="410" y="486.3880221439356" text-anchor="middle" fill="var(--cds-text-primary)">4,505</text><text x="410" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="465.6809260191243" width="64" height="74.3190739808757" fill="var(--cds-chart-muted)"><title>2024년 순이익 7,032억 원</title></rect><text x="542" y="459.6809260191243" text-anchor="middle" fill="var(--cds-text-primary)">7,032</text><text x="542" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="462.74282838449926" width="64" height="77.25717161550075" fill="var(--cds-chart-categorical-1)"><title>2025년 순이익 7,310억 원</title></rect><text x="674" y="456.74282838449926" text-anchor="middle" fill="var(--cds-text-primary)">7,310</text><text x="674" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g></svg><figcaption>사업보고서<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-4">[4]</a> · 2021~2025년 연결 · 조 원, %, 억 원 · 영업이익률 = 영업이익 ÷ 매출</figcaption></figure>
+<p>2022·2023년은 통신모듈 사업 중단으로 다시 계산한 숫자임<a class="fnref" href="#fn-3">[3]</a>. 2023년 영업이익 6,605억 원이 5년 중 가장 적었음.</p>
+<p>2026년 분기별<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-6">[6]</a> · 1~9월 영업이익 합계 1.41조 원으로 2025년 한 해(9,133억 원)보다 많음.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>분기</th><th>매출</th><th>매출총이익률</th><th>영업이익률</th><th>순이익 (지배주주)</th></tr>
@@ -106,9 +123,9 @@
 <tr><th>사업</th><th>비교 회사</th><th>결산 기간</th><th>비교 회사 매출 · 1년 증가율</th><th>삼성전기 같은 기간</th></tr>
 </thead>
 <tbody>
-<tr><td>MLCC[8] (컴포넌트)</td><td>무라타제작소 (일본)[14]</td><td>4~3월 · 2026년 4~9월</td><td>콘덴서 6,056억 엔 (4.97조 원) · +33.1%</td><td>컴포넌트 3.53조 원 · +32.7%[5][7]</td></tr>
-<tr><td>반도체 기판 (패키지)</td><td>이비덴 (일본)[16]</td><td>4~3월 · 2026년 4~9월</td><td>회사 전체 2,625억 엔 (2.15조 원) · 증가율 못 찾음</td><td>패키지 1.71조 원 · +47.7%[5][7]</td></tr>
-<tr><td>카메라모듈[10] (광학)</td><td>LG이노텍[15]</td><td>1~12월 · 2026년 7~9월</td><td>광학솔루션 5조4,041억 원 · +20.6%</td><td>광학솔루션 9,413억 원 · +3%[5]</td></tr>
+<tr><td>MLCC<a class="fnref" href="#fn-8">[8]</a> (컴포넌트)</td><td>무라타제작소 (일본)<a class="fnref" href="#fn-14">[14]</a></td><td>4~3월 · 2026년 4~9월</td><td>콘덴서 6,056억 엔 (4.97조 원) · +33.1%</td><td>컴포넌트 3.53조 원 · +32.7%<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-7">[7]</a></td></tr>
+<tr><td>반도체 기판 (패키지)</td><td>이비덴 (일본)<a class="fnref" href="#fn-16">[16]</a></td><td>4~3월 · 2026년 4~9월</td><td>회사 전체 2,625억 엔 (2.15조 원) · 증가율 못 찾음</td><td>패키지 1.71조 원 · +47.7%<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-7">[7]</a></td></tr>
+<tr><td>카메라모듈<a class="fnref" href="#fn-10">[10]</a> (광학)</td><td>LG이노텍<a class="fnref" href="#fn-15">[15]</a></td><td>1~12월 · 2026년 7~9월</td><td>광학솔루션 5조4,041억 원 · +20.6%</td><td>광학솔루션 9,413억 원 · +3%<a class="fnref" href="#fn-5">[5]</a></td></tr>
 </tbody>
 </table></div>
 <p>참고</p>
@@ -117,10 +134,10 @@
 <tr><th>항목</th><th>비교 회사</th><th>삼성전기</th></tr>
 </thead>
 <tbody>
-<tr><td>영업이익률[12] 2026년 4~9월</td><td>무라타 22.5%[14] · 이비덴 22.9%[16]</td><td>15.7%[5][7]</td></tr>
-<tr><td>영업이익률 2026년 7~9월</td><td>LG이노텍 회사 전체 1.5% (948억 원)[15]</td><td>18.4%[5]</td></tr>
-<tr><td>AI 서버용 MLCC 점유율 (증권사 추정)</td><td>무라타 45%</td><td>40%[21]</td></tr>
-<tr><td>FC-BGA[9] 점유율 (증권사 추정)</td><td>유니마이크론 22% · 이비덴 18% · 도판 12%</td><td>10%[21]</td></tr>
+<tr><td>영업이익률<a class="fnref" href="#fn-12">[12]</a> 2026년 4~9월</td><td>무라타 22.5%<a class="fnref" href="#fn-14">[14]</a> · 이비덴 22.9%<a class="fnref" href="#fn-16">[16]</a></td><td>15.7%<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-7">[7]</a></td></tr>
+<tr><td>영업이익률 2026년 7~9월</td><td>LG이노텍 회사 전체 1.5% (948억 원)<a class="fnref" href="#fn-15">[15]</a></td><td>18.4%<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>AI 서버용 MLCC 점유율 (증권사 추정)</td><td>무라타 45%</td><td>40%<a class="fnref" href="#fn-21">[21]</a></td></tr>
+<tr><td>FC-BGA<a class="fnref" href="#fn-9">[9]</a> 점유율 (증권사 추정)</td><td>유니마이크론 22% · 이비덴 18% · 도판 12%</td><td>10%<a class="fnref" href="#fn-21">[21]</a></td></tr>
 </tbody>
 </table></div>
 <h2>5. 핵심 경쟁력</h2>
@@ -129,11 +146,11 @@
 <tr><th>구분</th><th>내용</th><th>숫자 근거</th></tr>
 </thead>
 <tbody>
-<tr><td>MLCC 세계 2위</td><td>무라타 다음으로 많이 판매함</td><td>세계 점유율 23% (2025년, 회사 추정)[2]</td></tr>
-<tr><td>AI 서버용 MLCC</td><td>값비싼 고성능 제품에서 점유율이 더 높음</td><td>AI 서버용 점유율 40% 이상 (회사 설명)[19]</td></tr>
-<tr><td>오른 값에 더 많이 팔기</td><td>판매량과 가격이 같이 올랐음</td><td>MLCC 가격 1~9월 +21.4%, 컴포넌트 영업이익 1~9월 +84.3%[18]</td></tr>
-<tr><td>길게 묶인 주문</td><td>1년짜리 대형 공급 계약을 받았음</td><td>1조722억 원 (2027년 1~12월)[19] · 8,793억 원 (2026년 12월 21일부터 1년)[20]</td></tr>
-<tr><td>이익률 회복</td><td>2025년보다 남기는 비율이 크게 올랐음</td><td>매출총이익률[11] 20.1%[2] → 28.4% (2026년 3분기)[5]</td></tr>
+<tr><td>MLCC 세계 2위</td><td>무라타 다음으로 많이 판매함</td><td>세계 점유율 23% (2025년, 회사 추정)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>AI 서버용 MLCC</td><td>값비싼 고성능 제품에서 점유율이 더 높음</td><td>AI 서버용 점유율 40% 이상 (회사 설명)<a class="fnref" href="#fn-19">[19]</a></td></tr>
+<tr><td>오른 값에 더 많이 팔기</td><td>판매량과 가격이 같이 올랐음</td><td>MLCC 가격 1~9월 +21.4%, 컴포넌트 영업이익 1~9월 +84.3%<a class="fnref" href="#fn-18">[18]</a></td></tr>
+<tr><td>길게 묶인 주문</td><td>1년짜리 대형 공급 계약을 받았음</td><td>1조722억 원 (2027년 1~12월)<a class="fnref" href="#fn-19">[19]</a> · 8,793억 원 (2026년 12월 21일부터 1년)<a class="fnref" href="#fn-20">[20]</a></td></tr>
+<tr><td>이익률 회복</td><td>2025년보다 남기는 비율이 크게 올랐음</td><td>매출총이익률<a class="fnref" href="#fn-11">[11]</a> 20.1%<a class="fnref" href="#fn-2">[2]</a> → 28.4% (2026년 3분기)<a class="fnref" href="#fn-5">[5]</a></td></tr>
 </tbody>
 </table></div>
 <h2>6. Check point &amp; Risk</h2>
@@ -144,11 +161,11 @@
 <tr><th>언제</th><th>무엇</th><th>지금 숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>2027년 1월 말 예상 (작년은 1월 23일)</td><td>2026년 4분기·연간 실적</td><td>4분기 영업이익 추정 9,204억 원 (SK증권) · 2026년 영업이익 예상 평균 2.27조 원[20]</td></tr>
-<tr><td>2027년 1~12월</td><td>대형 공급 계약이 실제 매출로 잡히는지</td><td>1조722억 원 + 8,793억 원[19][20]</td></tr>
-<tr><td>2027년 하반기</td><td>유리기판(글라셈) 양산 시작</td><td>투자 4,800억 원 · 지분 66%[23]</td></tr>
-<tr><td>2028년 9월</td><td>세종 FC-BGA 새 공장 양산</td><td>증설 6.78조 원 (세종 4.27조 · 베트남 2.51조)[22]</td></tr>
-<tr><td>수시</td><td>무라타 일부 MLCC 단종으로 주문이 넘어오는지</td><td>MLCC 매출 2026년 6.52조 → 2027년 8.24조 원 (전망, 기사)[24]</td></tr>
+<tr><td>2027년 1월 말 예상 (작년은 1월 23일)</td><td>2026년 4분기·연간 실적</td><td>4분기 영업이익 추정 9,204억 원 (SK증권) · 2026년 영업이익 예상 평균 2.27조 원<a class="fnref" href="#fn-20">[20]</a></td></tr>
+<tr><td>2027년 1~12월</td><td>대형 공급 계약이 실제 매출로 잡히는지</td><td>1조722억 원 + 8,793억 원<a class="fnref" href="#fn-19">[19]</a><a class="fnref" href="#fn-20">[20]</a></td></tr>
+<tr><td>2027년 하반기</td><td>유리기판(글라셈) 양산 시작</td><td>투자 4,800억 원 · 지분 66%<a class="fnref" href="#fn-23">[23]</a></td></tr>
+<tr><td>2028년 9월</td><td>세종 FC-BGA 새 공장 양산</td><td>증설 6.78조 원 (세종 4.27조 · 베트남 2.51조)<a class="fnref" href="#fn-22">[22]</a></td></tr>
+<tr><td>수시</td><td>무라타 일부 MLCC 단종으로 주문이 넘어오는지</td><td>MLCC 매출 2026년 6.52조 → 2027년 8.24조 원 (전망, 기사)<a class="fnref" href="#fn-24">[24]</a></td></tr>
 </tbody>
 </table></div>
 <p>최근 있었던 일</p>
@@ -157,12 +174,12 @@
 <tr><th>날짜</th><th>일</th><th>숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>2026-12-04</td><td>주가 하루 크게 하락</td><td>종가 96.5만 원 (−8.96%), 장중 최고 113.8만 원[20]</td></tr>
-<tr><td>2026-11-25 ~ 12-03</td><td>주가 6거래일 연속 상승</td><td>75.5만 → 106만 원 (+40.4%)[20]</td></tr>
-<tr><td>2026년 10월 말</td><td>3분기 실적, 분기 최대</td><td>매출 3.76조 원 · 영업이익 6,910억 원[5]</td></tr>
-<tr><td>2026-09-29</td><td>FC-BGA 증설 발표</td><td>6.78조 원[22]</td></tr>
-<tr><td>2026-09-01</td><td>역대 최대 단일 공급 계약 공시</td><td>1조722억 원[19]</td></tr>
-<tr><td>2026-07-02</td><td>유리기판 합작회사 설립</td><td>4,800억 원 · 지분 66%[23]</td></tr>
+<tr><td>2026-12-04</td><td>주가 하루 크게 하락</td><td>종가 96.5만 원 (−8.96%), 장중 최고 113.8만 원<a class="fnref" href="#fn-20">[20]</a></td></tr>
+<tr><td>2026-11-25 ~ 12-03</td><td>주가 6거래일 연속 상승</td><td>75.5만 → 106만 원 (+40.4%)<a class="fnref" href="#fn-20">[20]</a></td></tr>
+<tr><td>2026년 10월 말</td><td>3분기 실적, 분기 최대</td><td>매출 3.76조 원 · 영업이익 6,910억 원<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>2026-09-29</td><td>FC-BGA 증설 발표</td><td>6.78조 원<a class="fnref" href="#fn-22">[22]</a></td></tr>
+<tr><td>2026-09-01</td><td>역대 최대 단일 공급 계약 공시</td><td>1조722억 원<a class="fnref" href="#fn-19">[19]</a></td></tr>
+<tr><td>2026-07-02</td><td>유리기판 합작회사 설립</td><td>4,800억 원 · 지분 66%<a class="fnref" href="#fn-23">[23]</a></td></tr>
 </tbody>
 </table></div>
 <h3>6-2. Risk</h3>
@@ -172,43 +189,43 @@
 <tr><th>리스크</th><th>영향</th><th>숫자 근거</th></tr>
 </thead>
 <tbody>
-<tr><td>큰 투자에 비해 현금이 작음</td><td>큼</td><td>증설 6.78조 원[22] vs 2025년 영업현금흐름 1.49조 원[2] · 부채비율[13] 49% (2025년 말) → 63% (2026년 9월 말)[5]</td></tr>
-<tr><td>스마트폰·PC용 MLCC 주문 감소</td><td>큼</td><td>4분기 소비자용 주문 전분기 대비 −20~25% (기사)[18]</td></tr>
-<tr><td>주가가 짧은 기간에 크게 움직임</td><td>중간</td><td>6거래일 +40.4% 뒤 하루 −8.96%[20]</td></tr>
-<tr><td>삼성전자 계열에 많이 판매함</td><td>중간</td><td>매출의 약 27%[17]</td></tr>
-<tr><td>카메라모듈 성장 둔화</td><td>작음</td><td>2026년 3분기 +3%[5] · 2025년 영업이익률 4.4%[2]</td></tr>
+<tr><td>큰 투자에 비해 현금이 작음</td><td>큼</td><td>증설 6.78조 원<a class="fnref" href="#fn-22">[22]</a> vs 2025년 영업현금흐름 1.49조 원<a class="fnref" href="#fn-2">[2]</a> · 부채비율<a class="fnref" href="#fn-13">[13]</a> 49% (2025년 말) → 63% (2026년 9월 말)<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>스마트폰·PC용 MLCC 주문 감소</td><td>큼</td><td>4분기 소비자용 주문 전분기 대비 −20~25% (기사)<a class="fnref" href="#fn-18">[18]</a></td></tr>
+<tr><td>주가가 짧은 기간에 크게 움직임</td><td>중간</td><td>6거래일 +40.4% 뒤 하루 −8.96%<a class="fnref" href="#fn-20">[20]</a></td></tr>
+<tr><td>삼성전자 계열에 많이 판매함</td><td>중간</td><td>매출의 약 27%<a class="fnref" href="#fn-17">[17]</a></td></tr>
+<tr><td>카메라모듈 성장 둔화</td><td>작음</td><td>2026년 3분기 +3%<a class="fnref" href="#fn-5">[5]</a> · 2025년 영업이익률 4.4%<a class="fnref" href="#fn-2">[2]</a></td></tr>
 </tbody>
 </table></div>
-<h2>주석</h2>
+<section class="notes" id="notes"><h2>주석</h2>
 <ol>
-<li><strong>환율</strong>: 100엔 = 820.83원 · 2026년 12월 10일 매매기준율 (연합뉴스 환율 기사). 이 카드의 엔화 금액은 모두 이 값으로 바꿨음.</li>
-<li><strong>2025 사업보고서</strong>: 2025년 1~12월 연결 숫자, 사업부별 매출·영업이익, 점유율(회사 추정), 연구개발비 · <a href="https://m.samsungsem.com/resources/file/kr/ir/archive/25_Business_Report.pdf" rel="noopener" target="_blank">링크</a></li>
-<li><strong>2024 사업보고서</strong>: 2024년과, 통신모듈 사업 중단을 반영해 다시 계산한 2022·2023년 숫자 · <a href="https://m.samsungsem.com/resources/file/kr/ir/archive/24_Business_Report.pdf" rel="noopener" target="_blank">링크</a></li>
-<li><strong>2023 사업보고서</strong>: 2021년 숫자 (재작성 전) · <a href="https://m.samsungsem.com/resources/file/kr/ir/archive/23_Business_Report.pdf" rel="noopener" target="_blank">링크</a></li>
-<li><strong>2026년 3분기 실적</strong>: 7~9월 매출·이익·사업부별 숫자, 9월 말 재무상태 · <a href="https://samsungsem.com/resources/file/kr/ir/earnings_release/3Q26_Earnings_Release_kor.pdf" rel="noopener" target="_blank">실적 자료</a> · <a href="https://m.samsungsem.com/kr/newsroom/news/view.do?id=10627" rel="noopener" target="_blank">보도자료</a></li>
-<li><strong>2026년 1분기 실적</strong>: 1~3월 숫자 · 1분기에 일회성 퇴직급여 714억 원 포함 · <a href="https://samsungsem.com/resources/file/kr/ir/earnings_release/1Q26_Earnings_Release_kor.pdf" rel="noopener" target="_blank">링크</a></li>
-<li><strong>이전 분기 실적</strong>: 2024년 4분기, 2025년 2분기·4분기 자료로 2026년 2분기와 전년 같은 기간 숫자 확인 · <a href="https://samsungsem.com/resources/file/kr/ir/earnings_release/4Q25_Earnings_Release_kor.pdf" rel="noopener" target="_blank">4Q25</a> · <a href="https://samsungsem.com/resources/file/kr/ir/earnings_release/2Q25_Earnings_Release_kor.pdf" rel="noopener" target="_blank">2Q25</a> · <a href="https://samsungsem.com/resources/file/kr/ir/earnings_release/4Q24_Earnings_Release_kor.pdf" rel="noopener" target="_blank">4Q24</a></li>
-<li><strong>MLCC</strong>: 적층세라믹콘덴서. 전기를 잠깐 담았다 내보내 전류를 고르게 해 주는 작은 부품으로, 스마트폰·서버·자동차 같은 전자기기에 많이 들어감.</li>
-<li><strong>FC-BGA</strong>: 반도체 칩과 메인보드를 이어 주는 고성능 기판. AI 칩·서버용 칩에 쓰임. BGA는 같은 역할의 일반 기판임.</li>
-<li><strong>카메라모듈</strong>: 렌즈와 이미지 센서를 묶은 스마트폰 카메라 부품.</li>
-<li><strong>매출총이익률</strong>: (매출 − 매출원가) ÷ 매출. 2025년 2.28조 ÷ 11.31조 = 20.1%[2].</li>
-<li><strong>영업이익 · 영업이익률</strong>: 본업에서 남긴 이익, 그리고 그 이익 ÷ 매출.</li>
-<li><strong>부채비율</strong>: 부채 ÷ 자본. 2025년 말 4.80조 ÷ 9.80조 = 49.0%[2].</li>
-<li><strong>무라타제작소</strong>: 2027 회계연도 상반기(2026년 4~9월) 실적, 10월 30일 발표 · EE Times Japan 2026-11-02 · <a href="https://eetimes.itmedia.co.jp/ee/articles/2611/02/news060.html" rel="noopener" target="_blank">링크</a></li>
-<li><strong>LG이노텍</strong>: 2026년 3분기 실적 · CEO스코어데일리 2026-10-27 · <a href="https://www.ceoscoredaily.com/page/view/2026102717354644522" rel="noopener" target="_blank">링크</a></li>
-<li><strong>이비덴</strong>: 2027 회계연도 상반기(2026년 4~9월) 결산단신, 10월 29일 발표 · <a href="https://quartr.com/events/ibiden-co-ltd-4062-q2-2027_F9Xv0KyT" rel="noopener" target="_blank">quartr</a> · <a href="https://edinetdb.jp/company/E00775/earnings/FY2027-Q2" rel="noopener" target="_blank">edinetdb</a></li>
-<li><strong>삼성전자 계열 매출 비중</strong>: 2025년 27.4% (2024년 29.0%, 2023년 32.3%) · CEO스코어데일리 2026년 3월 · <a href="https://ceoscoredaily.com/page/view/2026031117140460520" rel="noopener" target="_blank">링크</a></li>
-<li><strong>MLCC 가격 · 컴포넌트 1~9월 · 4분기 주문</strong>: CEO스코어데일리 2026-12-01 · <a href="https://ceoscoredaily.com/page/view/2026120117291297759" rel="noopener" target="_blank">링크</a></li>
-<li><strong>AI 서버용 MLCC 계약 · 점유율</strong>: 1조722억 원 계약(2026년 9월 1일 공시), AI 서버용 점유율 40% 이상(회사 설명) · 머니투데이방송 2026-09-01 · <a href="https://news.mtn.co.kr/news-detail/2026090115524313116" rel="noopener" target="_blank">링크</a></li>
-<li><strong>주가 · 계약 · 증권가 예상</strong>: 12월 4일 종가와 등락, 8,793억 원 계약, SK증권·FnGuide 예상치 · 파이낸셜뉴스 2026-12-05 · <a href="https://www.fnnews.com/news/202612050601137429" rel="noopener" target="_blank">링크</a></li>
-<li><strong>AI 서버용 MLCC · FC-BGA 점유율</strong>: NH투자증권 추정 · 데이터뉴스 2026-05-21 · <a href="https://www.datanews.co.kr/news/article.html?no=144759" rel="noopener" target="_blank">링크</a></li>
-<li><strong>FC-BGA 증설</strong>: 세종 4.27조 원(2026년 9월~2028년 5월 공사, 2028년 9월 양산), 베트남 2.51조 원(2030년 6월) · 회사 보도자료 2026-09-29 · <a href="https://m.samsungsem.com/kr/newsroom/news/view.do?id=10561" rel="noopener" target="_blank">링크</a></li>
-<li><strong>글라셈 (유리기판 합작)</strong>: 동우화인켐(스미토모화학 계열)과 합작, 평택, 2027년 하반기 양산 목표 · 뉴데일리 2026-07-02 · <a href="https://biz.newdaily.co.kr/site/data/html/2026/07/02/2026070200267.html" rel="noopener" target="_blank">링크</a></li>
-<li><strong>무라타 단종 · MLCC 매출 전망</strong>: 무라타 9개 제품군 일부 단종, 삼성전기 MLCC 매출 2025년 4.72조 → 2026년 6.52조 → 2027년 8.24조 원 (전망) · TrendForce 2026-09-11 · <a href="https://www.trendforce.com/news/2026/09/11/news-samsung-electro-mechanics-mlcc-revenue-seen-topping-krw-8t-in-2027-murata-eol-may-reshape-market/" rel="noopener" target="_blank">링크</a></li>
-<li><strong>능력치 점수 기준 (개인의견)</strong>: 축마다 20점, 6축 120점을 100점으로 환산 · 2026년 12월 13일 기준표. 성장성 = 최근 마감 회계연도까지 3년 매출 연평균 증가율 30% 이상 20 / 20~30% 16 / 10~20% 12 / 0~10% 8 / 감소 4. 수익성 = 영업이익률 같은 구간, 적자 4. 재무 안정성 = 순차입금(총차입금 − 현금, 리스부채 제외) ÷ EBITDA(영업이익 + 감가상각비): 순현금 20 / 1배 미만 16 / 1~2배 12 / 2~3배 8 / 3배 이상 4, 영업현금흐름이 마이너스면 −4 (최소 4), EBITDA가 마이너스면 4. 경쟁력 = 점유율 40% 이상 10 / 25~40% 8 / 15~25% 6 / 5~15% 4 / 5% 미만 2 + 매출총이익률 50% 이상 10 / 40~50% 8 / 30~40% 6 / 15~30% 4 / 15% 미만 2. 리스크 = 최근 5년 영업적자 0년 10 / 1년 8 / 2년 6 / 3년 4 / 4년 이상 2 + 쏠림(최대 고객 비중과 최대 사업 비중 중 큰 값) 20% 미만 10 / 20~35% 8 / 35~50% 6 / 50~70% 4 / 70% 이상 2. 성장 속도 = 최근 4분기 매출의 1년 전 같은 기간 대비 증가율: 30% 이상 20 / 15~30% 16 / 5~15% 12 / 0~5% 8 / 감소 4. 숫자를 못 찾은 항목은 가운데 점수(20점 축 12, 10점 항목 6)를 주고 추정으로 표시함. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
-<li><strong>이 카드의 축별 숫자</strong>: 성장성 8 = 2022년 9.41조[3] → 2025년 11.31조[2], 연평균 +6.3% · 수익성 8 = 영업이익률 8.1%[2] · 재무 안정성 20 = 2026년 9월 말 현금·현금성자산 4조1,137억 원 &gt; 총차입금 3조4,263억 원, 순현금 6,874억 원, 영업현금흐름 플러스[5] · 경쟁력 10 = MLCC 점유율 23% 6점 + 매출총이익률 20.1% 4점[2] · 리스크 16 = 2021~2025년 영업적자 0년 10점 + 쏠림 45.9% (컴포넌트, 삼성전자 계열 27%보다 큼) 6점[2][3][4] · 성장 속도 16 = 최근 4분기(2025년 10월~2026년 9월) 매출 13.33조 vs 1년 전 같은 기간 10.90조, +22.3%[5][6][7] · 합계 78 / 120 → 65점 2026-12-22 채점 기준 변경 반영(제조·장비·에너지 묶음): 매출총이익률 20.1% → 6점(경쟁력 10→12); 쏠림은 최대 고객 비중만 봄: 삼성전자 계열 27% → 8점(리스크 16→18), 제품·사업 비중은 점수에서 뺌. 합계 82점(120점 만점) × 100/120 → 68점.</li>
+<li id="fn-1"><strong>환율</strong>: 100엔 = 820.83원 · 2026년 12월 10일 매매기준율 (연합뉴스 환율 기사). 이 카드의 엔화 금액은 모두 이 값으로 바꿨음.</li>
+<li id="fn-2"><strong>2025 사업보고서</strong>: 2025년 1~12월 연결 숫자, 사업부별 매출·영업이익, 점유율(회사 추정), 연구개발비 · <a href="https://m.samsungsem.com/resources/file/kr/ir/archive/25_Business_Report.pdf" rel="noopener" target="_blank">링크</a></li>
+<li id="fn-3"><strong>2024 사업보고서</strong>: 2024년과, 통신모듈 사업 중단을 반영해 다시 계산한 2022·2023년 숫자 · <a href="https://m.samsungsem.com/resources/file/kr/ir/archive/24_Business_Report.pdf" rel="noopener" target="_blank">링크</a></li>
+<li id="fn-4"><strong>2023 사업보고서</strong>: 2021년 숫자 (재작성 전) · <a href="https://m.samsungsem.com/resources/file/kr/ir/archive/23_Business_Report.pdf" rel="noopener" target="_blank">링크</a></li>
+<li id="fn-5"><strong>2026년 3분기 실적</strong>: 7~9월 매출·이익·사업부별 숫자, 9월 말 재무상태 · <a href="https://samsungsem.com/resources/file/kr/ir/earnings_release/3Q26_Earnings_Release_kor.pdf" rel="noopener" target="_blank">실적 자료</a> · <a href="https://m.samsungsem.com/kr/newsroom/news/view.do?id=10627" rel="noopener" target="_blank">보도자료</a></li>
+<li id="fn-6"><strong>2026년 1분기 실적</strong>: 1~3월 숫자 · 1분기에 일회성 퇴직급여 714억 원 포함 · <a href="https://samsungsem.com/resources/file/kr/ir/earnings_release/1Q26_Earnings_Release_kor.pdf" rel="noopener" target="_blank">링크</a></li>
+<li id="fn-7"><strong>이전 분기 실적</strong>: 2024년 4분기, 2025년 2분기·4분기 자료로 2026년 2분기와 전년 같은 기간 숫자 확인 · <a href="https://samsungsem.com/resources/file/kr/ir/earnings_release/4Q25_Earnings_Release_kor.pdf" rel="noopener" target="_blank">4Q25</a> · <a href="https://samsungsem.com/resources/file/kr/ir/earnings_release/2Q25_Earnings_Release_kor.pdf" rel="noopener" target="_blank">2Q25</a> · <a href="https://samsungsem.com/resources/file/kr/ir/earnings_release/4Q24_Earnings_Release_kor.pdf" rel="noopener" target="_blank">4Q24</a></li>
+<li id="fn-8"><strong>MLCC</strong>: 적층세라믹콘덴서. 전기를 잠깐 담았다 내보내 전류를 고르게 해 주는 작은 부품으로, 스마트폰·서버·자동차 같은 전자기기에 많이 들어감.</li>
+<li id="fn-9"><strong>FC-BGA</strong>: 반도체 칩과 메인보드를 이어 주는 고성능 기판. AI 칩·서버용 칩에 쓰임. BGA는 같은 역할의 일반 기판임.</li>
+<li id="fn-10"><strong>카메라모듈</strong>: 렌즈와 이미지 센서를 묶은 스마트폰 카메라 부품.</li>
+<li id="fn-11"><strong>매출총이익률</strong>: (매출 − 매출원가) ÷ 매출. 2025년 2.28조 ÷ 11.31조 = 20.1%<a class="fnref" href="#fn-2">[2]</a>.</li>
+<li id="fn-12"><strong>영업이익 · 영업이익률</strong>: 본업에서 남긴 이익, 그리고 그 이익 ÷ 매출.</li>
+<li id="fn-13"><strong>부채비율</strong>: 부채 ÷ 자본. 2025년 말 4.80조 ÷ 9.80조 = 49.0%<a class="fnref" href="#fn-2">[2]</a>.</li>
+<li id="fn-14"><strong>무라타제작소</strong>: 2027 회계연도 상반기(2026년 4~9월) 실적, 10월 30일 발표 · EE Times Japan 2026-11-02 · <a href="https://eetimes.itmedia.co.jp/ee/articles/2611/02/news060.html" rel="noopener" target="_blank">링크</a></li>
+<li id="fn-15"><strong>LG이노텍</strong>: 2026년 3분기 실적 · CEO스코어데일리 2026-10-27 · <a href="https://www.ceoscoredaily.com/page/view/2026102717354644522" rel="noopener" target="_blank">링크</a></li>
+<li id="fn-16"><strong>이비덴</strong>: 2027 회계연도 상반기(2026년 4~9월) 결산단신, 10월 29일 발표 · <a href="https://quartr.com/events/ibiden-co-ltd-4062-q2-2027_F9Xv0KyT" rel="noopener" target="_blank">quartr</a> · <a href="https://edinetdb.jp/company/E00775/earnings/FY2027-Q2" rel="noopener" target="_blank">edinetdb</a></li>
+<li id="fn-17"><strong>삼성전자 계열 매출 비중</strong>: 2025년 27.4% (2024년 29.0%, 2023년 32.3%) · CEO스코어데일리 2026년 3월 · <a href="https://ceoscoredaily.com/page/view/2026031117140460520" rel="noopener" target="_blank">링크</a></li>
+<li id="fn-18"><strong>MLCC 가격 · 컴포넌트 1~9월 · 4분기 주문</strong>: CEO스코어데일리 2026-12-01 · <a href="https://ceoscoredaily.com/page/view/2026120117291297759" rel="noopener" target="_blank">링크</a></li>
+<li id="fn-19"><strong>AI 서버용 MLCC 계약 · 점유율</strong>: 1조722억 원 계약(2026년 9월 1일 공시), AI 서버용 점유율 40% 이상(회사 설명) · 머니투데이방송 2026-09-01 · <a href="https://news.mtn.co.kr/news-detail/2026090115524313116" rel="noopener" target="_blank">링크</a></li>
+<li id="fn-20"><strong>주가 · 계약 · 증권가 예상</strong>: 12월 4일 종가와 등락, 8,793억 원 계약, SK증권·FnGuide 예상치 · 파이낸셜뉴스 2026-12-05 · <a href="https://www.fnnews.com/news/202612050601137429" rel="noopener" target="_blank">링크</a></li>
+<li id="fn-21"><strong>AI 서버용 MLCC · FC-BGA 점유율</strong>: NH투자증권 추정 · 데이터뉴스 2026-05-21 · <a href="https://www.datanews.co.kr/news/article.html?no=144759" rel="noopener" target="_blank">링크</a></li>
+<li id="fn-22"><strong>FC-BGA 증설</strong>: 세종 4.27조 원(2026년 9월~2028년 5월 공사, 2028년 9월 양산), 베트남 2.51조 원(2030년 6월) · 회사 보도자료 2026-09-29 · <a href="https://m.samsungsem.com/kr/newsroom/news/view.do?id=10561" rel="noopener" target="_blank">링크</a></li>
+<li id="fn-23"><strong>글라셈 (유리기판 합작)</strong>: 동우화인켐(스미토모화학 계열)과 합작, 평택, 2027년 하반기 양산 목표 · 뉴데일리 2026-07-02 · <a href="https://biz.newdaily.co.kr/site/data/html/2026/07/02/2026070200267.html" rel="noopener" target="_blank">링크</a></li>
+<li id="fn-24"><strong>무라타 단종 · MLCC 매출 전망</strong>: 무라타 9개 제품군 일부 단종, 삼성전기 MLCC 매출 2025년 4.72조 → 2026년 6.52조 → 2027년 8.24조 원 (전망) · TrendForce 2026-09-11 · <a href="https://www.trendforce.com/news/2026/09/11/news-samsung-electro-mechanics-mlcc-revenue-seen-topping-krw-8t-in-2027-murata-eol-may-reshape-market/" rel="noopener" target="_blank">링크</a></li>
+<li id="fn-25"><strong>능력치 점수 기준 (개인의견)</strong>: 축마다 20점, 6축 120점을 100점으로 환산 · 2026년 12월 13일 기준표. 성장성 = 최근 마감 회계연도까지 3년 매출 연평균 증가율 30% 이상 20 / 20~30% 16 / 10~20% 12 / 0~10% 8 / 감소 4. 수익성 = 영업이익률 같은 구간, 적자 4. 재무 안정성 = 순차입금(총차입금 − 현금, 리스부채 제외) ÷ EBITDA(영업이익 + 감가상각비): 순현금 20 / 1배 미만 16 / 1~2배 12 / 2~3배 8 / 3배 이상 4, 영업현금흐름이 마이너스면 −4 (최소 4), EBITDA가 마이너스면 4. 경쟁력 = 점유율 40% 이상 10 / 25~40% 8 / 15~25% 6 / 5~15% 4 / 5% 미만 2 + 매출총이익률 50% 이상 10 / 40~50% 8 / 30~40% 6 / 15~30% 4 / 15% 미만 2. 리스크 = 최근 5년 영업적자 0년 10 / 1년 8 / 2년 6 / 3년 4 / 4년 이상 2 + 쏠림(최대 고객 비중과 최대 사업 비중 중 큰 값) 20% 미만 10 / 20~35% 8 / 35~50% 6 / 50~70% 4 / 70% 이상 2. 성장 속도 = 최근 4분기 매출의 1년 전 같은 기간 대비 증가율: 30% 이상 20 / 15~30% 16 / 5~15% 12 / 0~5% 8 / 감소 4. 숫자를 못 찾은 항목은 가운데 점수(20점 축 12, 10점 항목 6)를 주고 추정으로 표시함. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
+<li id="fn-26"><strong>이 카드의 축별 숫자</strong>: 성장성 8 = 2022년 9.41조<a class="fnref" href="#fn-3">[3]</a> → 2025년 11.31조<a class="fnref" href="#fn-2">[2]</a>, 연평균 +6.3% · 수익성 8 = 영업이익률 8.1%<a class="fnref" href="#fn-2">[2]</a> · 재무 안정성 20 = 2026년 9월 말 현금·현금성자산 4조1,137억 원 &gt; 총차입금 3조4,263억 원, 순현금 6,874억 원, 영업현금흐름 플러스<a class="fnref" href="#fn-5">[5]</a> · 경쟁력 10 = MLCC 점유율 23% 6점 + 매출총이익률 20.1% 4점<a class="fnref" href="#fn-2">[2]</a> · 리스크 16 = 2021~2025년 영업적자 0년 10점 + 쏠림 45.9% (컴포넌트, 삼성전자 계열 27%보다 큼) 6점<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-4">[4]</a> · 성장 속도 16 = 최근 4분기(2025년 10월~2026년 9월) 매출 13.33조 vs 1년 전 같은 기간 10.90조, +22.3%<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-6">[6]</a><a class="fnref" href="#fn-7">[7]</a> · 합계 78 / 120 → 65점 2026-12-22 채점 기준 변경 반영(제조·장비·에너지 묶음): 매출총이익률 20.1% → 6점(경쟁력 10→12); 쏠림은 최대 고객 비중만 봄: 삼성전자 계열 27% → 8점(리스크 16→18), 제품·사업 비중은 점수에서 뺌. 합계 82점(120점 만점) × 100/120 → 68점.</li>
 </ol>
-<h2>찾지 못한 근거</h2>
+</section><h2>찾지 못한 근거</h2>
 <ul>
 <li>12월 10~11일 주가와 시가총액 (12월 4일 종가까지만 확인)</li>
 <li>이비덴 전자(반도체 기판) 부문 매출과 1년 증가율 (회사 전체 숫자만 사용)</li>
@@ -221,10 +238,25 @@
 </ul>
 
 </article>
+<aside class="fnbox" aria-label="주석"><div class="fnin"></div></aside>
 </main>
 <footer class="site"><div class="wrap">
  <p class="notice"><strong>투자 권유 아님</strong> · 점수는 <a href="../criteria.html">정해 둔 기준</a>에 따른 개인 의견이고, 숫자는 틀리거나 지난 것일 수 있음. 투자 판단과 책임은 본인에게 있음.</p>
  <p class="small">갱신 2026년 12월 23일</p>
 </div></footer>
+<script id="cardnotes-js">
+(function(){
+var sec=document.getElementById('notes'),box=document.querySelector('.fnbox'),main=document.querySelector('main.card');if(!sec||!box||!main)return;
+var ph=document.createComment('notes'),inn=box.querySelector('.fnin'),mq=window.matchMedia('(min-width:1200px)');
+sec.parentNode.insertBefore(ph,sec);
+function place(){if(mq.matches){if(sec.parentNode!==inn){inn.appendChild(sec);main.classList.add('fnwide');}}else{if(sec.parentNode!==ph.parentNode){ph.parentNode.insertBefore(sec,ph.nextSibling);main.classList.remove('fnwide');}}}
+place();if(mq.addEventListener)mq.addEventListener('change',place);else mq.addListener(place);
+var t;document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.fnref');if(!a)return;var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;
+ ev.preventDefault();[].forEach.call(sec.querySelectorAll('li.hl'),function(x){x.classList.remove('hl');});li.classList.add('hl');
+ if(mq.matches){inn.scrollTo({top:li.offsetTop-inn.offsetTop-8,behavior:'smooth'});}else{li.scrollIntoView({behavior:'smooth',block:'center'});}
+ clearTimeout(t);t=setTimeout(function(){li.classList.remove('hl');},2400);});
+})();
+</script>
+<!--cardnotes-->
 </body>
 </html>

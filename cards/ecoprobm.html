@@ -8,6 +8,23 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css?v=56c5eea8">
+<style id="cardnotes-css">
+.doc .fnref{color:inherit;text-decoration:none;font-variant-numeric:tabular-nums}
+.doc .fnref:hover{color:var(--acc);text-decoration:underline}
+.notes li.hl{background:var(--cell);box-shadow:inset 3px 0 0 var(--acc);transition:background .3s}
+.fnbox{display:none}
+@media(min-width:1200px){
+ main.card.fnwide{max-width:1240px;display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:40px;align-items:stretch}
+ main.card.fnwide>*{grid-column:1}
+ main.card.fnwide>.fnbox{display:block;grid-column:2;grid-row:1/span 20}
+ .fnbox .fnin{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px;margin-top:24px;font-size:13px;line-height:1.55}
+ .fnbox h2{font-size:15px;margin:0 0 6px;padding:0;border:0;font-weight:800}
+ .fnbox p{font-size:12px;color:var(--mut);margin:0 0 6px}
+ .fnbox ol,.fnbox ul{margin:0;padding-left:18px}
+ .fnbox li{margin:0 0 8px;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}
+ .fnbox a{color:var(--acc)}
+}
+</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -22,20 +39,20 @@
 <ul>
 <li><strong>분류:</strong> 국내 (코스닥)</li>
 <li><strong>결산 기간:</strong> 1월~12월</li>
-<li><strong>환율:</strong> 1달러 = 1,321.2원 (2026년 12월 10일 기준), 1위안 = 198.6원 (2026년 12월 11일 기준)[1]</li>
-<li><strong>숫자 기준:</strong> 연간은 감사받은 연결재무제표, 2026년 분기는 회사 잠정실적 공시(감사 전)[2]</li>
+<li><strong>환율:</strong> 1달러 = 1,321.2원 (2026년 12월 10일 기준), 1위안 = 198.6원 (2026년 12월 11일 기준)<a class="fnref" href="#fn-1">[1]</a></li>
+<li><strong>숫자 기준:</strong> 연간은 감사받은 연결재무제표, 2026년 분기는 회사 잠정실적 공시(감사 전)<a class="fnref" href="#fn-2">[2]</a></li>
 </ul>
 <h2>이번에 달라진 점</h2>
 <ul>
 <li>채점 기준 변경(2026-12-22): 30점 → 32점. 제조·장비·에너지 묶음 구간 적용(매출총이익률 10.7% → 4점)</li>
 </ul>
 <h2>1. 에코프로비엠은,</h2>
-<p>배터리의 +극 재료인 양극재[3]를 만들어 삼성SDI·SK온 같은 배터리 회사에 파는 에코프로그룹 회사임. 니켈을 많이 넣은 하이니켈[4] 양극재가 주력이고, 2026년 1~9월 매출 1조 7,400억 원, 영업이익[5] 510억 원을 냈음[6].</p>
+<p>배터리의 +극 재료인 양극재<a class="fnref" href="#fn-3">[3]</a>를 만들어 삼성SDI·SK온 같은 배터리 회사에 파는 에코프로그룹 회사임. 니켈을 많이 넣은 하이니켈<a class="fnref" href="#fn-4">[4]</a> 양극재가 주력이고, 2026년 1~9월 매출 1조 7,400억 원, 영업이익<a class="fnref" href="#fn-5">[5]</a> 510억 원을 냈음<a class="fnref" href="#fn-6">[6]</a>.</p>
 <h2>2. 어떻게 돈을 벌까</h2>
-<p>전기차용 매출이 줄고, ESS[7]·전동공구용이 늘고 있음.</p>
+<p>전기차용 매출이 줄고, ESS<a class="fnref" href="#fn-7">[7]</a>·전동공구용이 늘고 있음.</p>
 <div class="tbl"><table>
 <thead>
-<tr><th>용도</th><th>무엇에 쓰나</th><th>2025년 매출 비중[8]</th><th>2026년 3분기 매출 (비중)[9]</th></tr>
+<tr><th>용도</th><th>무엇에 쓰나</th><th>2025년 매출 비중<a class="fnref" href="#fn-8">[8]</a></th><th>2026년 3분기 매출 (비중)<a class="fnref" href="#fn-9">[9]</a></th></tr>
 </thead>
 <tbody>
 <tr><td>전기차</td><td>전기차 배터리</td><td>64.8%</td><td>2,561억 원 (46%)</td></tr>
@@ -47,7 +64,7 @@
 </table></div>
 <div class="tbl"><table>
 <thead>
-<tr><th>고객[10]</th><th>2024년</th><th>2025년 1분기</th></tr>
+<tr><th>고객<a class="fnref" href="#fn-10">[10]</a></th><th>2024년</th><th>2025년 1분기</th></tr>
 </thead>
 <tbody>
 <tr><td>삼성SDI</td><td>80.4%</td><td>65.9%</td></tr>
@@ -55,29 +72,29 @@
 <tr><td>기타</td><td>2.8%</td><td>7.4%</td></tr>
 </tbody>
 </table></div>
-<p>삼성SDI와 60:40으로 세운 자회사 에코프로이엠이 2026년 상반기 매출 8,607억 원을 냈음[11]. 2025년 판매량은 71,598톤임[8].</p>
+<p>삼성SDI와 60:40으로 세운 자회사 에코프로이엠이 2026년 상반기 매출 8,607억 원을 냈음<a class="fnref" href="#fn-11">[11]</a>. 2025년 판매량은 71,598톤임<a class="fnref" href="#fn-8">[8]</a>.</p>
 <h2>3. 성적표 : 32점</h2><p class="crit"><a href="../criteria.html">채점 기준 보기 →</a><a class="cmpl" href="../compare.html?a=ecoprobm">다른 회사와 비교 →</a></p>
 <figure class="chart"><svg viewBox="0 0 760 420" role="img" aria-label="에코프로비엠 능력치 육각형" font-size="13"><text data-claude-text-id="title" x="40" y="30" font-size="16" fill="var(--cds-text-primary)">능력치 32 / 100점 · 리스크만 12점, 나머지는 8점 이하</text><text data-claude-text-id="subtitle" x="40" y="52" fill="var(--cds-text-secondary)">개인의견 · 항목별 20점, 120점 만점을 100점으로 환산</text><g data-claude-anchor="grid"><polygon points="380,214 402.5166604983954,227 402.5166604983954,253 380,266 357.4833395016046,253 357.4833395016046,227" fill="none" stroke="var(--cds-chart-axis)" stroke-width="0.75"></polygon><polygon points="380,188 425.0333209967908,214 425.0333209967908,266 380,292 334.9666790032092,266 334.9666790032092,214" fill="none" stroke="var(--cds-chart-axis)" stroke-width="0.75"></polygon><polygon points="380,162 447.5499814951862,201 447.5499814951862,279 380,318 312.4500185048138,279 312.4500185048138,201" fill="none" stroke="var(--cds-chart-axis)" stroke-width="0.75"></polygon><polygon points="380,136 470.06664199358164,188 470.06664199358164,292 380,344 289.93335800641836,292 289.9333580064184,188" fill="none" stroke="var(--cds-chart-axis)" stroke-width="0.75"></polygon><polygon points="380,110 492.58330249197707,175 492.58330249197707,305 380,370 267.41669750802293,305 267.416697508023,175" fill="none" stroke="var(--cds-chart-axis)" stroke-width="1.5"></polygon><line x1="380" y1="240" x2="380" y2="110" stroke="var(--cds-chart-axis)" stroke-width="0.75"></line><line x1="380" y1="240" x2="492.58330249197707" y2="175" stroke="var(--cds-chart-axis)" stroke-width="0.75"></line><line x1="380" y1="240" x2="492.58330249197707" y2="305" stroke="var(--cds-chart-axis)" stroke-width="0.75"></line><line x1="380" y1="240" x2="380" y2="370" stroke="var(--cds-chart-axis)" stroke-width="0.75"></line><line x1="380" y1="240" x2="267.41669750802293" y2="305" stroke="var(--cds-chart-axis)" stroke-width="0.75"></line><line x1="380" y1="240" x2="267.416697508023" y2="175" stroke="var(--cds-chart-axis)" stroke-width="0.75"></line></g><g data-claude-anchor="shape"><polygon points="380,214 402.5166604983954,227 425.0333209967908,266 380,266 346.2250092524069,259.5 312.4500185048138,201" fill="var(--cds-chart-categorical-1)" fill-opacity="0.25" stroke="var(--cds-chart-categorical-1)" stroke-width="2.5"></polygon><circle cx="380" cy="214" r="4.5" fill="var(--cds-chart-categorical-1)"><title>성장성 4점</title></circle><circle cx="402.5166604983954" cy="227" r="4.5" fill="var(--cds-chart-categorical-1)"><title>성장 속도 4점</title></circle><circle cx="425.0333209967908" cy="266" r="4.5" fill="var(--cds-chart-categorical-1)"><title>수익성 8점</title></circle><circle cx="380" cy="266" r="4.5" fill="var(--cds-chart-categorical-1)"><title>재무 안정성 4점</title></circle><circle cx="346.2250092524069" cy="259.5" r="4.5" fill="var(--cds-chart-categorical-1)"><title>경쟁력 6점</title></circle><circle cx="312.4500185048138" cy="201" r="4.5" fill="var(--cds-chart-categorical-1)"><title>리스크 12점</title></circle></g><g data-claude-anchor="labels"><text x="380" y="85.25" text-anchor="middle" fill="var(--cds-text-primary)">성장성 4</text><text x="512.285380428073" y="168.625" text-anchor="start" fill="var(--cds-text-primary)">성장 속도 4</text><text x="512.285380428073" y="321.375" text-anchor="start" fill="var(--cds-text-primary)">수익성 8</text><text x="380" y="406.75" text-anchor="middle" fill="var(--cds-text-primary)">재무 안정성 4</text><text x="247.714619571927" y="321.375" text-anchor="end" fill="var(--cds-text-primary)">경쟁력 6 (추정)</text><text x="247.71461957192702" y="168.625" text-anchor="end" fill="var(--cds-text-primary)">리스크 12 (추정)</text></g></svg><figcaption>개인의견 · 2025년 기준, 성장 속도는 2026년 3분기까지</figcaption></figure>
-<p>기준표[12]</p>
+<p>기준표<a class="fnref" href="#fn-12">[12]</a></p>
 <div class="tbl"><table>
 <thead>
 <tr><th>항목</th><th>점수</th><th>근거</th></tr>
 </thead>
 <tbody>
-<tr><td>성장성[13]</td><td>4</td><td>공시</td></tr>
-<tr><td>성장 속도[14]</td><td>4</td><td>공시</td></tr>
-<tr><td>수익성[15]</td><td>8</td><td>공시</td></tr>
-<tr><td>재무 안정성[16]</td><td>4</td><td>기사</td></tr>
-<tr><td>경쟁력[17]</td><td>6</td><td>추정</td></tr>
-<tr><td>리스크[18]</td><td>12</td><td>추정</td></tr>
+<tr><td>성장성<a class="fnref" href="#fn-13">[13]</a></td><td>4</td><td>공시</td></tr>
+<tr><td>성장 속도<a class="fnref" href="#fn-14">[14]</a></td><td>4</td><td>공시</td></tr>
+<tr><td>수익성<a class="fnref" href="#fn-15">[15]</a></td><td>8</td><td>공시</td></tr>
+<tr><td>재무 안정성<a class="fnref" href="#fn-16">[16]</a></td><td>4</td><td>기사</td></tr>
+<tr><td>경쟁력<a class="fnref" href="#fn-17">[17]</a></td><td>6</td><td>추정</td></tr>
+<tr><td>리스크<a class="fnref" href="#fn-18">[18]</a></td><td>12</td><td>추정</td></tr>
 </tbody>
 </table></div>
-<p>2023년 6조 9,009억 원이던 매출이 2025년엔 2조 5,316억 원으로 줄었음[19].</p>
+<p>2023년 6조 9,009억 원이던 매출이 2025년엔 2조 5,316억 원으로 줄었음<a class="fnref" href="#fn-19">[19]</a>.</p>
 <figure class="chart"><svg viewBox="0 0 760 400" role="img" aria-label="매출은 2023년 6.9조 원에서 2025년 2.5조 원으로 줄었음" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">매출은 2023년 6.9조 원에서 2025년 2.5조 원으로 줄었음</text><text data-claude-text-id="subtitle" x="40" y="52" fill="var(--cds-text-secondary)">막대: 매출(조 원) · 아래: 영업이익(억 원)과 영업이익률 · 2026년은 1~9월 합계</text><line x1="40" x2="740" y1="310" y2="310" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="bars"><g data-claude-anchor="period-y2021"><rect x="72.33333333333334" y="264.6066666666667" width="52" height="45.39333333333332" fill="var(--cds-chart-muted)" fill-opacity="0.6"><title>2021년 매출 14,856억 원</title></rect><text x="98.33333333333334" y="258.6066666666667" text-anchor="middle" fill="var(--cds-text-primary)">1.49조</text><text x="98.33333333333334" y="330" text-anchor="middle" fill="var(--cds-text-primary)">2021년</text><text x="98.33333333333334" y="350" text-anchor="middle" font-size="11" fill="var(--cds-text-secondary)"><title>2021년 영업이익 1,150억 원</title>영업이익 1,150억</text><text x="98.33333333333334" y="368" text-anchor="middle" font-size="11" fill="var(--cds-text-secondary)">이익률 7.7%</text></g><g data-claude-anchor="period-y2022"><rect x="189.00000000000003" y="146.29555555555558" width="52" height="163.70444444444442" fill="var(--cds-chart-muted)" fill-opacity="0.6"><title>2022년 매출 53,576억 원</title></rect><text x="215.00000000000003" y="140.29555555555558" text-anchor="middle" fill="var(--cds-text-primary)">5.36조</text><text x="215.00000000000003" y="330" text-anchor="middle" fill="var(--cds-text-primary)">2022년</text><text x="215.00000000000003" y="350" text-anchor="middle" font-size="11" fill="var(--cds-text-secondary)"><title>2022년 영업이익 3,807억 원</title>영업이익 3,807억</text><text x="215.00000000000003" y="368" text-anchor="middle" font-size="11" fill="var(--cds-text-secondary)">이익률 7.1%</text></g><g data-claude-anchor="period-y2023"><rect x="305.6666666666667" y="99.13916666666668" width="52" height="210.86083333333332" fill="var(--cds-chart-categorical-1)" fill-opacity="0.45"><title>2023년 매출 69,009억 원</title></rect><text x="331.6666666666667" y="93.13916666666668" text-anchor="middle" fill="var(--cds-text-primary)">6.90조</text><text x="331.6666666666667" y="330" text-anchor="middle" fill="var(--cds-text-primary)">2023년</text><text x="331.6666666666667" y="350" text-anchor="middle" font-size="11" fill="var(--cds-text-secondary)"><title>2023년 영업이익 1,560억 원</title>영업이익 1,560억</text><text x="331.6666666666667" y="368" text-anchor="middle" font-size="11" fill="var(--cds-text-secondary)">이익률 2.3%</text></g><g data-claude-anchor="period-y2024"><rect x="422.3333333333333" y="225.4588888888889" width="52" height="84.54111111111109" fill="var(--cds-chart-muted)" fill-opacity="0.6"><title>2024년 매출 27,668억 원</title></rect><text x="448.3333333333333" y="219.4588888888889" text-anchor="middle" fill="var(--cds-text-primary)">2.77조</text><text x="448.3333333333333" y="330" text-anchor="middle" fill="var(--cds-text-primary)">2024년</text><text x="448.3333333333333" y="350" text-anchor="middle" font-size="11" fill="var(--cds-chart-status-critical)"><title>2024년 영업이익 -341억 원</title>영업이익 -341억</text><text x="448.3333333333333" y="368" text-anchor="middle" font-size="11" fill="var(--cds-chart-status-critical)">이익률 -1.2%</text></g><g data-claude-anchor="period-y2025"><rect x="539" y="232.64555555555557" width="52" height="77.35444444444443" fill="var(--cds-chart-categorical-1)" fill-opacity="1"><title>2025년 매출 25,316억 원</title></rect><text x="565" y="226.64555555555557" text-anchor="middle" fill="var(--cds-text-primary)">2.53조</text><text x="565" y="330" text-anchor="middle" fill="var(--cds-text-primary)">2025년</text><text x="565" y="350" text-anchor="middle" font-size="11" fill="var(--cds-text-secondary)"><title>2025년 영업이익 1,433억 원</title>영업이익 1,433억</text><text x="565" y="368" text-anchor="middle" font-size="11" fill="var(--cds-text-secondary)">이익률 5.7%</text></g><g data-claude-anchor="period-y2026q1to3"><rect x="655.6666666666667" y="256.8333333333333" width="52" height="53.166666666666686" fill="var(--cds-chart-muted)" fill-opacity="0.6"><title>2026년 1~9월 매출 17,400억 원</title></rect><text x="681.6666666666667" y="250.83333333333331" text-anchor="middle" fill="var(--cds-text-primary)">1.74조</text><text x="681.6666666666667" y="330" text-anchor="middle" fill="var(--cds-text-primary)">2026년 1~9월</text><text x="681.6666666666667" y="350" text-anchor="middle" font-size="11" fill="var(--cds-text-secondary)"><title>2026년 1~9월 영업이익 510억 원</title>영업이익 510억</text><text x="681.6666666666667" y="368" text-anchor="middle" font-size="11" fill="var(--cds-text-secondary)">이익률 2.9%</text></g></g></svg><figcaption>연간: 감사받은 연결재무제표(StockAnalysis 정리) · 2026년: 회사 잠정실적 공시 · 2021년~2026년 3분기</figcaption></figure>
-<p>2026년 분기별 실적[19]</p>
+<p>2026년 분기별 실적<a class="fnref" href="#fn-19">[19]</a></p>
 <div class="tbl"><table>
 <thead>
-<tr><th>분기</th><th>매출</th><th>영업이익 (이익률)</th><th>순이익[20]</th></tr>
+<tr><th>분기</th><th>매출</th><th>영업이익 (이익률)</th><th>순이익<a class="fnref" href="#fn-20">[20]</a></th></tr>
 </thead>
 <tbody>
 <tr><td>3분기 (7~9월)</td><td>5,579억 원</td><td>120억 원 (2.2%)</td><td>-18억 원</td></tr>
@@ -95,16 +112,16 @@
 </tbody>
 </table></div>
 <h2>4. 경쟁사 비교</h2>
-<p>2025년 삼원계[21] 양극재 출하량 순위는 6위임. 1~4위는 모두 중국 회사임. 전체 양극재 출하량 495만 톤 가운데 72%는 값싼 LFP[22]였음[23].</p>
+<p>2025년 삼원계<a class="fnref" href="#fn-21">[21]</a> 양극재 출하량 순위는 6위임. 1~4위는 모두 중국 회사임. 전체 양극재 출하량 495만 톤 가운데 72%는 값싼 LFP<a class="fnref" href="#fn-22">[22]</a>였음<a class="fnref" href="#fn-23">[23]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>회사</th><th>겹치는 사업</th><th>결산 기간</th><th>매출</th><th>영업이익 (이익률)</th></tr>
 </thead>
 <tbody>
 <tr><td>에코프로비엠</td><td>하이니켈 양극재 (전기차·ESS·전동공구)</td><td>2026년 7~9월</td><td>5,579억 원</td><td>120억 원 (2.2%)</td></tr>
-<tr><td>엘앤에프[24]</td><td>하이니켈 양극재 (전기차)</td><td>2026년 7~9월</td><td>8,744억 원</td><td>-265억 원 (적자)</td></tr>
-<tr><td>포스코퓨처엠 에너지소재 부문[25]</td><td>양극재 + 음극재</td><td>2026년 7~9월</td><td>4,596억 원 (양극재 4,323억 원)</td><td>518억 원 (11.3%)</td></tr>
-<tr><td>후난위넝[26]</td><td>LFP 양극재 (ESS·전기차)</td><td>2026년 1~9월</td><td>575.08억 위안 (약 11.4조 원)</td><td>확인 못 함 (순이익 42.59억 위안, 약 8,458억 원)</td></tr>
+<tr><td>엘앤에프<a class="fnref" href="#fn-24">[24]</a></td><td>하이니켈 양극재 (전기차)</td><td>2026년 7~9월</td><td>8,744억 원</td><td>-265억 원 (적자)</td></tr>
+<tr><td>포스코퓨처엠 에너지소재 부문<a class="fnref" href="#fn-25">[25]</a></td><td>양극재 + 음극재</td><td>2026년 7~9월</td><td>4,596억 원 (양극재 4,323억 원)</td><td>518억 원 (11.3%)</td></tr>
+<tr><td>후난위넝<a class="fnref" href="#fn-26">[26]</a></td><td>LFP 양극재 (ESS·전기차)</td><td>2026년 1~9월</td><td>575.08억 위안 (약 11.4조 원)</td><td>확인 못 함 (순이익 42.59억 위안, 약 8,458억 원)</td></tr>
 </tbody>
 </table></div>
 <h2>5. 핵심 경쟁력</h2>
@@ -114,10 +131,10 @@
 <tr><th>무기</th><th>숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>삼성SDI 합작사</td><td>에코프로이엠(지분 60:40) 2026년 상반기 매출 8,607억 원, 순이익 350억 원[11]</td></tr>
-<tr><td>유럽 현지 공장</td><td>헝가리 데브레첸에 2022년부터 1조 4,000억 원 투자, 연 5만 4천 톤에서 10만 8천 톤으로 확대 계획. 물량 대부분은 삼성SDI 헝가리 공장에 납품[27]</td></tr>
-<tr><td>원료 직접 확보</td><td>인도네시아 니켈 제련소(BNSI) 지분 투자, 2026년 말 시운전, 2027년 상반기 상업 가동 목표[28]</td></tr>
-<tr><td>전기차 밖 수요</td><td>2026년 3분기 ESS용 매출 1,236억 원, 전 분기보다 173% 증가[9]</td></tr>
+<tr><td>삼성SDI 합작사</td><td>에코프로이엠(지분 60:40) 2026년 상반기 매출 8,607억 원, 순이익 350억 원<a class="fnref" href="#fn-11">[11]</a></td></tr>
+<tr><td>유럽 현지 공장</td><td>헝가리 데브레첸에 2022년부터 1조 4,000억 원 투자, 연 5만 4천 톤에서 10만 8천 톤으로 확대 계획. 물량 대부분은 삼성SDI 헝가리 공장에 납품<a class="fnref" href="#fn-27">[27]</a></td></tr>
+<tr><td>원료 직접 확보</td><td>인도네시아 니켈 제련소(BNSI) 지분 투자, 2026년 말 시운전, 2027년 상반기 상업 가동 목표<a class="fnref" href="#fn-28">[28]</a></td></tr>
+<tr><td>전기차 밖 수요</td><td>2026년 3분기 ESS용 매출 1,236억 원, 전 분기보다 173% 증가<a class="fnref" href="#fn-9">[9]</a></td></tr>
 </tbody>
 </table></div>
 <h2>6. Check point &amp; Risk</h2>
@@ -127,11 +144,11 @@
 <tr><th>언제</th><th>내용</th></tr>
 </thead>
 <tbody>
-<tr><td>2026년 11월 5일</td><td>3분기 매출 5,579억 원(1년 전보다 10.7% 감소), 영업이익 120억 원(76.2% 감소). 7개 분기 연속 영업흑자[9]</td></tr>
-<tr><td>2026년 11월 5일</td><td>비중국계 배터리 회사와 최대 9억 달러(약 1.19조 원) 공급의향서(LOI)[29] 체결, 연내 장기계약 목표. 글로벌 완성차 회사와 수조 원대 계약 최종 협상 중(고객·물량 미공개). LFP 라인을 연 4천 톤에서 최대 5만 톤 신설 검토[28]</td></tr>
-<tr><td>2026년 10월 26일</td><td>유럽에 공장을 둔 중국 배터리 회사와 조 단위 장기 공급 계약 추진 보도, 회사명 미공개[27]</td></tr>
-<tr><td>2026년 9~10월</td><td>헝가리 공장이 9월 안전당국 점검으로 일시 중단, 10월 말 생산 재개[28]</td></tr>
-<tr><td>2026년 말~2027년 상반기</td><td>인도네시아 니켈 제련소 시운전 후 상업 가동, 첫해 가동률 목표 50~60%[28]</td></tr>
+<tr><td>2026년 11월 5일</td><td>3분기 매출 5,579억 원(1년 전보다 10.7% 감소), 영업이익 120억 원(76.2% 감소). 7개 분기 연속 영업흑자<a class="fnref" href="#fn-9">[9]</a></td></tr>
+<tr><td>2026년 11월 5일</td><td>비중국계 배터리 회사와 최대 9억 달러(약 1.19조 원) 공급의향서(LOI)<a class="fnref" href="#fn-29">[29]</a> 체결, 연내 장기계약 목표. 글로벌 완성차 회사와 수조 원대 계약 최종 협상 중(고객·물량 미공개). LFP 라인을 연 4천 톤에서 최대 5만 톤 신설 검토<a class="fnref" href="#fn-28">[28]</a></td></tr>
+<tr><td>2026년 10월 26일</td><td>유럽에 공장을 둔 중국 배터리 회사와 조 단위 장기 공급 계약 추진 보도, 회사명 미공개<a class="fnref" href="#fn-27">[27]</a></td></tr>
+<tr><td>2026년 9~10월</td><td>헝가리 공장이 9월 안전당국 점검으로 일시 중단, 10월 말 생산 재개<a class="fnref" href="#fn-28">[28]</a></td></tr>
+<tr><td>2026년 말~2027년 상반기</td><td>인도네시아 니켈 제련소 시운전 후 상업 가동, 첫해 가동률 목표 50~60%<a class="fnref" href="#fn-28">[28]</a></td></tr>
 </tbody>
 </table></div>
 <h3>6-2. Risk</h3>
@@ -141,48 +158,48 @@
 <tr><th>리스크</th><th>숫자 근거</th></tr>
 </thead>
 <tbody>
-<tr><td>전기차 수요 둔화</td><td>미국 전기차 구매 보조금 폐지로 북미 물량 감소, 3분기 전기차용 매출 전 분기보다 34% 감소[28]</td></tr>
-<tr><td>남는 공장</td><td>2024년 말 생산능력 약 19만 톤[10], 2025년 판매량 71,598톤[8]. 단순 계산 가동률 약 38%</td></tr>
-<tr><td>고객 쏠림</td><td>삼성SDI 비중 2024년 80.4%, 2025년 1분기 65.9%[10]. 삼성SDI 판매가 흔들리면 함께 흔들림</td></tr>
-<tr><td>LFP로 옮겨가는 시장</td><td>2025년 전 세계 양극재 출하의 72%가 LFP, LFP 상위 10곳은 모두 중국 회사[23]. 에코프로비엠 LFP 라인은 연 4천 톤[28]</td></tr>
-<tr><td>늘어나는 빚</td><td>부채비율 2025년 말 142% → 2026년 6월 말 159%. 2025년 영업으로 번 현금 2,147억 원보다 설비투자 4,181억 원이 더 큼[16]</td></tr>
-<tr><td>순손실</td><td>2026년 2·3분기 연속 순손실. 회사는 하반기 환율 하락과 헝가리 공장 비용을 부담 요인으로 꼽음[28]</td></tr>
+<tr><td>전기차 수요 둔화</td><td>미국 전기차 구매 보조금 폐지로 북미 물량 감소, 3분기 전기차용 매출 전 분기보다 34% 감소<a class="fnref" href="#fn-28">[28]</a></td></tr>
+<tr><td>남는 공장</td><td>2024년 말 생산능력 약 19만 톤<a class="fnref" href="#fn-10">[10]</a>, 2025년 판매량 71,598톤<a class="fnref" href="#fn-8">[8]</a>. 단순 계산 가동률 약 38%</td></tr>
+<tr><td>고객 쏠림</td><td>삼성SDI 비중 2024년 80.4%, 2025년 1분기 65.9%<a class="fnref" href="#fn-10">[10]</a>. 삼성SDI 판매가 흔들리면 함께 흔들림</td></tr>
+<tr><td>LFP로 옮겨가는 시장</td><td>2025년 전 세계 양극재 출하의 72%가 LFP, LFP 상위 10곳은 모두 중국 회사<a class="fnref" href="#fn-23">[23]</a>. 에코프로비엠 LFP 라인은 연 4천 톤<a class="fnref" href="#fn-28">[28]</a></td></tr>
+<tr><td>늘어나는 빚</td><td>부채비율 2025년 말 142% → 2026년 6월 말 159%. 2025년 영업으로 번 현금 2,147억 원보다 설비투자 4,181억 원이 더 큼<a class="fnref" href="#fn-16">[16]</a></td></tr>
+<tr><td>순손실</td><td>2026년 2·3분기 연속 순손실. 회사는 하반기 환율 하락과 헝가리 공장 비용을 부담 요인으로 꼽음<a class="fnref" href="#fn-28">[28]</a></td></tr>
 </tbody>
 </table></div>
-<h2>주석</h2>
+<section class="notes" id="notes"><h2>주석</h2>
 <p>출처 확인일: 2026년 12월 13일</p>
 <ul>
-<li><strong>[1] 환율 기준:</strong> 달러: 2026년 12월 10일 오후 3시 30분 서울 외환시장 (<a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">연합뉴스, 코리안센터 게재</a>). 위안: 2026년 12월 11일 오후 3시 무렵 (<a href="https://ko.tradingeconomics.com/krwcny:cur" rel="noopener" target="_blank">트레이딩이코노믹스</a>). 같은 환율을 모든 기간에 적용.</li>
-<li><strong>[2] 숫자 기준:</strong> 2021~2025년은 감사받은 연결재무제표를 정리한 <a href="https://stockanalysis.com/quote/kosdaq/247540/financials/" rel="noopener" target="_blank">StockAnalysis 손익계산서</a>. 2026년 분기는 회사가 DART에 낸 잠정실적 공시(감사 전)라 분기보고서와 다를 수 있음. 2025년 잠정 공시는 매출 2조 5,338억 원, 영업이익 1,428억 원으로 감사 후 숫자와 조금 다름 (<a href="https://www.ddaily.co.kr/page/view/2026020514224059484" rel="noopener" target="_blank">디지털데일리</a>, 2026년 2월 5일).</li>
-<li><strong>[3] 양극재:</strong> 배터리 안에서 +극을 이루는 재료임. 배터리가 한 번 충전으로 얼마나 오래 가는지를 크게 좌우함.</li>
-<li><strong>[4] 하이니켈:</strong> 양극재 속 니켈 비중을 높인 제품임. 더 많은 전기를 담지만 만들기가 까다로움. NCA, NCM이 대표적임.</li>
-<li><strong>[5] 영업이익, 영업이익률:</strong> 본업으로 번 이익과, 매출 중 그 이익이 차지하는 비율임.</li>
-<li><strong>[6] 2026년 1~9월 실적:</strong> 2026년 11월 5일 잠정실적 공시 (<a href="https://stockhub.kr/insights/ecopro-bm-cy2026q3-earnings" rel="noopener" target="_blank">StockHub 공시 정리</a>). 1~9월 누적 매출 1조 7,399.9억 원, 영업이익 509.7억 원.</li>
-<li><strong>[7] ESS(에너지저장장치):</strong> 전기를 모아 두었다가 필요할 때 꺼내 쓰는 큰 배터리 설비임. 데이터센터와 전력망에 쓰임.</li>
-<li><strong>[8] 2025년 용도별 비중과 판매량:</strong> 한화투자증권 리포트 (<a href="https://file.alphasquare.co.kr/media/pdfs/company-report/260206_%C3%82%C2%BF%C3%82%C2%A1%C3%83_%C3%83_%C3%83_%C3%83_%C3%82%C2%B7%C3%83_%C3%82%C2%BA%C3%83%C2%B1%C3%82%C2%BF%C3%82%C2%A5%204Q25%20%C3%82%C2%B8%C3%82%C2%AE%C3%82%C2%BA%C3%83%C2%A4.pdf" rel="noopener" target="_blank">PDF</a>), 2026년 2월 6일. 용도별 합계가 총매출과 약 85억 원 달라 비중은 참고용. 판매량은 회사 발표를 옮긴 숫자.</li>
-<li><strong>[9] 2026년 3분기 용도별 매출:</strong> <a href="https://www.ddaily.co.kr/page/view/2026110510033532272" rel="noopener" target="_blank">디지털데일리</a>, 2026년 11월 5일. 비중과 기타(약 85억 원)는 총매출에서 계산.</li>
-<li><strong>[10] 고객별 비중, 생산능력, 2024년 점유율:</strong> 한국IR협의회 기업리서치센터 리포트 (<a href="https://file.alphasquare.co.kr/media/pdfs/company-report/250624_%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C%EB%B9%84%EC%97%A0%28%EA%B8%80%EC%84%B8%29.pdf" rel="noopener" target="_blank">PDF</a>), 2025년 6월 24일. 2024년 말 생산능력 약 19만 톤(오창 약 3만, 포항 약 16만 톤), 2024년 삼원계(NCM) 점유율 6.1%(SNE리서치).</li>
-<li><strong>[11] 에코프로이엠:</strong> 에코프로비엠과 삼성SDI가 60대 40으로 세운 자회사 (<a href="https://www.ceoscoredaily.com/page/view/2026100616575717634" rel="noopener" target="_blank">CEO스코어데일리</a>, 2026년 10월 7일). 2026년 상반기 매출 8,607억 원(1년 전 8,596억 원), 순이익 350억 원(1년 전 176억 원).</li>
-<li><strong>[12] 능력치 기준표:</strong> 항목별 20점, 6칸 합계(120점)를 100점으로 환산. 최근 결산연도(2025년) 기준, 성장 속도는 최근 4분기 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 성장 속도: 최근 4분기 매출의 1년 전 대비 증가율 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금(리스부채 뺀 차입금 − 현금·단기금융상품) ÷ EBITDA(영업이익 + 감가상각비) 순현금 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, EBITDA 마이너스면 4, 영업활동 현금흐름 마이너스면 −4(최소 4). 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 그 아래 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 그 아래 2. 리스크(10+10, 높을수록 안전): 최근 5년 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 최대 고객·최대 제품 매출 비중 중 높은 쪽 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 6-2 Risk 항목은 점수 미반영. 근거를 못 찾은 입력은 가운데 점수(20점 항목 12, 10점 항목 6)를 주고 "추정" 표시. 2026년 12월 13일 성장 속도·재무 안정성 기준과 못 찾은 입력 처리 방식을 바꿨음. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
-<li><strong>[13] 성장성 4점:</strong> 매출 2022년 5조 3,576억 원 → 2025년 2조 5,316억 원, 3년 연평균 약 22.1% 감소 (출처 [2]).</li>
-<li><strong>[14] 성장 속도 4점:</strong> 최근 4분기(2025년 4분기~2026년 3분기) 매출 2조 2,392억 원, 그 전 4분기(2024년 4분기~2025년 3분기) 2조 4,997억 원 → 증가율 약 −10.4%로 감소 구간. 분기 숫자는 회사 잠정 공시 (<a href="https://etfshopping.com/stock/247540/earnings" rel="noopener" target="_blank">etfshopping 분기 실적 정리</a>).</li>
-<li><strong>[15] 수익성 8점:</strong> 2025년 영업이익 1,433억 원 ÷ 매출 2조 5,316억 원 = 영업이익률 약 5.7% (출처 [2]).</li>
-<li><strong>[16] 재무 안정성 4점:</strong> 2025년 말 차입금 2조 4,508억 원(총차입금 2조 4,540억 원에서 리스부채 32억 원을 뺀 값) − 현금·단기금융상품 5,344억 원 = 순차입금 약 1조 9,163억 원. 2025년 EBITDA 약 2,142억 원(영업이익 1,433억 원 + 감가상각비 709억 원). 순차입금 ÷ EBITDA = 약 8.9배로 3배 이상 구간. 2026년 6월 말 순차입금은 약 2조 4,139억 원으로 더 늘었음. 2025년 영업활동 현금흐름 2,147억 원(플러스, 감점 없음), 설비투자 4,181억 원. 참고로 부채비율은 2025년 말 약 142%, 2026년 6월 말 약 159%. <a href="https://stockanalysis.com/quote/kosdaq/247540/financials/balance-sheet/" rel="noopener" target="_blank">StockAnalysis 재무상태표</a>와 <a href="https://stockanalysis.com/quote/kosdaq/247540/financials/cash-flow-statement/" rel="noopener" target="_blank">현금흐름표</a> 기준.</li>
-<li><strong>[17] 경쟁력 4점(점유율 추정):</strong> 점유율 2점: 2025년 삼원계 출하 약 148만 톤(전체 495만 톤에서 LFP 347만 톤을 뺀 값, 출처 [23]) 가운데 회사 판매 71,598톤(출처 [8]) → 약 4.8%로 직접 계산. 2024년은 6.1%(출처 [10])라 5% 경계 근처임. 매출총이익률 2점: 2025년 약 10.7%(매출총이익 2,698억 원 ÷ 매출 2조 5,316억 원, 출처 [2]). 매출총이익률은 매출에서 만드는 데 든 원가만 뺀 이익의 비율임.</li>
-<li><strong>[18] 리스크 12점(쏠림 추정):</strong> 이익 안정성 8점: 2021~2025년 중 영업적자 1번(2024년, 출처 [2]). 쏠림 정도 4점: 2025년 연간 고객 비중 미공개. 2025년 1분기 삼성SDI 65.9%(출처 [10]), 2025년 전기차용 64.8%(출처 [8]) → 50~70% 구간. 2024년 비중(80.4%)이 그대로였다면 2점. 2026-12-22 채점 기준 변경 반영(제조·장비·에너지 묶음): 매출총이익률 10.7% → 4점(경쟁력 4→6). 합계 38점(120점 만점) × 100/120 → 32점.</li>
-<li><strong>[19] 연도별·분기별 실적:</strong> 연간은 출처 [2], 2026년 분기는 회사 잠정 공시 (<a href="https://etfshopping.com/stock/247540/earnings" rel="noopener" target="_blank">etfshopping 분기 실적 정리</a>, <a href="https://stockhub.kr/insights/ecopro-bm-cy2026q3-earnings" rel="noopener" target="_blank">StockHub 공시 정리</a>). 2024년 매출 감소율과 이익률은 위 숫자로 계산.</li>
-<li><strong>[20] 순이익:</strong> 이자, 세금, 환율 같은 본업 밖 손익까지 모두 반영한 최종 이익임.</li>
-<li><strong>[21] 삼원계(NCM·NCA):</strong> 니켈·코발트·망간(또는 알루미늄) 세 가지 금속을 섞은 양극재임. 에너지를 많이 담아 멀리 가는 전기차에 주로 씀.</li>
-<li><strong>[22] LFP(리튬인산철):</strong> 니켈·코발트 없이 철과 인으로 만든 양극재임. 담는 에너지는 적지만 싸고 불이 덜 나서 ESS와 보급형 전기차에 많이 씀.</li>
-<li><strong>[23] 2025년 양극재 시장:</strong> SNE리서치 자료. 출하량은 <a href="https://biz.sbs.co.kr/amp/article/20000317135" rel="noopener" target="_blank">SBS Biz</a>, 삼원계 순위는 <a href="https://view.asiae.co.kr/en/article/2026061709405698192" rel="noopener" target="_blank">아시아경제(영문)</a>, 둘 다 2026년 6월 17일. 1위 중국 리샤인 17.7만 톤, 엘앤에프 5위, 에코프로 6위, 포스코퓨처엠 10위, LG화학 11위. 기사는 "에코프로"로 적어 에코프로비엠 단독인지는 확인 못 함.</li>
-<li><strong>[24] 엘앤에프:</strong> <a href="https://m.ddaily.co.kr/page/view/2026110516070704835" rel="noopener" target="_blank">디지털데일리</a>, 2026년 11월 5일. 매출은 1년 전보다 34.0% 증가, 영업이익은 흑자 221억 원에서 적자 전환.</li>
-<li><strong>[25] 포스코퓨처엠:</strong> <a href="https://news.bizwatch.co.kr/article/industry/2026/11/02/0026/" rel="noopener" target="_blank">비즈니스워치</a>, 2026년 11월 2일. 철강용 내화물 등 기초소재 부문은 빼고 배터리 소재 부문만 적음. 양극재 단독 영업이익은 미공개.</li>
-<li><strong>[26] 후난위넝:</strong> 중국 LFP 양극재 1위 회사. 1~9월 누적만 확인 (<a href="https://static.weeklyonstock.com/26/1102/AKX26110209262873068.html" rel="noopener" target="_blank">증권시장주간 보도</a>, 2026년 11월 2일). 매출은 1년 전보다 147.6% 증가. 위안화 기준, 괄호는 원화 환산.</li>
-<li><strong>[27] 헝가리 공장과 중국 배터리 회사 계약 추진:</strong> <a href="https://hankyung.com/article/2026102660751" rel="noopener" target="_blank">한국경제</a>, 2026년 10월 26일.</li>
-<li><strong>[28] 3분기 실적 설명회:</strong> <a href="https://www.ddaily.co.kr/page/view/2026110512585559893" rel="noopener" target="_blank">디지털데일리</a>, 2026년 11월 5일. LOI 금액, LFP 증설, 헝가리 공장 중단, 니켈 제련소 일정, 전기차용 매출 34% 감소, 4분기 부담 요인.</li>
-<li><strong>[29] 공급의향서(LOI):</strong> 정식 계약 전에 물량과 조건을 대략 약속하는 문서임. 법적 구속력이 약해서 실제 계약으로 이어지는지 확인이 필요함.</li>
+<li id="fn-1"><strong>[1] 환율 기준:</strong> 달러: 2026년 12월 10일 오후 3시 30분 서울 외환시장 (<a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">연합뉴스, 코리안센터 게재</a>). 위안: 2026년 12월 11일 오후 3시 무렵 (<a href="https://ko.tradingeconomics.com/krwcny:cur" rel="noopener" target="_blank">트레이딩이코노믹스</a>). 같은 환율을 모든 기간에 적용.</li>
+<li id="fn-2"><strong>[2] 숫자 기준:</strong> 2021~2025년은 감사받은 연결재무제표를 정리한 <a href="https://stockanalysis.com/quote/kosdaq/247540/financials/" rel="noopener" target="_blank">StockAnalysis 손익계산서</a>. 2026년 분기는 회사가 DART에 낸 잠정실적 공시(감사 전)라 분기보고서와 다를 수 있음. 2025년 잠정 공시는 매출 2조 5,338억 원, 영업이익 1,428억 원으로 감사 후 숫자와 조금 다름 (<a href="https://www.ddaily.co.kr/page/view/2026020514224059484" rel="noopener" target="_blank">디지털데일리</a>, 2026년 2월 5일).</li>
+<li id="fn-3"><strong>[3] 양극재:</strong> 배터리 안에서 +극을 이루는 재료임. 배터리가 한 번 충전으로 얼마나 오래 가는지를 크게 좌우함.</li>
+<li id="fn-4"><strong>[4] 하이니켈:</strong> 양극재 속 니켈 비중을 높인 제품임. 더 많은 전기를 담지만 만들기가 까다로움. NCA, NCM이 대표적임.</li>
+<li id="fn-5"><strong>[5] 영업이익, 영업이익률:</strong> 본업으로 번 이익과, 매출 중 그 이익이 차지하는 비율임.</li>
+<li id="fn-6"><strong>[6] 2026년 1~9월 실적:</strong> 2026년 11월 5일 잠정실적 공시 (<a href="https://stockhub.kr/insights/ecopro-bm-cy2026q3-earnings" rel="noopener" target="_blank">StockHub 공시 정리</a>). 1~9월 누적 매출 1조 7,399.9억 원, 영업이익 509.7억 원.</li>
+<li id="fn-7"><strong>[7] ESS(에너지저장장치):</strong> 전기를 모아 두었다가 필요할 때 꺼내 쓰는 큰 배터리 설비임. 데이터센터와 전력망에 쓰임.</li>
+<li id="fn-8"><strong>[8] 2025년 용도별 비중과 판매량:</strong> 한화투자증권 리포트 (<a href="https://file.alphasquare.co.kr/media/pdfs/company-report/260206_%C3%82%C2%BF%C3%82%C2%A1%C3%83_%C3%83_%C3%83_%C3%83_%C3%82%C2%B7%C3%83_%C3%82%C2%BA%C3%83%C2%B1%C3%82%C2%BF%C3%82%C2%A5%204Q25%20%C3%82%C2%B8%C3%82%C2%AE%C3%82%C2%BA%C3%83%C2%A4.pdf" rel="noopener" target="_blank">PDF</a>), 2026년 2월 6일. 용도별 합계가 총매출과 약 85억 원 달라 비중은 참고용. 판매량은 회사 발표를 옮긴 숫자.</li>
+<li id="fn-9"><strong>[9] 2026년 3분기 용도별 매출:</strong> <a href="https://www.ddaily.co.kr/page/view/2026110510033532272" rel="noopener" target="_blank">디지털데일리</a>, 2026년 11월 5일. 비중과 기타(약 85억 원)는 총매출에서 계산.</li>
+<li id="fn-10"><strong>[10] 고객별 비중, 생산능력, 2024년 점유율:</strong> 한국IR협의회 기업리서치센터 리포트 (<a href="https://file.alphasquare.co.kr/media/pdfs/company-report/250624_%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C%EB%B9%84%EC%97%A0%28%EA%B8%80%EC%84%B8%29.pdf" rel="noopener" target="_blank">PDF</a>), 2025년 6월 24일. 2024년 말 생산능력 약 19만 톤(오창 약 3만, 포항 약 16만 톤), 2024년 삼원계(NCM) 점유율 6.1%(SNE리서치).</li>
+<li id="fn-11"><strong>[11] 에코프로이엠:</strong> 에코프로비엠과 삼성SDI가 60대 40으로 세운 자회사 (<a href="https://www.ceoscoredaily.com/page/view/2026100616575717634" rel="noopener" target="_blank">CEO스코어데일리</a>, 2026년 10월 7일). 2026년 상반기 매출 8,607억 원(1년 전 8,596억 원), 순이익 350억 원(1년 전 176억 원).</li>
+<li id="fn-12"><strong>[12] 능력치 기준표:</strong> 항목별 20점, 6칸 합계(120점)를 100점으로 환산. 최근 결산연도(2025년) 기준, 성장 속도는 최근 4분기 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 성장 속도: 최근 4분기 매출의 1년 전 대비 증가율 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금(리스부채 뺀 차입금 − 현금·단기금융상품) ÷ EBITDA(영업이익 + 감가상각비) 순현금 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, EBITDA 마이너스면 4, 영업활동 현금흐름 마이너스면 −4(최소 4). 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 그 아래 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 그 아래 2. 리스크(10+10, 높을수록 안전): 최근 5년 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 최대 고객·최대 제품 매출 비중 중 높은 쪽 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 6-2 Risk 항목은 점수 미반영. 근거를 못 찾은 입력은 가운데 점수(20점 항목 12, 10점 항목 6)를 주고 "추정" 표시. 2026년 12월 13일 성장 속도·재무 안정성 기준과 못 찾은 입력 처리 방식을 바꿨음. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
+<li id="fn-13"><strong>[13] 성장성 4점:</strong> 매출 2022년 5조 3,576억 원 → 2025년 2조 5,316억 원, 3년 연평균 약 22.1% 감소 (출처 <a class="fnref" href="#fn-2">[2]</a>).</li>
+<li id="fn-14"><strong>[14] 성장 속도 4점:</strong> 최근 4분기(2025년 4분기~2026년 3분기) 매출 2조 2,392억 원, 그 전 4분기(2024년 4분기~2025년 3분기) 2조 4,997억 원 → 증가율 약 −10.4%로 감소 구간. 분기 숫자는 회사 잠정 공시 (<a href="https://etfshopping.com/stock/247540/earnings" rel="noopener" target="_blank">etfshopping 분기 실적 정리</a>).</li>
+<li id="fn-15"><strong>[15] 수익성 8점:</strong> 2025년 영업이익 1,433억 원 ÷ 매출 2조 5,316억 원 = 영업이익률 약 5.7% (출처 <a class="fnref" href="#fn-2">[2]</a>).</li>
+<li id="fn-16"><strong>[16] 재무 안정성 4점:</strong> 2025년 말 차입금 2조 4,508억 원(총차입금 2조 4,540억 원에서 리스부채 32억 원을 뺀 값) − 현금·단기금융상품 5,344억 원 = 순차입금 약 1조 9,163억 원. 2025년 EBITDA 약 2,142억 원(영업이익 1,433억 원 + 감가상각비 709억 원). 순차입금 ÷ EBITDA = 약 8.9배로 3배 이상 구간. 2026년 6월 말 순차입금은 약 2조 4,139억 원으로 더 늘었음. 2025년 영업활동 현금흐름 2,147억 원(플러스, 감점 없음), 설비투자 4,181억 원. 참고로 부채비율은 2025년 말 약 142%, 2026년 6월 말 약 159%. <a href="https://stockanalysis.com/quote/kosdaq/247540/financials/balance-sheet/" rel="noopener" target="_blank">StockAnalysis 재무상태표</a>와 <a href="https://stockanalysis.com/quote/kosdaq/247540/financials/cash-flow-statement/" rel="noopener" target="_blank">현금흐름표</a> 기준.</li>
+<li id="fn-17"><strong>[17] 경쟁력 4점(점유율 추정):</strong> 점유율 2점: 2025년 삼원계 출하 약 148만 톤(전체 495만 톤에서 LFP 347만 톤을 뺀 값, 출처 <a class="fnref" href="#fn-23">[23]</a>) 가운데 회사 판매 71,598톤(출처 <a class="fnref" href="#fn-8">[8]</a>) → 약 4.8%로 직접 계산. 2024년은 6.1%(출처 <a class="fnref" href="#fn-10">[10]</a>)라 5% 경계 근처임. 매출총이익률 2점: 2025년 약 10.7%(매출총이익 2,698억 원 ÷ 매출 2조 5,316억 원, 출처 <a class="fnref" href="#fn-2">[2]</a>). 매출총이익률은 매출에서 만드는 데 든 원가만 뺀 이익의 비율임.</li>
+<li id="fn-18"><strong>[18] 리스크 12점(쏠림 추정):</strong> 이익 안정성 8점: 2021~2025년 중 영업적자 1번(2024년, 출처 <a class="fnref" href="#fn-2">[2]</a>). 쏠림 정도 4점: 2025년 연간 고객 비중 미공개. 2025년 1분기 삼성SDI 65.9%(출처 <a class="fnref" href="#fn-10">[10]</a>), 2025년 전기차용 64.8%(출처 <a class="fnref" href="#fn-8">[8]</a>) → 50~70% 구간. 2024년 비중(80.4%)이 그대로였다면 2점. 2026-12-22 채점 기준 변경 반영(제조·장비·에너지 묶음): 매출총이익률 10.7% → 4점(경쟁력 4→6). 합계 38점(120점 만점) × 100/120 → 32점.</li>
+<li id="fn-19"><strong>[19] 연도별·분기별 실적:</strong> 연간은 출처 <a class="fnref" href="#fn-2">[2]</a>, 2026년 분기는 회사 잠정 공시 (<a href="https://etfshopping.com/stock/247540/earnings" rel="noopener" target="_blank">etfshopping 분기 실적 정리</a>, <a href="https://stockhub.kr/insights/ecopro-bm-cy2026q3-earnings" rel="noopener" target="_blank">StockHub 공시 정리</a>). 2024년 매출 감소율과 이익률은 위 숫자로 계산.</li>
+<li id="fn-20"><strong>[20] 순이익:</strong> 이자, 세금, 환율 같은 본업 밖 손익까지 모두 반영한 최종 이익임.</li>
+<li id="fn-21"><strong>[21] 삼원계(NCM·NCA):</strong> 니켈·코발트·망간(또는 알루미늄) 세 가지 금속을 섞은 양극재임. 에너지를 많이 담아 멀리 가는 전기차에 주로 씀.</li>
+<li id="fn-22"><strong>[22] LFP(리튬인산철):</strong> 니켈·코발트 없이 철과 인으로 만든 양극재임. 담는 에너지는 적지만 싸고 불이 덜 나서 ESS와 보급형 전기차에 많이 씀.</li>
+<li id="fn-23"><strong>[23] 2025년 양극재 시장:</strong> SNE리서치 자료. 출하량은 <a href="https://biz.sbs.co.kr/amp/article/20000317135" rel="noopener" target="_blank">SBS Biz</a>, 삼원계 순위는 <a href="https://view.asiae.co.kr/en/article/2026061709405698192" rel="noopener" target="_blank">아시아경제(영문)</a>, 둘 다 2026년 6월 17일. 1위 중국 리샤인 17.7만 톤, 엘앤에프 5위, 에코프로 6위, 포스코퓨처엠 10위, LG화학 11위. 기사는 "에코프로"로 적어 에코프로비엠 단독인지는 확인 못 함.</li>
+<li id="fn-24"><strong>[24] 엘앤에프:</strong> <a href="https://m.ddaily.co.kr/page/view/2026110516070704835" rel="noopener" target="_blank">디지털데일리</a>, 2026년 11월 5일. 매출은 1년 전보다 34.0% 증가, 영업이익은 흑자 221억 원에서 적자 전환.</li>
+<li id="fn-25"><strong>[25] 포스코퓨처엠:</strong> <a href="https://news.bizwatch.co.kr/article/industry/2026/11/02/0026/" rel="noopener" target="_blank">비즈니스워치</a>, 2026년 11월 2일. 철강용 내화물 등 기초소재 부문은 빼고 배터리 소재 부문만 적음. 양극재 단독 영업이익은 미공개.</li>
+<li id="fn-26"><strong>[26] 후난위넝:</strong> 중국 LFP 양극재 1위 회사. 1~9월 누적만 확인 (<a href="https://static.weeklyonstock.com/26/1102/AKX26110209262873068.html" rel="noopener" target="_blank">증권시장주간 보도</a>, 2026년 11월 2일). 매출은 1년 전보다 147.6% 증가. 위안화 기준, 괄호는 원화 환산.</li>
+<li id="fn-27"><strong>[27] 헝가리 공장과 중국 배터리 회사 계약 추진:</strong> <a href="https://hankyung.com/article/2026102660751" rel="noopener" target="_blank">한국경제</a>, 2026년 10월 26일.</li>
+<li id="fn-28"><strong>[28] 3분기 실적 설명회:</strong> <a href="https://www.ddaily.co.kr/page/view/2026110512585559893" rel="noopener" target="_blank">디지털데일리</a>, 2026년 11월 5일. LOI 금액, LFP 증설, 헝가리 공장 중단, 니켈 제련소 일정, 전기차용 매출 34% 감소, 4분기 부담 요인.</li>
+<li id="fn-29"><strong>[29] 공급의향서(LOI):</strong> 정식 계약 전에 물량과 조건을 대략 약속하는 문서임. 법적 구속력이 약해서 실제 계약으로 이어지는지 확인이 필요함.</li>
 </ul>
-<h2>찾지 못한 근거</h2>
+</section><h2>찾지 못한 근거</h2>
 <ul>
 <li><strong>2025년 연간 고객별 매출 비중:</strong> 2025년 1분기까지만 확인. 쏠림 점수 추정.</li>
 <li><strong>2025년 회사 자체 삼원계 점유율:</strong> SNE리서치 순위(6위)만 확인, 점유율은 판매량으로 직접 계산. 점유율 점수 추정.</li>
@@ -195,10 +212,25 @@
 </ul>
 
 </article>
+<aside class="fnbox" aria-label="주석"><div class="fnin"></div></aside>
 </main>
 <footer class="site"><div class="wrap">
  <p class="notice"><strong>투자 권유 아님</strong> · 점수는 <a href="../criteria.html">정해 둔 기준</a>에 따른 개인 의견이고, 숫자는 틀리거나 지난 것일 수 있음. 투자 판단과 책임은 본인에게 있음.</p>
  <p class="small">갱신 2026년 12월 23일</p>
 </div></footer>
+<script id="cardnotes-js">
+(function(){
+var sec=document.getElementById('notes'),box=document.querySelector('.fnbox'),main=document.querySelector('main.card');if(!sec||!box||!main)return;
+var ph=document.createComment('notes'),inn=box.querySelector('.fnin'),mq=window.matchMedia('(min-width:1200px)');
+sec.parentNode.insertBefore(ph,sec);
+function place(){if(mq.matches){if(sec.parentNode!==inn){inn.appendChild(sec);main.classList.add('fnwide');}}else{if(sec.parentNode!==ph.parentNode){ph.parentNode.insertBefore(sec,ph.nextSibling);main.classList.remove('fnwide');}}}
+place();if(mq.addEventListener)mq.addEventListener('change',place);else mq.addListener(place);
+var t;document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.fnref');if(!a)return;var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;
+ ev.preventDefault();[].forEach.call(sec.querySelectorAll('li.hl'),function(x){x.classList.remove('hl');});li.classList.add('hl');
+ if(mq.matches){inn.scrollTo({top:li.offsetTop-inn.offsetTop-8,behavior:'smooth'});}else{li.scrollIntoView({behavior:'smooth',block:'center'});}
+ clearTimeout(t);t=setTimeout(function(){li.classList.remove('hl');},2400);});
+})();
+</script>
+<!--cardnotes-->
 </body>
 </html>

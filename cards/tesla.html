@@ -8,6 +8,23 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css?v=56c5eea8">
+<style id="cardnotes-css">
+.doc .fnref{color:inherit;text-decoration:none;font-variant-numeric:tabular-nums}
+.doc .fnref:hover{color:var(--acc);text-decoration:underline}
+.notes li.hl{background:var(--cell);box-shadow:inset 3px 0 0 var(--acc);transition:background .3s}
+.fnbox{display:none}
+@media(min-width:1200px){
+ main.card.fnwide{max-width:1240px;display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:40px;align-items:stretch}
+ main.card.fnwide>*{grid-column:1}
+ main.card.fnwide>.fnbox{display:block;grid-column:2;grid-row:1/span 20}
+ .fnbox .fnin{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px;margin-top:24px;font-size:13px;line-height:1.55}
+ .fnbox h2{font-size:15px;margin:0 0 6px;padding:0;border:0;font-weight:800}
+ .fnbox p{font-size:12px;color:var(--mut);margin:0 0 6px}
+ .fnbox ol,.fnbox ul{margin:0;padding-left:18px}
+ .fnbox li{margin:0 0 8px;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}
+ .fnbox a{color:var(--acc)}
+}
+</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -19,12 +36,12 @@
 <article class="doc">
 <h1>테슬라 기업분석</h1>
 <p>업데이트: 2026-12-13</p>
-<p>전기차와 전력망용 대형 배터리를 만드는 미국 회사임. 2025년 매출이 1년 새 2.9% 줄었고, 2026년 1~9월 영업이익률은 분기마다 1~4%대임[2][3].</p>
+<p>전기차와 전력망용 대형 배터리를 만드는 미국 회사임. 2025년 매출이 1년 새 2.9% 줄었고, 2026년 1~9월 영업이익률은 분기마다 1~4%대임<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a>.</p>
 <ul>
 <li><strong>분류:</strong> 미국 · 나스닥 TSLA</li>
 <li><strong>결산 기간:</strong> 1월~12월</li>
-<li><strong>금액:</strong> 달러 (원화) · 1달러 = 1,321.2원 (12월 10일 기준), 1위안 = 198.6원 (12월 11일 기준)[1]</li>
-<li><strong>숫자 기준:</strong> SEC 연차보고서·분기보고서[2][3] · 최근 2026년 7~9월, 다음 2027년 1월</li>
+<li><strong>금액:</strong> 달러 (원화) · 1달러 = 1,321.2원 (12월 10일 기준), 1위안 = 198.6원 (12월 11일 기준)<a class="fnref" href="#fn-1">[1]</a></li>
+<li><strong>숫자 기준:</strong> SEC 연차보고서·분기보고서<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-3">[3]</a> · 최근 2026년 7~9월, 다음 2027년 1월</li>
 <li><strong>읽는 법:</strong> [숫자] = 주석 번호</li>
 </ul>
 <h2>이번에 달라진 점</h2>
@@ -32,29 +49,29 @@
 <li>채점 기준 변경(2026-12-22): 57점 → 60점. 쏠림을 최대 고객 비중만으로 봄(큰 단일 고객 없음 → 10점). 제조·장비·에너지 묶음 구간 적용(영업이익률 4.6% → 4점)</li>
 </ul>
 <h2>1. 테슬라는,</h2>
-<p>전기차를 만들어 팔고, 전력망용 대형 배터리(메가팩[9])와 충전·정비·보험 같은 서비스도 판매함. 자율주행 소프트웨어(FSD[7]), 로보택시[8], 사람 모양 로봇(옵티머스)도 개발 중임[4].</p>
+<p>전기차를 만들어 팔고, 전력망용 대형 배터리(메가팩<a class="fnref" href="#fn-9">[9]</a>)와 충전·정비·보험 같은 서비스도 판매함. 자율주행 소프트웨어(FSD<a class="fnref" href="#fn-7">[7]</a>), 로보택시<a class="fnref" href="#fn-8">[8]</a>, 사람 모양 로봇(옵티머스)도 개발 중임<a class="fnref" href="#fn-4">[4]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>2025년</th><th>숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>매출</td><td>948.3억 달러 (약 125.29조 원)[2]</td></tr>
-<tr><td>영업이익[11]</td><td>43.6억 달러 (약 5.75조 원)[2]</td></tr>
-<tr><td>순이익</td><td>37.9억 달러 (약 5.01조 원)[2]</td></tr>
-<tr><td>차량 인도</td><td>163.6만 대, 1년 새 -9%[5][21]</td></tr>
-<tr><td>저장장치 설치</td><td>46.7GWh, 1년 새 +49%[5][21]</td></tr>
-<tr><td>직원</td><td>134,785명 (2025년 말)[2]</td></tr>
+<tr><td>매출</td><td>948.3억 달러 (약 125.29조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>영업이익<a class="fnref" href="#fn-11">[11]</a></td><td>43.6억 달러 (약 5.75조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>순이익</td><td>37.9억 달러 (약 5.01조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>차량 인도</td><td>163.6만 대, 1년 새 -9%<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-21">[21]</a></td></tr>
+<tr><td>저장장치 설치</td><td>46.7GWh, 1년 새 +49%<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-21">[21]</a></td></tr>
+<tr><td>직원</td><td>134,785명 (2025년 말)<a class="fnref" href="#fn-2">[2]</a></td></tr>
 </tbody>
 </table></div>
 <h2>2. 어떻게 돈을 벌까</h2>
-<p>매출의 73%가 자동차임. 매출총이익률[10]은 에너지 사업이 가장 높음[2].</p>
+<p>매출의 73%가 자동차임. 매출총이익률<a class="fnref" href="#fn-10">[10]</a>은 에너지 사업이 가장 높음<a class="fnref" href="#fn-2">[2]</a>.</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>사업</th><th>무엇을 파나</th><th>2025년 매출</th><th>비중</th><th>매출총이익률</th></tr>
 </thead>
 <tbody>
-<tr><td>자동차</td><td>차량 판매·리스, 규제 크레딧[6]</td><td>695.3억 달러 (91.86조 원)</td><td>73.3%</td><td>17.8%</td></tr>
-<tr><td>에너지</td><td>메가팩[9]·파워월 저장장치, 태양광</td><td>127.7억 달러 (16.87조 원)</td><td>13.5%</td><td>29.8%</td></tr>
+<tr><td>자동차</td><td>차량 판매·리스, 규제 크레딧<a class="fnref" href="#fn-6">[6]</a></td><td>695.3억 달러 (91.86조 원)</td><td>73.3%</td><td>17.8%</td></tr>
+<tr><td>에너지</td><td>메가팩<a class="fnref" href="#fn-9">[9]</a>·파워월 저장장치, 태양광</td><td>127.7억 달러 (16.87조 원)</td><td>13.5%</td><td>29.8%</td></tr>
 <tr><td>서비스·기타</td><td>중고차, 정비, 유료 충전, 보험 등</td><td>125.3억 달러 (16.55조 원)</td><td>13.2%</td><td>7.4%</td></tr>
 <tr><td>회사 전체</td><td></td><td>948.3억 달러 (125.29조 원)</td><td>100%</td><td>18.0%</td></tr>
 </tbody>
@@ -64,9 +81,9 @@
 <tr><th>항목</th><th>숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>규제 크레딧[6]</td><td>2025년 19.9억 달러 (2.63조 원), 1년 전 27.6억 달러 (3.65조 원)[2]</td></tr>
-<tr><td>2026년 7~9월 사업별 매출</td><td>자동차 206억 달러 (27.22조 원, -3%), 에너지 28.8억 달러 (3.81조 원, -16%), 서비스·기타 46.1억 달러 (6.09조 원, +33%)[4]</td></tr>
-<tr><td>FSD 구독[7]</td><td>174만 건, 1년 새 +67%. 북미 신차의 75% 넘게 사용[4]</td></tr>
+<tr><td>규제 크레딧<a class="fnref" href="#fn-6">[6]</a></td><td>2025년 19.9억 달러 (2.63조 원), 1년 전 27.6억 달러 (3.65조 원)<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>2026년 7~9월 사업별 매출</td><td>자동차 206억 달러 (27.22조 원, -3%), 에너지 28.8억 달러 (3.81조 원, -16%), 서비스·기타 46.1억 달러 (6.09조 원, +33%)<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>FSD 구독<a class="fnref" href="#fn-7">[7]</a></td><td>174만 건, 1년 새 +67%. 북미 신차의 75% 넘게 사용<a class="fnref" href="#fn-4">[4]</a></td></tr>
 </tbody>
 </table></div>
 <h2>3. 성적표 : 60점</h2><p class="crit"><a href="../criteria.html">채점 기준 보기 →</a><a class="cmpl" href="../compare.html?a=tesla">다른 회사와 비교 →</a></p>
@@ -84,9 +101,9 @@
 <tr><td>성장 속도</td><td>12</td><td>공시</td></tr>
 </tbody>
 </table></div>
-<p>2026년 1~9월 매출 786.7억 달러 (103.94조 원), 1년 전보다 +12.5% · 점수 미반영 (연간 미마감)[3]</p>
+<p>2026년 1~9월 매출 786.7억 달러 (103.94조 원), 1년 전보다 +12.5% · 점수 미반영 (연간 미마감)<a class="fnref" href="#fn-3">[3]</a></p>
 <figure class="chart"><svg viewBox="0 0 760 575" role="img" aria-label="매출은 4년 새 1.8배, 영업이익률은 2022년 16.8%에서 2025년 4.6%로 내려왔음" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">매출은 4년 새 1.8배, 영업이익률은 2022년 16.8%에서 2025년 4.6%로 내려왔음</text><text data-claude-text-id="sub" x="40" y="50" fill="var(--cds-text-secondary)">회계연도: 1월~12월</text><text data-claude-text-id="p1" x="40" y="84" font-size="13" fill="var(--cds-text-primary)">매출 (억 달러)</text><line x1="80" x2="740" y1="220" y2="220" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="revenue"><g><rect x="114" y="158.2928037670181" width="64" height="61.707196232981886" fill="var(--cds-chart-muted)"><title>2021년 매출 538.2억 달러</title></rect><text x="146" y="152.2928037670181" text-anchor="middle" fill="var(--cds-text-primary)">538.2</text><text x="146" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="126.60513870406386" width="64" height="93.39486129593614" fill="var(--cds-chart-muted)"><title>2022년 매출 814.6억 달러</title></rect><text x="278" y="120.60513870406386" text-anchor="middle" fill="var(--cds-text-primary)">814.6</text><text x="278" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="109.05132562186508" width="64" height="110.94867437813492" fill="var(--cds-chart-muted)"><title>2023년 매출 967.7억 달러</title></rect><text x="410" y="103.05132562186508" text-anchor="middle" fill="var(--cds-text-primary)">967.7</text><text x="410" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="108" width="64" height="112" fill="var(--cds-chart-muted)"><title>2024년 매출 976.9억 달러</title></rect><text x="542" y="102" text-anchor="middle" fill="var(--cds-text-primary)">976.9</text><text x="542" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="111.28238304841847" width="64" height="108.71761695158153" fill="var(--cds-chart-categorical-1)"><title>2025년 매출 948.3억 달러</title></rect><text x="674" y="105.28238304841847" text-anchor="middle" fill="var(--cds-text-primary)">948.3</text><text x="674" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g><text data-claude-text-id="p2" x="40" y="252" font-size="13" fill="var(--cds-text-primary)">영업이익률 (%)</text><line x1="80" x2="740" y1="362" y2="362" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="op-margin"><g><rect x="114" y="301.4032291027999" width="64" height="60.59677089720009" fill="var(--cds-chart-muted)"><title>2021년 영업이익률 12.1%</title></rect><text x="146" y="295.4032291027999" text-anchor="middle" fill="var(--cds-text-primary)">12.1%</text></g><g><rect x="246" y="278.1817780069235" width="64" height="83.81822199307652" fill="var(--cds-chart-muted)"><title>2022년 영업이익률 16.8%</title></rect><text x="278" y="272.1817780069235" text-anchor="middle" fill="var(--cds-text-primary)">16.8%</text></g><g><rect x="378" y="316.0626001054013" width="64" height="45.9373998945987" fill="var(--cds-chart-muted)"><title>2023년 영업이익률 9.2%</title></rect><text x="410" y="310.0626001054013" text-anchor="middle" fill="var(--cds-text-primary)">9.2%</text></g><g><rect x="510" y="325.78339645818403" width="64" height="36.21660354181596" fill="var(--cds-chart-muted)"><title>2024년 영업이익률 7.2%</title></rect><text x="542" y="319.78339645818403" text-anchor="middle" fill="var(--cds-text-primary)">7.2%</text></g><g><rect x="642" y="339.03713077499026" width="64" height="22.962869225009754" fill="var(--cds-chart-categorical-1)"><title>2025년 영업이익률 4.6%</title></rect><text x="674" y="333.03713077499026" text-anchor="middle" fill="var(--cds-text-primary)">4.6%</text></g></g><text data-claude-text-id="p3" x="40" y="394" font-size="13" fill="var(--cds-text-primary)">순이익 (억 달러)</text><line x1="80" x2="740" y1="540" y2="540" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="net-income"><g><rect x="114" y="495.848" width="64" height="44.152" fill="var(--cds-chart-muted)"><title>2021년 순이익 55.2억 달러</title></rect><text x="146" y="489.848" text-anchor="middle" fill="var(--cds-text-primary)">55.2</text><text x="146" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2021</text></g><g><rect x="246" y="439.552" width="64" height="100.44800000000001" fill="var(--cds-chart-muted)"><title>2022년 순이익 125.6억 달러</title></rect><text x="278" y="433.552" text-anchor="middle" fill="var(--cds-text-primary)">125.6</text><text x="278" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="420.024" width="64" height="119.976" fill="var(--cds-chart-muted)"><title>2023년 순이익 150.0억 달러</title></rect><text x="410" y="414.024" text-anchor="middle" fill="var(--cds-text-primary)">150.0</text><text x="410" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="483.272" width="64" height="56.728" fill="var(--cds-chart-muted)"><title>2024년 순이익 70.9억 달러</title></rect><text x="542" y="477.272" text-anchor="middle" fill="var(--cds-text-primary)">70.9</text><text x="542" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="509.648" width="64" height="30.352" fill="var(--cds-chart-categorical-1)"><title>2025년 순이익 37.9억 달러</title></rect><text x="674" y="503.648" text-anchor="middle" fill="var(--cds-text-primary)">37.9</text><text x="674" y="560" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g></svg><figcaption>SEC 연차보고서 · 2021~2025년(1~12월) · 억 달러, % · 영업이익률 = 영업이익 ÷ 매출</figcaption></figure>
-<p>2026년 분기별[3][4] · 4분기(10~12월) 미발표</p>
+<p>2026년 분기별<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-4">[4]</a> · 4분기(10~12월) 미발표</p>
 <div class="tbl"><table>
 <thead>
 <tr><th>분기</th><th>매출</th><th>매출총이익률</th><th>영업이익률</th><th>순이익</th></tr>
@@ -104,9 +121,9 @@
 <tr><th>사업</th><th>비교 회사</th><th>결산 기간</th><th>비교 회사 매출 · 매출총이익률</th><th>테슬라 같은 기간</th></tr>
 </thead>
 <tbody>
-<tr><td>자동차</td><td>BYD[14]</td><td>2026년 7~9월 (BYD 3분기)</td><td>회사 전체 2,215억 위안 (약 43.99조 원) · 18.0%, 순이익률 4.6%</td><td>회사 전체 280.5억 달러 (37.05조 원) · 19.6%, 순이익률 2.8%[3]</td></tr>
-<tr><td>에너지 저장</td><td>플루언스 에너지[15]</td><td>2026년 7~9월 (플루언스 2026 회계연도 4분기)</td><td>7.44억 달러 (9,831억 원) · -5.0%</td><td>에너지 부문 28.8억 달러 (3.81조 원) · 33.1%[22]</td></tr>
-<tr><td>서비스·기타</td><td>비교 회사 없음</td><td></td><td></td><td>46.1억 달러 (6.09조 원)[4]</td></tr>
+<tr><td>자동차</td><td>BYD<a class="fnref" href="#fn-14">[14]</a></td><td>2026년 7~9월 (BYD 3분기)</td><td>회사 전체 2,215억 위안 (약 43.99조 원) · 18.0%, 순이익률 4.6%</td><td>회사 전체 280.5억 달러 (37.05조 원) · 19.6%, 순이익률 2.8%<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>에너지 저장</td><td>플루언스 에너지<a class="fnref" href="#fn-15">[15]</a></td><td>2026년 7~9월 (플루언스 2026 회계연도 4분기)</td><td>7.44억 달러 (9,831억 원) · -5.0%</td><td>에너지 부문 28.8억 달러 (3.81조 원) · 33.1%<a class="fnref" href="#fn-22">[22]</a></td></tr>
+<tr><td>서비스·기타</td><td>비교 회사 없음</td><td></td><td></td><td>46.1억 달러 (6.09조 원)<a class="fnref" href="#fn-4">[4]</a></td></tr>
 </tbody>
 </table></div>
 <div class="tbl"><table>
@@ -114,9 +131,9 @@
 <tr><th>참고</th><th>내용</th></tr>
 </thead>
 <tbody>
-<tr><td>2025년 전기차 판매</td><td>BYD 순수전기차 225.5만 대, 테슬라 163.6만 대[16]</td></tr>
-<tr><td>세계 순수전기차 점유율</td><td>테슬라 11.9% (2025년, 1위 BYD)[16]</td></tr>
-<tr><td>테슬라 에너지 이익률</td><td>관세 환급에 따른 원가 감소 5.26억 달러 (약 6,950억 원) 포함[22]</td></tr>
+<tr><td>2025년 전기차 판매</td><td>BYD 순수전기차 225.5만 대, 테슬라 163.6만 대<a class="fnref" href="#fn-16">[16]</a></td></tr>
+<tr><td>세계 순수전기차 점유율</td><td>테슬라 11.9% (2025년, 1위 BYD)<a class="fnref" href="#fn-16">[16]</a></td></tr>
+<tr><td>테슬라 에너지 이익률</td><td>관세 환급에 따른 원가 감소 5.26억 달러 (약 6,950억 원) 포함<a class="fnref" href="#fn-22">[22]</a></td></tr>
 </tbody>
 </table></div>
 <h2>5. 핵심 경쟁력</h2>
@@ -126,25 +143,25 @@
 <tr><th>구분</th><th>내용</th><th>숫자 근거</th></tr>
 </thead>
 <tbody>
-<tr><td>강점</td><td>에너지 사업</td><td>2025년 매출 127.7억 달러 (16.87조 원), 1년 새 +27%, 매출총이익률 29.8%[2]</td></tr>
-<tr><td>강점</td><td>현금</td><td>현금·단기투자 440.6억 달러 (58.21조 원, 2025년 말)[2], 454억 달러 (59.98조 원, 2026년 9월 말)[4]</td></tr>
-<tr><td>강점</td><td>자율주행 소프트웨어</td><td>FSD 구독 174만 건, 1년 새 +67%[7][4]</td></tr>
-<tr><td>강점</td><td>저장장치 생산</td><td>텍사스 메가팩토리 가동 시작, 연 50GWh 계획[4]</td></tr>
-<tr><td>약점</td><td>차량 판매</td><td>2025년 인도 163.6만 대, 1년 새 -9%. BYD 순수전기차 225.5만 대[5][16]</td></tr>
-<tr><td>약점</td><td>자동차 이익률</td><td>회사 전체 매출총이익률 25.6% (2022년) → 18.0% (2025년), 자동차 부문 17.8%[3][2]</td></tr>
+<tr><td>강점</td><td>에너지 사업</td><td>2025년 매출 127.7억 달러 (16.87조 원), 1년 새 +27%, 매출총이익률 29.8%<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>강점</td><td>현금</td><td>현금·단기투자 440.6억 달러 (58.21조 원, 2025년 말)<a class="fnref" href="#fn-2">[2]</a>, 454억 달러 (59.98조 원, 2026년 9월 말)<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>강점</td><td>자율주행 소프트웨어</td><td>FSD 구독 174만 건, 1년 새 +67%<a class="fnref" href="#fn-7">[7]</a><a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>강점</td><td>저장장치 생산</td><td>텍사스 메가팩토리 가동 시작, 연 50GWh 계획<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>약점</td><td>차량 판매</td><td>2025년 인도 163.6만 대, 1년 새 -9%. BYD 순수전기차 225.5만 대<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-16">[16]</a></td></tr>
+<tr><td>약점</td><td>자동차 이익률</td><td>회사 전체 매출총이익률 25.6% (2022년) → 18.0% (2025년), 자동차 부문 17.8%<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-2">[2]</a></td></tr>
 </tbody>
 </table></div>
 <h2>6. Check point &amp; Risk</h2>
 <h3>6-1. Check point</h3>
 <p>누적 인도와 FSD</p>
-<figure class="chart"><svg viewBox="0 0 760 480" role="img" aria-label="누적 인도는 늘었지만 늘어나는 속도는 1년 새 67%에서 23%로 줄었음" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">누적 인도는 늘었지만 늘어나는 속도는 1년 새 67%에서 23%로 줄었음</text><text x="40" y="50" fill="var(--cds-text-secondary)">FSD 구독·구매 174만 건 = 누적 인도의 17% (2026년 3분기 말)</text><text data-claude-text-id="p1" x="40" y="86" font-size="13" fill="var(--cds-text-primary)">누적 인도 (만 대) · 아래 % = 직전 연말 대비 증가율</text><line x1="80" x2="740" y1="232" y2="232" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="cumulative"><g><rect x="107" y="205.47998085384597" width="56" height="26.520019146154038" fill="var(--cds-chart-muted)"><title>2021년 말 누적 2,333,237대 (2021 인도 936,222대)</title></rect><text x="135" y="199.47998085384597" text-anchor="middle" fill="var(--cds-text-primary)">233</text><text x="135" y="250" text-anchor="middle" fill="var(--cds-text-secondary)">2021년 말</text><text x="135" y="266" text-anchor="middle" fill="var(--cds-text-secondary)">+67%</text></g><g><rect x="217" y="190.54649845356101" width="56" height="41.45350154643898" fill="var(--cds-chart-muted)"><title>2022년 말 누적 3,647,088대 (2022 인도 1,313,851대)</title></rect><text x="245" y="184.54649845356101" text-anchor="middle" fill="var(--cds-text-primary)">365</text><text x="245" y="250" text-anchor="middle" fill="var(--cds-text-secondary)">2022년 말</text><text x="245" y="266" text-anchor="middle" fill="var(--cds-text-secondary)">+56%</text></g><g><rect x="327" y="169.989820007535" width="56" height="62.010179992465" fill="var(--cds-chart-muted)"><title>2023년 말 누적 5,455,669대 (2023 인도 1,808,581대)</title></rect><text x="355" y="163.989820007535" text-anchor="middle" fill="var(--cds-text-primary)">546</text><text x="355" y="250" text-anchor="middle" fill="var(--cds-text-secondary)">2023년 말</text><text x="355" y="266" text-anchor="middle" fill="var(--cds-text-secondary)">+50%</text></g><g><rect x="437" y="149.65313420287967" width="56" height="82.34686579712033" fill="var(--cds-chart-muted)"><title>2024년 말 누적 7,244,895대 (2024 인도 1,789,226대)</title></rect><text x="465" y="143.65313420287967" text-anchor="middle" fill="var(--cds-text-primary)">724</text><text x="465" y="250" text-anchor="middle" fill="var(--cds-text-secondary)">2024년 말</text><text x="465" y="266" text-anchor="middle" fill="var(--cds-text-secondary)">+33%</text></g><g><rect x="547" y="131.0565782569651" width="56" height="100.9434217430349" fill="var(--cds-chart-muted)"><title>2025년 말 누적 8,881,024대 (2025 인도 1,636,129대)</title></rect><text x="575" y="125.05657825696511" text-anchor="middle" fill="var(--cds-text-primary)">888</text><text x="575" y="250" text-anchor="middle" fill="var(--cds-text-secondary)">2025년 말</text><text x="575" y="266" text-anchor="middle" fill="var(--cds-text-secondary)">+23%</text></g><g><rect x="657" y="116" width="56" height="116" fill="var(--cds-chart-categorical-1)"><title>2026년 9월 말 누적 10,205,705대 (2026년 1~9월 인도 1,324,681대)</title></rect><text x="685" y="110" text-anchor="middle" fill="var(--cds-text-primary)">1,021</text><text x="685" y="250" text-anchor="middle" fill="var(--cds-text-secondary)">2026년 9월 말</text><text x="685" y="266" text-anchor="middle" fill="var(--cds-text-secondary)">9개월 +15%</text></g></g><text data-claude-text-id="p2" x="40" y="292" font-size="13" fill="var(--cds-text-primary)">FSD 구독·구매 (만 건, 분기 말) · 아래 % = 누적 인도 대비</text><line x1="80" x2="740" y1="430" y2="430" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="fsd"><g><rect x="114" y="365.44827586206895" width="64" height="64.55172413793103" fill="var(--cds-chart-muted)"><title>2025년 3분기 말 FSD 104만 건, 누적 인도 846.28만 대</title></rect><text x="146" y="359.44827586206895" text-anchor="middle" fill="var(--cds-text-primary)">104</text><text x="146" y="448" text-anchor="middle" fill="var(--cds-text-secondary)">2025년 3분기</text><text x="146" y="464" text-anchor="middle" fill="var(--cds-text-secondary)">12.3%</text></g><g><rect x="246" y="361.7241379310345" width="64" height="68.27586206896552" fill="var(--cds-chart-muted)"><title>2025년 4분기 말 FSD 110만 건, 누적 인도 888.1만 대</title></rect><text x="278" y="355.7241379310345" text-anchor="middle" fill="var(--cds-text-primary)">110</text><text x="278" y="448" text-anchor="middle" fill="var(--cds-text-secondary)">2025년 4분기</text><text x="278" y="464" text-anchor="middle" fill="var(--cds-text-secondary)">12.4%</text></g><g><rect x="378" y="350.55172413793105" width="64" height="79.44827586206897" fill="var(--cds-chart-muted)"><title>2026년 1분기 말 FSD 128만 건, 누적 인도 923.9만 대</title></rect><text x="410" y="344.55172413793105" text-anchor="middle" fill="var(--cds-text-primary)">128</text><text x="410" y="448" text-anchor="middle" fill="var(--cds-text-secondary)">2026년 1분기</text><text x="410" y="464" text-anchor="middle" fill="var(--cds-text-secondary)">13.9%</text></g><g><rect x="510" y="338.1379310344828" width="64" height="91.86206896551724" fill="var(--cds-chart-muted)"><title>2026년 2분기 말 FSD 148만 건, 누적 인도 971.92만 대</title></rect><text x="542" y="332.1379310344828" text-anchor="middle" fill="var(--cds-text-primary)">148</text><text x="542" y="448" text-anchor="middle" fill="var(--cds-text-secondary)">2026년 2분기</text><text x="542" y="464" text-anchor="middle" fill="var(--cds-text-secondary)">15.2%</text></g><g><rect x="642" y="322" width="64" height="108" fill="var(--cds-chart-categorical-1)"><title>2026년 3분기 말 FSD 174만 건, 누적 인도 1020.57만 대</title></rect><text x="674" y="316" text-anchor="middle" fill="var(--cds-text-primary)">174</text><text x="674" y="448" text-anchor="middle" fill="var(--cds-text-secondary)">2026년 3분기</text><text x="674" y="464" text-anchor="middle" fill="var(--cds-text-secondary)">17.0%</text></g></g></svg><figcaption>연도별 인도[5][25][26] 합산, 작성자 계산 · FSD 테슬라 주주 서한[27] · 2012년·로드스터 제외, 폐차 차량 포함</figcaption></figure>
+<figure class="chart"><svg viewBox="0 0 760 480" role="img" aria-label="누적 인도는 늘었지만 늘어나는 속도는 1년 새 67%에서 23%로 줄었음" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">누적 인도는 늘었지만 늘어나는 속도는 1년 새 67%에서 23%로 줄었음</text><text x="40" y="50" fill="var(--cds-text-secondary)">FSD 구독·구매 174만 건 = 누적 인도의 17% (2026년 3분기 말)</text><text data-claude-text-id="p1" x="40" y="86" font-size="13" fill="var(--cds-text-primary)">누적 인도 (만 대) · 아래 % = 직전 연말 대비 증가율</text><line x1="80" x2="740" y1="232" y2="232" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="cumulative"><g><rect x="107" y="205.47998085384597" width="56" height="26.520019146154038" fill="var(--cds-chart-muted)"><title>2021년 말 누적 2,333,237대 (2021 인도 936,222대)</title></rect><text x="135" y="199.47998085384597" text-anchor="middle" fill="var(--cds-text-primary)">233</text><text x="135" y="250" text-anchor="middle" fill="var(--cds-text-secondary)">2021년 말</text><text x="135" y="266" text-anchor="middle" fill="var(--cds-text-secondary)">+67%</text></g><g><rect x="217" y="190.54649845356101" width="56" height="41.45350154643898" fill="var(--cds-chart-muted)"><title>2022년 말 누적 3,647,088대 (2022 인도 1,313,851대)</title></rect><text x="245" y="184.54649845356101" text-anchor="middle" fill="var(--cds-text-primary)">365</text><text x="245" y="250" text-anchor="middle" fill="var(--cds-text-secondary)">2022년 말</text><text x="245" y="266" text-anchor="middle" fill="var(--cds-text-secondary)">+56%</text></g><g><rect x="327" y="169.989820007535" width="56" height="62.010179992465" fill="var(--cds-chart-muted)"><title>2023년 말 누적 5,455,669대 (2023 인도 1,808,581대)</title></rect><text x="355" y="163.989820007535" text-anchor="middle" fill="var(--cds-text-primary)">546</text><text x="355" y="250" text-anchor="middle" fill="var(--cds-text-secondary)">2023년 말</text><text x="355" y="266" text-anchor="middle" fill="var(--cds-text-secondary)">+50%</text></g><g><rect x="437" y="149.65313420287967" width="56" height="82.34686579712033" fill="var(--cds-chart-muted)"><title>2024년 말 누적 7,244,895대 (2024 인도 1,789,226대)</title></rect><text x="465" y="143.65313420287967" text-anchor="middle" fill="var(--cds-text-primary)">724</text><text x="465" y="250" text-anchor="middle" fill="var(--cds-text-secondary)">2024년 말</text><text x="465" y="266" text-anchor="middle" fill="var(--cds-text-secondary)">+33%</text></g><g><rect x="547" y="131.0565782569651" width="56" height="100.9434217430349" fill="var(--cds-chart-muted)"><title>2025년 말 누적 8,881,024대 (2025 인도 1,636,129대)</title></rect><text x="575" y="125.05657825696511" text-anchor="middle" fill="var(--cds-text-primary)">888</text><text x="575" y="250" text-anchor="middle" fill="var(--cds-text-secondary)">2025년 말</text><text x="575" y="266" text-anchor="middle" fill="var(--cds-text-secondary)">+23%</text></g><g><rect x="657" y="116" width="56" height="116" fill="var(--cds-chart-categorical-1)"><title>2026년 9월 말 누적 10,205,705대 (2026년 1~9월 인도 1,324,681대)</title></rect><text x="685" y="110" text-anchor="middle" fill="var(--cds-text-primary)">1,021</text><text x="685" y="250" text-anchor="middle" fill="var(--cds-text-secondary)">2026년 9월 말</text><text x="685" y="266" text-anchor="middle" fill="var(--cds-text-secondary)">9개월 +15%</text></g></g><text data-claude-text-id="p2" x="40" y="292" font-size="13" fill="var(--cds-text-primary)">FSD 구독·구매 (만 건, 분기 말) · 아래 % = 누적 인도 대비</text><line x1="80" x2="740" y1="430" y2="430" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="fsd"><g><rect x="114" y="365.44827586206895" width="64" height="64.55172413793103" fill="var(--cds-chart-muted)"><title>2025년 3분기 말 FSD 104만 건, 누적 인도 846.28만 대</title></rect><text x="146" y="359.44827586206895" text-anchor="middle" fill="var(--cds-text-primary)">104</text><text x="146" y="448" text-anchor="middle" fill="var(--cds-text-secondary)">2025년 3분기</text><text x="146" y="464" text-anchor="middle" fill="var(--cds-text-secondary)">12.3%</text></g><g><rect x="246" y="361.7241379310345" width="64" height="68.27586206896552" fill="var(--cds-chart-muted)"><title>2025년 4분기 말 FSD 110만 건, 누적 인도 888.1만 대</title></rect><text x="278" y="355.7241379310345" text-anchor="middle" fill="var(--cds-text-primary)">110</text><text x="278" y="448" text-anchor="middle" fill="var(--cds-text-secondary)">2025년 4분기</text><text x="278" y="464" text-anchor="middle" fill="var(--cds-text-secondary)">12.4%</text></g><g><rect x="378" y="350.55172413793105" width="64" height="79.44827586206897" fill="var(--cds-chart-muted)"><title>2026년 1분기 말 FSD 128만 건, 누적 인도 923.9만 대</title></rect><text x="410" y="344.55172413793105" text-anchor="middle" fill="var(--cds-text-primary)">128</text><text x="410" y="448" text-anchor="middle" fill="var(--cds-text-secondary)">2026년 1분기</text><text x="410" y="464" text-anchor="middle" fill="var(--cds-text-secondary)">13.9%</text></g><g><rect x="510" y="338.1379310344828" width="64" height="91.86206896551724" fill="var(--cds-chart-muted)"><title>2026년 2분기 말 FSD 148만 건, 누적 인도 971.92만 대</title></rect><text x="542" y="332.1379310344828" text-anchor="middle" fill="var(--cds-text-primary)">148</text><text x="542" y="448" text-anchor="middle" fill="var(--cds-text-secondary)">2026년 2분기</text><text x="542" y="464" text-anchor="middle" fill="var(--cds-text-secondary)">15.2%</text></g><g><rect x="642" y="322" width="64" height="108" fill="var(--cds-chart-categorical-1)"><title>2026년 3분기 말 FSD 174만 건, 누적 인도 1020.57만 대</title></rect><text x="674" y="316" text-anchor="middle" fill="var(--cds-text-primary)">174</text><text x="674" y="448" text-anchor="middle" fill="var(--cds-text-secondary)">2026년 3분기</text><text x="674" y="464" text-anchor="middle" fill="var(--cds-text-secondary)">17.0%</text></g></g></svg><figcaption>연도별 인도<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-25">[25]</a><a class="fnref" href="#fn-26">[26]</a> 합산, 작성자 계산 · FSD 테슬라 주주 서한<a class="fnref" href="#fn-27">[27]</a> · 2012년·로드스터 제외, 폐차 차량 포함</figcaption></figure>
 <div class="tbl"><table>
 <thead>
 <tr><th>항목</th><th>숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>누적 인도[28]</td><td>10,205,705대 (2026년 9월 말)</td></tr>
-<tr><td>FSD 요금</td><td>미국 월 99달러 (13.1만 원). 2026년 2월 14일부터 일시불 판매 중단[27]</td></tr>
+<tr><td>누적 인도<a class="fnref" href="#fn-28">[28]</a></td><td>10,205,705대 (2026년 9월 말)</td></tr>
+<tr><td>FSD 요금</td><td>미국 월 99달러 (13.1만 원). 2026년 2월 14일부터 일시불 판매 중단<a class="fnref" href="#fn-27">[27]</a></td></tr>
 <tr><td>FSD 매출</td><td>회사 미공개</td></tr>
 </tbody>
 </table></div>
@@ -154,11 +171,11 @@
 <tr><th>언제</th><th>무엇</th><th>지금 숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>2027년 1월 초 (지난해 1월 2일)</td><td>2026년 4분기 인도·저장장치 설치[5]</td><td>3분기 인도 48.7만 대 (-2%), 설치 13.7GWh (+10%)[4]</td></tr>
-<tr><td>2027년 1월 말 (지난해 1월 28일)</td><td>2026년 연간 실적</td><td>1~9월 매출 +12.5%, 영업이익 20.6억 달러 (2.72조 원)[3]</td></tr>
-<tr><td>2026년 연말</td><td>설비투자[13]</td><td>2026년 전망 200억 달러 초과 (26.42조 원). 4월 전망 250억 달러 초과에서 하향[20]</td></tr>
-<tr><td>매 분기</td><td>로보택시[8] 운행 지역·거리</td><td>오스틴, 비감독 누적 약 200만 마일 (약 322만 km, 2026년 9월 말)[4]</td></tr>
-<tr><td>매 분기</td><td>규제 크레딧[6] 매출</td><td>3분기 1.13억 달러 (1,493억 원), 1년 전 4.17억 달러 (5,509억 원)[4]</td></tr>
+<tr><td>2027년 1월 초 (지난해 1월 2일)</td><td>2026년 4분기 인도·저장장치 설치<a class="fnref" href="#fn-5">[5]</a></td><td>3분기 인도 48.7만 대 (-2%), 설치 13.7GWh (+10%)<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>2027년 1월 말 (지난해 1월 28일)</td><td>2026년 연간 실적</td><td>1~9월 매출 +12.5%, 영업이익 20.6억 달러 (2.72조 원)<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>2026년 연말</td><td>설비투자<a class="fnref" href="#fn-13">[13]</a></td><td>2026년 전망 200억 달러 초과 (26.42조 원). 4월 전망 250억 달러 초과에서 하향<a class="fnref" href="#fn-20">[20]</a></td></tr>
+<tr><td>매 분기</td><td>로보택시<a class="fnref" href="#fn-8">[8]</a> 운행 지역·거리</td><td>오스틴, 비감독 누적 약 200만 마일 (약 322만 km, 2026년 9월 말)<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>매 분기</td><td>규제 크레딧<a class="fnref" href="#fn-6">[6]</a> 매출</td><td>3분기 1.13억 달러 (1,493억 원), 1년 전 4.17억 달러 (5,509억 원)<a class="fnref" href="#fn-4">[4]</a></td></tr>
 </tbody>
 </table></div>
 <p>최근 있었던 일</p>
@@ -167,11 +184,11 @@
 <tr><th>날짜</th><th>일</th><th>숫자</th></tr>
 </thead>
 <tbody>
-<tr><td>2026-12-09</td><td>주가[19]</td><td>349.02달러 (약 46.1만 원), 4거래일 연속 하락. 1년 범위 297.38~498.83달러 (약 39.3만~65.9만 원)</td></tr>
-<tr><td>2026-12-07</td><td>스페이스X와 합병 협상 종료[18]</td><td>가격 등 조건 합의 실패. 당일 주가 -10.4%</td></tr>
-<tr><td>2026-10-21</td><td>3분기 실적[4]</td><td>영업이익 7.18억 달러 (9,486억 원), 1년 새 -56%. 연구개발비 +69%</td></tr>
-<tr><td>2026-09-03</td><td>사이버캡 로보택시 운행 시작[8]</td><td>미국 오스틴</td></tr>
-<tr><td>2026-01-28</td><td>xAI 투자 발표[17]</td><td>20억 달러 (2.64조 원). 2025년 11월 주주 권고 투표는 부결</td></tr>
+<tr><td>2026-12-09</td><td>주가<a class="fnref" href="#fn-19">[19]</a></td><td>349.02달러 (약 46.1만 원), 4거래일 연속 하락. 1년 범위 297.38~498.83달러 (약 39.3만~65.9만 원)</td></tr>
+<tr><td>2026-12-07</td><td>스페이스X와 합병 협상 종료<a class="fnref" href="#fn-18">[18]</a></td><td>가격 등 조건 합의 실패. 당일 주가 -10.4%</td></tr>
+<tr><td>2026-10-21</td><td>3분기 실적<a class="fnref" href="#fn-4">[4]</a></td><td>영업이익 7.18억 달러 (9,486억 원), 1년 새 -56%. 연구개발비 +69%</td></tr>
+<tr><td>2026-09-03</td><td>사이버캡 로보택시 운행 시작<a class="fnref" href="#fn-8">[8]</a></td><td>미국 오스틴</td></tr>
+<tr><td>2026-01-28</td><td>xAI 투자 발표<a class="fnref" href="#fn-17">[17]</a></td><td>20억 달러 (2.64조 원). 2025년 11월 주주 권고 투표는 부결</td></tr>
 </tbody>
 </table></div>
 <h3>6-2. Risk</h3>
@@ -181,67 +198,82 @@
 <tr><th>리스크</th><th>영향</th><th>숫자 근거</th></tr>
 </thead>
 <tbody>
-<tr><td>이익률 하락</td><td>큼</td><td>영업이익률 16.8% (2022년) → 4.6% (2025년) → 2.6% (2026년 3분기)[3]</td></tr>
-<tr><td>차량 판매 감소</td><td>큼</td><td>2025년 인도 -9%, 2026년 3분기 -2%[5][4]</td></tr>
-<tr><td>설비투자 증가</td><td>큼</td><td>3분기 설비투자 47.3억 달러 (6.25조 원), 1년 전 22.5억 달러 (2.97조 원). 3분기 잉여현금흐름 15.3억 달러 (2.02조 원), 1년 전 39.9억 달러[4][13]</td></tr>
-<tr><td>중국 경쟁</td><td>큼</td><td>BYD 순수전기차 225.5만 대 vs 테슬라 163.6만 대 (2025년)[16]. 회사는 에너지 이익률 하락을 예상 (2026년 1월)[22]</td></tr>
-<tr><td>규제 크레딧 감소</td><td>중간</td><td>3분기 1.13억 달러, 1년 새 -73%[4]</td></tr>
-<tr><td>머스크 회사들과의 거래</td><td>중간</td><td>xAI 투자 20억 달러 (2.64조 원)[17], 스페이스X 메가팩 미수금 5.88억 달러 (7,769억 원, 2026년 9월 말)[20], 합병 협상 종료[18]</td></tr>
-<tr><td>주가 변동</td><td>중간</td><td>1년 범위 고점이 저점의 약 1.7배[19]</td></tr>
+<tr><td>이익률 하락</td><td>큼</td><td>영업이익률 16.8% (2022년) → 4.6% (2025년) → 2.6% (2026년 3분기)<a class="fnref" href="#fn-3">[3]</a></td></tr>
+<tr><td>차량 판매 감소</td><td>큼</td><td>2025년 인도 -9%, 2026년 3분기 -2%<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>설비투자 증가</td><td>큼</td><td>3분기 설비투자 47.3억 달러 (6.25조 원), 1년 전 22.5억 달러 (2.97조 원). 3분기 잉여현금흐름 15.3억 달러 (2.02조 원), 1년 전 39.9억 달러<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-13">[13]</a></td></tr>
+<tr><td>중국 경쟁</td><td>큼</td><td>BYD 순수전기차 225.5만 대 vs 테슬라 163.6만 대 (2025년)<a class="fnref" href="#fn-16">[16]</a>. 회사는 에너지 이익률 하락을 예상 (2026년 1월)<a class="fnref" href="#fn-22">[22]</a></td></tr>
+<tr><td>규제 크레딧 감소</td><td>중간</td><td>3분기 1.13억 달러, 1년 새 -73%<a class="fnref" href="#fn-4">[4]</a></td></tr>
+<tr><td>머스크 회사들과의 거래</td><td>중간</td><td>xAI 투자 20억 달러 (2.64조 원)<a class="fnref" href="#fn-17">[17]</a>, 스페이스X 메가팩 미수금 5.88억 달러 (7,769억 원, 2026년 9월 말)<a class="fnref" href="#fn-20">[20]</a>, 합병 협상 종료<a class="fnref" href="#fn-18">[18]</a></td></tr>
+<tr><td>주가 변동</td><td>중간</td><td>1년 범위 고점이 저점의 약 1.7배<a class="fnref" href="#fn-19">[19]</a></td></tr>
 </tbody>
 </table></div>
-<h2>주석</h2>
+<section class="notes" id="notes"><h2>주석</h2>
 <ol>
-<li><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>), 1위안 = 198.6원(2026년 12월 11일, <a href="https://ko.tradingeconomics.com/krwcny:cur" rel="noopener" target="_blank">트레이딩이코노믹스</a>). 전 기간 같은 환율, 다른 카드와 같은 기준.</li>
-<li><strong>출처, 2025년 연차보고서(10-K):</strong> 2026년 1월 29일 SEC 제출. 손익계산서·사업별 매출·재무상태표·직원 수. <a href="https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 연도별·분기별 숫자:</strong> SEC 재무 데이터(XBRL). 매출·매출총이익·영업이익·순이익·영업현금흐름, 2021~2025년(10-K)과 2026년 1~3분기(10-Q, 2026년 4월 23일·7월 23일·10월 22일 제출). <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0001318605/us-gaap/Revenues.json" rel="noopener" target="_blank">매출</a>, <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0001318605/us-gaap/OperatingIncomeLoss.json" rel="noopener" target="_blank">영업이익</a></li>
-<li><strong>출처, 2026년 3분기 실적:</strong> 일렉트렉 2026년 10월 21일(<a href="https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/" rel="noopener" target="_blank">기사</a>), 드라이브테슬라캐나다(<a href="https://driveteslacanada.ca/news/tesla-q3-2026-earnings-results/" rel="noopener" target="_blank">기사</a>). 사업별 매출, 인도, 저장장치 설치, FSD 구독, 설비투자, 잉여현금흐름, 현금, 메가팩토리, 로보택시 주행거리.</li>
-<li><strong>출처, 2025년 인도·설치:</strong> 테슬라 보도자료, 2026년 1월 2일. 인도 1,636,129대, 저장장치 46.7GWh. <a href="https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments" rel="noopener" target="_blank">원문</a></li>
-<li><strong>규제 크레딧:</strong> 배출가스 규제를 맞추지 못한 다른 자동차 회사가 전기차 회사에서 사 가는 '배출 허용량'임. 원가가 거의 없어 대부분 이익이 됨.</li>
-<li><strong>FSD(Full Self-Driving, 감독형):</strong> 테슬라의 운전 보조 소프트웨어임. 운전자가 지켜봐야 하는 '감독형'으로 팔림. 2026년 9월 말 174만 건(일시불 구매자 포함, 무료 체험 제외)[4][27].</li>
-<li><strong>로보택시·사이버캡:</strong> 운전자 없이 달리는 테슬라 택시 서비스와 그 전용 차량임. 2026년 9월 3일 미국 오스틴에서 운행 시작[4].</li>
-<li><strong>메가팩:</strong> 전력망용 대형 배터리 저장장치임. 파워월은 가정용임.</li>
-<li><strong>매출총이익률:</strong> 매출에서 제품 원가를 빼고 남은 돈의 비율임.</li>
-<li><strong>영업이익·영업이익률:</strong> 매출총이익에서 연구개발비·판매관리비 같은 영업비용을 뺀 돈이 영업이익, 이를 매출로 나눈 값이 영업이익률임.</li>
-<li><strong>부채비율:</strong> 부채총계 ÷ 자본총계(비지배지분 포함). 2025년 말 부채 549.4억 달러(약 72.59조 원), 자본 828.1억 달러(약 109.40조 원)[2].</li>
-<li><strong>영업현금흐름·잉여현금흐름·설비투자:</strong> 영업현금흐름은 영업으로 실제 들어온 현금, 설비투자는 공장·장비에 쓴 돈, 잉여현금흐름은 그 차이임. 2025년 영업현금흐름 147.5억 달러(약 19.48조 원)[3], 잉여현금흐름 62.2억 달러(약 8.22조 원)[21].</li>
-<li><strong>BYD:</strong> 중국의 전기차·배터리 회사임. 매출에 전자부품·배터리 사업도 포함. 2026년 7~9월 매출 2,214.9억 위안, 지배주주 순이익 100.2억 위안(<a href="https://www.goodcarbadcar.net/byd-q3-2026-earnings-inventory-exports/" rel="noopener" target="_blank">굿카배드카, 2026년 11월 1일</a>). 분기 매출총이익률 18.0%와 순이익률 4.6%는 1~9월 공시에서 상반기를 뺀 기사 작성자 계산(<a href="https://beancount.io/blog/2026/11/08/byd-q3-2026-earnings-analysis" rel="noopener" target="_blank">beancount.io, 2026년 11월 8일</a>).</li>
-<li><strong>플루언스 에너지:</strong> 미국 전력망용 저장장치 회사임. 숫자는 이 채널의 <a href="fluence.html">플루언스 에너지 기업분석</a>과 같음. 출처: 플루언스 실적 발표문(SEC 8-K 첨부), 2026년 11월 23일. <a href="https://www.sec.gov/Archives/edgar/data/0001868941/000186894126000056/flncq4andfullfy26earningsp.htm" rel="noopener" target="_blank">원문</a></li>
-<li><strong>출처, 전기차 판매·점유율:</strong> 오토비스타24, 2026년 2월 11일(EV Volumes 집계). 테슬라는 세계 순수전기차의 11.9%. <a href="https://autovista24.autovistagroup.com/news/which-brand-sold-the-most-evs-in-2025/" rel="noopener" target="_blank">기사</a>. BYD 순수전기차 2,254,714대: 일렉트렉, 2026년 1월 2일. <a href="https://electrek.co/2026/01/02/byd-crushes-tesla-all-electric-sales-for-2025-secures-global-bev-crown/" rel="noopener" target="_blank">기사</a></li>
-<li><strong>xAI 투자:</strong> xAI는 머스크가 세운 인공지능 회사임. 테슬라는 2026년 1월 28일 주주 서한에서 20억 달러 투자를 밝혔음. 2025년 11월 주주 권고 투표는 기권이 반대로 세어져 부결. 출처: 테크크런치, 2026년 1월 28일. <a href="https://techcrunch.com/2026/01/28/tesla-invested-2b-in-elon-musks-xai" rel="noopener" target="_blank">기사</a></li>
-<li><strong>출처, 스페이스X 합병 협상 종료:</strong> 테슬라 8-K(2026년 12월 7일)를 인용한 기사. 양측 특별위원회가 협상, 가격 등 조건 합의 실패, 테슬라 특별위원회 해산. 당일 종가 368.12달러(약 48.6만 원). <a href="https://www.heygotrade.com/en/news/tesla-tsla-stock-news-december-8-2026/" rel="noopener" target="_blank">기사</a></li>
-<li><strong>출처, 주가:</strong> 2026년 12월 9일 종가와 1년 범위, 시가총액 1.38조 달러(약 1,823조 원). <a href="https://www.heygotrade.com/en/news/tesla-tsla-stock-news-december-10-2026/" rel="noopener" target="_blank">기사</a></li>
-<li><strong>출처, 설비투자 전망·스페이스X 미수금:</strong> 일렉트렉, 2026년 10월 22일. 3분기 보고서(10-Q) 기준. <a href="https://electrek.co/2026/10/22/tesla-cuts-2026-capex-guidance-q3-cash-flow/" rel="noopener" target="_blank">기사</a></li>
-<li><strong>출처, 2025년 연간 요약:</strong> 저스트오토(야후 파이낸스 게재), 2026년 1월 29일. 인도 -9%, 저장장치 설치 +49%, 잉여현금흐름 62.2억 달러. <a href="https://finance.yahoo.com/news/tesla-revenue-slips-2025-energy-163645200.html" rel="noopener" target="_blank">기사</a></li>
-<li><strong>출처, 에너지 사업:</strong> 에너지스토리지뉴스. 2026년 3분기 에너지 매출 29억 달러·매출총이익률 33.1%·관세 환급 5.26억 달러·고객 환불 3.39억 달러(약 4,479억 원)(2026년 10월 23일, <a href="https://www.energy-storage.news/tesla-q3-2026-energy-storage-revenues-fall-despite-second-highest-quarterly-deployments/" rel="noopener" target="_blank">기사</a>). 2026년 이익률 하락 전망(2025년 4분기 실적 발표, <a href="https://energy-storage.news/tesla-energy-storage-deployments-jumped-in-crucial-ai-transformation-year-company-expects-margin-compression-in-2026" rel="noopener" target="_blank">기사</a>).</li>
-<li><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통, 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금(총차입금, 리스부채 제외 − 현금·단기금융상품) ÷ EBITDA, 순현금 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, EBITDA가 마이너스면 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출의 1년 전 4분기 대비 증가율, 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 근거를 못 찾은 입력은 그 구간의 가운데 점수(20점 축 12, 10점 항목 6), 근거 등급 추정. 총점 = 6칸 합(120점) × 100/120, 반올림. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
-<li><strong>이 카드의 축별 숫자(2025년):</strong> 성장성 8점: 매출 814.6억 달러(약 107.63조 원, 2022년) → 948.3억 달러(약 125.29조 원), 연평균 +5.2%[3]. 수익성 8점: 영업이익 43.6억 달러(약 5.75조 원) ÷ 매출 = 4.6%[2]. 재무 안정성 20점: 2025년 말 차입금 83.8억 달러(약 11.07조 원, 금융리스 포함) &lt; 현금·단기투자 440.6억 달러(약 58.21조 원), 리스를 넣어도 순현금 356.8억 달러(약 47.14조 원)[2], 영업현금흐름 +147.5억 달러(약 19.48조 원), 감점 없음[3]. 경쟁력 8점: 세계 순수전기차 점유율 11.9% 4점[16] + 매출총이익률 18.0% 4점(매출총이익 170.9억 달러(약 22.58조 원) ÷ 매출)[2]. 리스크 12점: 영업적자 0번 10점(영업이익 2021년 65.2억, 2022년 136.6억, 2023년 88.9억, 2024년 70.8억, 2025년 43.6억 달러[3]) + 쏠림 정도 2점: 최대 사업 자동차 73.3%(695.3억 달러(약 91.86조 원) ÷ 매출[2]) 적용, 최대 고객 비중은 미확인(가운데 점수 6이지만 둘 중 높은 비중인 자동차 73.3%의 2점 적용). 성장 속도 12점: 최근 4분기(2025년 10월~2026년 9월) 매출 1,035.7억 달러(약 136.84조 원), 1년 전 4분기 956.3억 달러(약 126.35조 원), +8.3%[3]. 10~12월 매출은 연간 매출에서 1~9월 매출을 뺀 값. 2026-12-22 채점 기준 변경 반영(제조·장비·에너지 묶음): 수익성 8→4(영업이익률 4.6%, 제조·장비·에너지 묶음 구간); 쏠림은 최대 고객 비중만 봄: 개인 소비자 대상(추정) → 10점(리스크 12→20), 제품·사업 비중은 점수에서 뺌. 합계 72점(120점 만점) × 100/120 → 60점.</li>
-<li><strong>출처, 연도별 인도:</strong> 2013~2024년은 와이차트 집계(테슬라 분기 발표 합산, <a href="https://ycharts.com/indicators/tesla_inc_tsla_total_deliveries" rel="noopener" target="_blank">자료</a>). 2025년 1~3분기 336,681·384,122·497,099대는 테슬라 2025년 3분기 주주 서한(SEC 8-K, 2025년 10월 22일, <a href="https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/exhibit991.htm" rel="noopener" target="_blank">원문</a>).</li>
-<li><strong>출처, 2026년 1·2분기 인도:</strong> 일렉트렉, 2026년 7월 2일. 1분기 358,023대, 2분기 480,126대 (<a href="https://electrek.co/2026/07/02/tesla-q2-2026-deliveries-480126/" rel="noopener" target="_blank">기사</a>). 3분기 486,532대[4].</li>
-<li><strong>출처, FSD 추이:</strong> 테슬라 2026년 3분기 주주 서한을 인용한 일렉트렉, 2026년 10월 21일. 분기 말 104만(2025년 3분기) → 110만 → 128만 → 148만 → 174만 건(2026년 3분기). 일시불 구매자와 월 구독자 합산, 무료 체험 제외. 2026년 2월 14일 일시불 판매 중단, 미국 월 99달러 (<a href="https://electrek.co/2026/10/21/tesla-fsd-subscriptions-1-74-million-musk-pay-package/" rel="noopener" target="_blank">기사</a>).</li>
-<li><strong>누적 인도 계산법:</strong> 2013년~2026년 9월 연도·분기별 인도[25][26][5][4]를 더한 작성자 계산. 2012년 인도와 로드스터 제외. 폐차된 차량도 포함이라 지금 도로 위 차량 수와 다름. 2026년 3월 말 누적 9,239,047대로, 클린테크니카 집계 9,240,944대와 차이 0.1% 미만 (<a href="https://cleantechnica.com/2026/04/07/teslas-cumulative-vehicle-sales-surpass-9-million-and-it-becomes-1-bev-seller-again/" rel="noopener" target="_blank">기사</a>).</li>
+<li id="fn-1"><strong>환율:</strong> 1달러 = 1,321.2원(2026년 12월 10일 서울 외환시장 마감, 연합뉴스 <a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413" rel="noopener" target="_blank">보도</a>), 1위안 = 198.6원(2026년 12월 11일, <a href="https://ko.tradingeconomics.com/krwcny:cur" rel="noopener" target="_blank">트레이딩이코노믹스</a>). 전 기간 같은 환율, 다른 카드와 같은 기준.</li>
+<li id="fn-2"><strong>출처, 2025년 연차보고서(10-K):</strong> 2026년 1월 29일 SEC 제출. 손익계산서·사업별 매출·재무상태표·직원 수. <a href="https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-3"><strong>출처, 연도별·분기별 숫자:</strong> SEC 재무 데이터(XBRL). 매출·매출총이익·영업이익·순이익·영업현금흐름, 2021~2025년(10-K)과 2026년 1~3분기(10-Q, 2026년 4월 23일·7월 23일·10월 22일 제출). <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0001318605/us-gaap/Revenues.json" rel="noopener" target="_blank">매출</a>, <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0001318605/us-gaap/OperatingIncomeLoss.json" rel="noopener" target="_blank">영업이익</a></li>
+<li id="fn-4"><strong>출처, 2026년 3분기 실적:</strong> 일렉트렉 2026년 10월 21일(<a href="https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/" rel="noopener" target="_blank">기사</a>), 드라이브테슬라캐나다(<a href="https://driveteslacanada.ca/news/tesla-q3-2026-earnings-results/" rel="noopener" target="_blank">기사</a>). 사업별 매출, 인도, 저장장치 설치, FSD 구독, 설비투자, 잉여현금흐름, 현금, 메가팩토리, 로보택시 주행거리.</li>
+<li id="fn-5"><strong>출처, 2025년 인도·설치:</strong> 테슬라 보도자료, 2026년 1월 2일. 인도 1,636,129대, 저장장치 46.7GWh. <a href="https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-6"><strong>규제 크레딧:</strong> 배출가스 규제를 맞추지 못한 다른 자동차 회사가 전기차 회사에서 사 가는 '배출 허용량'임. 원가가 거의 없어 대부분 이익이 됨.</li>
+<li id="fn-7"><strong>FSD(Full Self-Driving, 감독형):</strong> 테슬라의 운전 보조 소프트웨어임. 운전자가 지켜봐야 하는 '감독형'으로 팔림. 2026년 9월 말 174만 건(일시불 구매자 포함, 무료 체험 제외)<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-27">[27]</a>.</li>
+<li id="fn-8"><strong>로보택시·사이버캡:</strong> 운전자 없이 달리는 테슬라 택시 서비스와 그 전용 차량임. 2026년 9월 3일 미국 오스틴에서 운행 시작<a class="fnref" href="#fn-4">[4]</a>.</li>
+<li id="fn-9"><strong>메가팩:</strong> 전력망용 대형 배터리 저장장치임. 파워월은 가정용임.</li>
+<li id="fn-10"><strong>매출총이익률:</strong> 매출에서 제품 원가를 빼고 남은 돈의 비율임.</li>
+<li id="fn-11"><strong>영업이익·영업이익률:</strong> 매출총이익에서 연구개발비·판매관리비 같은 영업비용을 뺀 돈이 영업이익, 이를 매출로 나눈 값이 영업이익률임.</li>
+<li id="fn-12"><strong>부채비율:</strong> 부채총계 ÷ 자본총계(비지배지분 포함). 2025년 말 부채 549.4억 달러(약 72.59조 원), 자본 828.1억 달러(약 109.40조 원)<a class="fnref" href="#fn-2">[2]</a>.</li>
+<li id="fn-13"><strong>영업현금흐름·잉여현금흐름·설비투자:</strong> 영업현금흐름은 영업으로 실제 들어온 현금, 설비투자는 공장·장비에 쓴 돈, 잉여현금흐름은 그 차이임. 2025년 영업현금흐름 147.5억 달러(약 19.48조 원)<a class="fnref" href="#fn-3">[3]</a>, 잉여현금흐름 62.2억 달러(약 8.22조 원)<a class="fnref" href="#fn-21">[21]</a>.</li>
+<li id="fn-14"><strong>BYD:</strong> 중국의 전기차·배터리 회사임. 매출에 전자부품·배터리 사업도 포함. 2026년 7~9월 매출 2,214.9억 위안, 지배주주 순이익 100.2억 위안(<a href="https://www.goodcarbadcar.net/byd-q3-2026-earnings-inventory-exports/" rel="noopener" target="_blank">굿카배드카, 2026년 11월 1일</a>). 분기 매출총이익률 18.0%와 순이익률 4.6%는 1~9월 공시에서 상반기를 뺀 기사 작성자 계산(<a href="https://beancount.io/blog/2026/11/08/byd-q3-2026-earnings-analysis" rel="noopener" target="_blank">beancount.io, 2026년 11월 8일</a>).</li>
+<li id="fn-15"><strong>플루언스 에너지:</strong> 미국 전력망용 저장장치 회사임. 숫자는 이 채널의 <a href="fluence.html">플루언스 에너지 기업분석</a>과 같음. 출처: 플루언스 실적 발표문(SEC 8-K 첨부), 2026년 11월 23일. <a href="https://www.sec.gov/Archives/edgar/data/0001868941/000186894126000056/flncq4andfullfy26earningsp.htm" rel="noopener" target="_blank">원문</a></li>
+<li id="fn-16"><strong>출처, 전기차 판매·점유율:</strong> 오토비스타24, 2026년 2월 11일(EV Volumes 집계). 테슬라는 세계 순수전기차의 11.9%. <a href="https://autovista24.autovistagroup.com/news/which-brand-sold-the-most-evs-in-2025/" rel="noopener" target="_blank">기사</a>. BYD 순수전기차 2,254,714대: 일렉트렉, 2026년 1월 2일. <a href="https://electrek.co/2026/01/02/byd-crushes-tesla-all-electric-sales-for-2025-secures-global-bev-crown/" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-17"><strong>xAI 투자:</strong> xAI는 머스크가 세운 인공지능 회사임. 테슬라는 2026년 1월 28일 주주 서한에서 20억 달러 투자를 밝혔음. 2025년 11월 주주 권고 투표는 기권이 반대로 세어져 부결. 출처: 테크크런치, 2026년 1월 28일. <a href="https://techcrunch.com/2026/01/28/tesla-invested-2b-in-elon-musks-xai" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-18"><strong>출처, 스페이스X 합병 협상 종료:</strong> 테슬라 8-K(2026년 12월 7일)를 인용한 기사. 양측 특별위원회가 협상, 가격 등 조건 합의 실패, 테슬라 특별위원회 해산. 당일 종가 368.12달러(약 48.6만 원). <a href="https://www.heygotrade.com/en/news/tesla-tsla-stock-news-december-8-2026/" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-19"><strong>출처, 주가:</strong> 2026년 12월 9일 종가와 1년 범위, 시가총액 1.38조 달러(약 1,823조 원). <a href="https://www.heygotrade.com/en/news/tesla-tsla-stock-news-december-10-2026/" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-20"><strong>출처, 설비투자 전망·스페이스X 미수금:</strong> 일렉트렉, 2026년 10월 22일. 3분기 보고서(10-Q) 기준. <a href="https://electrek.co/2026/10/22/tesla-cuts-2026-capex-guidance-q3-cash-flow/" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-21"><strong>출처, 2025년 연간 요약:</strong> 저스트오토(야후 파이낸스 게재), 2026년 1월 29일. 인도 -9%, 저장장치 설치 +49%, 잉여현금흐름 62.2억 달러. <a href="https://finance.yahoo.com/news/tesla-revenue-slips-2025-energy-163645200.html" rel="noopener" target="_blank">기사</a></li>
+<li id="fn-22"><strong>출처, 에너지 사업:</strong> 에너지스토리지뉴스. 2026년 3분기 에너지 매출 29억 달러·매출총이익률 33.1%·관세 환급 5.26억 달러·고객 환불 3.39억 달러(약 4,479억 원)(2026년 10월 23일, <a href="https://www.energy-storage.news/tesla-q3-2026-energy-storage-revenues-fall-despite-second-highest-quarterly-deployments/" rel="noopener" target="_blank">기사</a>). 2026년 이익률 하락 전망(2025년 4분기 실적 발표, <a href="https://energy-storage.news/tesla-energy-storage-deployments-jumped-in-crucial-ai-transformation-year-company-expects-margin-compression-in-2026" rel="noopener" target="_blank">기사</a>).</li>
+<li id="fn-23"><strong>능력치 점수 기준(개인의견):</strong> 모든 카드 공통, 최근 마감 회계연도 기준. 성장성: 3년 매출 연평균 증가율 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 감소 4. 수익성: 영업이익률 30% 이상 20, 20~30% 16, 10~20% 12, 0~10% 8, 적자 4. 재무 안정성: 순차입금(총차입금, 리스부채 제외 − 현금·단기금융상품) ÷ EBITDA, 순현금 20, 1배 미만 16, 1~2배 12, 2~3배 8, 3배 이상 4, EBITDA가 마이너스면 4, 영업현금흐름이 마이너스면 4점 빼기(최저 4). 경쟁력(10+10): 주력 사업 점유율 40% 이상 10, 25~40% 8, 15~25% 6, 5~15% 4, 5% 미만 2 + 매출총이익률 50% 이상 10, 40~50% 8, 30~40% 6, 15~30% 4, 15% 미만 2. 리스크(10+10, 높을수록 안전): 최근 5년 중 영업적자 연도 0번 10, 1번 8, 2번 6, 3번 4, 4번 이상 2 + 쏠림 정도(최대 고객 비중과 최대 제품·사업 비중 중 높은 쪽) 20% 미만 10, 20~35% 8, 35~50% 6, 50~70% 4, 70% 이상 2. 성장 속도: 최근 4분기 매출의 1년 전 4분기 대비 증가율, 30% 이상 20, 15~30% 16, 5~15% 12, 0~5% 8, 감소 4. 근거를 못 찾은 입력은 그 구간의 가운데 점수(20점 축 12, 10점 항목 6), 근거 등급 추정. 총점 = 6칸 합(120점) × 100/120, 반올림. 6-2의 글로 된 리스크는 점수 미반영. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
+<li id="fn-24"><strong>이 카드의 축별 숫자(2025년):</strong> 성장성 8점: 매출 814.6억 달러(약 107.63조 원, 2022년) → 948.3억 달러(약 125.29조 원), 연평균 +5.2%<a class="fnref" href="#fn-3">[3]</a>. 수익성 8점: 영업이익 43.6억 달러(약 5.75조 원) ÷ 매출 = 4.6%<a class="fnref" href="#fn-2">[2]</a>. 재무 안정성 20점: 2025년 말 차입금 83.8억 달러(약 11.07조 원, 금융리스 포함) &lt; 현금·단기투자 440.6억 달러(약 58.21조 원), 리스를 넣어도 순현금 356.8억 달러(약 47.14조 원)<a class="fnref" href="#fn-2">[2]</a>, 영업현금흐름 +147.5억 달러(약 19.48조 원), 감점 없음<a class="fnref" href="#fn-3">[3]</a>. 경쟁력 8점: 세계 순수전기차 점유율 11.9% 4점<a class="fnref" href="#fn-16">[16]</a> + 매출총이익률 18.0% 4점(매출총이익 170.9억 달러(약 22.58조 원) ÷ 매출)<a class="fnref" href="#fn-2">[2]</a>. 리스크 12점: 영업적자 0번 10점(영업이익 2021년 65.2억, 2022년 136.6억, 2023년 88.9억, 2024년 70.8억, 2025년 43.6억 달러<a class="fnref" href="#fn-3">[3]</a>) + 쏠림 정도 2점: 최대 사업 자동차 73.3%(695.3억 달러(약 91.86조 원) ÷ 매출<a class="fnref" href="#fn-2">[2]</a>) 적용, 최대 고객 비중은 미확인(가운데 점수 6이지만 둘 중 높은 비중인 자동차 73.3%의 2점 적용). 성장 속도 12점: 최근 4분기(2025년 10월~2026년 9월) 매출 1,035.7억 달러(약 136.84조 원), 1년 전 4분기 956.3억 달러(약 126.35조 원), +8.3%<a class="fnref" href="#fn-3">[3]</a>. 10~12월 매출은 연간 매출에서 1~9월 매출을 뺀 값. 2026-12-22 채점 기준 변경 반영(제조·장비·에너지 묶음): 수익성 8→4(영업이익률 4.6%, 제조·장비·에너지 묶음 구간); 쏠림은 최대 고객 비중만 봄: 개인 소비자 대상(추정) → 10점(리스크 12→20), 제품·사업 비중은 점수에서 뺌. 합계 72점(120점 만점) × 100/120 → 60점.</li>
+<li id="fn-25"><strong>출처, 연도별 인도:</strong> 2013~2024년은 와이차트 집계(테슬라 분기 발표 합산, <a href="https://ycharts.com/indicators/tesla_inc_tsla_total_deliveries" rel="noopener" target="_blank">자료</a>). 2025년 1~3분기 336,681·384,122·497,099대는 테슬라 2025년 3분기 주주 서한(SEC 8-K, 2025년 10월 22일, <a href="https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/exhibit991.htm" rel="noopener" target="_blank">원문</a>).</li>
+<li id="fn-26"><strong>출처, 2026년 1·2분기 인도:</strong> 일렉트렉, 2026년 7월 2일. 1분기 358,023대, 2분기 480,126대 (<a href="https://electrek.co/2026/07/02/tesla-q2-2026-deliveries-480126/" rel="noopener" target="_blank">기사</a>). 3분기 486,532대<a class="fnref" href="#fn-4">[4]</a>.</li>
+<li id="fn-27"><strong>출처, FSD 추이:</strong> 테슬라 2026년 3분기 주주 서한을 인용한 일렉트렉, 2026년 10월 21일. 분기 말 104만(2025년 3분기) → 110만 → 128만 → 148만 → 174만 건(2026년 3분기). 일시불 구매자와 월 구독자 합산, 무료 체험 제외. 2026년 2월 14일 일시불 판매 중단, 미국 월 99달러 (<a href="https://electrek.co/2026/10/21/tesla-fsd-subscriptions-1-74-million-musk-pay-package/" rel="noopener" target="_blank">기사</a>).</li>
+<li id="fn-28"><strong>누적 인도 계산법:</strong> 2013년~2026년 9월 연도·분기별 인도<a class="fnref" href="#fn-25">[25]</a><a class="fnref" href="#fn-26">[26]</a><a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-4">[4]</a>를 더한 작성자 계산. 2012년 인도와 로드스터 제외. 폐차된 차량도 포함이라 지금 도로 위 차량 수와 다름. 2026년 3월 말 누적 9,239,047대로, 클린테크니카 집계 9,240,944대와 차이 0.1% 미만 (<a href="https://cleantechnica.com/2026/04/07/teslas-cumulative-vehicle-sales-surpass-9-million-and-it-becomes-1-bev-seller-again/" rel="noopener" target="_blank">기사</a>).</li>
 </ol>
-<h2>찾지 못한 근거</h2>
+</section><h2>찾지 못한 근거</h2>
 <ul>
 <li><strong>최대 고객 비중:</strong> 10-K 원문에서 확인 못 함. 못 찾으면 가운데 점수 6이지만, 쏠림은 둘 중 높은 비중을 쓰므로 자동차 73.3%의 2점 적용, 점수 영향 없음</li>
-<li><strong>2026년 3분기 사업별 숫자:</strong> 사업별 매출·에너지 이익률·설비투자·잉여현금흐름은 기사 숫자[4][22], 10-Q 원문 표 미확인</li>
-<li><strong>경쟁력 점수의 점유율:</strong> EV Volumes 집계 기사[16], 테슬라 공시 없음. 2026년 점유율 없음</li>
-<li><strong>BYD 분기 매출총이익률·순이익률:</strong> BYD는 1~9월 누적만 공시, 기사 작성자 계산[14]</li>
-<li><strong>BYD 자동차 부문만의 숫자:</strong> 회사 전체 숫자로 비교[14]</li>
+<li><strong>2026년 3분기 사업별 숫자:</strong> 사업별 매출·에너지 이익률·설비투자·잉여현금흐름은 기사 숫자<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-22">[22]</a>, 10-Q 원문 표 미확인</li>
+<li><strong>경쟁력 점수의 점유율:</strong> EV Volumes 집계 기사<a class="fnref" href="#fn-16">[16]</a>, 테슬라 공시 없음. 2026년 점유율 없음</li>
+<li><strong>BYD 분기 매출총이익률·순이익률:</strong> BYD는 1~9월 누적만 공시, 기사 작성자 계산<a class="fnref" href="#fn-14">[14]</a></li>
+<li><strong>BYD 자동차 부문만의 숫자:</strong> 회사 전체 숫자로 비교<a class="fnref" href="#fn-14">[14]</a></li>
 <li><strong>서비스·기타 비교 회사:</strong> 중고차·충전·보험이 섞여 맞는 단일 회사 없음</li>
-<li><strong>12월 10~11일 주가:</strong> 찾지 못함, 12월 9일 종가[19]</li>
-<li><strong>xAI 투자 이후:</strong> 투자 지분이 스페이스X 지분으로 바뀌었는지 공식 자료 미확인[17]</li>
-<li><strong>연도별·누적 인도</strong><strong>:</strong> 2013~2024년 연도별 인도는 집계 사이트 숫자[25], 테슬라 원문 미확인. 누적 인도는 작성자 계산[28]</li>
+<li><strong>12월 10~11일 주가:</strong> 찾지 못함, 12월 9일 종가<a class="fnref" href="#fn-19">[19]</a></li>
+<li><strong>xAI 투자 이후:</strong> 투자 지분이 스페이스X 지분으로 바뀌었는지 공식 자료 미확인<a class="fnref" href="#fn-17">[17]</a></li>
+<li><strong>연도별·누적 인도</strong><strong>:</strong> 2013~2024년 연도별 인도는 집계 사이트 숫자<a class="fnref" href="#fn-25">[25]</a>, 테슬라 원문 미확인. 누적 인도는 작성자 계산<a class="fnref" href="#fn-28">[28]</a></li>
 <li><strong>FSD 매출:</strong> 회사가 따로 공개하지 않음. 지역·요금제가 달라 구독 건수 × 요금으로 계산하지 않음</li>
-<li><strong>지금 운행 중인 테슬라 수:</strong> 공개 자료 없음. 누적 인도로 대신함[28]</li>
+<li><strong>지금 운행 중인 테슬라 수:</strong> 공개 자료 없음. 누적 인도로 대신함<a class="fnref" href="#fn-28">[28]</a></li>
 <li><strong>2026년 연간 실적:</strong> 2027년 1월 발표 예정</li>
 </ul>
 
 </article>
+<aside class="fnbox" aria-label="주석"><div class="fnin"></div></aside>
 </main>
 <footer class="site"><div class="wrap">
  <p class="notice"><strong>투자 권유 아님</strong> · 점수는 <a href="../criteria.html">정해 둔 기준</a>에 따른 개인 의견이고, 숫자는 틀리거나 지난 것일 수 있음. 투자 판단과 책임은 본인에게 있음.</p>
  <p class="small">갱신 2026년 12월 23일</p>
 </div></footer>
+<script id="cardnotes-js">
+(function(){
+var sec=document.getElementById('notes'),box=document.querySelector('.fnbox'),main=document.querySelector('main.card');if(!sec||!box||!main)return;
+var ph=document.createComment('notes'),inn=box.querySelector('.fnin'),mq=window.matchMedia('(min-width:1200px)');
+sec.parentNode.insertBefore(ph,sec);
+function place(){if(mq.matches){if(sec.parentNode!==inn){inn.appendChild(sec);main.classList.add('fnwide');}}else{if(sec.parentNode!==ph.parentNode){ph.parentNode.insertBefore(sec,ph.nextSibling);main.classList.remove('fnwide');}}}
+place();if(mq.addEventListener)mq.addEventListener('change',place);else mq.addListener(place);
+var t;document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.fnref');if(!a)return;var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;
+ ev.preventDefault();[].forEach.call(sec.querySelectorAll('li.hl'),function(x){x.classList.remove('hl');});li.classList.add('hl');
+ if(mq.matches){inn.scrollTo({top:li.offsetTop-inn.offsetTop-8,behavior:'smooth'});}else{li.scrollIntoView({behavior:'smooth',block:'center'});}
+ clearTimeout(t);t=setTimeout(function(){li.classList.remove('hl');},2400);});
+})();
+</script>
+<!--cardnotes-->
 </body>
 </html>

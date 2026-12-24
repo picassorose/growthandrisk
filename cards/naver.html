@@ -8,6 +8,23 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css?v=56c5eea8">
+<style id="cardnotes-css">
+.doc .fnref{color:inherit;text-decoration:none;font-variant-numeric:tabular-nums}
+.doc .fnref:hover{color:var(--acc);text-decoration:underline}
+.notes li.hl{background:var(--cell);box-shadow:inset 3px 0 0 var(--acc);transition:background .3s}
+.fnbox{display:none}
+@media(min-width:1200px){
+ main.card.fnwide{max-width:1240px;display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:40px;align-items:stretch}
+ main.card.fnwide>*{grid-column:1}
+ main.card.fnwide>.fnbox{display:block;grid-column:2;grid-row:1/span 20}
+ .fnbox .fnin{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px;margin-top:24px;font-size:13px;line-height:1.55}
+ .fnbox h2{font-size:15px;margin:0 0 6px;padding:0;border:0;font-weight:800}
+ .fnbox p{font-size:12px;color:var(--mut);margin:0 0 6px}
+ .fnbox ol,.fnbox ul{margin:0;padding-left:18px}
+ .fnbox li{margin:0 0 8px;padding:2px 4px;border-radius:4px;overflow-wrap:anywhere}
+ .fnbox a{color:var(--acc)}
+}
+</style>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -19,12 +36,12 @@
 <article class="doc">
 <h1>네이버 기업분석</h1>
 <p>업데이트: 2026-12-13</p>
-<p>국내 1위 검색 포털임. 검색 광고와 쇼핑으로 대부분을 벌고, 결제(네이버페이)·웹툰·클라우드도 함. 2025년 매출이 12조 350억 원으로 1년 새 12.1% 늘었지만, 2026년 7~9월 영업이익은 AI 투자 비용이 커져 1년 새 20.9% 줄었음[3][5].</p>
+<p>국내 1위 검색 포털임. 검색 광고와 쇼핑으로 대부분을 벌고, 결제(네이버페이)·웹툰·클라우드도 함. 2025년 매출이 12조 350억 원으로 1년 새 12.1% 늘었지만, 2026년 7~9월 영업이익은 AI 투자 비용이 커져 1년 새 20.9% 줄었음<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-5">[5]</a>.</p>
 <ul>
 <li><strong>분류:</strong> 국내 · 코스피 035420</li>
 <li><strong>결산 기간:</strong> 1월~12월</li>
-<li><strong>금액:</strong> 원 · 쿠팡 달러 금액은 1달러 = 1,321.2원 (12월 10일 기준)[1]</li>
-<li><strong>숫자 기준:</strong> 연결 감사보고서·회사 IR 자료[2][4] · 최근 2026년 7~9월, 다음 2027년 2월 초</li>
+<li><strong>금액:</strong> 원 · 쿠팡 달러 금액은 1달러 = 1,321.2원 (12월 10일 기준)<a class="fnref" href="#fn-1">[1]</a></li>
+<li><strong>숫자 기준:</strong> 연결 감사보고서·회사 IR 자료<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-4">[4]</a> · 최근 2026년 7~9월, 다음 2027년 2월 초</li>
 <li><strong>읽는 법:</strong> [숫자] = 주석 번호</li>
 </ul>
 <h2>이번에 달라진 점</h2>
@@ -32,31 +49,31 @@
 <li>채점 기준 변경(2026-12-22): 75점 → 77점. 쏠림을 최대 고객 비중만으로 봄(큰 단일 고객 없음 → 10점)</li>
 </ul>
 <h2>1. 네이버는,</h2>
-<p>우리나라 사람이 가장 많이 쓰는 검색 포털임. 검색창 옆 광고, 스마트스토어 쇼핑 수수료, 네이버페이 결제 수수료, 웹툰, 기업용 클라우드로 돈을 벌어들임[3].</p>
+<p>우리나라 사람이 가장 많이 쓰는 검색 포털임. 검색창 옆 광고, 스마트스토어 쇼핑 수수료, 네이버페이 결제 수수료, 웹툰, 기업용 클라우드로 돈을 벌어들임<a class="fnref" href="#fn-3">[3]</a>.</p>
 <div class="tbl"><table>
 <thead><tr><th>2025년</th><th>숫자</th></tr></thead>
 <tbody>
-<tr><td>매출</td><td>12조 350억 원[2]</td></tr>
-<tr><td>영업이익[15]</td><td>2조 2,081억 원[2]</td></tr>
-<tr><td>순이익</td><td>1조 8,187억 원[2]</td></tr>
-<tr><td>국내 검색 점유율</td><td>64.28% (2026년 1~6월)[8]</td></tr>
-<tr><td>시가총액</td><td>약 25.2조 원 (2026년 12월 11일)[25]</td></tr>
+<tr><td>매출</td><td>12조 350억 원<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>영업이익<a class="fnref" href="#fn-15">[15]</a></td><td>2조 2,081억 원<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>순이익</td><td>1조 8,187억 원<a class="fnref" href="#fn-2">[2]</a></td></tr>
+<tr><td>국내 검색 점유율</td><td>64.28% (2026년 1~6월)<a class="fnref" href="#fn-8">[8]</a></td></tr>
+<tr><td>시가총액</td><td>약 25.2조 원 (2026년 12월 11일)<a class="fnref" href="#fn-25">[25]</a></td></tr>
 </tbody>
 </table></div>
 <h2>2. 어떻게 돈을 벌까</h2>
-<p>2025년 매출의 35%가 검색 광고, 31%가 쇼핑임. 쇼핑이 1년 새 26% 늘어 검색을 거의 따라잡았음[3].</p>
+<p>2025년 매출의 35%가 검색 광고, 31%가 쇼핑임. 쇼핑이 1년 새 26% 늘어 검색을 거의 따라잡았음<a class="fnref" href="#fn-3">[3]</a>.</p>
 <div class="tbl"><table>
 <thead><tr><th>사업</th><th>무엇을 파나</th><th>2025년 매출</th><th>비중</th><th>1년 새</th></tr></thead>
 <tbody>
-<tr><td>서치플랫폼[9]</td><td>검색·카페·블로그에 붙는 광고</td><td>4조 1,689억 원</td><td>34.6%</td><td>+5.6%</td></tr>
-<tr><td>커머스[10]</td><td>스마트스토어 수수료, 쇼핑 광고, 멤버십, 리셀 앱 크림</td><td>3조 6,884억 원</td><td>30.6%</td><td>+26.2%</td></tr>
-<tr><td>콘텐츠[12]</td><td>웹툰, 스노우 등</td><td>1조 8,992억 원</td><td>15.8%</td><td>+5.7%</td></tr>
-<tr><td>핀테크[11]</td><td>네이버페이 결제 수수료</td><td>1조 6,907억 원</td><td>14.0%</td><td>+12.1%</td></tr>
-<tr><td>엔터프라이즈[13]</td><td>기업용 클라우드·업무 앱</td><td>5,878억 원</td><td>4.9%</td><td>+4.3%</td></tr>
+<tr><td>서치플랫폼<a class="fnref" href="#fn-9">[9]</a></td><td>검색·카페·블로그에 붙는 광고</td><td>4조 1,689억 원</td><td>34.6%</td><td>+5.6%</td></tr>
+<tr><td>커머스<a class="fnref" href="#fn-10">[10]</a></td><td>스마트스토어 수수료, 쇼핑 광고, 멤버십, 리셀 앱 크림</td><td>3조 6,884억 원</td><td>30.6%</td><td>+26.2%</td></tr>
+<tr><td>콘텐츠<a class="fnref" href="#fn-12">[12]</a></td><td>웹툰, 스노우 등</td><td>1조 8,992억 원</td><td>15.8%</td><td>+5.7%</td></tr>
+<tr><td>핀테크<a class="fnref" href="#fn-11">[11]</a></td><td>네이버페이 결제 수수료</td><td>1조 6,907억 원</td><td>14.0%</td><td>+12.1%</td></tr>
+<tr><td>엔터프라이즈<a class="fnref" href="#fn-13">[13]</a></td><td>기업용 클라우드·업무 앱</td><td>5,878억 원</td><td>4.9%</td><td>+4.3%</td></tr>
 <tr><td>회사 전체</td><td></td><td>12조 350억 원</td><td>100%</td><td>+12.1%</td></tr>
 </tbody>
 </table></div>
-<p>2026년부터 사업 구분을 3개로 바꿨음[14]. 2026년 7~9월 기준임[5].</p>
+<p>2026년부터 사업 구분을 3개로 바꿨음<a class="fnref" href="#fn-14">[14]</a>. 2026년 7~9월 기준임<a class="fnref" href="#fn-5">[5]</a>.</p>
 <div class="tbl"><table>
 <thead><tr><th>새 사업 구분</th><th>2026년 7~9월 매출</th><th>1년 새</th><th>안에 든 것</th></tr></thead>
 <tbody>
@@ -78,9 +95,9 @@
 <tr><td>성장 속도</td><td>12</td><td>공시</td></tr>
 </tbody>
 </table></div>
-<p>2026년 1~9월 매출 10조 1,023억 원, 1년 전보다 +14.3%. 영업이익 1조 5,134억 원, -5.3% · 점수 미반영 (연간 미마감)[4]</p>
-<figure class="chart"><svg viewBox="0 0 760 430" role="img" aria-label="매출은 4년 새 약 1.8배, 영업이익률은 15~19%를 오갔음" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">매출은 4년 새 약 1.8배, 영업이익률은 15~19%를 오갔음</text><text data-claude-text-id="sub" x="40" y="50" fill="var(--cds-text-secondary)">회계연도: 1월~12월 · 연결 · 2021년(*)은 2022년 증가율로 역산</text><text data-claude-text-id="p1" x="40" y="84" font-size="13" fill="var(--cds-text-primary)">매출 (조 원)</text><line x1="80" x2="740" y1="220" y2="220" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="revenue"><g><rect x="114" y="156.5690070627337" width="64" height="63.4309929372663" fill="var(--cds-chart-muted)"><title>2021년 매출 6.82조 원</title></rect><text x="146" y="150.5690070627337" text-anchor="middle" fill="var(--cds-text-primary)">6.8</text><text x="146" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2021*</text></g><g><rect x="246" y="143.50218529289572" width="64" height="76.49781470710428" fill="var(--cds-chart-muted)"><title>2022년 매출 8.22조 원</title></rect><text x="278" y="137.50218529289572" text-anchor="middle" fill="var(--cds-text-primary)">8.2</text><text x="278" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="130.00355629414207" width="64" height="89.99644370585791" fill="var(--cds-chart-muted)"><title>2023년 매출 9.67조 원</title></rect><text x="410" y="124.00355629414207" text-anchor="middle" fill="var(--cds-text-primary)">9.7</text><text x="410" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="120.07292064810969" width="64" height="99.92707935189031" fill="var(--cds-chart-muted)"><title>2024년 매출 10.74조 원</title></rect><text x="542" y="114.07292064810969" text-anchor="middle" fill="var(--cds-text-primary)">10.7</text><text x="542" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="108" width="64" height="112" fill="var(--cds-chart-categorical-1)"><title>2025년 매출 12.04조 원</title></rect><text x="674" y="102" text-anchor="middle" fill="var(--cds-text-primary)">12.0</text><text x="674" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g><text data-claude-text-id="p2" x="40" y="262" font-size="13" fill="var(--cds-text-primary)">영업이익률 (%)</text><line x1="80" x2="740" y1="392" y2="392" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="op-margin"><g><rect x="114" y="294.7288732394366" width="64" height="97.27112676056339" fill="var(--cds-chart-muted)"><title>2021년 영업이익 1.33조 원, 영업이익률 19.5%</title></rect><text x="146" y="288.7288732394366" text-anchor="middle" fill="var(--cds-text-primary)">19.5%</text><text x="146" y="410" text-anchor="middle" fill="var(--cds-text-secondary)">2021*</text></g><g><rect x="246" y="312.6396515857472" width="64" height="79.36034841425285" fill="var(--cds-chart-muted)"><title>2022년 영업이익 1.30조 원, 영업이익률 15.9%</title></rect><text x="278" y="306.6396515857472" text-anchor="middle" fill="var(--cds-text-primary)">15.9%</text><text x="278" y="410" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="315.0244245444957" width="64" height="76.9755754555043" fill="var(--cds-chart-muted)"><title>2023년 영업이익 1.49조 원, 영업이익률 15.4%</title></rect><text x="410" y="309.0244245444957" text-anchor="middle" fill="var(--cds-text-primary)">15.4%</text><text x="410" y="410" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="299.83407992400606" width="64" height="92.16592007599394" fill="var(--cds-chart-muted)"><title>2024년 영업이익 1.98조 원, 영업이익률 18.4%</title></rect><text x="542" y="293.83407992400606" text-anchor="middle" fill="var(--cds-text-primary)">18.4%</text><text x="542" y="410" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="300.2633984212713" width="64" height="91.73660157872871" fill="var(--cds-chart-categorical-1)"><title>2025년 영업이익 2.21조 원, 영업이익률 18.3%</title></rect><text x="674" y="294.2633984212713" text-anchor="middle" fill="var(--cds-text-primary)">18.3%</text><text x="674" y="410" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g></svg><figcaption>연결 실적 · 2021~2025년(1~12월) · 조 원, % · 2021년은 2022년 증가율로 역산[6]</figcaption></figure>
-<p>2026년 분기별[4] · 4분기(10~12월) 미발표</p>
+<p>2026년 1~9월 매출 10조 1,023억 원, 1년 전보다 +14.3%. 영업이익 1조 5,134억 원, -5.3% · 점수 미반영 (연간 미마감)<a class="fnref" href="#fn-4">[4]</a></p>
+<figure class="chart"><svg viewBox="0 0 760 430" role="img" aria-label="매출은 4년 새 약 1.8배, 영업이익률은 15~19%를 오갔음" font-size="12"><text data-claude-text-id="title" x="40" y="28" font-size="16" fill="var(--cds-text-primary)">매출은 4년 새 약 1.8배, 영업이익률은 15~19%를 오갔음</text><text data-claude-text-id="sub" x="40" y="50" fill="var(--cds-text-secondary)">회계연도: 1월~12월 · 연결 · 2021년(*)은 2022년 증가율로 역산</text><text data-claude-text-id="p1" x="40" y="84" font-size="13" fill="var(--cds-text-primary)">매출 (조 원)</text><line x1="80" x2="740" y1="220" y2="220" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="revenue"><g><rect x="114" y="156.5690070627337" width="64" height="63.4309929372663" fill="var(--cds-chart-muted)"><title>2021년 매출 6.82조 원</title></rect><text x="146" y="150.5690070627337" text-anchor="middle" fill="var(--cds-text-primary)">6.8</text><text x="146" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2021*</text></g><g><rect x="246" y="143.50218529289572" width="64" height="76.49781470710428" fill="var(--cds-chart-muted)"><title>2022년 매출 8.22조 원</title></rect><text x="278" y="137.50218529289572" text-anchor="middle" fill="var(--cds-text-primary)">8.2</text><text x="278" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="130.00355629414207" width="64" height="89.99644370585791" fill="var(--cds-chart-muted)"><title>2023년 매출 9.67조 원</title></rect><text x="410" y="124.00355629414207" text-anchor="middle" fill="var(--cds-text-primary)">9.7</text><text x="410" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="120.07292064810969" width="64" height="99.92707935189031" fill="var(--cds-chart-muted)"><title>2024년 매출 10.74조 원</title></rect><text x="542" y="114.07292064810969" text-anchor="middle" fill="var(--cds-text-primary)">10.7</text><text x="542" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="108" width="64" height="112" fill="var(--cds-chart-categorical-1)"><title>2025년 매출 12.04조 원</title></rect><text x="674" y="102" text-anchor="middle" fill="var(--cds-text-primary)">12.0</text><text x="674" y="238" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g><text data-claude-text-id="p2" x="40" y="262" font-size="13" fill="var(--cds-text-primary)">영업이익률 (%)</text><line x1="80" x2="740" y1="392" y2="392" stroke="var(--cds-chart-axis)"></line><g data-claude-anchor="op-margin"><g><rect x="114" y="294.7288732394366" width="64" height="97.27112676056339" fill="var(--cds-chart-muted)"><title>2021년 영업이익 1.33조 원, 영업이익률 19.5%</title></rect><text x="146" y="288.7288732394366" text-anchor="middle" fill="var(--cds-text-primary)">19.5%</text><text x="146" y="410" text-anchor="middle" fill="var(--cds-text-secondary)">2021*</text></g><g><rect x="246" y="312.6396515857472" width="64" height="79.36034841425285" fill="var(--cds-chart-muted)"><title>2022년 영업이익 1.30조 원, 영업이익률 15.9%</title></rect><text x="278" y="306.6396515857472" text-anchor="middle" fill="var(--cds-text-primary)">15.9%</text><text x="278" y="410" text-anchor="middle" fill="var(--cds-text-secondary)">2022</text></g><g><rect x="378" y="315.0244245444957" width="64" height="76.9755754555043" fill="var(--cds-chart-muted)"><title>2023년 영업이익 1.49조 원, 영업이익률 15.4%</title></rect><text x="410" y="309.0244245444957" text-anchor="middle" fill="var(--cds-text-primary)">15.4%</text><text x="410" y="410" text-anchor="middle" fill="var(--cds-text-secondary)">2023</text></g><g><rect x="510" y="299.83407992400606" width="64" height="92.16592007599394" fill="var(--cds-chart-muted)"><title>2024년 영업이익 1.98조 원, 영업이익률 18.4%</title></rect><text x="542" y="293.83407992400606" text-anchor="middle" fill="var(--cds-text-primary)">18.4%</text><text x="542" y="410" text-anchor="middle" fill="var(--cds-text-secondary)">2024</text></g><g><rect x="642" y="300.2633984212713" width="64" height="91.73660157872871" fill="var(--cds-chart-categorical-1)"><title>2025년 영업이익 2.21조 원, 영업이익률 18.3%</title></rect><text x="674" y="294.2633984212713" text-anchor="middle" fill="var(--cds-text-primary)">18.3%</text><text x="674" y="410" text-anchor="middle" fill="var(--cds-text-secondary)">2025</text></g></g></svg><figcaption>연결 실적 · 2021~2025년(1~12월) · 조 원, % · 2021년은 2022년 증가율로 역산<a class="fnref" href="#fn-6">[6]</a></figcaption></figure>
+<p>2026년 분기별<a class="fnref" href="#fn-4">[4]</a> · 4분기(10~12월) 미발표</p>
 <div class="tbl"><table>
 <thead><tr><th>분기</th><th>매출</th><th>영업이익</th><th>영업이익률</th><th>순이익</th></tr></thead>
 <tbody>
@@ -94,25 +111,25 @@
 <div class="tbl"><table>
 <thead><tr><th>사업</th><th>비교 회사</th><th>결산 기간</th><th>비교 회사 매출 · 영업이익률</th><th>네이버 같은 기간</th></tr></thead>
 <tbody>
-<tr><td>검색·광고</td><td>카카오 톡비즈 광고·구독[19]</td><td>1~12월</td><td>3,915억 원 (+11%) · 미공시</td><td>광고 1조 4,748억 원 (+5.5%)[5]</td></tr>
-<tr><td>쇼핑</td><td>쿠팡 상품 커머스[21]</td><td>1~12월</td><td>84억 달러 (11조 980억 원, +5%) · 쿠팡 전체 영업손실 4.5억 달러 (5,945억 원)</td><td>커머스 4,736억 원 (+13.1%)[5]</td></tr>
-<tr><td>결제</td><td>카카오페이[20]</td><td>1~12월</td><td>3,021억 원 (+27%) · 10.8%</td><td>파이낸셜 플랫폼 4,877억 원 (+14.1%)[5]</td></tr>
-<tr><td>콘텐츠</td><td>카카오 콘텐츠 부문[19]</td><td>1~12월</td><td>8,517억 원 (-6%) · 미공시</td><td>콘텐츠 4,726억 원 (-5.1%)[5]</td></tr>
-<tr><td>회사 전체</td><td>카카오[19]</td><td>1~12월</td><td>2조 867억 원 · 11.5%</td><td>3조 4,724억 원 · 13.0%[4]</td></tr>
+<tr><td>검색·광고</td><td>카카오 톡비즈 광고·구독<a class="fnref" href="#fn-19">[19]</a></td><td>1~12월</td><td>3,915억 원 (+11%) · 미공시</td><td>광고 1조 4,748억 원 (+5.5%)<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>쇼핑</td><td>쿠팡 상품 커머스<a class="fnref" href="#fn-21">[21]</a></td><td>1~12월</td><td>84억 달러 (11조 980억 원, +5%) · 쿠팡 전체 영업손실 4.5억 달러 (5,945억 원)</td><td>커머스 4,736억 원 (+13.1%)<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>결제</td><td>카카오페이<a class="fnref" href="#fn-20">[20]</a></td><td>1~12월</td><td>3,021억 원 (+27%) · 10.8%</td><td>파이낸셜 플랫폼 4,877억 원 (+14.1%)<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>콘텐츠</td><td>카카오 콘텐츠 부문<a class="fnref" href="#fn-19">[19]</a></td><td>1~12월</td><td>8,517억 원 (-6%) · 미공시</td><td>콘텐츠 4,726억 원 (-5.1%)<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>회사 전체</td><td>카카오<a class="fnref" href="#fn-19">[19]</a></td><td>1~12월</td><td>2조 867억 원 · 11.5%</td><td>3조 4,724억 원 · 13.0%<a class="fnref" href="#fn-4">[4]</a></td></tr>
 </tbody>
 </table></div>
-<p>쿠팡은 물건값 전체가 매출, 네이버 커머스는 판매 수수료 등 네이버 몫만 매출이라 규모를 바로 비교하기 어려움[10].</p>
+<p>쿠팡은 물건값 전체가 매출, 네이버 커머스는 판매 수수료 등 네이버 몫만 매출이라 규모를 바로 비교하기 어려움<a class="fnref" href="#fn-10">[10]</a>.</p>
 <h2>5. 핵심 경쟁력</h2>
 <div class="tbl"><table>
 <thead><tr><th>구분</th><th>내용</th><th>숫자 근거</th></tr></thead>
 <tbody>
-<tr><td>강점</td><td>국내 검색 1위</td><td>2026년 상반기 점유율 64.28%, 구글 28.37%[8]</td></tr>
-<tr><td>강점</td><td>빚이 적고 현금이 잘 들어옴</td><td>2025년 부채비율 41.9%, 영업현금흐름 3조 958억 원[2][17][18]</td></tr>
-<tr><td>강점</td><td>검색·쇼핑·결제가 한 계정으로 이어짐</td><td>3분기 네이버페이 결제액 26.2조 원 (+15.6%)[5]</td></tr>
-<tr><td>강점</td><td>엔비디아가 주주로 들어옴</td><td>1조 3,412억 원 투자, 지분 약 4.13%[23]</td></tr>
-<tr><td>약점</td><td>검색 광고 성장이 느림</td><td>3분기 광고 매출 +5.5%[5]</td></tr>
-<tr><td>약점</td><td>AI 투자로 비용이 매출보다 빨리 늘어남</td><td>3분기 영업비용 +17.7%, 인프라 비용 +29.1%[5]</td></tr>
-<tr><td>약점</td><td>일본 웹툰이 약함</td><td>3분기 콘텐츠 매출 -5.1%[5]</td></tr>
+<tr><td>강점</td><td>국내 검색 1위</td><td>2026년 상반기 점유율 64.28%, 구글 28.37%<a class="fnref" href="#fn-8">[8]</a></td></tr>
+<tr><td>강점</td><td>빚이 적고 현금이 잘 들어옴</td><td>2025년 부채비율 41.9%, 영업현금흐름 3조 958억 원<a class="fnref" href="#fn-2">[2]</a><a class="fnref" href="#fn-17">[17]</a><a class="fnref" href="#fn-18">[18]</a></td></tr>
+<tr><td>강점</td><td>검색·쇼핑·결제가 한 계정으로 이어짐</td><td>3분기 네이버페이 결제액 26.2조 원 (+15.6%)<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>강점</td><td>엔비디아가 주주로 들어옴</td><td>1조 3,412억 원 투자, 지분 약 4.13%<a class="fnref" href="#fn-23">[23]</a></td></tr>
+<tr><td>약점</td><td>검색 광고 성장이 느림</td><td>3분기 광고 매출 +5.5%<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>약점</td><td>AI 투자로 비용이 매출보다 빨리 늘어남</td><td>3분기 영업비용 +17.7%, 인프라 비용 +29.1%<a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>약점</td><td>일본 웹툰이 약함</td><td>3분기 콘텐츠 매출 -5.1%<a class="fnref" href="#fn-5">[5]</a></td></tr>
 </tbody>
 </table></div>
 <h2>6. Check point &amp; Risk</h2>
@@ -121,20 +138,20 @@
 <div class="tbl"><table>
 <thead><tr><th>언제</th><th>무엇</th><th>지금 숫자</th></tr></thead>
 <tbody>
-<tr><td>2027년 2월 초 (예상)</td><td>2026년 연간·4분기 실적</td><td>1~9월 매출 +14.3%, 영업이익 -5.3%[4][7]</td></tr>
-<tr><td>2027년 2월 26일</td><td>두나무 합병 주주총회</td><td>공정거래위원회가 관련 시장 약 10개 심사 중[22]</td></tr>
-<tr><td>2027년 3월 31일</td><td>두나무 주식 교환 (예정)</td><td>일정 3번 연기[22]</td></tr>
-<tr><td>2027년 상반기</td><td>AI 팩토리 첫 매출 (회사 기대)</td><td>미국 AI 기업과 4~5년 약 2조 원 계약[24]</td></tr>
+<tr><td>2027년 2월 초 (예상)</td><td>2026년 연간·4분기 실적</td><td>1~9월 매출 +14.3%, 영업이익 -5.3%<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-7">[7]</a></td></tr>
+<tr><td>2027년 2월 26일</td><td>두나무 합병 주주총회</td><td>공정거래위원회가 관련 시장 약 10개 심사 중<a class="fnref" href="#fn-22">[22]</a></td></tr>
+<tr><td>2027년 3월 31일</td><td>두나무 주식 교환 (예정)</td><td>일정 3번 연기<a class="fnref" href="#fn-22">[22]</a></td></tr>
+<tr><td>2027년 상반기</td><td>AI 팩토리 첫 매출 (회사 기대)</td><td>미국 AI 기업과 4~5년 약 2조 원 계약<a class="fnref" href="#fn-24">[24]</a></td></tr>
 </tbody>
 </table></div>
 <p>최근 있었던 일</p>
 <div class="tbl"><table>
 <thead><tr><th>날짜</th><th>일</th><th>숫자</th></tr></thead>
 <tbody>
-<tr><td>2026-12-10</td><td>주가</td><td>종가 164,800원[25]</td></tr>
-<tr><td>2026-11-12</td><td>3분기 실적 발표</td><td>매출 3조 4,724억 원 (+10.7%), 영업이익 4,513억 원 (-20.9%)[4][7]</td></tr>
-<tr><td>2026-11-04</td><td>엔비디아 투자 발표</td><td>1조 3,412억 원, 국민연금·블랙록 다음 3대 주주[23]</td></tr>
-<tr><td>2026-10-07</td><td>두나무 합병 일정 연기</td><td>3번째 연기[22]</td></tr>
+<tr><td>2026-12-10</td><td>주가</td><td>종가 164,800원<a class="fnref" href="#fn-25">[25]</a></td></tr>
+<tr><td>2026-11-12</td><td>3분기 실적 발표</td><td>매출 3조 4,724억 원 (+10.7%), 영업이익 4,513억 원 (-20.9%)<a class="fnref" href="#fn-4">[4]</a><a class="fnref" href="#fn-7">[7]</a></td></tr>
+<tr><td>2026-11-04</td><td>엔비디아 투자 발표</td><td>1조 3,412억 원, 국민연금·블랙록 다음 3대 주주<a class="fnref" href="#fn-23">[23]</a></td></tr>
+<tr><td>2026-10-07</td><td>두나무 합병 일정 연기</td><td>3번째 연기<a class="fnref" href="#fn-22">[22]</a></td></tr>
 </tbody>
 </table></div>
 <h3>6-2. Risk</h3>
@@ -142,45 +159,45 @@
 <div class="tbl"><table>
 <thead><tr><th>리스크</th><th>영향</th><th>숫자 근거</th></tr></thead>
 <tbody>
-<tr><td>AI 투자 비용 증가</td><td>큼</td><td>상반기 설비투자 8,541억 원 (전년 3,675억), 3분기 잉여현금흐름 -1,510억 원[5][26]</td></tr>
-<tr><td>AI 챗봇이 검색을 대신할 가능성</td><td>큼</td><td>3분기 검색 광고 +5.5%, 매출의 34.6%가 서치플랫폼(2025)[3][5]</td></tr>
-<tr><td>쇼핑 경쟁</td><td>중간</td><td>쿠팡 상품 커머스 3분기 11조 980억 원[21]</td></tr>
-<tr><td>두나무 합병 규제·지연</td><td>중간</td><td>3번 연기, 공정위 심사 중[22]</td></tr>
-<tr><td>일본 웹툰 약세</td><td>작음</td><td>3분기 콘텐츠 매출 -5.1%[5]</td></tr>
+<tr><td>AI 투자 비용 증가</td><td>큼</td><td>상반기 설비투자 8,541억 원 (전년 3,675억), 3분기 잉여현금흐름 -1,510억 원<a class="fnref" href="#fn-5">[5]</a><a class="fnref" href="#fn-26">[26]</a></td></tr>
+<tr><td>AI 챗봇이 검색을 대신할 가능성</td><td>큼</td><td>3분기 검색 광고 +5.5%, 매출의 34.6%가 서치플랫폼(2025)<a class="fnref" href="#fn-3">[3]</a><a class="fnref" href="#fn-5">[5]</a></td></tr>
+<tr><td>쇼핑 경쟁</td><td>중간</td><td>쿠팡 상품 커머스 3분기 11조 980억 원<a class="fnref" href="#fn-21">[21]</a></td></tr>
+<tr><td>두나무 합병 규제·지연</td><td>중간</td><td>3번 연기, 공정위 심사 중<a class="fnref" href="#fn-22">[22]</a></td></tr>
+<tr><td>일본 웹툰 약세</td><td>작음</td><td>3분기 콘텐츠 매출 -5.1%<a class="fnref" href="#fn-5">[5]</a></td></tr>
 </tbody>
 </table></div>
-<h2>주석</h2>
+<section class="notes" id="notes"><h2>주석</h2>
 <ol>
-<li><strong>환율</strong> 1달러 = 1,321.2원, 2026년 12월 10일 기준. 쿠팡 달러 금액에만 씀. 출처: https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413</li>
-<li><strong>2025 연결감사보고서</strong> 매출·영업이익·부채·자본·영업현금흐름·설비투자. 기준일 2025-12-31. https://www.navercorp.com/api/article/download/fb35768c-b7e8-42de-b316-47997bf32590</li>
-<li><strong>2025년 4분기·연간 실적 보도자료</strong> 2026-02-06. 2025년 사업별 매출. https://navercorp.com/media/pressReleasesDetail?seq=34325</li>
-<li><strong>IR 분기 재무</strong> 분기별 매출·영업이익·순이익, 2026-09-30 재무상태. https://www.navercorp.com/investment/financialStatements</li>
-<li><strong>2026년 3분기 실적</strong> 회사 보도자료 2026-11-12 https://navercorp.com/media/pressReleasesDetail?seq=10034879 · 비즈워치 2026-11-12 https://news.bizwatch.co.kr/article/mobile/2026/11/12/0004 · 이코노미스트 2026-11-30(잉여현금흐름) https://economist.co.kr/article/view/ecn202611250051</li>
-<li><strong>2021~2024년 연간 실적</strong> MTN 2023-02-03 https://news.mtn.co.kr/news-detail/2023020309065655120 · 회사 보도자료 https://navercorp.com/media/pressReleasesDetail?seq=31536 · https://navercorp.com/media/pressReleasesDetail?seq=32263 · 2021년은 2022년 증가율(매출 +20.6%, 영업이익 -1.6%)로 역산</li>
-<li><strong>직접 계산</strong> 증가율·비중·영업이익률·부채비율·순차입금·EBITDA는 공시 숫자로 계산했음.</li>
-<li><strong>국내 검색 점유율</strong> 인터넷트렌드, 2026년 상반기. 디지털데일리 2026-07-12. https://www.ddaily.co.kr/page/view/2026071214223169501</li>
-<li><strong>서치플랫폼</strong> 검색 광고·디스플레이 광고 매출.</li>
-<li><strong>커머스</strong> 스마트스토어 수수료, 멤버십 등 네이버가 받는 몫. 쇼핑 거래액 전체가 아님.</li>
-<li><strong>핀테크</strong> 네이버페이 결제 수수료 등.</li>
-<li><strong>콘텐츠</strong> 웹툰, 스노우 등.</li>
-<li><strong>엔터프라이즈</strong> 클라우드, 업무용 소프트웨어(웍스).</li>
-<li><strong>2026년 새 사업 구분</strong> 2026년부터 네이버 플랫폼 / 파이낸셜 플랫폼 / 글로벌 도전으로 나눠 발표. 2025년까지의 5개 구분과 바로 비교하기 어려움.</li>
-<li><strong>영업이익·영업이익률</strong> 본업으로 번 이익과 그 매출 대비 비율.</li>
-<li><strong>매출총이익률</strong> 매출에서 원가를 뺀 비율. 네이버는 비용을 성격별(인건비·파트너비·인프라비·마케팅비)로만 공시해 원가를 따로 발표하지 않음. 숫자를 못 찾아 점수는 가운데 점수 6점을 줬음.</li>
-<li><strong>부채비율·순차입금·EBITDA</strong> 부채비율 = 부채 ÷ 자본, 2025년 말 12조 1,315억 ÷ 28조 9,530억 = 41.9%. 순차입금 = 차입금·사채(리스부채 제외) − 현금·단기금융상품, 2025년 말 2조 9,857억 − 8조 3,209억 = 순현금 5조 3,352억 원. EBITDA = 영업이익 + 유형·무형자산 상각비(사용권자산 상각비 제외), 2025년 2조 2,081억 + 4,905억 + 653억 = 2조 7,639억 원. 출처 [2], 기준일 2025-12-31.</li>
-<li><strong>영업현금흐름·잉여현금흐름·설비투자</strong> 영업현금흐름 = 본업으로 실제 들어온 현금. 설비투자 = 서버·건물 등에 쓴 돈. 잉여현금흐름 = 영업현금흐름 - 설비투자. 2025년 설비투자 1조 2,347억 원 (2024년 5,540억).</li>
-<li><strong>카카오</strong> 2026년 3분기 실적, 회사 IR 2026-11-05. 영업이익 2,403억 원. https://www.kakaocorp.com/page/detail/12190</li>
-<li><strong>카카오페이</strong> 비즈워치 2026-11-03. 영업이익 325억 원. https://news.bizwatch.co.kr/article/finance/2026/11/03/0033</li>
-<li><strong>쿠팡</strong> 지디넷 2026-11-04. 전체 매출 100억 달러(13조 2,120억 원), 영업손실 중 화재 관련 비용 2.48억 달러(3,277억 원). https://zdnet.co.kr/view?no=20261104082222</li>
-<li><strong>두나무 합병</strong> 바이라인네트워크 2026-10-07. https://byline.network/2026/10/07_29182773-3/</li>
-<li><strong>엔비디아 투자</strong> 아이뉴스24 2026-11-04. 신주 655만 8,435주, 주당 204,500원. https://inews24.com/view/2022296</li>
-<li><strong>AI 팩토리</strong> 이코노미스트 2026-11-30. 세종 1단계 200MW 중 20MW, 엔비디아·브룩필드와 함께. https://economist.co.kr/article/view/ecn202611250051</li>
-<li><strong>주가</strong> 네이버 IR 주가 페이지, 2026-12-10 종가. https://navercorp.com/investment/stock?page=1</li>
-<li><strong>상반기 투자</strong> IB토마토 2026-09-30. 2026년 상반기 영업비용 5조 5,677억 원(전년 4조 6,750억), 설비투자 8,541억 원 중 서버 7,411억 원. https://www.ibtomato.com/View.aspx?no=19637&amp;type=1</li>
-<li><strong>능력치 점수 기준(개인의견)</strong> 성장성: 3년 매출 연평균 증가율 30% 이상 20 / 20~30% 16 / 10~20% 12 / 0~10% 8 / 감소 4. 수익성: 영업이익률 같은 구간, 적자 4. 재무 안정성: 순차입금 ÷ EBITDA, 순현금 20 / 1배 미만 16 / 1~2배 12 / 2~3배 8 / 3배 이상 4, 영업현금흐름 마이너스면 -4(최저 4), EBITDA 마이너스면 4. 경쟁력: 점유율 40% 이상 10 / 25~40% 8 / 15~25% 6 / 5~15% 4 / 5% 미만 2 + 매출총이익률 50% 이상 10 / 40~50% 8 / 30~40% 6 / 15~30% 4 / 15% 미만 2. 리스크: 최근 5년 영업적자 해 0/1/2/3/4번 이상 → 10/8/6/4/2 + 쏠림(가장 큰 고객·사업 비중 중 큰 쪽) 20% 미만 10 / 20~35% 8 / 35~50% 6 / 50~70% 4 / 70% 이상 2. 성장 속도: 최근 4분기 매출의 1년 전 대비 증가율, 30% 이상 20 / 15~30% 16 / 5~15% 12 / 0~5% 8 / 감소 4. 120점 만점을 100점으로 환산. 숫자를 못 찾으면 그 항목 가운데 점수(20점 축 12, 10점 항목 6)를 주고 추정으로 적음. 쏠림은 고객·사업 비중 중 하나라도 찾으면 찾은 것으로 매김. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
-<li><strong>이 카드의 축별 숫자</strong> 성장성: 2022년 8조 2,201억 → 2025년 12조 350억 원, 연평균 13.6%. 수익성: 2025년 18.3%. 재무 안정성: 순현금 5조 3,352억 원, 영업현금흐름 플러스 → 20. 경쟁력: 검색 점유율 64.28% 10 + 매출총이익률 못 찾음 6. 리스크: 적자 0번 10 + 서치플랫폼 34.6% 8 (가장 큰 고객 비중은 못 찾아 사업 비중만 반영). 성장 속도: 2025년 10월~2026년 9월 매출 13조 2,974억 원, 1년 전 같은 기간 11조 7,256억 원 대비 +13.4% → 12. 2026년 새 구분으로 보면 네이버 플랫폼 비중 56.1%라 쏠림 4점, 총점 72점 (점수 미반영). 2026-12-22 채점 기준 변경 반영(고마진 묶음): 쏠림은 최대 고객 비중만 봄: 광고주·이용자 다수(추정) → 10점(리스크 18→20), 제품·사업 비중은 점수에서 뺌. 합계 92점(120점 만점) × 100/120 → 77점.</li>
+<li id="fn-1"><strong>환율</strong> 1달러 = 1,321.2원, 2026년 12월 10일 기준. 쿠팡 달러 금액에만 씀. 출처: https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413</li>
+<li id="fn-2"><strong>2025 연결감사보고서</strong> 매출·영업이익·부채·자본·영업현금흐름·설비투자. 기준일 2025-12-31. https://www.navercorp.com/api/article/download/fb35768c-b7e8-42de-b316-47997bf32590</li>
+<li id="fn-3"><strong>2025년 4분기·연간 실적 보도자료</strong> 2026-02-06. 2025년 사업별 매출. https://navercorp.com/media/pressReleasesDetail?seq=34325</li>
+<li id="fn-4"><strong>IR 분기 재무</strong> 분기별 매출·영업이익·순이익, 2026-09-30 재무상태. https://www.navercorp.com/investment/financialStatements</li>
+<li id="fn-5"><strong>2026년 3분기 실적</strong> 회사 보도자료 2026-11-12 https://navercorp.com/media/pressReleasesDetail?seq=10034879 · 비즈워치 2026-11-12 https://news.bizwatch.co.kr/article/mobile/2026/11/12/0004 · 이코노미스트 2026-11-30(잉여현금흐름) https://economist.co.kr/article/view/ecn202611250051</li>
+<li id="fn-6"><strong>2021~2024년 연간 실적</strong> MTN 2023-02-03 https://news.mtn.co.kr/news-detail/2023020309065655120 · 회사 보도자료 https://navercorp.com/media/pressReleasesDetail?seq=31536 · https://navercorp.com/media/pressReleasesDetail?seq=32263 · 2021년은 2022년 증가율(매출 +20.6%, 영업이익 -1.6%)로 역산</li>
+<li id="fn-7"><strong>직접 계산</strong> 증가율·비중·영업이익률·부채비율·순차입금·EBITDA는 공시 숫자로 계산했음.</li>
+<li id="fn-8"><strong>국내 검색 점유율</strong> 인터넷트렌드, 2026년 상반기. 디지털데일리 2026-07-12. https://www.ddaily.co.kr/page/view/2026071214223169501</li>
+<li id="fn-9"><strong>서치플랫폼</strong> 검색 광고·디스플레이 광고 매출.</li>
+<li id="fn-10"><strong>커머스</strong> 스마트스토어 수수료, 멤버십 등 네이버가 받는 몫. 쇼핑 거래액 전체가 아님.</li>
+<li id="fn-11"><strong>핀테크</strong> 네이버페이 결제 수수료 등.</li>
+<li id="fn-12"><strong>콘텐츠</strong> 웹툰, 스노우 등.</li>
+<li id="fn-13"><strong>엔터프라이즈</strong> 클라우드, 업무용 소프트웨어(웍스).</li>
+<li id="fn-14"><strong>2026년 새 사업 구분</strong> 2026년부터 네이버 플랫폼 / 파이낸셜 플랫폼 / 글로벌 도전으로 나눠 발표. 2025년까지의 5개 구분과 바로 비교하기 어려움.</li>
+<li id="fn-15"><strong>영업이익·영업이익률</strong> 본업으로 번 이익과 그 매출 대비 비율.</li>
+<li id="fn-16"><strong>매출총이익률</strong> 매출에서 원가를 뺀 비율. 네이버는 비용을 성격별(인건비·파트너비·인프라비·마케팅비)로만 공시해 원가를 따로 발표하지 않음. 숫자를 못 찾아 점수는 가운데 점수 6점을 줬음.</li>
+<li id="fn-17"><strong>부채비율·순차입금·EBITDA</strong> 부채비율 = 부채 ÷ 자본, 2025년 말 12조 1,315억 ÷ 28조 9,530억 = 41.9%. 순차입금 = 차입금·사채(리스부채 제외) − 현금·단기금융상품, 2025년 말 2조 9,857억 − 8조 3,209억 = 순현금 5조 3,352억 원. EBITDA = 영업이익 + 유형·무형자산 상각비(사용권자산 상각비 제외), 2025년 2조 2,081억 + 4,905억 + 653억 = 2조 7,639억 원. 출처 <a class="fnref" href="#fn-2">[2]</a>, 기준일 2025-12-31.</li>
+<li id="fn-18"><strong>영업현금흐름·잉여현금흐름·설비투자</strong> 영업현금흐름 = 본업으로 실제 들어온 현금. 설비투자 = 서버·건물 등에 쓴 돈. 잉여현금흐름 = 영업현금흐름 - 설비투자. 2025년 설비투자 1조 2,347억 원 (2024년 5,540억).</li>
+<li id="fn-19"><strong>카카오</strong> 2026년 3분기 실적, 회사 IR 2026-11-05. 영업이익 2,403억 원. https://www.kakaocorp.com/page/detail/12190</li>
+<li id="fn-20"><strong>카카오페이</strong> 비즈워치 2026-11-03. 영업이익 325억 원. https://news.bizwatch.co.kr/article/finance/2026/11/03/0033</li>
+<li id="fn-21"><strong>쿠팡</strong> 지디넷 2026-11-04. 전체 매출 100억 달러(13조 2,120억 원), 영업손실 중 화재 관련 비용 2.48억 달러(3,277억 원). https://zdnet.co.kr/view?no=20261104082222</li>
+<li id="fn-22"><strong>두나무 합병</strong> 바이라인네트워크 2026-10-07. https://byline.network/2026/10/07_29182773-3/</li>
+<li id="fn-23"><strong>엔비디아 투자</strong> 아이뉴스24 2026-11-04. 신주 655만 8,435주, 주당 204,500원. https://inews24.com/view/2022296</li>
+<li id="fn-24"><strong>AI 팩토리</strong> 이코노미스트 2026-11-30. 세종 1단계 200MW 중 20MW, 엔비디아·브룩필드와 함께. https://economist.co.kr/article/view/ecn202611250051</li>
+<li id="fn-25"><strong>주가</strong> 네이버 IR 주가 페이지, 2026-12-10 종가. https://navercorp.com/investment/stock?page=1</li>
+<li id="fn-26"><strong>상반기 투자</strong> IB토마토 2026-09-30. 2026년 상반기 영업비용 5조 5,677억 원(전년 4조 6,750억), 설비투자 8,541억 원 중 서버 7,411억 원. https://www.ibtomato.com/View.aspx?no=19637&amp;type=1</li>
+<li id="fn-27"><strong>능력치 점수 기준(개인의견)</strong> 성장성: 3년 매출 연평균 증가율 30% 이상 20 / 20~30% 16 / 10~20% 12 / 0~10% 8 / 감소 4. 수익성: 영업이익률 같은 구간, 적자 4. 재무 안정성: 순차입금 ÷ EBITDA, 순현금 20 / 1배 미만 16 / 1~2배 12 / 2~3배 8 / 3배 이상 4, 영업현금흐름 마이너스면 -4(최저 4), EBITDA 마이너스면 4. 경쟁력: 점유율 40% 이상 10 / 25~40% 8 / 15~25% 6 / 5~15% 4 / 5% 미만 2 + 매출총이익률 50% 이상 10 / 40~50% 8 / 30~40% 6 / 15~30% 4 / 15% 미만 2. 리스크: 최근 5년 영업적자 해 0/1/2/3/4번 이상 → 10/8/6/4/2 + 쏠림(가장 큰 고객·사업 비중 중 큰 쪽) 20% 미만 10 / 20~35% 8 / 35~50% 6 / 50~70% 4 / 70% 이상 2. 성장 속도: 최근 4분기 매출의 1년 전 대비 증가율, 30% 이상 20 / 15~30% 16 / 5~15% 12 / 0~5% 8 / 감소 4. 120점 만점을 100점으로 환산. 숫자를 못 찾으면 그 항목 가운데 점수(20점 축 12, 10점 항목 6)를 주고 추정으로 적음. 쏠림은 고객·사업 비중 중 하나라도 찾으면 찾은 것으로 매김. 2026-12-22 기준 개정: 쏠림은 최대 고객 비중만 봄(공시에 10% 넘는 고객이 없으면 20% 미만으로 보고, 못 찾으면 가운데 6). 제품·사업 비중은 6-2에 글로만 둠. 영업이익률과 매출총이익률 구간은 업종 묶음별로 다름. A 고마진(소프트웨어·반도체·인터넷 플랫폼·결제·제약·신용평가): 영업이익률 30/20/10/0% 이상, 매출총이익률 50/40/30/15% 이상. B 제조·장비·에너지: 20/15/10/5%, 40/30/20/10%. C 유통·건설·헬스케어 서비스: 8/5/3/1%, 25/20/15/10%. 각 구간 20/16/12/8/4점, 10/8/6/4/2점. 은행·리츠·버크셔의 재무 안정성은 장기 신용등급(AA- 이상 20, A 16, BBB 12, BB 8, 그 아래 4). 금융 자회사 차입금은 빼고 계산.</li>
+<li id="fn-28"><strong>이 카드의 축별 숫자</strong> 성장성: 2022년 8조 2,201억 → 2025년 12조 350억 원, 연평균 13.6%. 수익성: 2025년 18.3%. 재무 안정성: 순현금 5조 3,352억 원, 영업현금흐름 플러스 → 20. 경쟁력: 검색 점유율 64.28% 10 + 매출총이익률 못 찾음 6. 리스크: 적자 0번 10 + 서치플랫폼 34.6% 8 (가장 큰 고객 비중은 못 찾아 사업 비중만 반영). 성장 속도: 2025년 10월~2026년 9월 매출 13조 2,974억 원, 1년 전 같은 기간 11조 7,256억 원 대비 +13.4% → 12. 2026년 새 구분으로 보면 네이버 플랫폼 비중 56.1%라 쏠림 4점, 총점 72점 (점수 미반영). 2026-12-22 채점 기준 변경 반영(고마진 묶음): 쏠림은 최대 고객 비중만 봄: 광고주·이용자 다수(추정) → 10점(리스크 18→20), 제품·사업 비중은 점수에서 뺌. 합계 92점(120점 만점) × 100/120 → 77점.</li>
 </ol>
-<h2>찾지 못한 근거</h2>
+</section><h2>찾지 못한 근거</h2>
 <ul>
 <li>매출총이익률: 원가를 따로 발표하지 않아 가운데 점수 6점</li>
 <li>고객 쏠림: 가장 큰 광고주·고객 비중 미확인 (쏠림은 사업 비중만 반영)</li>
@@ -192,10 +209,25 @@
 </ul>
 
 </article>
+<aside class="fnbox" aria-label="주석"><div class="fnin"></div></aside>
 </main>
 <footer class="site"><div class="wrap">
  <p class="notice"><strong>투자 권유 아님</strong> · 점수는 <a href="../criteria.html">정해 둔 기준</a>에 따른 개인 의견이고, 숫자는 틀리거나 지난 것일 수 있음. 투자 판단과 책임은 본인에게 있음.</p>
  <p class="small">갱신 2026년 12월 23일</p>
 </div></footer>
+<script id="cardnotes-js">
+(function(){
+var sec=document.getElementById('notes'),box=document.querySelector('.fnbox'),main=document.querySelector('main.card');if(!sec||!box||!main)return;
+var ph=document.createComment('notes'),inn=box.querySelector('.fnin'),mq=window.matchMedia('(min-width:1200px)');
+sec.parentNode.insertBefore(ph,sec);
+function place(){if(mq.matches){if(sec.parentNode!==inn){inn.appendChild(sec);main.classList.add('fnwide');}}else{if(sec.parentNode!==ph.parentNode){ph.parentNode.insertBefore(sec,ph.nextSibling);main.classList.remove('fnwide');}}}
+place();if(mq.addEventListener)mq.addEventListener('change',place);else mq.addListener(place);
+var t;document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.fnref');if(!a)return;var li=document.getElementById(a.getAttribute('href').slice(1));if(!li)return;
+ ev.preventDefault();[].forEach.call(sec.querySelectorAll('li.hl'),function(x){x.classList.remove('hl');});li.classList.add('hl');
+ if(mq.matches){inn.scrollTo({top:li.offsetTop-inn.offsetTop-8,behavior:'smooth'});}else{li.scrollIntoView({behavior:'smooth',block:'center'});}
+ clearTimeout(t);t=setTimeout(function(){li.classList.remove('hl');},2400);});
+})();
+</script>
+<!--cardnotes-->
 </body>
 </html>
