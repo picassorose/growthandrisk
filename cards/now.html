@@ -14,7 +14,7 @@
 .notes li.hl{background:var(--cell);box-shadow:inset 3px 0 0 var(--acc);transition:background .3s}
 .fnbox{display:none}
 @media(min-width:1200px){
- main.card.fnwide{max-width:1240px;display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:40px;align-items:stretch}
+ main.card.fnwide{max-width:none;margin-left:max(0px,calc((100vw - 1080px)/2));margin-right:0;display:grid;grid-template-columns:minmax(0,860px) 300px;justify-content:start;column-gap:40px;align-items:stretch}
  main.card.fnwide>*{grid-column:1}
  main.card.fnwide>.fnbox{display:block;grid-column:2;grid-row:1/span 20}
  .fnbox .fnin{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--line);border-radius:12px;padding:12px 14px 14px;margin-top:24px;font-size:13px;line-height:1.55}
