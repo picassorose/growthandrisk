@@ -219,5 +219,6 @@ footer.site .notice{font-size:13px}
  .tabs{gap:18px}
  .tabs a{font-size:15px}
 }
+@media(max-width:420px){.tabs{gap:12px}.tabs a{font-size:14px}}
 .crit{display:flex;flex-wrap:wrap;gap:6px 18px}
 .crit .cmpl{font-weight:600;color:var(--acc,var(--ink))}
