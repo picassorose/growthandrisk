@@ -238,6 +238,6 @@ var t;document.addEventListener('click',function(ev){var a=ev.target.closest&&ev
 </script>
 <!--cardnotes-->
 <script data-goatcounter="https://growthandrisk.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script>(function(){var s=document.querySelector('[data-gc-total]');if(!s)return;fetch('https://growthandrisk.goatcounter.com/counter/TOTAL.json').then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.count){s.textContent=' · 누적 방문 '+j.count+'회';s.hidden=false}}).catch(function(){})})();</script>
+<script>(function(){var s=document.querySelector('[data-gc-total]');if(!s)return;fetch('https://growthandrisk.goatcounter.com/counter/TOTAL.json').then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.count&&j.count!=='0'){s.textContent=' · 누적 방문 '+j.count+'회';s.hidden=false}}).catch(function(){})})();</script>
 </body>
 </html>
