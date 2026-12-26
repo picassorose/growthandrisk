@@ -12,7 +12,7 @@
 <body>
 <header class="site"><div class="wrap">
  <a class="brand" href="index.html"><span class="name">Growth &amp; Risk</span><span class="subt">쉬운 말로 읽는 기업 분석<span class="gc" data-gc-total> · 누적 방문 0회</span></span></a>
- <nav class="tabs" aria-label="메뉴"><a href="index.html">기업 분석</a><a href="macro.html?v=d0d54f79">매크로 분석</a><a href="dividend.html?v=c1846c28" aria-current="page">배당 포트폴리오</a><a href="guestbook.html">Guestbook</a></nav>
+ <nav class="tabs" aria-label="메뉴"><a href="index.html">기업 분석</a><a href="macro.html?v=d0d54f79">매크로 분석</a><a href="dividend.html?v=c1846c28" aria-current="page">배당 포트폴리오</a><a href="guestbook.html?v=48240013">Guestbook</a></nav>
 </div></header>
 <style>
 .dv h1{margin:0 0 6px}
@@ -242,7 +242,7 @@ if(H&&H.ready)H.ready(start);else start(H&&H.data);
 var tabs=[].slice.call(document.querySelectorAll('header .tabs a'));if(tabs.length<2)return;
 var cur=tabs.findIndex(function(a){return a.getAttribute('aria-current')==='page';});if(cur<0)return;
 var sx=0,sy=0,st=0,ok=false;
-function blocked(t){for(var e=t;e&&e!==document.body;e=e.parentElement){if(e.matches&&e.matches('input,textarea,select,button,svg,.plot,.sug,[data-noswipe]'))return true;
+function blocked(t){for(var e=t;e&&e!==document.body;e=e.parentElement){if(e.matches&&(e.matches('select,button,svg,.plot,.sug,[data-noswipe]')||(e===document.activeElement&&e.matches('input,textarea'))))return true;
  var cs=getComputedStyle(e);if((cs.overflowX==='auto'||cs.overflowX==='scroll')&&e.scrollWidth>e.clientWidth+2)return true;}return false;}
 document.addEventListener('touchstart',function(ev){if(ev.touches.length!==1){ok=false;return;}var t=ev.touches[0];sx=t.clientX;sy=t.clientY;st=Date.now();ok=!blocked(ev.target);},{passive:true});
 document.addEventListener('touchend',function(ev){if(!ok)return;ok=false;var t=ev.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;
