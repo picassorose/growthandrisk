@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>방명록 · Growth &amp; Risk</title>
+<meta name="description" content="Growth &amp; Risk 방명록. 사이트 의견이나 다뤘으면 하는 회사를 남기는 곳.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&amp;display=swap">
+<link rel="stylesheet" href="assets/site.css?v=56c5eea8">
+</head>
+<body>
+<header class="site"><div class="wrap">
+ <a class="brand" href="index.html"><span class="name">Growth &amp; Risk</span><span class="subt">쉬운 말로 읽는 기업 분석</span></a>
+ <nav class="tabs" aria-label="메뉴"><a href="index.html">기업 분석</a><a href="macro.html?v=b1a34936">매크로 분석</a><a href="dividend.html?v=9b749db1">배당 포트폴리오</a></nav>
+</div></header>
+<main class="wrap card">
+<article class="doc gb">
+<h1>방명록</h1>
+<p class="lead">사이트 의견이나 다뤘으면 하는 회사를 남기면 됨. 남긴 글은 확인 후 올라감. 연락처 같은 개인정보는 적지 않기 바람.</p>
+<form id="gbf" autocomplete="off">
+ <label>이름 <input name="name" maxlength="20" required></label>
+ <label>남길 말 <textarea name="message" maxlength="500" rows="4" required></textarea></label>
+ <label class="hp" aria-hidden="true">웹사이트 <input name="website" tabindex="-1"></label>
+ <div class="row"><button type="submit">남기기</button><span class="cnt">0 / 500</span><span class="msg" role="status"></span></div>
+</form>
+<h2>남긴 글</h2>
+<ol id="gbl" class="gbl"><li class="none">불러오는 중</li></ol>
+</article>
+<nav class="crumb end"><a href="index.html">← 처음으로</a></nav>
+</main>
+<style>
+.gb form{display:grid;gap:10px;margin:18px 0 30px;max-width:640px}
+.gb label{display:grid;gap:4px;font-weight:700;font-size:14px}
+.gb input,.gb textarea{font:inherit;font-weight:400;color:var(--ink);background:var(--cell);border:1px solid var(--line);border-radius:8px;padding:9px 10px}
+.gb textarea{resize:vertical}
+.gb .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.gb .row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.gb button{font:inherit;font-weight:700;color:var(--bg);background:var(--ink);border:0;border-radius:8px;padding:9px 18px;cursor:pointer}
+.gb button:disabled{opacity:.5;cursor:default}
+.gb .cnt,.gb .msg{font-size:14px;color:var(--mut)}
+.gbl{list-style:none;margin:10px 0 0;padding:0}
+.gbl li{padding:12px 0;border-bottom:1px solid var(--line)}
+.gbl .who{font-weight:700}.gbl time{color:var(--mut);font-size:13px;margin-left:8px}
+.gbl p{margin:4px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.gbl .none{color:var(--mut)}
+</style>
+<script>
+(function(){
+var API="https://growthandrisk-guestbook.hwipals.workers.dev",f=document.getElementById('gbf'),L=document.getElementById('gbl'),m=f.querySelector('.msg'),c=f.querySelector('.cnt'),fe=f.elements,nm=fe.namedItem('name'),ta=fe.namedItem('message'),hp=fe.namedItem('website'),b=f.querySelector('button');
+function d(t){var x=new Date(t+324e5);return x.getUTCFullYear()+'.'+(x.getUTCMonth()+1)+'.'+x.getUTCDate()}
+function load(){fetch(API+'/entries').then(function(r){return r.json()}).then(function(a){L.textContent='';if(!a.length){var e=document.createElement('li');e.className='none';e.textContent='아직 남긴 글 없음';L.appendChild(e);return}
+a.forEach(function(x){var li=document.createElement('li'),w=document.createElement('span'),t=document.createElement('time'),p=document.createElement('p');w.className='who';w.textContent=x.name;t.textContent=d(x.created);p.textContent=x.message;li.append(w,t,p);L.appendChild(li)})}).catch(function(){L.innerHTML='<li class="none">글을 불러오지 못함</li>'})}
+ta.addEventListener('input',function(){c.textContent=ta.value.length+' / 500'});
+var E={slow:'1분 뒤 다시 남길 수 있음',daily:'오늘은 더 남길 수 없음',full:'지금은 글을 받을 수 없음',empty:'이름과 남길 말을 적어 주기 바람'};
+f.addEventListener('submit',function(ev){ev.preventDefault();b.disabled=true;m.textContent='보내는 중';
+fetch(API+'/entries',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({name:nm.value,message:ta.value,website:hp.value})})
+.then(function(r){return r.json().then(function(j){return[r.ok,j]})}).then(function(x){if(x[0]){f.reset();c.textContent='0 / 500';m.textContent='남김. 확인 후 올라감'}else m.textContent=E[x[1].error]||'남기지 못함. 잠시 후 다시 시도 바람'})
+.catch(function(){m.textContent='남기지 못함. 잠시 후 다시 시도 바람'}).then(function(){b.disabled=false})});
+load()})();
+</script>
+<footer class="site"><div class="wrap">
+ <p class="notice"><strong>투자 권유 아님</strong> · 점수는 <a href="criteria.html">정해 둔 기준</a>에 따른 개인 의견이고, 숫자는 틀리거나 지난 것일 수 있음. 투자 판단과 책임은 본인에게 있음.</p>
+ <p class="small">갱신 2026년 12월 23일<span data-gc-total hidden></span> · <a href="guestbook.html">방명록</a></p>
+</div></footer>
+<script data-goatcounter="https://growthandrisk.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>(function(){var s=document.querySelector('[data-gc-total]');if(!s)return;fetch('https://growthandrisk.goatcounter.com/counter/TOTAL.json').then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.count){s.textContent=' · 누적 방문 '+j.count+'회';s.hidden=false}}).catch(function(){})})();</script>
+</body>
+</html>
