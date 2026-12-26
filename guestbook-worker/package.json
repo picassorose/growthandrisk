@@ -1,0 +1,1 @@
+{ "name": "growthandrisk-guestbook", "private": true, "devDependencies": { "wrangler": "^4" } }

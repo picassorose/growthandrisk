@@ -1,0 +1,15 @@
+# 방명록 Worker (Cloudflare Workers Builds가 이 폴더를 배포함). 저장소: SQLite 기반 Durable Object 1개.
+name = "growthandrisk-guestbook"
+main = "src/index.js"
+compatibility_date = "2025-12-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://growthandrisk.com,https://www.growthandrisk.com"
+
+[[durable_objects.bindings]]
+name = "GB"
+class_name = "Guestbook"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Guestbook"]
