@@ -276,3 +276,6 @@ ol.nextwatch .v{margin:2px 0 0;font-size:15px;color:var(--mut)}
 :root{--grn:light-dark(#0a8f4f,#3ccf86);
 --m-us:light-dark(#d6343a,#ff6b6b);--m-kr:light-dark(#2b5ce6,#7c9bff);--m-a:light-dark(#0a8f4f,#3ccf86);--m-b:light-dark(#c06a00,#f5a623);
 --m-up:light-dark(rgba(214,52,58,.10),rgba(255,107,107,.13));--m-dn:light-dark(rgba(43,92,230,.10),rgba(124,155,255,.14))}
+/* 페이지 제목·한 줄 설명 크기 통일 (user Dec 30 "폰트크기가 동일하면 좋겠어"): 기업 카드·매크로·배당·ETF·방명록·채점 기준·비교 */
+main h1,main .doc h1,.mc .top h1,.dv h1,.cmp h1{font-size:clamp(24px,3.4vw,32px)!important;line-height:1.2!important;font-weight:800!important;letter-spacing:-.02em;margin:12px 0 6px!important}
+main h1+p.lead,.mc .top h1+p{font-size:15px!important;line-height:1.55;color:var(--mut);font-weight:400;margin:0 0 16px!important}
