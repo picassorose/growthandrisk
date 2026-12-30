@@ -268,3 +268,7 @@ ol.nextwatch li{padding:8px 0;border-bottom:1px solid var(--line)}
 ol.nextwatch .q{margin:0;font-weight:700}
 ol.nextwatch .v{margin:2px 0 0;font-size:15px;color:var(--mut)}
 .nw-note{margin:4px 0 14px;font-size:13px;color:var(--mut)}
+/* 점수 색 (Dec 27 규칙: 80+ 초록 / 60~79 노랑 / 60 미만 회색). 미니멀 테마가 --grn·--amb를 검정·파랑으로 바꿔서 전용 색을 씀 (Dec 30) */
+:root{--t-hi:light-dark(#0a8f4f,#3ccf86);--t-mid:light-dark(#b07d00,#f4c430);--t-lo:light-dark(#8a8d93,#8a8d93)}
+.sw.hi,.tile.b-hi{--b:var(--t-hi)}.sw.mid,.tile.b-mid{--b:var(--t-mid)}.sw.lo,.tile.b-lo{--b:var(--t-lo)}
+.tile.b-lo .scn{color:var(--t-lo)}
