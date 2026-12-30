@@ -261,3 +261,10 @@ footer.site .notice{font-size:13px}
 /* 탭 5개 (ETF 구성 추가, Dec 30): 좁은 화면에서 줄바꿈 대신 가로로 밀림 */
 .tabs{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.tabs::-webkit-scrollbar{display:none}.tabs a{white-space:nowrap;flex:none}
 @media(max-width:420px){.tabs{gap:11px}.tabs a{font-size:13.5px}}
+/* 다음 실적에서 볼 숫자 (Dec 30) */
+.nw-when{margin:6px 0 8px;font-weight:700}
+ol.nextwatch{margin:0 0 6px;padding-left:1.4em}
+ol.nextwatch li{padding:8px 0;border-bottom:1px solid var(--line)}
+ol.nextwatch .q{margin:0;font-weight:700}
+ol.nextwatch .v{margin:2px 0 0;font-size:15px;color:var(--mut)}
+.nw-note{margin:4px 0 14px;font-size:13px;color:var(--mut)}
