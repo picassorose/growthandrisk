@@ -272,3 +272,7 @@ ol.nextwatch .v{margin:2px 0 0;font-size:15px;color:var(--mut)}
 :root{--t-hi:light-dark(#0a8f4f,#3ccf86);--t-mid:light-dark(#b07d00,#f4c430);--t-lo:light-dark(#8a8d93,#8a8d93)}
 .sw.hi,.tile.b-hi{--b:var(--t-hi)}.sw.mid,.tile.b-mid{--b:var(--t-mid)}.sw.lo,.tile.b-lo{--b:var(--t-lo)}
 .tile.b-lo .scn{color:var(--t-lo)}
+/* 그래프·강조 색 (Dec 30): 미니멀 테마가 --grn·--us를 글자색으로 바꿔서 선이 모두 회색·흰색이 되던 것 바로잡음 */
+:root{--grn:light-dark(#0a8f4f,#3ccf86);
+--m-us:light-dark(#d6343a,#ff6b6b);--m-kr:light-dark(#2b5ce6,#7c9bff);--m-a:light-dark(#0a8f4f,#3ccf86);--m-b:light-dark(#c06a00,#f5a623);
+--m-up:light-dark(rgba(214,52,58,.10),rgba(255,107,107,.13));--m-dn:light-dark(rgba(43,92,230,.10),rgba(124,155,255,.14))}
