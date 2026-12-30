@@ -258,3 +258,6 @@ footer.site .notice{font-size:13px}
 .more[hidden]{display:none}
 .chips button:focus-visible,.more:focus-visible{outline:3px solid var(--amb);outline-offset:2px}
 @media(max-width:640px){.tile{padding:7px 9px 7px 10px}.tile .scn{font-size:21px}.tile .ft{font-size:11px}.tile .ck{margin-left:auto}}
+/* 탭 5개 (ETF 구성 추가, Dec 30): 좁은 화면에서 줄바꿈 대신 가로로 밀림 */
+.tabs{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.tabs::-webkit-scrollbar{display:none}.tabs a{white-space:nowrap;flex:none}
+@media(max-width:420px){.tabs{gap:11px}.tabs a{font-size:13.5px}}
