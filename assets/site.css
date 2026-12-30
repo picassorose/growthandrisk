@@ -279,3 +279,7 @@ ol.nextwatch .v{margin:2px 0 0;font-size:15px;color:var(--mut)}
 /* 페이지 제목·한 줄 설명 크기 통일 (user Dec 30 "폰트크기가 동일하면 좋겠어"): 기업 카드·매크로·배당·ETF·방명록·채점 기준·비교 */
 main h1,main .doc h1,.mc .top h1,.dv h1,.cmp h1{font-size:clamp(24px,3.4vw,32px)!important;line-height:1.2!important;font-weight:800!important;letter-spacing:-.02em;margin:12px 0 6px!important}
 main h1+p.lead,.mc .top h1+p{font-size:15px!important;line-height:1.55;color:var(--mut);font-weight:400;margin:0 0 16px!important}
+/* 제목줄과 탭 사이 간격 (user Dec 31 "요부분 간격 좀 늘려줘, 너무 목부분이 없네") */
+header.site .wrap{padding-block:32px 18px}
+.tabs{margin-top:18px}
+@media(max-width:640px){header.site .wrap{padding-block:22px 10px}.tabs{margin-top:14px}}
